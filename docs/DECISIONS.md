@@ -9,5 +9,9 @@
 | D005 | 2026-12-05 | HTML-bygget tas bort som aktiv pipeline och arkiveras. | Det var en 29 mars-snapshot och behövs inte i grundprojektet. |
 | D006 | 2026-12-05 | Gammalt material flyttas till `archive/`, inte raderas. | Reversibelt, spårbart och minskar distraktion utan att förlora arbete. |
 | D007 | 2026-12-05 | Ingen bibeltext ändras i denna session. | Endast struktur, metadata och filstruktur konsolideras. Hash över `<VERS>`-texter är oförändrad. |
-| D008 | 2026-12-05 | Grekisk grundtext, stilguide och ordlista skjuts upp. | Grundprojektet ska först vara ordnat kring en källa och en validerad struktur. |
+| D008 | 2026-12-05 | Grekisk grundtext, stilguide och ordlista skjuts upp. | Grundprojektet ska först vara ordnat kring en källa och en validerad struktur. Stilguiden justeras senare av D010. |
 | D009 | 2026-12-05 | FSB licensieras under CC0 1.0. | Projektets mål är fri användning utan attributionskrav. |
+| D010 | 2026-12-05 | Ny språkguide `docs/TRANSLATION_GUIDE.md` antas som arbetsdokument version 0.1. | Guiden sammanför tidigare instruktioner och löser motsägelserna mellan dem. D008 justeras: grekisk grundtext och ordlista är fortsatt uppskjutna. |
+| D011 | 2026-12-05 | Preliminära stilval: modern/enkel/värdig svenska, minimalt ingrepp, behåll teologiska kärntermer, traditionella svenska namn, källtroget inkluderande språk, behåll antika mått och tomma verser. | Skapar en konsekvent riktning nu, utan att låsa frågor som hör till ordlistan och den grekiska fasen. |
+| D012 | 2026-12-05 | Språkguiden revideras till version 0.2: Nestle 1904 är normerande, FSB är rådgivande, 1917 tas bort ur källhierarkin, språklig nivå är enkel och lättläst, NT revideras först. | Översättaren är mer kompetent och arbetet utgår nu från grekiskan. D011 justeras: "modern/enkel/värdig" ersätts av "enkel och lättläst", och 1917 är inte längre referens i språkguiden. |
+| D013 | 2026-12-05 | Språkguiden version 0.3: syftesavsnittet tas bort; inga gamla namn-genitiver; undvik sammansättningar där två ord fungerar; undvik talstreck och semikolon; undvik `samt`. | Förtydligar konkreta stilregler och tar bort meta-text om dokumentets syfte. |

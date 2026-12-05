@@ -10,19 +10,22 @@ Grundprojektet konsoliderades 2026-12-05.
 - `data/bibles/FSB.xml` är den enda kanoniska FSB-källan.
   - 66 böcker, 31 149 verser.
   - Senaste textändring: commit `d694b9b`, 2026-05-11.
-- `data/bibles/1917.xml` är en fast referens. 1917 års text ändras inte.
+- `data/bibles/1917.xml` är en fast historisk referens. Den ingår inte i
+  språkguidens källhierarki.
 - All äldre moderniserings-, LLM-, HTML- och databaspipeline är flyttad till
   `archive/`.
 - Ingen bibeltext ändrades vid konsolideringen. Endast XML-rot, metadata och
   filstruktur rensades.
+- Språkguiden finns som principdokument i `docs/TRANSLATION_GUIDE.md`
+  (version 0.3).
 - Nästa fas är en ny gransknings- och översättningspipeline för revision mot
-  grekisk grundtext. Den är inte påbörjad i detta steg.
+  Nestle 1904. Den är inte påbörjad i detta steg.
 
 ## Struktur
 
 ```
 data/bibles/FSB.xml     Kanonisk FSB-text
-data/bibles/1917.xml    Fast 1917-referens
+data/bibles/1917.xml    Historisk 1917-referens
 scripts/validate.py     Strukturell validering av båda XML-filerna
 docs/                   Provenance, cleanup, pipeline och beslut
 archive/                Äldre verktyg, versioner och snapshots
@@ -54,6 +57,8 @@ Fel ger exitkod 1. Varningar påverkar inte exitkoden om du inte kör
   kvarstående kvalitetsfrågor.
 - [`docs/PROVENANCE.md`](docs/PROVENANCE.md) – vilken version som är kanonisk
   och varför.
+- [`docs/TRANSLATION_GUIDE.md`](docs/TRANSLATION_GUIDE.md) – språkguiden för
+  revision mot Nestle 1904.
 - [`docs/CLEANUP.md`](docs/CLEANUP.md) – vad som flyttades och varför.
 - [`docs/PIPELINE.md`](docs/PIPELINE.md) – regler för grundprojektet och nästa
   fas.

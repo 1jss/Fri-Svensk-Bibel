@@ -2,9 +2,10 @@
 
 ## Nuvarande aktiv pipeline
 
-1. **Kanonisk text:** `data/bibles/FSB.xml`.
-2. **Fast referens:** `data/bibles/1917.xml`.
-3. **Validering:** `python3 scripts/validate.py`.
+1. **Kanonisk FSB-text:** `data/bibles/FSB.xml`.
+2. **Historisk referens:** `data/bibles/1917.xml` (används inte som norm).
+3. **Språkguide:** `docs/TRANSLATION_GUIDE.md` (principdokument version 0.3).
+4. **Validering:** `python3 scripts/validate.py`.
 
 Det finns ingen aktiv databas, ingen aktiv HTML-build och ingen aktiv
 LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
@@ -12,8 +13,10 @@ LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
 ## Regler
 
 - `data/bibles/FSB.xml` är enda källan för FSB-texten.
-- `data/bibles/1917.xml` är read-only. Den används som referens, inte som
-  redigerbar text.
+- Nya testamentets text granskas mot Nestle 1904. FSB är rådgivande, inte
+  normerande.
+- `data/bibles/1917.xml` är read-only och endast historisk referens. Den ingår
+  inte i språkguidens källhierarki.
 - Derivat (databas, HTML, statistik) får aldrig redigeras direkt. De ska kunna
   genereras om från den kanoniska källan.
 - Textändringar kräver ett uttryckligt beslut och ska dokumenteras. Strukturella
@@ -24,14 +27,17 @@ LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
 
 ## Nästa fas
 
-Nästa fas är en ny gransknings- och översättningspipeline för revision mot
-grekisk grundtext. Den är inte påbörjad här.
+Nästa fas är en ny gransknings- och översättningspipeline för revision av Nya
+testamentet mot Nestle 1904. Den är inte påbörjad här.
 
 Följande är medvetet uppskjutet:
 
-- val av grekisk grundtext och licens,
 - versalignment och interlineärdata,
 - ny tracker för översättningsstatus,
-- stilguide och ordlista.
+- ordlista,
+- fotnots- och variantpolicy.
+
+Språkguiden finns i `docs/TRANSLATION_GUIDE.md` (version 0.3) och ska läsas
+tillsammans med ordlistan när den tas fram.
 
 Beslut om dessa ska fattas i nästa fas, inte i cleanup-fasen.

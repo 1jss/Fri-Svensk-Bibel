@@ -50,7 +50,10 @@ Dessa är inte åtgärdade i cleanup-fasen. De kräver en separat textgranskning
 
 ## Uppskjutet till nästa fas
 
-- Val av grekisk grundtext och licens.
 - Versalignment och interlineärdata.
 - Ny tracker för översättningsstatus.
-- Stilguide och ordlista.
+- Ordlista.
+- Fotnots- och variantpolicy.
+- Hebreisk grundtext för Gamla testamentet.
+
+Språkguiden finns i `docs/TRANSLATION_GUIDE.md` (principdokument version 0.3).

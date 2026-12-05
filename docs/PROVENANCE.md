@@ -8,7 +8,7 @@ som är derivat eller snapshots, och vilka belägg som ligger bakom besluten.
 | Roll | Fil | Status |
 |---|---|---|
 | Kanonisk FSB-källa | `data/bibles/FSB.xml` | Nyast. Senaste textändring `d694b9b`, 2026-05-11. |
-| Fast referens | `data/bibles/1917.xml` | Låst referenstext. Ändras inte. |
+| Historisk referens | `data/bibles/1917.xml` | Låst historisk referens. Ändras inte och är inte norm i språkguiden. |
 | Arkivsnapshot | `archive/snapshots/FSB_pre_2026-01-17.xml` | Äldre arbetskopia. Inte kanonisk. |
 | Arkiv | `archive/legacy-web/` | Gammal HTML, editor, DB-app och 29 mars-snapshot. |
 | Arkiv | `archive/legacy-data/` | Gamla replacements- och checks-filer. |
