@@ -10,6 +10,7 @@
     "parse-greek": "python3 scripts/parse_greek.py --verify-source",
     "chapter": "python3 scripts/chapter.py",
     "edit-chapter": "python3 scripts/edit_chapter.py",
+    "make-patch": "python3 scripts/make_patch.py",
     "track": "python3 scripts/track.py",
     "status": "python3 scripts/track.py",
     "glossary": "python3 scripts/glossary.py",

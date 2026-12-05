@@ -1,45 +1,89 @@
 # Arbetsflöde
 
-Kapitel för kapitel. Alla verktyg skriver JSON; `--format text` är för läsning.
+Kapitel för kapitel. Detta är den enda detaljerade genomgången av läsning,
+patch, validering, status, ordlista och noter. Arbetsverktygen kan skriva JSON;
+`--format text` är för läsning där det finns. `validate.py` använder `--json`.
 
 ## 1. Läs
 
 ```sh
-python3 scripts/chapter.py "Matt 1"
+python3 scripts/chapter.py "Lukas 2"
 ```
 
-## 2. Ändra
+`make_patch.py` fyller i rätt `base_fsb_sha256` när patchen byggs, så du
+behöver inte kopiera hashen för hand.
 
-Skapa `patch.json`:
+## 2. Ordlista
+
+Läs de ordlisteposter som förekommer i kapitlet:
+
+```sh
+python3 scripts/glossary.py chapter "Lukas 2"
+```
+
+Visa grekiska ord som saknar ordlistepost:
+
+```sh
+python3 scripts/glossary.py chapter "Lukas 2" --missing
+```
+
+Följ valda termer. Lägg till eller ändra en term med `glossary.py add` /
+`glossary.py edit` när något behöver beslutas.
+
+## 3. Ändra
+
+Skriv utkastet i `draft.json`:
 
 ```json
 {
-  "base_fsb_sha256": "hash från chapter.py",
   "updates": {"1": "Ny text för vers 1."}
 }
 ```
 
+Bygg en patch mot kapitlets nuvarande FSB-text:
+
 ```sh
-python3 scripts/edit_chapter.py "Matt 1" --patch patch.json --dry-run
-python3 scripts/edit_chapter.py "Matt 1" --patch patch.json
+python3 scripts/make_patch.py "Lukas 2" --input draft.json --output patch.json
+```
+
+Verktyget fyller i `base_fsb_sha256`. Använd `--keep-unchanged` om även verser
+med oförändrad text ska ingå i patchen.
+
+Applicera med kontroll först:
+
+```sh
+python3 scripts/edit_chapter.py "Lukas 2" --patch patch.json --dry-run
+python3 scripts/edit_chapter.py "Lukas 2" --patch patch.json
 ```
 
 Verktyget kontrollerar hash, XML, att bara kapitlet ändras, notankare och
 validering. Det återställer FSB.xml om något misslyckas.
 
-## 3. Kontrollera
+## 4. Kontrollera
+
+Kapitelfiltrerad validering:
 
 ```sh
-python3 scripts/validate.py --json
-python3 scripts/notes.py validate
-python3 scripts/glossary.py chapter "Matt 1"
+python3 scripts/validate.py --json --details --reference "Lukas 2"
 ```
 
-## 4. Markera
+`--reference` är en snabb vy under arbetet. Kör alltid hela valideringen utan
+`--reference` före `self_checked`, så att globala fel inte kan döljas. Kontrollera
+också noter och ordlista:
 
 ```sh
-python3 scripts/track.py set "Matteusevangeliet" 1 in_progress
-python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
+python3 scripts/notes.py validate
+python3 scripts/glossary.py chapter "Lukas 2" --missing
+```
+
+## 5. Markera
+
+Samma referenssyntax som `chapter.py`:
+
+```sh
+python3 scripts/track.py show "Lukas 2"
+python3 scripts/track.py set "Lukas 2" in_progress
+python3 scripts/track.py set "Lukas 2" self_checked
 ```
 
 Statusar:
@@ -52,7 +96,7 @@ Statusar:
 Statusordningen är hård: `in_progress` → `self_checked`. Kapitlet är klart när
 det är `self_checked` och valideringen går igenom.
 
-## 5. Nästa
+## 6. Nästa
 
 ```sh
 python3 scripts/track.py
@@ -60,24 +104,19 @@ python3 scripts/track.py
 
 Använd `--books` för per-bok-tabellen.
 
-## Ordlista och noter
+## Noter
+
+Noter hanteras i `data/translation/notes.tsv`, aldrig i verstexten. Format,
+nottyper och när de ska användas finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ```sh
-python3 scripts/glossary.py validate
-python3 scripts/glossary.py list --category term
-python3 scripts/glossary.py show charis
-python3 scripts/glossary.py add --id charis --category term --greek χάρις \
-  --strongs 5485 --swedish nåd --status approved --decision "Kärnterm."
-python3 scripts/glossary.py edit charis --status approved
-
-python3 scripts/notes.py validate
-python3 scripts/notes.py list --book "Matteusevangeliet" --chapter 1
-python3 scripts/notes.py add "Matt 1:1" --type variant --text "..." \
-  --source "Nestle 1904" --reading "..."
-python3 scripts/notes.py edit n40-001-001-01 --status approved
+python3 scripts/notes.py list --book "Lukasevangeliet" --chapter 2
+python3 scripts/notes.py add "Luk 2:14" --type comment --text "..." \
+  --source "Nestle 1904"
+python3 scripts/notes.py edit n42-002-014-01 --status approved
 ```
 
-Kanoniska filer:
+## Kanoniska filer
 
 - `data/translation/glossary.tsv`
 - `data/translation/notes.tsv`
@@ -85,11 +124,10 @@ Kanoniska filer:
 - `data/translation/notes.xml` (genererad)
 - `data/build/FSB_with_notes.xml` (genererad)
 
-Notformat: [`NOTES_POLICY.md`](NOTES_POLICY.md).
-
 ## Regler
 
 - Ändra inte `data/bibles/FSB.xml` för hand.
 - Kör alltid validering före `self_checked`.
 - Läs bara projekthistorik när den behövs: `archive/project-history/`.
-- Enda utförliga dokumentet är [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md).
+- Stilguiden i [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md) är riktlinjer som
+  översättaren själv bedömer. Det finns ingen automatisk stilcheck.

@@ -10,57 +10,34 @@ användas, ändras och spridas utan attributionskrav.
 - `data/translation/` – status, ordlista och noter.
 - `archive/` – historik och äldre verktyg. Inte aktivt arbetsmaterial.
 
-## Arbete
+## Snabbstart
 
-Arbeta kapitel för kapitel. Alla verktyg skriver JSON som standard;
-`--format text` är för mänsklig läsning.
+Läs ett kapitel och kontrollera projektet:
 
 ```sh
 python3 scripts/chapter.py "Matt 1"
-python3 scripts/track.py
-```
-
-Redigera via patch:
-
-```sh
-python3 scripts/edit_chapter.py "Matt 1" --patch patch.json --dry-run
-python3 scripts/edit_chapter.py "Matt 1" --patch patch.json
-```
-
-Kontrollera och markera:
-
-```sh
 python3 scripts/validate.py --json
-python3 scripts/notes.py validate
-python3 scripts/glossary.py chapter "Matt 1"
-python3 scripts/track.py set "Matteusevangeliet" 1 in_progress
-python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
 ```
 
-`self_checked` är agentens egen kontroll och är det avslutande steget.
-Statusordningen är `in_progress` → `self_checked`.
+Arbeta kapitel för kapitel. Fullständig genomgång av läsning, patch,
+validering, status, ordlista och noter finns i
+[`docs/ARBETSFLODE.md`](docs/ARBETSFLODE.md).
 
 ## Dokumentation
 
+- [`docs/ARBETSFLODE.md`](docs/ARBETSFLODE.md) – arbetsflödet och alla
+  kommandon.
 - [`docs/TRANSLATION_GUIDE.md`](docs/TRANSLATION_GUIDE.md) – språkbruk och
-  översättning. Det enda utförliga dokumentet.
-- [`docs/ARBETSFLODE.md`](docs/ARBETSFLODE.md) – den enkla standarden.
+  översättning.
 - [`docs/AGENT_PROMPT.md`](docs/AGENT_PROMPT.md) – prompt för översättande
   agent.
-- [`docs/NOTES_POLICY.md`](docs/NOTES_POLICY.md) – noter och textvarianter.
+- [`docs/NOTES_POLICY.md`](docs/NOTES_POLICY.md) – noter, kommentarer och
+  textvarianter.
 - [`docs/GLOSSARY.md`](docs/GLOSSARY.md) – genererad ordlista.
+- [`data/translation/README.md`](data/translation/README.md) – datafilerna.
 - [`data/greek/README.md`](data/greek/README.md) – källa och format för
   Nestle 1904.
 - `archive/project-history/` – projekthistorik. Läs bara vid behov.
-
-## Validering
-
-```sh
-python3 scripts/validate.py --json
-```
-
-Kontrollerar XML, böcker, versnycklar, dubbletter, luckor och tomma verser.
-Fel ger exitkod 1.
 
 ## Licens
 

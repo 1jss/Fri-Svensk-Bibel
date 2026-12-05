@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Manage footnotes and textual variants for FSB.
+"""Manage footnotes, comments and textual variants for FSB.
 
 Machine interface (default): JSON on stdout.
 Human interface: ``--format text``.
@@ -241,7 +241,7 @@ def save_and_refresh(
 def main() -> int:
     parser = JsonArgumentParser(
         tool="notes",
-        description="Fotnoter och textvarianter för FSB.",
+        description="Fotnoter, kommentarer och textvarianter för FSB.",
         epilog="Kanonisk fil: data/translation/notes.tsv. JSON är standard.",
     )
     subparsers = parser.add_subparsers(dest="command")

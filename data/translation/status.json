@@ -1,5 +1,20 @@
 {
-  "version": 1,
+  "chapters": {
+    "42:1": {
+      "date": "2026-12-05",
+      "fsb_sha256": "0baf6e80ae61e963f20aa3cfe74bf9c0063c9f11242b638e594d7b47dd3b7bbd",
+      "greek_sha256": "f2f03dc3b9754b1dfef845edfb5194e440c5228428734599884904d4acd06cc6",
+      "notes_sha256": "1c439f969176fddc8aada402299204be2ec85f65772df8c5f81c3081431c4529",
+      "status": "self_checked"
+    },
+    "42:2": {
+      "date": "2026-12-05",
+      "fsb_sha256": "7beaba3579f75ab5b22eeeb13111e9097a36c90cf1d9c8233503dd2843b350e7",
+      "greek_sha256": "28295a4fde322ec58af50a4b89e0824f534c00f842dbaf32fc9de8277d0fcd88",
+      "notes_sha256": "8b86afccf17039f5db6689f62c3d35c28537de3ab0b0b1d739b1fa581ab62663",
+      "status": "self_checked"
+    }
+  },
   "scope": "NT",
-  "chapters": {}
+  "version": 1
 }

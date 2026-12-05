@@ -1,2 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
-<NOTES />
+<NOTES>
+ <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
+  <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-001-069-01" book="42" chapter="1" verse="69" type="culture" status="proposed" anchor="ett frälsningens horn">
+  <TEXT>Hornet är en bild av styrka och makt.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-002-014-01" book="42" chapter="2" verse="14" type="comment" status="proposed" anchor="som han har välbehag i">
+  <TEXT>Grundtextens εὐδοκίας kan förstås som ’människor som har Guds välbehag’ eller ’människor av god vilja’. Här återges det som ’människor som han har välbehag i’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-002-037-01" book="42" chapter="2" verse="37" type="comment" status="proposed" anchor="åttiofyra år gammal">
+  <TEXT>Grundtexten kan också förstås så att Hanna hade varit änka i åttiofyra år, inte att hon var åttiofyra år gammal.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-002-038-01" book="42" chapter="2" verse="38" type="comment" status="proposed" anchor="om barnet">
+  <TEXT>Grundtextens ’honom’ kan syfta på Gud eller på barnet Jesus.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-002-049-01" book="42" chapter="2" verse="49" type="comment" status="proposed" anchor="i min Fars hus">
+  <TEXT>Grundtexten lyder ordagrant ’i min Fars’ och kan avse min Fars hus eller min Fars angelägenheter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+</NOTES>

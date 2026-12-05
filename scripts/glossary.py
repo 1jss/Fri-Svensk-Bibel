@@ -13,6 +13,7 @@ Examples:
     python3 scripts/glossary.py list --category term --pretty
     python3 scripts/glossary.py show charis
     python3 scripts/glossary.py chapter "Rom 3"
+    python3 scripts/glossary.py chapter "Lukas 2" --missing --format text
     python3 scripts/glossary.py export
 """
 
@@ -173,7 +174,88 @@ def strongs_numbers(value: str) -> set[str]:
     }
 
 
-def build_chapter_data(dataset, rows, book, chapter: int, show_all: bool) -> dict:
+def glossary_coverage(rows: list[dict[str, str]]) -> tuple[set[str], set[str]]:
+    """Return the Strong numbers and lemmas covered by active glossary entries."""
+    covered_strongs: set[str] = set()
+    covered_lemmas: set[str] = set()
+    for row in rows:
+        if row["status"] == "deprecated":
+            continue
+        numbers = strongs_numbers(row["strongs"])
+        if numbers:
+            covered_strongs.update(numbers)
+        elif row["greek"].strip():
+            covered_lemmas.update(
+                token for token in normalize_greek(row["greek"]).split() if token
+            )
+    return covered_strongs, covered_lemmas
+
+
+def build_missing_words(
+    morph: dict[int, list[tuple[str, str, str, str]]],
+    rows: list[dict[str, str]],
+    limit: int | None = None,
+) -> list[dict]:
+    """Return chapter words that no active glossary entry covers."""
+    covered_strongs, covered_lemmas = glossary_coverage(rows)
+
+    aggregates: dict[tuple[str, str], dict] = {}
+    for words in morph.values():
+        for _form, function, lemma, strongs in words:
+            numbers = strongs_numbers(strongs)
+            normalized = normalize_greek(lemma)
+            covered = bool(numbers & covered_strongs) or (
+                bool(normalized) and normalized in covered_lemmas
+            )
+            if covered:
+                continue
+
+            strongs_key = ",".join(sorted(numbers))
+            key = (normalized, strongs_key)
+            item = aggregates.get(key)
+            if item is None:
+                item = {
+                    "lemma": lemma,
+                    "strongs": strongs_key,
+                    "count": 0,
+                    "functions": {},
+                }
+                aggregates[key] = item
+            item["count"] += 1
+            item["functions"][function] = item["functions"].get(function, 0) + 1
+
+    missing: list[dict] = []
+    for item in aggregates.values():
+        functions = item["functions"]
+        function = (
+            sorted(functions.items(), key=lambda pair: (-pair[1], pair[0]))[0][0]
+            if functions
+            else ""
+        )
+        missing.append(
+            {
+                "lemma": item["lemma"],
+                "strongs": item["strongs"],
+                "count": item["count"],
+                "function": function,
+            }
+        )
+
+    missing.sort(key=lambda item: (-item["count"], normalize_greek(item["lemma"])))
+    if limit is not None:
+        missing = missing[:limit]
+    return missing
+
+
+def build_chapter_data(
+    dataset,
+    rows,
+    book,
+    chapter: int,
+    show_all: bool,
+    include_missing: bool = False,
+    limit: int | None = None,
+) -> dict:
     fsb_map = chapter_verse_map(book, chapter)
     fsb_text = " ".join(text for text in fsb_map.values()).lower()
     morph = load_morph_chapter(dataset, book.number, chapter)
@@ -229,7 +311,7 @@ def build_chapter_data(dataset, rows, book, chapter: int, show_all: bool) -> dic
             }
         )
 
-    return {
+    data = {
         "book": {
             "number": book.number,
             "swedish_name": book.swedish_name,
@@ -238,6 +320,11 @@ def build_chapter_data(dataset, rows, book, chapter: int, show_all: bool) -> dic
         "count": len(entries),
         "entries": entries,
     }
+    if include_missing:
+        missing = build_missing_words(morph, rows, limit)
+        data["missing"] = missing
+        data["missing_count"] = len(missing)
+    return data
 
 
 def render_chapter_text(data: dict) -> str:
@@ -256,6 +343,26 @@ def render_chapter_text(data: dict) -> str:
         )
     if not data["entries"]:
         lines.append("  Inga ordlisteposter matchar kapitlet.")
+
+    if "missing" in data:
+        missing = data["missing"]
+        lines.append("")
+        lines.append("Saknade ordlisteposter (vanligast först):")
+        if not missing:
+            lines.append("  Alla ord i kapitlet täcks av ordlistan.")
+        else:
+            lemma_width = max(len("Lemma"), *(len(item["lemma"]) for item in missing))
+            strongs_labels = [item["strongs"] or "–" for item in missing]
+            strongs_width = max(len("Strong"), *(len(label) for label in strongs_labels))
+            lines.append(
+                f"  {'Lemma':<{lemma_width}}  {'Strong':<{strongs_width}}  "
+                f"{'Antal':>5}  Morfologi"
+            )
+            for item, strongs_label in zip(missing, strongs_labels):
+                lines.append(
+                    f"  {item['lemma']:<{lemma_width}}  {strongs_label:<{strongs_width}}  "
+                    f"{item['count']:>5}  {item.get('function', '')}"
+                )
     return "\n".join(lines)
 
 
@@ -335,6 +442,18 @@ def main() -> int:
     chapter_parser.add_argument("chapter", nargs="?", type=int)
     chapter_parser.add_argument(
         "--all", action="store_true", help="visa även poster som inte matchar"
+    )
+    chapter_parser.add_argument(
+        "--missing",
+        action="store_true",
+        help="visa grekiska ord i kapitlet som saknar ordlistepost",
+    )
+    chapter_parser.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        metavar="N",
+        help="begränsa antalet saknade poster (standard: ingen gräns)",
     )
     add_output_options(chapter_parser)
 
@@ -446,7 +565,19 @@ def main() -> int:
                 f"{book.swedish_name} har inget kapitel {chapter}",
                 {"available_chapters": sorted(book.chapters)},
             )
-        data = build_chapter_data(dataset, rows, book, chapter, args.all)
+        if args.missing and args.limit is not None and args.limit < 0:
+            return emit_failure(
+                "glossary", "invalid_argument", "--limit får inte vara negativt"
+            )
+        data = build_chapter_data(
+            dataset,
+            rows,
+            book,
+            chapter,
+            args.all,
+            include_missing=args.missing,
+            limit=args.limit,
+        )
         if args.format == "text":
             print(render_chapter_text(data))
         else:
@@ -484,6 +615,7 @@ def main() -> int:
         }
         if args.format == "text":
             print(f"Lade till {args.id}.")
+            print(f"Uppdaterade {data['markdown_output']} automatiskt.")
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0
@@ -526,6 +658,7 @@ def main() -> int:
         }
         if args.format == "text":
             print(f"Uppdaterade {args.id}.")
+            print(f"Uppdaterade {data['markdown_output']} automatiskt.")
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0

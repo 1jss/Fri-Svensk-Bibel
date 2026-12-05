@@ -59,7 +59,16 @@ NOTE_COLUMNS = (
     "reading",
     "status",
 )
-NOTE_TYPES = ("variant", "measure", "coin", "wordplay", "culture", "omitted", "other")
+NOTE_TYPES = (
+    "variant",
+    "measure",
+    "coin",
+    "wordplay",
+    "culture",
+    "omitted",
+    "comment",
+    "other",
+)
 NOTE_STATUSES = ("proposed", "approved", "deprecated")
 
 # Common Swedish and English short forms. The FSB metadata uses legacy German

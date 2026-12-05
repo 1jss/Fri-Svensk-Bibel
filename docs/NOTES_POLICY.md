@@ -1,7 +1,7 @@
-# Noter och textvarianter
+# Noter, kommentarer och textvarianter
 
 Sparsamt. En not används bara när läsaren rimligen inte kan förstå texten utan
-den.
+den, eller när en `comment` behövs för att visa en alternativ läsart.
 
 ## När
 
@@ -11,9 +11,12 @@ den.
 - `wordplay`: ordlek som inte kan återges
 - `culture`: kulturell eller historisk upplysning som behövs
 - `omitted`: förklaring till tom vers eller utesluten text
+- `comment`: textkommentar för översättningsosäkerhet, alternativa läsarter
+  eller annan upplysning som läsaren bör se. Används sparsamt.
 - `other`: undantag
 
-Inga rutinförklaringar och inga tolkningar i noten.
+Inga rutinförklaringar och inga egna tolkningar i noten. En `comment` får
+redovisa alternativa läsarter utan att välja åt läsaren.
 
 ## Fil
 
@@ -59,14 +62,17 @@ redigering.
   som not vid Mark 16:20 om den behöver förklaras.
 - Tomma verser fylls inte ut. En `omitted`-not kan förklara dem.
 
-## Kommandon
+## Kommentarer
+
+`comment` används när en översättning behöver en formulering som inte fullt ut
+återger grundtextens ambiguitet eller när en alternativ läsart bör vara synlig
+för läsaren. Noten ska vara kort och saklig. Ange källa när den är relevant.
 
 ```sh
-python3 scripts/notes.py validate
-python3 scripts/notes.py list --book "Matteusevangeliet" --chapter 1
-python3 scripts/notes.py add "Matt 1:1" --type variant --text "..." \
-  --source "Nestle 1904" --reading "..."
-python3 scripts/notes.py edit n40-001-001-01 --status approved
-python3 scripts/notes.py export
-python3 scripts/notes.py embed
+python3 scripts/notes.py add "Luk 2:14" --type comment --text "..." \
+  --source "Nestle 1904"
 ```
+
+## Kommandon
+
+Fullständig kommandogång för noter finns i [`ARBETSFLODE.md`](ARBETSFLODE.md).

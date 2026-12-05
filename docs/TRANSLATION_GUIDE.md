@@ -32,7 +32,9 @@ imiteras. Det skyddar både källtroheten och CC0-licensen.
 - Svenskan ska vara naturlig och följa svensk syntax, inte grekisk ordföljd.
 - Översättaren får omstrukturera meningar fritt när grekiskan kräver det.
 - Behåll källans bildspråk, upprepningar, kontraster och retoriska struktur.
-- Lös inte upp ambiguitet som finns i grundtexten.
+- Bevara helst ambiguitet som finns i grundtexten. När svenskan kräver en
+  formulering ska alternativa läsarter anges i en kommentar eller fotnot enligt
+  [`NOTES_POLICY.md`](NOTES_POLICY.md).
 - Lägg inte till förklaringar eller tolkningar i versen.
 - Harmonisera inte parallellställen.
 - Fyll inte ut eller tar bort innehåll för att texten ska bli enklare.
@@ -53,6 +55,10 @@ eller teologiska begrepp.
 - Poesi får behålla rytm och bildspråk, men ska fortfarande vara begriplig.
 - Lättläst betyder inte barnsligt eller platt. Behåll värdighet och tyngd där
   källan har det.
+
+Stilråden i denna guide är riktlinjer. Översättaren bedömer själv hur de
+tillämpas i varje vers. Det finns ingen automatisk stilcheck och ingen sådan ska
+införas.
 
 ## 4. Ordval, namn och interpunktion
 
@@ -161,7 +167,9 @@ kan förstå utan hjälp:
 - viktiga textvarianter,
 - antika mått och mynt,
 - ordlekar eller ord som inte kan återges,
-- kulturella eller historiska upplysningar som behövs för förståelsen.
+- kulturella eller historiska upplysningar som behövs för förståelsen,
+- översättningsosäkerhet eller alternativa läsarter som läsaren bör se
+  (`comment`).
 
 Fotnoter ska inte användas för rutinförklaringar eller för att lägga in
 tolkningar som hör hemma i texten.
@@ -185,7 +193,7 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 5. Läs högt och förenkla där det behövs.
 6. Kontrollera terminologi och namn mot ordlistan.
 7. Ändra endast textinnehållet i `<VERS>`.
-8. Kör `python3 scripts/validate.py`.
+8. Validera enligt [`ARBETSFLODE.md`](ARBETSFLODE.md).
 9. Dokumentera större principbeslut.
 10. Markera kapitlet som `self_checked` när kontrollen är klar.
 
@@ -216,7 +224,8 @@ Följande är fortsatt öppna:
 - slutlig citatteckensstil,
 - eventuell variantapparat för studerande.
 
-Hantering av fotnoter och textvarianter finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
+Hantering av fotnoter, kommentarer och textvarianter finns i
+[`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ## 15. Bakgrund
 

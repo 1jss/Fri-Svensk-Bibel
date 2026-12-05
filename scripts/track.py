@@ -11,8 +11,10 @@ notes.
 Examples:
     python3 scripts/track.py
     python3 scripts/track.py status --book "Matteusevangeliet" --pretty
-    python3 scripts/track.py show "Matteusevangeliet" 1
-    python3 scripts/track.py set "Matteusevangeliet" 1 in_progress
+    python3 scripts/track.py show "Lukas 2"
+    python3 scripts/track.py show "Lukasevangeliet" 2
+    python3 scripts/track.py set "Lukas 2" in_progress
+    python3 scripts/track.py set "Lukasevangeliet" 2 in_progress
     python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
 """
 
@@ -38,6 +40,7 @@ from biblelib import (
     nt_chapters,
     resolve_book,
     save_status,
+    split_reference,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
 
@@ -56,15 +59,91 @@ STATUS_ALIASES = {
 }
 
 
-def parse_status(parser: argparse.ArgumentParser, raw: str) -> str:
+STATUS_HELP = "not_started, in_progress eller self_checked"
+
+
+def normalize_status(raw: str) -> str:
     key = raw.strip().lower().replace("-", "_")
-    key = STATUS_ALIASES.get(key, key)
+    return STATUS_ALIASES.get(key, key)
+
+
+def is_status(raw: str) -> bool:
+    return normalize_status(raw) in STATUSES
+
+
+def parse_status(parser: argparse.ArgumentParser, raw: str) -> str:
+    key = normalize_status(raw)
     if key not in STATUSES:
-        raise ValueError(
-            f"okänd status {raw!r}; använd not_started, in_progress "
-            "eller self_checked"
-        )
+        raise ValueError(f"okänd status {raw!r}; använd {STATUS_HELP}")
     return key
+
+
+def looks_like_reference(value: str) -> bool:
+    try:
+        split_reference(value)
+    except ValueError:
+        return False
+    return True
+
+
+def parse_show_arguments(parts: list[str]) -> tuple[str, int]:
+    """Parse ``"Lukas 2"`` or the older ``"Lukasevangeliet" 2`` form."""
+    usage = 'använd t.ex. show "Lukas 2" eller show "Lukasevangeliet" 2'
+    if len(parts) == 1:
+        try:
+            return split_reference(parts[0])
+        except ValueError as exc:
+            raise ValueError(f"{exc}; {usage}") from exc
+    if len(parts) == 2:
+        if looks_like_reference(parts[0]):
+            raise ValueError(f"för många argument; {usage}")
+        try:
+            chapter = int(parts[1])
+        except ValueError as exc:
+            raise ValueError(
+                f"kapitel måste vara ett heltal, fick {parts[1]!r}; {usage}"
+            ) from exc
+        return parts[0], chapter
+    raise ValueError(f"för många argument; {usage}")
+
+
+def parse_set_arguments(parts: list[str]) -> tuple[str, int, str]:
+    """Parse ``"Lukas 2" in_progress`` or ``"Lukasevangeliet" 2 in_progress``."""
+    usage = (
+        'använd t.ex. set "Lukas 2" in_progress eller '
+        'set "Lukasevangeliet" 2 in_progress'
+    )
+    if len(parts) == 1:
+        raise ValueError(f"status saknas; {usage}")
+    if len(parts) == 2:
+        book_part, second = parts
+        if is_status(second):
+            try:
+                book_raw, chapter = split_reference(book_part)
+            except ValueError as exc:
+                raise ValueError(
+                    f"kapitelnummer saknas i referensen {book_part!r}; {usage}"
+                ) from exc
+            return book_raw, chapter, second
+        if second.lstrip("+-").isdigit():
+            raise ValueError(f"status saknas; {usage}")
+        try:
+            book_raw, chapter = split_reference(book_part)
+        except ValueError as exc:
+            raise ValueError(f"{exc}; {usage}") from exc
+        return book_raw, chapter, second
+    if len(parts) == 3:
+        book_part, chapter_part, status_part = parts
+        if looks_like_reference(book_part):
+            raise ValueError(f"för många argument; {usage}")
+        try:
+            chapter = int(chapter_part)
+        except ValueError as exc:
+            raise ValueError(
+                f"kapitel måste vara ett heltal, fick {chapter_part!r}; {usage}"
+            ) from exc
+        return book_part, chapter, status_part
+    raise ValueError(f"för många argument; {usage}")
 
 
 def valid_transition(current: str, new: str) -> bool:
@@ -404,16 +483,20 @@ def main() -> int:
     add_output_options(status_parser)
 
     show_parser = subparsers.add_parser("show", help="visa status för ett kapitel")
-    show_parser.add_argument("book")
-    show_parser.add_argument("chapter", type=int)
+    show_parser.add_argument(
+        "reference",
+        nargs="+",
+        metavar="REFERENS",
+        help='t.ex. "Lukas 2" eller "Lukasevangeliet" 2',
+    )
     add_output_options(show_parser)
 
     set_parser = subparsers.add_parser("set", help="sätt status för ett kapitel")
-    set_parser.add_argument("book")
-    set_parser.add_argument("chapter", type=int)
     set_parser.add_argument(
-        "status",
-        help="not_started, in_progress eller self_checked",
+        "reference",
+        nargs="+",
+        metavar="REFERENS",
+        help='t.ex. "Lukas 2" in_progress eller "Lukasevangeliet" 2 in_progress',
     )
     set_parser.add_argument("--note", help="kort anteckning")
     add_output_options(set_parser)
@@ -457,8 +540,23 @@ def main() -> int:
             print_json(success("track", data), pretty=args.pretty)
         return 0
 
+    if args.command == "show":
+        try:
+            book_raw, chapter = parse_show_arguments(args.reference)
+        except ValueError as exc:
+            return emit_failure("track", "invalid_reference", str(exc))
+        status_raw = None
+    elif args.command == "set":
+        try:
+            book_raw, chapter, status_raw = parse_set_arguments(args.reference)
+        except ValueError as exc:
+            return emit_failure("track", "usage_error", str(exc))
+    else:
+        parser.print_help()
+        return 1
+
     try:
-        book = resolve_book(dataset, args.book)
+        book = resolve_book(dataset, book_raw)
     except ValueError as exc:
         return emit_failure("track", "invalid_reference", str(exc))
 
@@ -470,17 +568,15 @@ def main() -> int:
         )
 
     if args.command == "show":
-        if args.chapter not in book.chapters:
+        if chapter not in book.chapters:
             return emit_failure(
                 "track",
                 "chapter_not_found",
-                f"{book.swedish_name} har inget kapitel {args.chapter}",
+                f"{book.swedish_name} har inget kapitel {chapter}",
                 {"available_chapters": sorted(book.chapters)},
             )
         try:
-            data = build_show_data(
-                dataset, status_data, notes_rows, book, args.chapter
-            )
+            data = build_show_data(dataset, status_data, notes_rows, book, chapter)
         except (OSError, ValueError) as exc:
             return emit_failure("track", "hash_error", str(exc))
         if args.format == "text":
@@ -491,18 +587,18 @@ def main() -> int:
 
     if args.command == "set":
         try:
-            status = parse_status(parser, args.status)
+            status = parse_status(parser, status_raw)
         except ValueError as exc:
             return emit_failure("track", "invalid_status", str(exc))
-        if args.chapter not in book.chapters:
+        if chapter not in book.chapters:
             return emit_failure(
                 "track",
                 "chapter_not_found",
-                f"{book.swedish_name} har inget kapitel {args.chapter}",
+                f"{book.swedish_name} har inget kapitel {chapter}",
                 {"available_chapters": sorted(book.chapters)},
             )
         current_entry = status_data["chapters"].get(
-            chapter_key(book.number, args.chapter), {}
+            chapter_key(book.number, chapter), {}
         )
         current_status = current_entry.get("status", "not_started")
         if not valid_transition(current_status, status):
@@ -522,7 +618,7 @@ def main() -> int:
                 status_data,
                 notes_rows,
                 book,
-                args.chapter,
+                chapter,
                 status,
                 args.note,
             )

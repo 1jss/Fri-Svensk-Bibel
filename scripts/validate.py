@@ -11,6 +11,10 @@ structural invariants that the project relies on:
 - verse numbering gaps and empty verses are reported
 - quotation marks are balanced per book (warning)
 
+With ``--reference "Lukas 2"`` the full Bible is still validated, but the
+report is filtered to that chapter and the relevant book-wide quotation
+warnings.
+
 Errors make the script exit with status 1. Warnings do not.
 """
 
@@ -23,6 +27,9 @@ import sys
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
+
+from biblelib import load_dataset, resolve_book, split_reference
+from cli import failure, print_json
 
 ROOT = Path(__file__).resolve().parents[1]
 FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
@@ -177,8 +184,94 @@ def compare(fsb: Result, ref: Result) -> None:
         fsb.warn(f"known 1917-only verse keys: {only_ref}")
 
 
-def print_result(result: Result) -> None:
-    print(f"\n{result.label}: {result.path.relative_to(ROOT)}")
+def _book_number(book: ET.Element) -> int | None:
+    try:
+        return int(book.get("bnumber", ""))
+    except ValueError:
+        return None
+
+
+def _matches_reference(
+    message: str,
+    book_number: int,
+    chapter: int,
+    book_names: tuple[str, ...],
+) -> bool:
+    for match in re.finditer(r"\bbook (\d+) chapter (\d+)\b", message):
+        if (int(match.group(1)), int(match.group(2))) == (book_number, chapter):
+            return True
+    # Compare-phase messages list verse keys such as (42, 17, 37).
+    for match in re.finditer(r"\((\d+),\s*(\d+),\s*(\d+)\)", message):
+        if (int(match.group(1)), int(match.group(2))) == (book_number, chapter):
+            return True
+    for name in book_names:
+        if name and message.startswith(f"{name}: odd number of "):
+            return True
+    return False
+
+
+def _is_other_book_quote(message: str, names: tuple[str, ...]) -> bool:
+    return any(
+        name and message.startswith(f"{name}: odd number of ") for name in names
+    )
+
+
+def _is_chapter_specific(message: str) -> bool:
+    return bool(
+        re.search(r"\bbook \d+ chapter \d+\b", message)
+        or re.search(r"\(\d+,\s*\d+,\s*\d+\)", message)
+    )
+
+
+def filter_result(result: Result, book_number: int, chapter: int) -> Result:
+    """Return a view of ``result`` limited to one chapter and its book quotes.
+
+    Messages that are chapter- or book-specific for other parts of the Bible
+    are removed. Global structural messages are kept so that a chapter view
+    cannot hide a broken file.
+    """
+    selected_books = [
+        book for book in result.books if _book_number(book) == book_number
+    ]
+    names = tuple(
+        name
+        for book in selected_books
+        for name in (book.get("bname", ""), book.get("bsname", ""))
+        if name
+    )
+    other_names = tuple(
+        name
+        for book in result.books
+        if _book_number(book) != book_number
+        for name in (book.get("bname", ""), book.get("bsname", ""))
+        if name
+    )
+
+    def keep(message: str) -> bool:
+        if _matches_reference(message, book_number, chapter, names):
+            return True
+        if _is_other_book_quote(message, other_names):
+            return False
+        if _is_chapter_specific(message):
+            return False
+        return True
+
+    filtered = Result(result.label, result.path)
+    filtered.root = result.root
+    filtered.books = selected_books
+    filtered.verses = [
+        row
+        for row in result.verses
+        if row[0] == book_number and row[1] == chapter
+    ]
+    filtered.errors = [message for message in result.errors if keep(message)]
+    filtered.warnings = [message for message in result.warnings if keep(message)]
+    return filtered
+
+
+def print_result(result: Result, reference: str | None = None) -> None:
+    suffix = f" ({reference})" if reference else ""
+    print(f"\n{result.label}: {result.path.relative_to(ROOT)}{suffix}")
     print(f"  books: {len(result.books)}")
     print(f"  verses: {len(result.verses)}")
     empty = [f"{b}:{c}:{v}" for b, c, v, text in result.verses if not text.strip()]
@@ -202,7 +295,11 @@ def print_result(result: Result) -> None:
         print("  errors: 0")
 
 
-def result_payload(result: Result, details: bool = False) -> dict:
+def result_payload(
+    result: Result,
+    details: bool = False,
+    reference: str | None = None,
+) -> dict:
     payload = {
         "path": str(result.path.relative_to(ROOT)),
         "books": len(result.books),
@@ -211,6 +308,8 @@ def result_payload(result: Result, details: bool = False) -> dict:
         "errors": len(result.errors),
         "warnings": len(result.warnings),
     }
+    if reference:
+        payload["reference"] = reference
     if details:
         payload["empty_verse_texts"] = [
             f"{book}:{chapter}:{verse}"
@@ -244,7 +343,39 @@ def main() -> int:
         action="store_true",
         help="include full warning and error lists in JSON output",
     )
+    parser.add_argument(
+        "--reference",
+        metavar="REFERENS",
+        help='filtrera rapporten till ett kapitel, t.ex. "Lukas 2"',
+    )
     args = parser.parse_args()
+
+    reference = None
+    filter_book = None
+    filter_chapter = None
+    if args.reference:
+        try:
+            book_raw, filter_chapter = split_reference(args.reference)
+            dataset = load_dataset()
+            book = resolve_book(dataset, book_raw)
+            if filter_chapter not in book.chapters:
+                available = (
+                    f"{min(book.chapters)}-{max(book.chapters)}"
+                    if book.chapters
+                    else "inga"
+                )
+                raise ValueError(
+                    f"{book.swedish_name} har inget kapitel {filter_chapter} "
+                    f"(tillgängliga: {available})"
+                )
+        except (OSError, ValueError, ET.ParseError) as exc:
+            if args.json:
+                print_json(failure("validate", "invalid_reference", str(exc)))
+            else:
+                print(f"validate: {exc}", file=sys.stderr)
+            return 1
+        filter_book = book.number
+        reference = f"{book.swedish_name} {filter_chapter}"
 
     fsb = parse_file("FSB", FSB_PATH)
     ref = parse_file("1917", REF_PATH)
@@ -255,22 +386,33 @@ def main() -> int:
     quote_balance(fsb)
     quote_balance(ref)
 
+    if reference is not None:
+        fsb = filter_result(fsb, filter_book, filter_chapter)
+        ref = filter_result(ref, filter_book, filter_chapter)
+
     errors = len(fsb.errors) + len(ref.errors)
     warnings = len(fsb.warnings) + len(ref.warnings)
     failed = bool(errors or (args.strict and warnings))
 
     if args.json:
+        summary = {
+            "errors": errors,
+            "warnings": warnings,
+            "strict": bool(args.strict),
+        }
+        if reference is not None:
+            summary["reference"] = reference
         payload = {
             "ok": not failed,
             "tool": "validate",
             "data": {
-                "fsb": result_payload(fsb, details=args.details),
-                "ref": result_payload(ref, details=args.details),
-                "summary": {
-                    "errors": errors,
-                    "warnings": warnings,
-                    "strict": bool(args.strict),
-                },
+                "fsb": result_payload(
+                    fsb, details=args.details, reference=reference
+                ),
+                "ref": result_payload(
+                    ref, details=args.details, reference=reference
+                ),
+                "summary": summary,
             },
         }
         if args.pretty:
@@ -285,10 +427,13 @@ def main() -> int:
             )
         return 1 if failed else 0
 
-    print_result(fsb)
-    print_result(ref)
+    print_result(fsb, reference=reference)
+    print_result(ref, reference=reference)
 
-    print(f"\nSummary: {errors} error(s), {warnings} warning(s)")
+    summary_suffix = f" ({reference})" if reference else ""
+    print(
+        f"\nSummary{summary_suffix}: {errors} error(s), {warnings} warning(s)"
+    )
     if failed:
         return 1
     return 0
