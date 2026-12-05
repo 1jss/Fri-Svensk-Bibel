@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 53.
+Antal poster: 54.
 
 ## Termer
 
@@ -16,6 +16,7 @@ Antal poster: 53.
 | adelphoi | ἀδελφός | 80 | bröder / syskon | approved | Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet. | guide §8 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. | guide §6 |
+| daimonion | δαιμόνιον | 1140 | demon | proposed | Demon återger δαιμόνιον i Matt 9:32–34. FSB har 'ond ande'; demon är en mer direkt återgivning. | Matt 9:32–34 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |

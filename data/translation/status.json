@@ -21,6 +21,27 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "40:7": {
+      "date": "2026-12-05",
+      "fsb_sha256": "d0d6309d085cdae1b5ae3d3626e99527ef026fc2038d68a6b5d0272e94c9a273",
+      "greek_sha256": "262509b294ce8cc4c2d1c1cffd1c3b0cce9c1266da8938076daeb1c239571a9f",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "40:8": {
+      "date": "2026-12-05",
+      "fsb_sha256": "c4ffae967e790b0aa5ea198d968a83f3a3c19bd0e7ccdcaca589160c8bddc41a",
+      "greek_sha256": "647358fb7c8c73234d972d7534913c5eb1ca3029fcb641db5503dffeaf798cd5",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "40:9": {
+      "date": "2026-12-05",
+      "fsb_sha256": "22483f9f21f083699dd1820680bf3bcc2e30e174dd1a2307e42f472e6c19250a",
+      "greek_sha256": "cab84cc508c15d0b345877dd58453f99eb921acb6cd0840ba55d0e011caed5c0",
+      "notes_sha256": "30f522191479dd5066f9289bd070b741c2b0050d5b424929931ec748b274eb05",
+      "status": "self_checked"
+    },
     "42:1": {
       "date": "2026-12-05",
       "fsb_sha256": "dc4d713cbbf78656a8fb1db9d2b417c7c72104340fb51602b26414e8de49807e",
