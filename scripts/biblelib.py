@@ -283,8 +283,8 @@ def quote_issues(verses: dict[int, str]) -> list[dict]:
     The project convention is that a continuous speech is wrapped in one pair
     of double quotes, even when it spans several verses, so balance is checked
     per chapter rather than per verse or per book. Single quotes are inner
-    quotations and are reported separately. This is a plain character count,
-    so an apostrophe in the source text is counted as a single quote.
+    quotations and are reported separately. Apostrophes are not counted as
+    quotation marks.
 
     Each returned entry contains:
 
@@ -315,7 +315,27 @@ def quote_issues(verses: dict[int, str]) -> list[dict]:
 
         for verse_number in sorted(verses):
             text = verses[verse_number] or ""
-            occurrences = text.count(char)
+            if char == "'":
+                # Count real single quotation marks, not apostrophes.
+                occurrences = 0
+                apostrophe_open = is_open
+                for index, current in enumerate(text):
+                    if current != "'":
+                        continue
+                    left = text[index - 1] if index > 0 else ""
+                    right = text[index + 1] if index + 1 < len(text) else ""
+                    if left.isalpha() and right.isalpha():
+                        continue
+                    if (
+                        left in "sS"
+                        and (right == "" or right in " ,.;:!?)")
+                        and not apostrophe_open
+                    ):
+                        continue
+                    occurrences += 1
+                    apostrophe_open = not apostrophe_open
+            else:
+                occurrences = text.count(char)
             if not occurrences:
                 continue
             verses_with_quotes.append(verse_number)
