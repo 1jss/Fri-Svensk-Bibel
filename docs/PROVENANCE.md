@@ -7,8 +7,8 @@ som är derivat eller snapshots, och vilka belägg som ligger bakom besluten.
 
 | Roll | Fil | Status |
 |---|---|---|
-| Kanonisk FSB-källa | `data/bibles/FSB.xml` | Nyast. Senaste textändring `d694b9b`, 2026-05-11. |
-| Historisk referens | `data/bibles/1917.xml` | Låst historisk referens. Ändras inte och är inte norm i språkguiden. |
+| Kanonisk FSB-källa | `data/bibles/FSB.xml` | Kompletterad 2026-12-05. 31 168 verser. |
+| Historisk referens | `data/bibles/1917.xml` | Historisk referens, kompletterad 2026-12-05. Inte norm i språkguiden. |
 | Arkivsnapshot | `archive/snapshots/FSB_pre_2026-01-17.xml` | Äldre arbetskopia. Inte kanonisk. |
 | Arkiv | `archive/legacy-web/` | Gammal HTML, editor, DB-app och 29 mars-snapshot. |
 | Arkiv | `archive/legacy-data/` | Gamla replacements- och checks-filer. |
@@ -19,9 +19,41 @@ som är derivat eller snapshots, och vilka belägg som ligger bakom besluten.
 `data/bibles/FSB.xml` är den enda källan för FSB-texten.
 
 - 66 böcker.
-- 31 149 verser.
-- Senaste textändring: commit `d694b9b`, 2026-05-11.
+- 31 168 verser.
+- Kompletterad 2026-12-05 med saknade verser och rättad versnumrering.
 - XML-roten är `<XMLBIBLE>` och filen validerar mot `scripts/validate.py`.
+
+## Komplettering 2026-12-05
+
+Den lokala 1917-kopian visade sig vara ofullständig i Kolosserbrevet:
+
+- Kol 3:1 innehöll felaktigt samma text som Kol 4:1.
+- Kol 3:25 saknades.
+- Hela Kol 4:2–18 saknades.
+
+Den fullständiga 1917-texten hämtades från Wikisource:
+`https://sv.wikisource.org/wiki/Bibeln_1917/Kolosserbrevet`. Själva
+1917-översättningen är public domain; Wikisource-sidan är märkt CC BY-SA 4.0.
+Texten användes som referens och moderniserades enligt språkguiden.
+
+Åtgärder:
+
+- `1917.xml`: Kol 3:1 rättades och Kol 3:25 samt Kol 4:2–18 lades till.
+- `FSB.xml`: Kol 3:1 rättades, Kol 3:2 förtydligades som imperativ, Kol 3:25
+  samt Kol 4:2–18 lades till, Kol 4:1 fick tilltalet ”Ni herrar” och
+  citattecknet i Kol 2:21 kompletterades.
+- `FSB.xml`: Joh 5:4 fylldes från Nestle 1904. 1917 saknar också den versen.
+- `FSB.xml`: Lukas 17 justerades till Nestle 1904:s numrering. Luk 17:36 är nu
+  tom och texten ”Var, Herre?” ligger i 17:37. 1917 behåller traditionell
+  numrering.
+- `FSB.xml`: Kol 4:15 följer Nestle 1904 (Nymfa, hennes hem). 1917 har Nymfas
+  och hans hus.
+
+Nya versantal:
+
+- `FSB.xml`: 31 168 verser.
+- `1917.xml`: 31 167 verser.
+- Skillnaden är FSB:s extra vers Luk 17:37.
 
 ## Bevis: webbkopian är en fryst snapshot
 
@@ -30,7 +62,8 @@ vers-för-vers identisk med `FSB.xml` vid commit `54293ae`, 2026-03-29.
 
 - 31 149 av 31 149 verser var identiska.
 - Efter `54293ae` har `FSB.xml` fått 40 commits.
-- 3 649 verser skiljer sig mellan 29 mars-snapshoten och nuvarande `FSB.xml`.
+- 3 649 verser skilde sig mellan 29 mars-snapshoten och den dåvarande
+  `FSB.xml` (före kompletteringen 2026-12-05).
 
 Webbkopian är alltså inte en alternativ källa. Den är en äldre kopia.
 
@@ -55,7 +88,7 @@ FSB.xml och 1917.xml. Den innehöll:
 - 0 verser med `approved=1`.
 - 30 497 verser med `approved=0`.
 
-Jämförelse mot nuvarande `FSB.xml`:
+Jämförelse mot den dåvarande `FSB.xml` (före kompletteringen 2026-12-05):
 
 - 31 123 av 31 133 gemensamma verser var identiska.
 - 10 verser hade äldre eller annan text.
@@ -131,4 +164,5 @@ SHA-256 över alla `<VERS>`-texter före och efter de strukturella ändringarna:
 | `FSB.xml` | `6097011187892c289096f78c20fd2682e694f2abef3bd0eef63bc174f0c5fae5` |
 | `1917.xml` | `1aa1e870af7d77a42d145b4b02be2c7e2272dcf64547d04b06e40ad02b363082` |
 
-Hashen var oförändrad efter åtgärderna.
+Hashen var oförändrad efter de strukturella åtgärderna. Den avser alltså
+cleanupen, inte den senare textkompletteringen 2026-12-05.

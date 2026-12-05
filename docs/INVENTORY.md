@@ -9,12 +9,13 @@ avser den kanoniska `data/bibles/FSB.xml` och den fasta referensen
 | Mått | FSB | 1917 |
 |---|---:|---:|
 | Böcker | 66 | 66 |
-| Verser | 31 149 | 31 149 |
-| Ord (tidigare räkning) | 704 348 | 733 191 |
+| Verser | 31 168 | 31 167 |
+| Ord (enkel räkning) | 704 749 | 733 572 |
 | Tomma verser | 16 | 18 |
 
-- 30 953 av 31 149 verser skiljer sig mellan FSB och 1917.
+- 30 971 av 31 167 gemensamma verser skiljer sig mellan FSB och 1917.
 - 196 verser är identiska.
+- FSB har en extra versnyckel: Luk 17:37, enligt Nestle 1904.
 - Versluckor finns i Luk 23:17 och Apg 28:29 i båda filerna.
 - XML-filerna är nu välformade och har `<XMLBIBLE>` som rot.
 
@@ -26,26 +27,32 @@ avser den kanoniska `data/bibles/FSB.xml` och den fasta referensen
   - Verse-level: `data/greek/nestle1904-verses.tsv`.
   - Källa: `biblicalhumanities/Nestle1904`, commit `713f28a`.
   - Licens: texten är public domain, morfologin CC0.
-- FSB har 7 936 nytestamentliga versnycklar. Nestle 1904 har 7 943.
-  Skillnaden beror delvis på versnumrering och delvis på textluckor.
-- Versnumreringen är inte alltid 1:1 mot FSB. Se `data/greek/README.md`.
-- **Känd textlucka i FSB:** Kolosserbrevet 3:25 och hela 4:2–18 saknas i FSB
-  men finns i Nestle 1904. Det är 18 verser som måste hanteras i en separat
-  textgranskning.
-- **Luk 17:36/37** är förskjutet: FSB:s 17:36 motsvarar Nestle 1904:s 17:37.
-- **Mark 16:99** är ett specialblock i Nestle 1904, inte en vanlig vers.
-- **Tomma FSB-verser:** 12 av FSB:s tomma nytestamentliga verser saknas i
-  Nestle 1904. **Joh 5:4** är tom i FSB men har text i Nestle 1904.
+- FSB har 7 955 nytestamentliga versnycklar. Nestle 1904 har 7 943.
+- **Komplettering 2026-12-05:** Kol 3:25 och Kol 4:2–18 är nu tillagda i både
+  FSB och 1917. FSB:s Kol 3:1 är rättad, och Joh 5:4 är ifylld från Nestle
+  1904.
+- **Luk 17** är justerad till Nestle 1904:s numrering: FSB har nu en tom
+  17:36 och texten ”Var, Herre?” i 17:37. 1917 behåller traditionell numrering.
+- **Kvarvarande skillnad:** Endast Mark 16:99 saknas i FSB. Det är ett
+  specialblock i Nestle 1904, inte en vanlig vers.
+- **Tomma FSB-verser:** 13 tomma nytestamentliga verser saknas i Nestle 1904.
+  Det är kända textutelämningar, inte textförluster.
+- **Textvariant:** I Kol 4:15 följer FSB Nestle 1904 (Nymfa, hennes hem).
+  1917 har Nymfas och hans hus.
 
 ## Kvarstående kvalitetsfrågor i texten
 
-Dessa är inte åtgärdade i cleanup-fasen. De kräver en separat textgranskning.
+Dessa är inte åtgärdade i kompletteringen. De kräver en separat textgranskning.
 
 - **Namnformer är inkonsekventa:** Mose 735 / Moses 105, Jesus 932 / Jesu 17,
   Sion 121, Hedningarna 8 / hedningarna 125, Fadern 110 / fadern 12,
   Anden 74 / anden 62, "den helige Ande" 45 / "den Helige Ande" 6.
 - **Kvarvarande 1917-ord:** alltså 259, såsom 23, vilken/vilka/vilket ca 438,
   ty ca 20, icke 22, Fader 33, ske 145, må 80.
+- **Misstänkta översättningsfel i Kol 3:** 3:5 har ”Så dör nu era lemmar” där
+  imperativen bör vara ”Döda därför era lemmar”. 3:8 har ”intensitet” och
+  ”skämtsamma ord” där 1917 har ”häftighet” och ”skamligt tal”. Dessa bör
+  granskas i nästa textpass.
 - **Metadata:** `bname` är delvis tysk/legacy, till exempel `Richter`,
   `2 Könige`, `1 Chronik`, `Sprüche`, `Matthäus`, `Apostelgeschichte`,
   `Römer`, `1 Korinther`, `Epheser`, `Philipper`, `Offenbarung`. `bsname` är

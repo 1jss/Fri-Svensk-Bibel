@@ -86,7 +86,8 @@ python3 scripts/validate.py
 Förväntat resultat:
 
 - 0 errors.
-- 66 böcker och 31 149 verser i båda filerna.
+- 66 böcker. Efter kompletteringen 2026-12-05: 31 168 verser i FSB och
+  31 167 i 1917 (FSB har en extra vers i Luk 17).
 - Varningar för kända versluckor och citatteckenbalans.
 
 ## Kända varningar efter cleanup

@@ -8,10 +8,12 @@ krav på attribution. Texten är licensierad under **CC0 1.0 Universal**.
 Grundprojektet konsoliderades 2026-12-05.
 
 - `data/bibles/FSB.xml` är den enda kanoniska FSB-källan.
-  - 66 böcker, 31 149 verser.
-  - Senaste textändring: commit `d694b9b`, 2026-05-11.
-- `data/bibles/1917.xml` är en fast historisk referens. Den ingår inte i
-  språkguidens källhierarki.
+  - 66 böcker, 31 168 verser.
+  - Kompletterad 2026-12-05 med Kol 3:25, Kol 4:2–18, Joh 5:4 och
+    Lukas 17 enligt Nestle 1904.
+- `data/bibles/1917.xml` är en historisk referens. Den ingår inte i
+  språkguidens källhierarki. Referensen kompletterades 2026-12-05 med de
+  kolossverser som saknades i den lokala kopian.
 - All äldre moderniserings-, LLM-, HTML- och databaspipeline är flyttad till
   `archive/`.
 - Ingen bibeltext ändrades vid konsolideringen. Endast XML-rot, metadata och
@@ -47,7 +49,7 @@ python3 scripts/validate.py
 Scriptet kontrollerar bland annat:
 
 - att båda filerna är välformade XML-filer med `<XMLBIBLE>` som rot,
-- att det finns 66 böcker och 31 149 verser,
+- att det finns 66 böcker och 31 168 verser i FSB samt 31 167 i 1917,
 - att FSB och 1917 har samma versnycklar,
 - dubbletter, versluckor och tomma verser,
 - citatteckenbalans per bok (varning).

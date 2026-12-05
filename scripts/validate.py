@@ -27,6 +27,12 @@ ROOT = Path(__file__).resolve().parents[1]
 FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
 REF_PATH = ROOT / "data" / "bibles" / "1917.xml"
 
+# FSB follows Nestle 1904's versification in Luke 17: the critical text has an
+# empty 17:36 and the "Where, Lord?" saying at 17:37. The 1917 reference keeps
+# the traditional 36-verse numbering, so 17:37 is intentionally FSB-only.
+KNOWN_FSB_ONLY_KEYS = {(42, 17, 37)}
+KNOWN_REF_ONLY_KEYS: set[tuple[int, int, int]] = set()
+
 
 class Result:
     def __init__(self, label: str, path: Path) -> None:
@@ -156,10 +162,18 @@ def compare(fsb: Result, ref: Result) -> None:
     ref_keys = {(b, c, v) for b, c, v, _ in ref.verses}
     only_fsb = sorted(fsb_keys - ref_keys)
     only_ref = sorted(ref_keys - fsb_keys)
-    if only_fsb:
-        fsb.error(f"{len(only_fsb)} verse keys only in FSB, first: {only_fsb[:10]}")
-    if only_ref:
-        fsb.error(f"{len(only_ref)} verse keys only in 1917, first: {only_ref[:10]}")
+    unexpected_fsb = [key for key in only_fsb if key not in KNOWN_FSB_ONLY_KEYS]
+    unexpected_ref = [key for key in only_ref if key not in KNOWN_REF_ONLY_KEYS]
+
+    if unexpected_fsb:
+        fsb.error(f"{len(unexpected_fsb)} verse keys only in FSB, first: {unexpected_fsb[:10]}")
+    elif only_fsb:
+        fsb.warn(f"known FSB-only verse keys: {only_fsb}")
+
+    if unexpected_ref:
+        fsb.error(f"{len(unexpected_ref)} verse keys only in 1917, first: {unexpected_ref[:10]}")
+    elif only_ref:
+        fsb.warn(f"known 1917-only verse keys: {only_ref}")
 
 
 def print_result(result: Result) -> None:

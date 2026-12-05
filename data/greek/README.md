@@ -95,23 +95,20 @@ viktigt att känna till innan texten används för automatisk alignment.
 
 Kända skillnader:
 
-- FSB har 7 936 nytestamentliga versnycklar. Nestle 1904-filen har 7 943.
-- FSB har 13 tomma nytestamentliga verser. Tolv av dem saknas helt i Nestle
-  1904: Matt 17:21; 18:11; 23:14; Mark 7:16; 9:44; 9:46; 11:26; 15:28;
-  Apg 8:37; 15:34; 24:7; Rom 16:24.
-- **Joh 5:4** är tom i FSB men har text i Nestle 1904 (inom parentes). Det är
-  den enda tomma FSB-versen i NT som har grekisk text i den valda grundtexten.
-- FSB-nycklar som saknas i Nestle 1904 är 13: de tolv tomma verserna ovan plus
-  Luk 17:36, som är förskjuten till 17:37.
-- **Luk 17:36** är ett specialfall. FSB:s 17:36 innehåller texten som i Nestle
-  1904 är 17:37. FSB har alltså hoppat över den utelämnade versen 36 och
-  numrerat om.
-- **Mark 16:99** är ett specialblock i Nestle 1904, inte en vanlig vers. Det
-  innehåller den så kallade Freer-logion och står inom dubbla parenteser
-  `[[...]]`.
-- **Kolosserbrevet:** FSB saknar Kol 3:25 och hela Kol 4:2–18. Det är 18
-  verser som finns i Nestle 1904 men inte i FSB. Detta är en verklig textlucka
-  i FSB och måste hanteras i en separat textgranskning.
+- FSB har 7 955 nytestamentliga versnycklar. Nestle 1904-filen har 7 943.
+- FSB har 13 tomma nytestamentliga verser. Alla saknas i Nestle 1904:
+  Matt 17:21; 18:11; 23:14; Mark 7:16; 9:44; 9:46; 11:26; 15:28;
+  Apg 8:37; 15:34; 24:7; Rom 16:24; Luk 17:36.
+- **Joh 5:4** fylldes i FSB 2026-12-05 från Nestle 1904. 1917 saknar också
+  versen.
+- **Luk 17:36–37** är nu justerad till Nestle 1904:s numrering: FSB har en tom
+  17:36 och texten ”Var, Herre?” i 17:37. 1917 behåller traditionell numrering.
+- **Mark 16:99** är den enda grekiska versnyckeln som saknas i FSB. Det är ett
+  specialblock i Nestle 1904, inte en vanlig vers. Det innehåller den så
+  kallade Freer-logion och står inom dubbla parenteser `[[...]]`.
+- **Kolosserbrevet:** Kol 3:25 och Kol 4:2–18 lades till i både FSB och 1917
+  2026-12-05. FSB:s Kol 4:15 följer Nestle 1904 (Nymfa, hennes hem); 1917 har
+  Nymfas och hans hus.
 
 Text inom enkla parenteser `[...]` och dubbla parenteser `[[...]]` finns kvar i
 den genererade versfilen. Det markerar osäkra eller senare tillägg i
