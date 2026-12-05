@@ -281,10 +281,11 @@ def quote_issues(verses: dict[int, str]) -> list[dict]:
     """Return quotation-mark diagnostics per quote type for one chapter.
 
     The project convention is that a continuous speech is wrapped in one pair
-    of double quotes, even when it spans several verses, so balance is checked
-    per chapter rather than per verse or per book. Single quotes are inner
-    quotations and are reported separately. Apostrophes are not counted as
-    quotation marks.
+    of double quotes, even when it spans several verses or chapters. This
+    function reports chapter-local diagnostics; ``double_quote_status`` combines
+    them across chapters so a speech may continue over a chapter boundary.
+    Single quotes are inner quotations and are reported separately. Apostrophes
+    are not counted as quotation marks.
 
     Each returned entry contains:
 
@@ -362,6 +363,42 @@ def quote_issues(verses: dict[int, str]) -> list[dict]:
             }
         )
     return issues
+
+
+def double_quote_status(
+    chapters: Iterable[tuple[int, dict[int, str]]],
+) -> dict:
+    """Track double quotation marks across all chapters in a book.
+
+    A continuous speech may span chapter boundaries. Balance is therefore
+    checked for the book as a whole, while the per-chapter diagnostics still
+    report where quotes occur. Single quotes are inner quotations and remain
+    chapter-local.
+
+    Returns ``balanced``, total ``count`` and, for an unclosed quote, the
+    chapter and verse where the final open quotation starts.
+    """
+    is_open = False
+    count = 0
+    open_chapter: int | None = None
+    open_verse: int | None = None
+    for chapter_number, verses in chapters:
+        for verse_number in sorted(verses):
+            text = verses[verse_number] or ""
+            for _ in range(text.count('"')):
+                count += 1
+                if is_open:
+                    is_open = False
+                else:
+                    is_open = True
+                    open_chapter = chapter_number
+                    open_verse = verse_number
+    return {
+        "balanced": not is_open,
+        "count": count,
+        "unclosed_chapter": open_chapter if is_open else None,
+        "unclosed_verse": open_verse if is_open else None,
+    }
 
 
 def chapter_verse_map(book: Book, chapter: int) -> dict[int, str]:

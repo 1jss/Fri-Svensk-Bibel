@@ -8,7 +8,8 @@ structural invariants that the project relies on:
 - 66 books with bnumber 1..66
 - no duplicate verse keys
 - verse numbering gaps and empty verses are reported
-- quotation marks are balanced per chapter (warning)
+- double quotation marks are balanced across each book; single quotes are
+  balanced per chapter (warning)
 
 By default only ``data/bibles/FSB.xml`` is validated. With ``--include-1917``
 the fixed 1917 reference is parsed as before, its verse keys are compared with
@@ -21,8 +22,9 @@ warnings are reported, and the exit status depends on the new issues rather
 than on pre-existing ones.
 
 With ``--chapter "Lukas 2"`` the full Bible is still validated, but the report
-is filtered to that chapter. Quotation warnings are always per chapter and
-include the verse where an unclosed quotation starts.
+is filtered to that chapter. Double-quote warnings are reported at the chapter
+where an unclosed quotation starts, and may span chapter boundaries. Single
+quotes are checked per chapter.
 
 Errors make the script exit with status 1. Warnings do not, unless ``--strict``
 is used.
@@ -39,7 +41,13 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
-from biblelib import load_dataset, quote_issues, resolve_book, split_reference
+from biblelib import (
+    double_quote_status,
+    load_dataset,
+    quote_issues,
+    resolve_book,
+    split_reference,
+)
 from cli import failure, print_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -110,6 +118,7 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
         if not chapters:
             result.error(f"book {number} has no chapters")
         chapter_numbers: list[int] = []
+        book_chapters: list[tuple[int, dict[int, str]]] = []
         for chapter in chapters:
             raw_chapter = chapter.get("cnumber")
             try:
@@ -136,6 +145,7 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
                 result.verses.append((number, chapter_number, verse_number, text))
 
             result.quote_details[(number, chapter_number)] = quote_issues(verse_texts)
+            book_chapters.append((chapter_number, verse_texts))
 
             if verse_numbers and verse_numbers != list(range(1, max(verse_numbers) + 1)):
                 missing = sorted(set(range(1, max(verse_numbers) + 1)) - set(verse_numbers))
@@ -146,6 +156,21 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
                 result.error(
                     f"book {number} chapter {chapter_number} has unsorted verse numbers"
                 )
+
+        double_status = double_quote_status(book_chapters)
+        for chapter_number, _ in book_chapters:
+            for issue in result.quote_details[(number, chapter_number)]:
+                if issue["quote_type"] != "double":
+                    continue
+                if double_status["balanced"]:
+                    issue["balanced"] = True
+                    issue["unclosed_from"] = None
+                elif chapter_number == double_status["unclosed_chapter"]:
+                    issue["balanced"] = False
+                    issue["unclosed_from"] = double_status["unclosed_verse"]
+                else:
+                    issue["balanced"] = True
+                    issue["unclosed_from"] = None
 
         if chapter_numbers and chapter_numbers != list(range(1, max(chapter_numbers) + 1)):
             missing = sorted(set(range(1, max(chapter_numbers) + 1)) - set(chapter_numbers))

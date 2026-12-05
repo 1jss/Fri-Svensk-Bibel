@@ -76,18 +76,19 @@ införas.
   stället.
 - **Undvik ordet `samt`.** Använd `och`.
 
-### Citattecken och tal över versgränser
+### Citattecken och tal över vers- och kapitelgränser
 
 - Citattecken sätts bara i början och slutet av ett sammanhängande tal, även
-  när talet sträcker sig över flera verser. Inga citattecken vid versgränser
-  inuti talet.
+  när talet sträcker sig över flera verser eller kapitel. Inga citattecken vid
+  vers- eller kapitelgränser inuti talet.
 - Om en mening fortsätter i nästa vers börjar nästa vers med liten bokstav,
   även om den börjar ett nytt versnummer. Om föregående vers avslutar meningen
   börjar nästa vers med stor bokstav.
 - Inre citat markeras med enkla citattecken. Det yttre citatet är dubbla
   citattecken och omsluter hela det sammanhängande talet eller skriftcitatet.
   Det inre citatet öppnas och stängs runt den inre repliken, även när repliken
-  sträcker sig över en versgräns. Det yttre citatet stängs först efter det inre.
+  sträcker sig över en vers- eller kapitelgräns. Det yttre citatet stängs först
+  efter det inre.
 - Verser kan därför börja med liten bokstav. Det är avsiktligt och ska inte
   rättas.
 
@@ -99,7 +100,7 @@ först där repliken slutar, och därefter stängs det dubbla citatet.
 Exempel: ängelns tal i Lukas 1:13–17 är ett sammanhängande citat. Sakarias svar
 i 1:18 är ett eget citat, och ängelns tal fortsätter i 1:19–20. Marias lovsång
 i Lukas 1:46–55 är på samma sätt ett sammanhängande tal. Citattecken sätts
-inte vid versgränserna inuti ett tal.
+inte vid vers- eller kapitelgränserna inuti ett tal.
 
 ## 5. FSB:s roll
 
@@ -247,7 +248,7 @@ En vers är klar först när:
 - inga onödiga sammansättningar finns kvar,
 - inga talstreck eller semikolon finns kvar,
 - ordet `samt` inte används i stället för `och`,
-- citattecken följer talet över versgränser enligt avsnitt 4,
+- citattecken följer talet över vers- och kapitelgränser enligt avsnitt 4,
 - XML och citattecken är intakta.
 
 ## 14. Öppna frågor

@@ -99,8 +99,9 @@ Kapitelfiltrerad validering:
 python3 scripts/validate.py --json --details --chapter "Lukas 2"
 ```
 
-Citatbalans rapporteras per kapitel med vers, eftersom ett tal kan sträcka sig
-över flera verser. `--chapter` är en snabb vy under arbetet. Kör alltid hela
+Citatbalans rapporteras per kapitel med vers. Dubbla citattecken kontrolleras
+över hela boken, så att ett tal kan sträcka sig över både vers- och
+kapitelgränser. `--chapter` är en snabb vy under arbetet. Kör alltid hela
 valideringen utan `--chapter`, gärna med `--baseline`, före `self_checked`, så
 att globala fel inte kan döljas.
 

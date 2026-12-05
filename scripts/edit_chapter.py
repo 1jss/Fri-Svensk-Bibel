@@ -42,6 +42,7 @@ from biblelib import (
     ROOT,
     chapter_hashes,
     chapter_verse_map,
+    double_quote_status,
     load_dataset,
     load_notes,
     notes_for_chapter,
@@ -59,6 +60,7 @@ from cli import (
 )
 from fsb_edit import (
     chapter_verse_map as raw_chapter_verse_map,
+    full_verse_map,
     read_fsb_text,
     replace_verse_texts,
     verify_only_chapter_changed,
@@ -201,17 +203,35 @@ def _quote_issue_payload(
     }
 
 
+def book_chapter_verse_maps(
+    text: str, book_number: int
+) -> list[tuple[int, dict[int, str]]]:
+    """Group a parsed FSB text into chapter maps for one book."""
+    grouped: dict[int, dict[int, str]] = {}
+    for (book, chapter, verse), value in full_verse_map(text).items():
+        if book == book_number:
+            grouped.setdefault(chapter, {})[verse] = value
+    return [(chapter, grouped[chapter]) for chapter in sorted(grouped)]
+
+
 def analyze_quote_imbalance(
     old_map: dict[int, str],
     new_map: dict[int, str],
     book,
     chapter: int,
+    *,
+    book_double_balanced_before: bool | None = None,
+    book_double_balanced_after: bool | None = None,
 ) -> tuple[list[dict], list[dict]]:
-    """Compare chapter quote balance before and after a patch.
+    """Compare quote balance before and after a patch.
 
-    Existing imbalances in FSB are common, so only a chapter that was balanced
-    before and becomes unbalanced blocks the patch. Remaining imbalances are
-    returned as non-blocking warnings with location details.
+    Double quotes may span chapter boundaries, so they are evaluated for the
+    whole book when the caller supplies book-level status. Single quotes are
+    inner quotations and remain chapter-local.
+
+    Existing imbalances in FSB are common, so only a change from balanced to
+    unbalanced blocks the patch. Remaining imbalances are returned as
+    non-blocking warnings with location details.
     """
     before = {issue["quote_type"]: issue for issue in quote_issues(old_map)}
     after = {issue["quote_type"]: issue for issue in quote_issues(new_map)}
@@ -220,6 +240,24 @@ def analyze_quote_imbalance(
     for quote_type in ("double", "single"):
         old_issue = before[quote_type]
         new_issue = after[quote_type]
+        if quote_type == "double" and book_double_balanced_after is not None:
+            if book_double_balanced_before and not book_double_balanced_after:
+                blocking.append(
+                    _quote_issue_payload(
+                        new_issue, old_issue, book, chapter, blocking=True
+                    )
+                )
+            elif (
+                not book_double_balanced_before
+                and not book_double_balanced_after
+                and not new_issue["balanced"]
+            ):
+                warnings.append(
+                    _quote_issue_payload(
+                        new_issue, old_issue, book, chapter, blocking=False
+                    )
+                )
+            continue
         if old_issue["balanced"] and not new_issue["balanced"]:
             blocking.append(
                 _quote_issue_payload(
@@ -384,6 +422,9 @@ def main() -> int:
 
     old_text = read_fsb_text()
     old_map = raw_chapter_verse_map(old_text, book.number, chapter)
+    book_double_before = double_quote_status(
+        book_chapter_verse_maps(old_text, book.number)
+    )
     unknown = sorted(set(updates) - set(old_map))
     if unknown:
         return emit_failure(
@@ -422,7 +463,12 @@ def main() -> int:
     changed, unchanged = diff_payload(old_map, updates)
     if not changed:
         quote_warnings, _ = analyze_quote_imbalance(
-            old_map, old_map, book, chapter
+            old_map,
+            old_map,
+            book,
+            chapter,
+            book_double_balanced_before=book_double_before["balanced"],
+            book_double_balanced_after=book_double_before["balanced"],
         )
         data = {
             "book": {
@@ -464,6 +510,10 @@ def main() -> int:
     except ValueError as exc:
         return emit_failure("edit_chapter", "patch_application_failed", str(exc))
 
+    book_double_after = double_quote_status(
+        book_chapter_verse_maps(new_text, book.number)
+    )
+
     broken_anchors = check_notes_anchors(
         notes_rows, book.number, chapter, old_map, updates
     )
@@ -476,7 +526,12 @@ def main() -> int:
         )
 
     quote_warnings, blocking_quotes = analyze_quote_imbalance(
-        old_map, new_map, book, chapter
+        old_map,
+        new_map,
+        book,
+        chapter,
+        book_double_balanced_before=book_double_before["balanced"],
+        book_double_balanced_after=book_double_after["balanced"],
     )
     if blocking_quotes:
         first = blocking_quotes[0]
