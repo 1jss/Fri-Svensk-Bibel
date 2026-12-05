@@ -37,7 +37,7 @@ pechys	measure	πῆχυς	4083	aln	approved	Antikt längdmått, cirka 45 cm. Be
 talanton	coin	τάλαντον	5007	talent	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
 denarion	coin	δηνάριον	1220	denar	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
 drachme	coin	δραχμή	1406	drakma	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
-stadion	measure	στάδιον	4712	stadion	proposed	Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+stadion	measure	στάδιον	4712	stadion	approved	Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här.	guide §9; Matt 14:24
 milion	measure	μίλιον	3400	romersk mil	proposed	Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten.	Matt 5:41
 samt	style			och	approved	Använd och i stället för samt.	guide §4
 soter	term	σωτήρ	4990	Frälsare	proposed	Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa.	guide §6; Luk 2:11
@@ -72,5 +72,15 @@ sidon	name	Σιδών	4605	Sidon	approved	Etablerad svensk form; används i Matt
 sodom	name	Σόδομα	4670	Sodom	approved	Etablerad svensk form; används i Matt 10:15 och 11:23–24.	guide §7; Matt 10:15; 11:23–24
 elia	name	Ἠλίας	2243	Elias	approved	Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia.	guide §7; Matt 11:14
 tapeinos	term	ταπεινός	5011	anspråkslös	proposed	ταπεινός återges anspråkslös i Matt 11:29 för att skilja det från πραΰς, som enligt ordlistan återges ödmjuk.	Matt 11:29
-kophos	term	κωφός	2974	stum / döv	approved	Kontextstyrt: i Matt 12:22 återges som stum eftersom healingen leder till att mannen talar.	guide §2; Matt 12:22
+kophos	term	κωφός	2974	stum / döv	approved	Kontextstyrt: återges som stum när healingen leder till att personen talar, som i Matt 12:22 och 15:30–31.	guide §2; Matt 12:22; 15:30–31
 beelsebul	name	Βεελζεβούλ	954	Beelsebul	approved	Etablerad svensk form för grekiskans Βεελζεβούλ.	guide §7; Matt 12:24
+herodes	name	Ἡρῴδης	2264	Herodes	approved	Etablerad svensk form.	guide §7; Matt 14:1
+herodias	name	Ἡρῳδιάς	2266	Herodias	approved	Etablerad svensk form.	guide §7; Matt 14:3
+filippus	name	Φίλιππος	5376	Filippus	approved	Etablerad svensk form.	guide §7; Matt 14:3
+gennesaret	name	Γεννησαρέτ	1082	Gennesaret	approved	Etablerad svensk form för platsen.	guide §7; Matt 14:34
+tetrark	term	τετραάρχης	5076	tetrark	approved	Historisk titel för en fjärdedelsfurste. Återges tetrark.	Matt 14:1
+koinoo	term	κοινόω	2840	göra oren	approved	κοινόω avser rituell orenhet och återges ’göra oren’ i Matt 15:11, 18 och 20.	Matt 15:11, 18, 20
+magadan	name	Μαγαδάν	3093	Magadan	approved	Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904.	guide §7; Matt 15:39
+barjona	name	Βαριωνᾶ	920	Barjona	approved	Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not.	Matt 16:17
+psyche	term	ψυχή	5590	liv / själ	approved	Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda.	Matt 16:25–26
+hades	term	ᾅδης	86	dödsriket	approved	ᾅδης återges dödsriket, i linje med FSB.	Matt 16:18
