@@ -1,5 +1,26 @@
 {
   "chapters": {
+    "40:1": {
+      "date": "2026-12-05",
+      "fsb_sha256": "975866932ad552189bb60f3950dcaff491977ccb27432b37b9dd06e3214ba4d7",
+      "greek_sha256": "4687d68a3759ffe753e691daa3591cda23069b2792d15303604e23dad817bbdf",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "40:2": {
+      "date": "2026-12-05",
+      "fsb_sha256": "f9b31a5bc93e9ed4c64df21327ff73c237f6b8654a1dd0b65bf7e220c187bf5f",
+      "greek_sha256": "456a71f494330e8cada2c3dd2445ccbf32d53f792a305f141fb368c43e5a6c1d",
+      "notes_sha256": "52fdb18d268fd9b7fee0f9be733c39efe77607aa009b4ace77213fc22c87ec46",
+      "status": "self_checked"
+    },
+    "40:3": {
+      "date": "2026-12-05",
+      "fsb_sha256": "5d23a080cfe8fc4cdfcca62a954e0aead9acd56f150976337b6cc8ff363d4a88",
+      "greek_sha256": "22eee37e0539e15be7819d09d40d55cd5188b02b15fa34bde20506eab008b50c",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "42:1": {
       "date": "2026-12-05",
       "fsb_sha256": "dc4d713cbbf78656a8fb1db9d2b417c7c72104340fb51602b26414e8de49807e",
