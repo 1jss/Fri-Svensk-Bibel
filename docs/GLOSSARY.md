@@ -16,7 +16,7 @@ Antal poster: 64.
 | adelphoi | ἀδελφός | 80 | bröder / syskon | approved | Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet. | guide §8 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. | guide §6 |
-| daimonion | δαιμόνιον | 1140 | demon | proposed | Demon återger δαιμόνιον i Matt 9:32–34. FSB har 'ond ande'; demon är en mer direkt återgivning. | Matt 9:32–34 |
+| daimonion | δαιμόνιον | 1140 | ond ande | approved | Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36. | Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
@@ -40,7 +40,7 @@ Antal poster: 64.
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
 | sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. | guide §6 |
-| telones | τελώνης | 5057 | tullindrivare | proposed | Tullindrivare återger τελώνης i Luk 3:12. FSB har tulltjänstemän; tullindrivare är mer exakt för den historiska yrkesgruppen. | Luk 3:12 |
+| telones | τελώνης | 5057 | tulltjänsteman | approved | Tulltjänsteman är projektets enhetliga form för τελώνης, i linje med FSB. Används bland annat i Matt 9:10–11 och Luk 3:12. | Matt 9:10–11; Luk 3:12 |
 
 ## Namn
 
