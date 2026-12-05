@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 54.
+Antal poster: 64.
 
 ## Termer
 
@@ -22,14 +22,21 @@ Antal poster: 54.
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
 | efemeria | ἐφημερία | 2183 | prästavdelning | approved | Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning. | Luk 1:5,8 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
+| epiousios | ἐπιούσιος | 1967 | daglig | approved | Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’. | Matt 6:11 |
 | euangelion | εὐαγγέλιον | 2098 | evangelium | approved | Kärnterm enligt språkguiden. | guide §6 |
+| geenna | γέεννα | 1067 | Gehenna | proposed | Gehenna behålls som egennamn. I Matteusevangeliet används det som bild för förtappelsens plats. | Matt 5:22,29,30 |
 | hagios | ἅγιος | 40 | helig | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
+| makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11 |
+| mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. | Matt 6:24 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
+| praus | πραΰς | 4239 | ödmjuk | proposed | Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare. | Matt 5:5 |
 | prophetes | προφήτης | 4396 | profet | approved | Kärnterm enligt språkguiden. | guide §6 |
+| pterygion | πτερύγιον | 4419 | tinne | proposed | Hög, utskjutande del av templet. Återges som ’tinnar’ i Matt 4:5; FSB hade ’mur’. | Matt 4:5; Luk 4:9 |
+| raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
 | sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. | guide §6 |
@@ -55,6 +62,7 @@ Antal poster: 54.
 | paulus | Παῦλος | 3972 | Paulus | approved | Etablerad svensk form. | guide §7 |
 | petrus | Πέτρος | 4074 | Petrus | approved | Etablerad svensk form. | guide §7 |
 | rahab | Ῥαχάβ | 4477 | Rahab | approved | Etablerad svensk form; FSB hade Rakab i Matt 1:5. | guide §7; Matt 1:5 |
+| salomo | Σολομών | 4672 | Salomo | approved | Etablerad svensk form. | Matt 6:29 |
 | sera | Ζαρά | 2196 | Sera | approved | Etablerad svensk form för Ζαρά, skild från Sara (Σάρρα); FSB hade Sara i Matt 1:3. | guide §7; Matt 1:3 |
 | sion | Σιών | 4622 | Sion | approved | Etablerad svensk form. | guide §7 |
 | zakarias | Ζαχαρίας | 2197 | Sakarias | approved | Etablerad svensk form. | guide §7 |
@@ -75,8 +83,9 @@ Antal poster: 54.
 
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
-| milion | μίλιον | 3400 | mil | proposed | Romersk mil. Behåll antikt mått och överväg fotnot för att undvika sammanblandning med svensk mil. | guide §9 |
-| pechys | πῆχυς | 4083 | aln | proposed | Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
+| milion | μίλιον | 3400 | romersk mil | proposed | Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten. | Matt 5:41 |
+| pechys | πῆχυς | 4083 | aln | approved | Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan. | guide §9; Matt 6:27 |
+| skappa | μόδιος | 3426 | skäppa | proposed | Skäppa återger μόδιος, ett antikt rymdmått. Måttet behålls i texten. | Matt 5:15 |
 | stadion | στάδιον | 4712 | stadion | proposed | Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 
 ## Mynt
@@ -85,6 +94,7 @@ Antal poster: 54.
 |---|---|---|---|---|---|---|
 | denarion | δηνάριον | 1220 | denar | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 | drachme | δραχμή | 1406 | drakma | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
+| kvadrans | κοδράντης | 2835 | kvadrans | proposed | Kvadrans (κοδράντης) var ett litet romerskt kopparmynt, en fjärdedels as. Myntet behålls i texten i stället för att räknas om till svenskt mynt. | Matt 5:26 |
 | talanton | τάλαντον | 5007 | talent | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 
 ## Stilval

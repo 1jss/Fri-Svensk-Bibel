@@ -33,12 +33,12 @@ sonen	divine-title	υἱός	5207	Sonen	approved	Titel med versal när den syft
 anden	divine-title	πνεῦμα	4151	Anden	approved	Titel med versal när den syftar på den helige Ande.	guide §7
 ordet	divine-title	λόγος	3056	Ordet	approved	Titel med versal när den syftar på Kristus.	guide §7
 pneuma-hagion	divine-title	πνεῦμα ἅγιον	4151,40	den helige Ande	approved	Enhetlig form enligt språkguiden.	guide §7
-pechys	measure	πῆχυς	4083	aln	proposed	Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+pechys	measure	πῆχυς	4083	aln	approved	Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan.	guide §9; Matt 6:27
 talanton	coin	τάλαντον	5007	talent	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
 denarion	coin	δηνάριον	1220	denar	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
 drachme	coin	δραχμή	1406	drakma	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
 stadion	measure	στάδιον	4712	stadion	proposed	Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
-milion	measure	μίλιον	3400	mil	proposed	Romersk mil. Behåll antikt mått och överväg fotnot för att undvika sammanblandning med svensk mil.	guide §9
+milion	measure	μίλιον	3400	romersk mil	proposed	Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten.	Matt 5:41
 samt	style			och	approved	Använd och i stället för samt.	guide §4
 soter	term	σωτήρ	4990	Frälsare	proposed	Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa.	guide §6; Luk 2:11
 efemeria	term	ἐφημερία	2183	prästavdelning	approved	Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning.	Luk 1:5,8
@@ -53,3 +53,13 @@ sera	name	Ζαρά	2196	Sera	approved	Etablerad svensk form för Ζαρά, skild
 immanuel	name	Ἐμμανουήλ	1694	Immanuel	approved	Etablerad svensk form; FSB hade Emmanuel i Matt 1:23.	guide §7; Matt 1:23
 jekonja	name	Ἰεχονίας	2423	Jekonja	approved	Etablerad svensk form; enhetlig i Matt 1:11–12 (FSB hade Jekonia/Jekonias).	guide §7; Matt 1:11–12
 daimonion	term	δαιμόνιον	1140	demon	proposed	Demon återger δαιμόνιον i Matt 9:32–34. FSB har 'ond ande'; demon är en mer direkt återgivning.	Matt 9:32–34
+pterygion	term	πτερύγιον	4419	tinne	proposed	Hög, utskjutande del av templet. Återges som ’tinnar’ i Matt 4:5; FSB hade ’mur’.	Matt 4:5; Luk 4:9
+praus	term	πραΰς	4239	ödmjuk	proposed	Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare.	Matt 5:5
+makarios	term	μακάριος	3107	lycklig	proposed	Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska.	Matt 5:3–11
+geenna	term	γέεννα	1067	Gehenna	proposed	Gehenna behålls som egennamn. I Matteusevangeliet används det som bild för förtappelsens plats.	Matt 5:22,29,30
+kvadrans	coin	κοδράντης	2835	kvadrans	proposed	Kvadrans (κοδράντης) var ett litet romerskt kopparmynt, en fjärdedels as. Myntet behålls i texten i stället för att räknas om till svenskt mynt.	Matt 5:26
+skappa	measure	μόδιος	3426	skäppa	proposed	Skäppa återger μόδιος, ett antikt rymdmått. Måttet behålls i texten.	Matt 5:15
+raka	term	ῥακά	4469	dumbom	proposed	Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22.	Matt 5:22
+mammon	term	μαμωνᾶς	3126	Mammon	approved	Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud.	Matt 6:24
+epiousios	term	ἐπιούσιος	1967	daglig	approved	Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’.	Matt 6:11
+salomo	name	Σολομών	4672	Salomo	approved	Etablerad svensk form.	Matt 6:29
