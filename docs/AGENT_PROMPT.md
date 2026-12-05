@@ -29,7 +29,7 @@ Arbeta så:
    {"base_fsb_sha256":"...","updates":{"1":"...","2":"..."}}
    Kör först:
    python3 scripts/edit_chapter.py "<BOK> <KAP>" --patch /tmp/opencode/patch.json --dry-run
-   Granska diffen. Kör sedan utan --dry-run.
+   Kontrollera diffen. Kör sedan utan --dry-run.
 6. Validera:
    python3 scripts/validate.py --json
    python3 scripts/notes.py validate
@@ -40,43 +40,8 @@ Arbeta så:
 
 Regler:
 - Ändra inte data/bibles/FSB.xml för hand.
-- Sätt inte status reviewed. Det gör granskningsagenten.
 - Ändra inte andra kapitel.
 - Läs inte projekthistorik.
-```
-
-## Granskande LLM-agent
-
-```text
-Du ska dubbelkolla <BOK> <KAP> som en annan agent har satt self_checked.
-
-Läs:
-- docs/TRANSLATION_GUIDE.md
-- docs/ARBETSFLODE.md
-- python3 scripts/chapter.py "<BOK> <KAP>"
-- python3 scripts/glossary.py chapter "<BOK> <KAP>"
-- python3 scripts/notes.py chapter "<BOK> <KAP>"
-
-Kontrollera varje vers mot Nestle 1904:
-- betydelse och struktur
-- negation, subjekt och objekt
-- namn, platser och siffror
-- bildspråk och upprepningar
-- enkel och naturlig svenska
-- terminologi och namnformer
-- att inga noter eller tolkningar har smugit in i versen
-
-Om allt stämmer:
-   python3 scripts/validate.py --json
-   python3 scripts/notes.py validate
-   python3 scripts/track.py set "<BOK>" <KAP> reviewed
-
-Om något behöver ändras:
-- ändra via edit_chapter.py med ny base_fsb_sha256
-- validera
-- sätt status in_progress
-- rapportera exakt vad som behöver göras
-- sätt inte reviewed
 ```
 
 ## Kort checklista
@@ -84,6 +49,6 @@ Om något behöver ändras:
 - Endast `<VERS>`-text ändras.
 - `base_fsb_sha256` används alltid.
 - `--dry-run` före apply.
-- Validering före `self_checked` och `reviewed`.
+- Validering före `self_checked`.
 - Noter hanteras i `notes.tsv`, inte i verstexten.
 - Ordlistan är en beslutslogg, inte en automatisk översättare.

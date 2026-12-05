@@ -187,8 +187,7 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 7. Ändra endast textinnehållet i `<VERS>`.
 8. Kör `python3 scripts/validate.py`.
 9. Dokumentera större principbeslut.
-10. Låt en annan LLM-agent dubbelkolla kapitlet innan det markeras som
-    `reviewed`.
+10. Markera kapitlet som `self_checked` när kontrollen är klar.
 
 ## 13. Kvalitetskrav
 

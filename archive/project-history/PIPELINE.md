@@ -19,13 +19,13 @@ LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
 ## Regler
 
 - `data/bibles/FSB.xml` är enda källan för FSB-texten.
-- Nya testamentets text granskas mot Nestle 1904. FSB är rådgivande, inte
+- Nya testamentets text kontrolleras mot Nestle 1904. FSB är rådgivande, inte
   normerande.
 - `data/bibles/1917.xml` är read-only och endast historisk referens. Den ingår
   inte i språkguidens källhierarki.
-- `data/translation/status.json` är enda källan för granskningsstatus. Ett
-  granskat kapitel sparar hashar för FSB- och grekisk text. Ändras någon av
-  dem blir kapitlet inaktuellt och måste granskas om.
+- `data/translation/status.json` är enda källan för status. Ett
+  självkontrollerat kapitel sparar hashar för FSB- och grekisk text. Ändras
+  någon av dem blir kapitlet inaktuellt och måste kontrolleras om.
 - Derivat (databas, HTML, statistik) får aldrig redigeras direkt. De ska kunna
   genereras om från den kanoniska källan.
 - Textändringar kräver ett uttryckligt beslut och ska dokumenteras. Strukturella

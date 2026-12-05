@@ -169,8 +169,8 @@ def render_text(data: dict) -> str:
         lines.append(f"Varning: {warning}")
     if data["status"] == "stale":
         lines.append(
-            "Kapitlet har ändrats efter granskningen. Markera det som granskat igen "
-            "när texten är kontrollerad."
+            "Kapitlet har ändrats efter självkontrollen. Markera det som "
+            "självkontrollerat igen när texten är kontrollerad."
         )
 
     for item in data["verses"]:

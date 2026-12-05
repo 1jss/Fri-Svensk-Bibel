@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Track reviewed New Testament chapters.
+"""Track self-checked New Testament chapters.
 
 Machine interface (default): JSON on stdout.
 Human interface: ``--format text``.
 
-Status is stored per chapter in ``data/translation/status.json``. Reviewed
-chapters store SHA-256 hashes for FSB text, Greek text and active notes.
+Status is stored per chapter in ``data/translation/status.json``.
+Self-checked chapters store SHA-256 hashes for FSB text, Greek text and active
+notes.
 
 Examples:
     python3 scripts/track.py
@@ -13,7 +14,6 @@ Examples:
     python3 scripts/track.py show "Matteusevangeliet" 1
     python3 scripts/track.py set "Matteusevangeliet" 1 in_progress
     python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
-    python3 scripts/track.py set "Matteusevangeliet" 1 reviewed
 """
 
 from __future__ import annotations
@@ -53,9 +53,6 @@ STATUS_ALIASES = {
     "self-checked": "self_checked",
     "sjalvkontrollerad": "self_checked",
     "checked": "self_checked",
-    "done": "reviewed",
-    "klar": "reviewed",
-    "granskad": "reviewed",
 }
 
 
@@ -64,17 +61,15 @@ def parse_status(parser: argparse.ArgumentParser, raw: str) -> str:
     key = STATUS_ALIASES.get(key, key)
     if key not in STATUSES:
         raise ValueError(
-            f"okänd status {raw!r}; använd not_started, in_progress, "
-            "self_checked eller reviewed"
+            f"okänd status {raw!r}; använd not_started, in_progress "
+            "eller self_checked"
         )
     return key
 
 
 def valid_transition(current: str, new: str) -> bool:
     if new == "self_checked":
-        return current in ("in_progress", "self_checked", "reviewed")
-    if new == "reviewed":
-        return current == "self_checked"
+        return current in ("in_progress", "self_checked")
     return True
 
 
@@ -95,7 +90,6 @@ def book_payload(dataset, status_data, notes_rows, book) -> dict:
         "number": book.number,
         "swedish_name": book.swedish_name,
         "total": len(book.chapters),
-        "reviewed": counts["reviewed"],
         "self_checked": counts["self_checked"],
         "in_progress": counts["in_progress"],
         "not_started": counts["not_started"],
@@ -109,7 +103,7 @@ def find_next_chapter(dataset, status_data, notes_rows, selected_book=None):
         if selected_book is not None
         else list(nt_chapters(dataset))
     )
-    for wanted in ("in_progress", "self_checked", "stale", "not_started"):
+    for wanted in ("in_progress", "stale", "not_started"):
         for book, chapter in candidates:
             state = chapter_state(
                 dataset, status_data, book.number, chapter, notes_rows=notes_rows
@@ -155,7 +149,6 @@ def build_report_data(
         book_payload(dataset, status_data, notes_rows, book) for book in books
     ]
     total = sum(row["total"] for row in book_rows)
-    reviewed = sum(row["reviewed"] for row in book_rows)
     self_checked = sum(row["self_checked"] for row in book_rows)
     in_progress = sum(row["in_progress"] for row in book_rows)
     not_started = sum(row["not_started"] for row in book_rows)
@@ -190,12 +183,11 @@ def build_report_data(
             else None
         ),
         "total": total,
-        "reviewed": reviewed,
         "self_checked": self_checked,
         "in_progress": in_progress,
         "not_started": not_started,
         "stale": stale,
-        "percent_reviewed": round(100 * reviewed / total, 1) if total else 0.0,
+        "percent_self_checked": round(100 * self_checked / total, 1) if total else 0.0,
         "books_included": show_book_rows,
         "books": book_rows if show_book_rows else [],
         "next": next_payload,
@@ -220,29 +212,27 @@ def render_report_text(data: dict) -> str:
     lines = [
         f"Översättningsstatus – {title}",
         "Grundtext: Nestle 1904 · Svensk text: FSB · Noter: notes.tsv",
-        f"Granskade: {data['reviewed']}/{data['total']} kapitel "
-        f"({str(data['percent_reviewed']).replace('.', ',')} %)",
-        f"Pågår: {data['in_progress']} · Självkontrollerade: "
-        f"{data['self_checked']} · Ej påbörjade: {data['not_started']} · "
+        f"Självkontrollerade: {data['self_checked']}/{data['total']} kapitel "
+        f"({str(data['percent_self_checked']).replace('.', ',')} %)",
+        f"Pågår: {data['in_progress']} · Ej påbörjade: {data['not_started']} · "
         f"Inaktuella: {data['stale']}",
         "",
     ]
     if data["books"]:
         name_width = max(len(row["swedish_name"]) for row in data["books"])
         lines.append(
-            f"{'Bok':<{name_width}}  {'Granskade':>9}  {'Självkontr.':>10}  "
+            f"{'Bok':<{name_width}}  {'Självkontr.':>10}  "
             f"{'Pågår':>6}  {'Kvar':>5}  {'Inaktuella':>10}"
         )
         for row in data["books"]:
-            done_text = f"{row['reviewed']}/{row['total']}"
             lines.append(
-                f"{row['swedish_name']:<{name_width}}  {done_text:>9}  "
+                f"{row['swedish_name']:<{name_width}}  "
                 f"{row['self_checked']:>10}  {row['in_progress']:>6}  "
                 f"{row['not_started']:>5}  {row['stale']:>10}"
             )
     if data["stale_chapters"]:
         lines.append("")
-        lines.append("Inaktuella kapitel (kräver ny granskning):")
+        lines.append("Inaktuella kapitel (kräver ny självkontroll):")
         for item in data["stale_chapters"]:
             lines.append(f"  - {item['reference']}")
     if lines and lines[-1] != "":
@@ -253,7 +243,7 @@ def render_report_text(data: dict) -> str:
             f"({STATUS_LABELS[data['next']['state']]})"
         )
     else:
-        lines.append("Alla kapitel i urvalet är granskade.")
+        lines.append("Alla kapitel i urvalet är självkontrollerade.")
     return "\n".join(lines)
 
 
@@ -330,7 +320,11 @@ def render_show_text(data: dict) -> str:
         else:
             lines.append(
                 f"{label}: "
-                + ("oförändrad sedan granskningen" if matches else "ÄNDRAD sedan granskningen")
+                + (
+                    "oförändrad sedan självkontrollen"
+                    if matches
+                    else "ÄNDRAD sedan självkontrollen"
+                )
             )
     counts = data["counts"]
     lines.append(
@@ -361,10 +355,9 @@ def apply_status(
         entry = status_data["chapters"].get(key, {})
         entry["status"] = status
         entry["date"] = date.today().isoformat()
-        entry.pop("reviewer", None)
         if note is not None:
             entry["note"] = note
-        if status in ("self_checked", "reviewed"):
+        if status == "self_checked":
             fsb_hash, greek_hash, notes_digest = chapter_hashes(
                 dataset, book.number, chapter, notes_rows=notes_rows
             )
@@ -394,7 +387,7 @@ def apply_status(
 def main() -> int:
     parser = JsonArgumentParser(
         tool="track",
-        description="Status för granskning av Nya testamentet mot Nestle 1904.",
+        description="Status för revision av Nya testamentet mot Nestle 1904.",
         epilog=(
             "JSON är standard. Använd --format text för mänsklig läsning. "
             "Statusfil: data/translation/status.json."
@@ -420,7 +413,7 @@ def main() -> int:
     set_parser.add_argument("chapter", type=int)
     set_parser.add_argument(
         "status",
-        help="not_started, in_progress, self_checked eller reviewed",
+        help="not_started, in_progress eller self_checked",
     )
     set_parser.add_argument("--note", help="kort anteckning")
     add_output_options(set_parser)
@@ -538,11 +531,6 @@ def main() -> int:
         if args.format == "text":
             print(f"{data['reference']}: {STATUS_LABELS[status]}")
             if status == "self_checked":
-                print(
-                    "Nästa steg: låt en annan LLM-agent dubbelkolla och "
-                    "sätt status reviewed."
-                )
-            elif status == "reviewed":
                 print(
                     "Kör python3 scripts/validate.py --json och committa "
                     "FSB.xml + status.json."

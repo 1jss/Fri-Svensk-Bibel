@@ -35,12 +35,10 @@ python3 scripts/notes.py validate
 python3 scripts/glossary.py chapter "Matt 1"
 python3 scripts/track.py set "Matteusevangeliet" 1 in_progress
 python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
-python3 scripts/track.py set "Matteusevangeliet" 1 reviewed
 ```
 
-`self_checked` är agentens egen kontroll. `reviewed` sätts först efter att en
-annan LLM-agent har dubbelkollat kapitlet. Statusordningen är
-`in_progress` → `self_checked` → `reviewed`.
+`self_checked` är agentens egen kontroll och är det avslutande steget.
+Statusordningen är `in_progress` → `self_checked`.
 
 ## Dokumentation
 
@@ -48,7 +46,7 @@ annan LLM-agent har dubbelkollat kapitlet. Statusordningen är
   översättning. Det enda utförliga dokumentet.
 - [`docs/ARBETSFLODE.md`](docs/ARBETSFLODE.md) – den enkla standarden.
 - [`docs/AGENT_PROMPT.md`](docs/AGENT_PROMPT.md) – prompt för översättande
-  och granskande agent.
+  agent.
 - [`docs/NOTES_POLICY.md`](docs/NOTES_POLICY.md) – noter och textvarianter.
 - [`docs/GLOSSARY.md`](docs/GLOSSARY.md) – genererad ordlista.
 - [`data/greek/README.md`](data/greek/README.md) – källa och format för

@@ -39,13 +39,12 @@ GLOSSARY_PATH = Path(
 
 NT_FIRST = 40
 NT_LAST = 66
-STATUSES = ("not_started", "in_progress", "self_checked", "reviewed")
+STATUSES = ("not_started", "in_progress", "self_checked")
 STATUS_LABELS = {
     "not_started": "ej påbörjad",
     "in_progress": "pågår",
     "self_checked": "självkontrollerad",
-    "reviewed": "granskad",
-    "stale": "granskad men inaktuell",
+    "stale": "ändrad sedan självkontrollen",
 }
 
 NOTE_COLUMNS = (
@@ -401,14 +400,14 @@ def chapter_state(
     chapter: int,
     notes_rows: Iterable[dict[str, str]] | None = None,
 ) -> str:
-    """Return one of ``not_started``, ``in_progress``, ``reviewed`` or ``stale``."""
+    """Return one of ``not_started``, ``in_progress``, ``self_checked`` or ``stale``."""
     entry = status_data["chapters"].get(chapter_key(book_number, chapter))
     if not entry:
         return "not_started"
     stored = entry.get("status", "not_started")
     if stored not in STATUSES:
         return "not_started"
-    if stored in ("self_checked", "reviewed"):
+    if stored == "self_checked":
         fsb_hash, greek_hash, notes_digest = chapter_hashes(
             dataset, book_number, chapter, notes_rows=notes_rows
         )

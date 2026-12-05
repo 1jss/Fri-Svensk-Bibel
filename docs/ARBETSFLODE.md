@@ -40,7 +40,6 @@ python3 scripts/glossary.py chapter "Matt 1"
 ```sh
 python3 scripts/track.py set "Matteusevangeliet" 1 in_progress
 python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
-python3 scripts/track.py set "Matteusevangeliet" 1 reviewed
 ```
 
 Statusar:
@@ -48,22 +47,10 @@ Statusar:
 - `not_started`: inte påbörjat
 - `in_progress`: pågår
 - `self_checked`: agenten har kontrollerat sitt eget arbete
-- `reviewed`: en andra LLM-agent har dubbelkollat
 - `stale`: var klart, men FSB-text, grekisk text eller noter har ändrats
 
-`self_checked` räknas inte som klart förrän en andra LLM-agent har satt
-`reviewed`. Ingen mänsklig reviewer används. Statusordningen är hård:
-`in_progress` → `self_checked` → `reviewed`.
-
-### Två kontroller
-
-1. **Översättande agent:** arbetar kapitlet, validerar och sätter
-   `self_checked`.
-2. **Granskande LLM-agent:** läser kapitlet, kontrollerar varje vers mot
-   grekiskan och språkguiden, och sätter `reviewed` eller skickar tillbaka
-   kapitlet med `in_progress`.
-
-Den granskande agenten ändrar också via `edit_chapter.py`, aldrig direkt i XML.
+Statusordningen är hård: `in_progress` → `self_checked`. Kapitlet är klart när
+det är `self_checked` och valideringen går igenom.
 
 ## 5. Nästa
 
@@ -103,6 +90,6 @@ Notformat: [`NOTES_POLICY.md`](NOTES_POLICY.md).
 ## Regler
 
 - Ändra inte `data/bibles/FSB.xml` för hand.
-- Kör alltid validering före `reviewed`.
+- Kör alltid validering före `self_checked`.
 - Läs bara projekthistorik när den behövs: `archive/project-history/`.
 - Enda utförliga dokumentet är [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md).
