@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 47.
+Antal poster: 48.
 
 ## Termer
 
@@ -32,6 +32,7 @@ Antal poster: 47.
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
 | sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. | guide §6 |
+| telones | τελώνης | 5057 | tullindrivare | proposed | Tullindrivare återger τελώνης i Luk 3:12. FSB har tulltjänstemän; tullindrivare är mer exakt för den historiska yrkesgruppen. | Luk 3:12 |
 
 ## Namn
 

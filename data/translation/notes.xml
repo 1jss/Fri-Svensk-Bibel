@@ -24,4 +24,13 @@
   <TEXT>Grundtexten lyder ordagrant ’i min Fars’ och kan avse min Fars hus eller min Fars angelägenheter.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n42-003-022-01" book="42" chapter="3" verse="22" type="variant" status="proposed" anchor="min älskade Son">
+  <TEXT>Vissa handskrifter har här i stället: 'Du är min Son, i dag har jag fött dig.'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε</READING>
+ </NOTE>
+ <NOTE id="n42-003-023-01" book="42" chapter="3" verse="23" type="comment" status="proposed" anchor="när han började sitt arbete">
+  <TEXT>Grundtextens ord 'begynnande' kan syfta på åldern: Jesus var omkring trettio år. Det kan också syfta på att han började sitt arbete.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
 </NOTES>
