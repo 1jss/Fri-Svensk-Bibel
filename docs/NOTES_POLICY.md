@@ -18,6 +18,30 @@ den, eller när en `comment` behövs för att visa en alternativ läsart.
 Inga rutinförklaringar och inga egna tolkningar i noten. En `comment` får
 redovisa alternativa läsarter utan att välja åt läsaren.
 
+## Källa
+
+`source` anger den externa grunden för noten, t.ex. en textutgåva eller ett
+uppslagsverk. Kravet gäller påståenden som bygger på en viss utgåva eller
+referens; en förklarande not kan stå på egna ben.
+
+| Typ | Källa | Regel |
+|---|---|---|
+| `variant` | krävs | Varning om källan är tom; varianten måste styrkas. |
+| `measure` | krävs | Varning om källan är tom; måttet behöver belägg. |
+| `coin` | krävs | Varning om källan är tom; myntet behöver belägg. |
+| `wordplay` | krävs | Varning om källan är tom; ordleken behöver belägg. |
+| `comment` | rekommenderas | Tom källa tillåts, men ange källa när noten bygger på en utgåva. |
+| `culture` | rekommenderas | Tom källa tillåts för allmän historisk/kulturell förklaring. |
+| `omitted` | får vara tom | Noten förklarar ofta textens struktur, inte en extern källa. |
+| `other` | får vara tom | Undantagsnot; källa anges bara när den är relevant. |
+
+Exempel på `culture`:
+
+- Motiverad: Luk 1:69, "ett frälsningens horn". Hornet är en främmande bild
+  för styrka och makt och behöver förklaras för läsaren.
+- Överförklaring: en not som bara säger att en herde tar hand om får. Bilden
+  är begriplig i sammanhanget och tillför ingen nödvändig upplysning.
+
 ## Fil
 
 Kanonisk fil: `data/translation/notes.tsv`.

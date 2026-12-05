@@ -25,6 +25,8 @@ Regler:
   docs/NOTES_POLICY.md.
 - Stilguiden är riktlinjer som du själv bedömer. Det finns ingen automatisk
   stilcheck och ingen sådan ska införas.
+- Citattecken sätts bara kring ett sammanhängande tal, även över versgränser.
+  Fortsätter meningen i nästa vers börjar den med liten bokstav.
 - Noter hanteras i notes.tsv, inte i verstexten.
 
 Rapportera kort: ändrade verser, validering, nya ordlisteposter, nya noter och
@@ -37,6 +39,8 @@ kvarvarande osäkerheter.
 - Patchen byggs med `base_fsb_sha256`.
 - `--dry-run` före apply.
 - Validering före `self_checked`.
+- Citattecken följer talet över versgränser; fortsatt mening börjar med liten
+  bokstav.
 - Noter hanteras i `notes.tsv`, inte i verstexten.
 - Ordlistan är en beslutslogg, inte en automatisk översättare.
 - Stil bedöms av översättaren. Ingen automatisk stilcheck.

@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Read one Bible chapter with Nestle 1904, FSB and notes.
 
-Machine interface (default): JSON on stdout.
-Human interface: ``--format text``.
+Output format: ``text`` when stdout is a terminal, ``json`` when stdout is
+piped or redirected. Use ``--format text`` or ``--format json`` to force a
+format. JSON output is always valid, machine-readable JSON on stdout.
 
 Examples:
     python3 scripts/chapter.py "Matt 1"
     python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
     python3 scripts/chapter.py "Matt 1" --format text
+    python3 scripts/chapter.py "Matt 1" --format json | python3 -m json.tool
 
 The 1917 reference is deliberately not included.
 """
@@ -32,7 +34,11 @@ from biblelib import (
     resolve_book,
     split_reference,
 )
-from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
+from cli import JsonArgumentParser, emit_failure, print_json, success
+
+
+def default_format() -> str:
+    return "text" if sys.stdout.isatty() else "json"
 
 
 def terminal_width() -> int:
@@ -215,8 +221,10 @@ def main() -> int:
         tool="chapter",
         description="Läs ett kapitel med Nestle 1904, FSB och noter.",
         epilog=(
-            "JSON är standard. Använd --format text för mänsklig läsning. "
-            "Exempel: python3 scripts/chapter.py 'Matt 1' --verses 1-4 --morph"
+            "Standard: text när stdout är en terminal, annars JSON (lämpat för "
+            "piping). Använd --format text eller --format json för att tvinga "
+            "fram ett format. Exempel: python3 scripts/chapter.py 'Matt 1' "
+            "--verses 1-4 --morph"
         ),
     )
     parser.add_argument(
@@ -239,8 +247,19 @@ def main() -> int:
         action="store_true",
         help="inkludera ord-för-ord-morfologi",
     )
-    add_output_options(parser)
+    parser.add_argument(
+        "--format",
+        choices=("json", "text"),
+        default=None,
+        help="utdataformat (standard: text på en terminal, annars json)",
+    )
+    parser.add_argument(
+        "--pretty",
+        action="store_true",
+        help="indentera JSON-utdata",
+    )
     args = parser.parse_args()
+    output_format = args.format or default_format()
 
     try:
         if args.chapter is None:
@@ -304,7 +323,7 @@ def main() -> int:
         warnings,
     )
 
-    if args.format == "text":
+    if output_format == "text":
         print(render_text(data))
     else:
         print_json(success("chapter", data), pretty=args.pretty)

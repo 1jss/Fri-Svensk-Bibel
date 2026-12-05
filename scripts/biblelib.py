@@ -274,6 +274,76 @@ def split_verse_reference(value: str) -> tuple[str, int, int]:
     return match.group(1).strip(), int(match.group(2)), int(match.group(3))
 
 
+QUOTE_TYPES = (('"', "double"), ("'", "single"))
+
+
+def quote_issues(verses: dict[int, str]) -> list[dict]:
+    """Return quotation-mark diagnostics per quote type for one chapter.
+
+    The project convention is that a continuous speech is wrapped in one pair
+    of double quotes, even when it spans several verses, so balance is checked
+    per chapter rather than per verse or per book. Single quotes are inner
+    quotations and are reported separately. This is a plain character count,
+    so an apostrophe in the source text is counted as a single quote.
+
+    Each returned entry contains:
+
+    ``quote_type``
+        ``"double"`` or ``"single"``.
+    ``char``
+        The quote character itself.
+    ``count``
+        Total number of occurrences in the chapter.
+    ``balanced``
+        Whether the count is even.
+    ``verses``
+        Verses that contain at least one occurrence.
+    ``opening_verses`` / ``closing_verses``
+        Verses where a quote opens or closes the running quotation.
+    ``unclosed_from``
+        For an unbalanced chapter, the verse where the still-open quotation
+        starts; otherwise ``None``.
+    """
+    issues: list[dict] = []
+    for char, quote_type in QUOTE_TYPES:
+        count = 0
+        verses_with_quotes: list[int] = []
+        opening_verses: list[int] = []
+        closing_verses: list[int] = []
+        is_open = False
+        open_verse: int | None = None
+
+        for verse_number in sorted(verses):
+            text = verses[verse_number] or ""
+            occurrences = text.count(char)
+            if not occurrences:
+                continue
+            verses_with_quotes.append(verse_number)
+            for _ in range(occurrences):
+                count += 1
+                if is_open:
+                    is_open = False
+                    closing_verses.append(verse_number)
+                else:
+                    is_open = True
+                    open_verse = verse_number
+                    opening_verses.append(verse_number)
+
+        issues.append(
+            {
+                "quote_type": quote_type,
+                "char": char,
+                "count": count,
+                "balanced": count % 2 == 0,
+                "verses": verses_with_quotes,
+                "opening_verses": opening_verses,
+                "closing_verses": closing_verses,
+                "unclosed_from": None if count % 2 == 0 else open_verse,
+            }
+        )
+    return issues
+
+
 def chapter_verse_map(book: Book, chapter: int) -> dict[int, str]:
     return dict(book.chapters.get(chapter, ()))
 

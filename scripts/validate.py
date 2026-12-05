@@ -9,11 +9,14 @@ structural invariants that the project relies on:
 - no duplicate verse keys
 - FSB and 1917 have the same verse keys
 - verse numbering gaps and empty verses are reported
-- quotation marks are balanced per book (warning)
+- quotation marks are balanced per book, with chapter-level diagnostics
+  available when the report is filtered to one chapter (warning)
 
-With ``--reference "Lukas 2"`` the full Bible is still validated, but the
-report is filtered to that chapter and the relevant book-wide quotation
-warnings.
+With ``--reference "Lukas 2"`` (or its alias ``--chapter "Lukas 2"``) the
+full Bible is still validated, but the report is filtered to that chapter and
+quotation warnings are reported for that chapter, including the verse where an
+unclosed quotation starts. In the full report quotation warnings remain at book
+level so that existing imbalances are not multiplied per chapter.
 
 Errors make the script exit with status 1. Warnings do not.
 """
@@ -28,7 +31,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
 
-from biblelib import load_dataset, resolve_book, split_reference
+from biblelib import load_dataset, quote_issues, resolve_book, split_reference
 from cli import failure, print_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +54,8 @@ class Result:
         self.verses: list[tuple[int, int, int, str]] = []
         self.books: list[ET.Element] = []
         self.root: ET.Element | None = None
+        # Chapter quote diagnostics keyed by (book number, chapter number).
+        self.quote_details: dict[tuple[int, int], list[dict]] = {}
 
     def error(self, message: str) -> None:
         self.errors.append(message)
@@ -113,6 +118,7 @@ def parse_file(label: str, path: Path) -> Result:
             chapter_numbers.append(chapter_number)
 
             verse_numbers: list[int] = []
+            verse_texts: dict[int, str] = {}
             for verse in chapter.findall("VERS"):
                 raw_verse = verse.get("vnumber")
                 try:
@@ -124,7 +130,10 @@ def parse_file(label: str, path: Path) -> Result:
                     continue
                 verse_numbers.append(verse_number)
                 text = "".join(verse.itertext())
+                verse_texts[verse_number] = text
                 result.verses.append((number, chapter_number, verse_number, text))
+
+            result.quote_details[(number, chapter_number)] = quote_issues(verse_texts)
 
             if verse_numbers and verse_numbers != list(range(1, max(verse_numbers) + 1)):
                 missing = sorted(set(range(1, max(verse_numbers) + 1)) - set(verse_numbers))
@@ -152,17 +161,68 @@ def parse_file(label: str, path: Path) -> Result:
     return result
 
 
+def _book_quote_counts(
+    result: Result, book_number: int
+) -> dict[str, int]:
+    counts = {"double": 0, "single": 0}
+    for (number, _chapter), issues in result.quote_details.items():
+        if number != book_number:
+            continue
+        for issue in issues:
+            counts[issue["quote_type"]] += issue["count"]
+    return counts
+
+
 def quote_balance(result: Result) -> None:
+    """Add book-level quote warnings for the full report.
+
+    Chapter diagnostics are stored in ``result.quote_details`` so that a
+    filtered report can replace the book-level warning with a chapter-specific
+    one. Keeping the book-level warning in the full report avoids one warning
+    per unbalanced chapter.
+    """
     if result.root is None:
         return
     for book in result.books:
-        text = "".join(book.itertext())
-        for char, name in (('"', "double"), ("'", "single")):
-            count = text.count(char)
+        number = _book_number(book)
+        if number is None:
+            continue
+        counts = _book_quote_counts(result, number)
+        for name in ("double", "single"):
+            count = counts[name]
             if count % 2:
                 result.warn(
                     f"{book.get('bname')}: odd number of {name} quotes ({count})"
                 )
+
+
+def chapter_quote_warnings(
+    result: Result, book_number: int, chapter: int
+) -> list[str]:
+    """Return chapter-specific quote warnings for one chapter."""
+    issues = result.quote_details.get((book_number, chapter), [])
+    book = next(
+        (item for item in result.books if _book_number(item) == book_number),
+        None,
+    )
+    book_label = (book.get("bname") if book is not None else None) or str(
+        book_number
+    )
+    warnings: list[str] = []
+    for issue in issues:
+        if issue["balanced"]:
+            continue
+        unclosed_from = issue["unclosed_from"]
+        location = (
+            f"verse {unclosed_from}"
+            if unclosed_from is not None
+            else "an unknown verse"
+        )
+        warnings.append(
+            f"{book_label} {chapter}: unbalanced {issue['quote_type']} quotes "
+            f"({issue['count']}); quote opened in {location} is not closed"
+        )
+    return warnings
 
 
 def compare(fsb: Result, ref: Result) -> None:
@@ -223,12 +283,20 @@ def _is_chapter_specific(message: str) -> bool:
     )
 
 
-def filter_result(result: Result, book_number: int, chapter: int) -> Result:
-    """Return a view of ``result`` limited to one chapter and its book quotes.
+def filter_result(
+    result: Result,
+    book_number: int,
+    chapter: int,
+    chapter_quotes: bool = True,
+) -> Result:
+    """Return a view of ``result`` limited to one chapter.
 
     Messages that are chapter- or book-specific for other parts of the Bible
     are removed. Global structural messages are kept so that a chapter view
-    cannot hide a broken file.
+    cannot hide a broken file. When ``chapter_quotes`` is true the selected
+    book's book-level quote warnings are replaced by chapter-specific ones.
+    The 1917 reference uses ``'`` mainly as an apostrophe, so its chapter quote
+    diagnostics are not meaningful and are omitted in filtered reports.
     """
     selected_books = [
         book for book in result.books if _book_number(book) == book_number
@@ -248,6 +316,9 @@ def filter_result(result: Result, book_number: int, chapter: int) -> Result:
     )
 
     def keep(message: str) -> bool:
+        # Book-level quote warnings are replaced by chapter-specific ones below.
+        if _is_other_book_quote(message, names):
+            return False
         if _matches_reference(message, book_number, chapter, names):
             return True
         if _is_other_book_quote(message, other_names):
@@ -264,8 +335,17 @@ def filter_result(result: Result, book_number: int, chapter: int) -> Result:
         for row in result.verses
         if row[0] == book_number and row[1] == chapter
     ]
+    filtered.quote_details = {
+        key: details
+        for key, details in result.quote_details.items()
+        if key == (book_number, chapter)
+    }
     filtered.errors = [message for message in result.errors if keep(message)]
     filtered.warnings = [message for message in result.warnings if keep(message)]
+    if chapter_quotes:
+        filtered.warnings.extend(
+            chapter_quote_warnings(result, book_number, chapter)
+        )
     return filtered
 
 
@@ -345,8 +425,13 @@ def main() -> int:
     )
     parser.add_argument(
         "--reference",
+        "--chapter",
+        dest="reference",
         metavar="REFERENS",
-        help='filtrera rapporten till ett kapitel, t.ex. "Lukas 2"',
+        help=(
+            "filtrera rapporten till ett kapitel, t.ex. \"Lukas 2\"; "
+            "--chapter är ett alias för --reference"
+        ),
     )
     args = parser.parse_args()
 
@@ -387,8 +472,12 @@ def main() -> int:
     quote_balance(ref)
 
     if reference is not None:
-        fsb = filter_result(fsb, filter_book, filter_chapter)
-        ref = filter_result(ref, filter_book, filter_chapter)
+        fsb = filter_result(
+            fsb, filter_book, filter_chapter, chapter_quotes=True
+        )
+        ref = filter_result(
+            ref, filter_book, filter_chapter, chapter_quotes=False
+        )
 
     errors = len(fsb.errors) + len(ref.errors)
     warnings = len(fsb.warnings) + len(ref.warnings)

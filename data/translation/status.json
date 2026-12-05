@@ -2,7 +2,7 @@
   "chapters": {
     "42:1": {
       "date": "2026-12-05",
-      "fsb_sha256": "0baf6e80ae61e963f20aa3cfe74bf9c0063c9f11242b638e594d7b47dd3b7bbd",
+      "fsb_sha256": "dc4d713cbbf78656a8fb1db9d2b417c7c72104340fb51602b26414e8de49807e",
       "greek_sha256": "f2f03dc3b9754b1dfef845edfb5194e440c5228428734599884904d4acd06cc6",
       "notes_sha256": "1c439f969176fddc8aada402299204be2ec85f65772df8c5f81c3081431c4529",
       "status": "self_checked"

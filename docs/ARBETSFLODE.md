@@ -1,15 +1,18 @@
 # Arbetsflöde
 
 Kapitel för kapitel. Detta är den enda detaljerade genomgången av läsning,
-patch, validering, status, ordlista och noter. Arbetsverktygen kan skriva JSON;
-`--format text` är för läsning där det finns. `validate.py` använder `--json`.
+patch, validering, status, ordlista och noter. `chapter.py` visar text
+automatiskt när stdout är en terminal och JSON när utdata pipingas.
+`--format text` finns kvar för att tvinga läsbar text. `validate.py` använder
+`--json`.
 
 ## 1. Läs
 
 ```sh
-python3 scripts/chapter.py "Lukas 2"
+python3 scripts/chapter.py "Lukas 2" --format text
 ```
 
+Utan `--format` väljer `chapter.py` text för terminal och JSON för pipe.
 `make_patch.py` fyller i rätt `base_fsb_sha256` när patchen byggs, så du
 behöver inte kopiera hashen för hand.
 
@@ -27,6 +30,11 @@ Visa grekiska ord som saknar ordlistepost:
 python3 scripts/glossary.py chapter "Lukas 2" --missing
 ```
 
+`--missing` visar som standard innehållsord. `--all-words` tar med alla ord och
+`--min-count` filtrerar på förekomst. Listan är en rå lemma-lista, inte en
+översättningsnyckel. Lägg bara till termer, namn, mått och mynt som behöver ett
+beslut.
+
 Följ valda termer. Lägg till eller ändra en term med `glossary.py add` /
 `glossary.py edit` när något behöver beslutas.
 
@@ -40,6 +48,10 @@ Skriv utkastet i `draft.json`:
 }
 ```
 
+`--input` tar även TSV med `versnummer<TAB>text`. Rubrikrad är valfri, och
+rader som börjar med `#` samt tomma rader ignoreras. Formatet detekteras
+automatiskt mellan JSON och TSV, och `--input-format` kan ange det explicit.
+
 Bygg en patch mot kapitlets nuvarande FSB-text:
 
 ```sh
@@ -47,7 +59,8 @@ python3 scripts/make_patch.py "Lukas 2" --input draft.json --output patch.json
 ```
 
 Verktyget fyller i `base_fsb_sha256`. Använd `--keep-unchanged` om även verser
-med oförändrad text ska ingå i patchen.
+med oförändrad text ska ingå i patchen. `--force` skriver över en befintlig
+outputfil. `--summary` ger kompakt utdata och `--quiet` tystar den.
 
 Applicera med kontroll först:
 
@@ -56,20 +69,23 @@ python3 scripts/edit_chapter.py "Lukas 2" --patch patch.json --dry-run
 python3 scripts/edit_chapter.py "Lukas 2" --patch patch.json
 ```
 
-Verktyget kontrollerar hash, XML, att bara kapitlet ändras, notankare och
-validering. Det återställer FSB.xml om något misslyckas.
+`edit_chapter.py` har också `--summary` och `--quiet`. Verktyget kontrollerar
+hash, XML, att bara kapitlet ändras, notankare och validering. Det återställer
+FSB.xml om något misslyckas.
 
 ## 4. Kontrollera
 
 Kapitelfiltrerad validering:
 
 ```sh
-python3 scripts/validate.py --json --details --reference "Lukas 2"
+python3 scripts/validate.py --json --details --chapter "Lukas 2"
 ```
 
-`--reference` är en snabb vy under arbetet. Kör alltid hela valideringen utan
-`--reference` före `self_checked`, så att globala fel inte kan döljas. Kontrollera
-också noter och ordlista:
+`--chapter` är ett alias för `--reference`. Vid kapitelfiltrering rapporteras
+citatbalans per kapitel med vers i stället för per bok, eftersom ett tal kan
+sträcka sig över flera verser. `--reference` är en snabb vy under arbetet. Kör
+alltid hela valideringen utan `--reference` före `self_checked`, så att globala
+fel inte kan döljas. Kontrollera också noter och ordlista:
 
 ```sh
 python3 scripts/notes.py validate
@@ -108,6 +124,11 @@ Använd `--books` för per-bok-tabellen.
 
 Noter hanteras i `data/translation/notes.tsv`, aldrig i verstexten. Format,
 nottyper och när de ska användas finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
+
+`source` krävs för `variant`, `measure`, `coin` och `wordplay`; valideringen
+varnar om det saknas. För `culture`, `comment`, `omitted` och `other` får
+`source` vara tom. Detaljer finns i
+[`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ```sh
 python3 scripts/notes.py list --book "Lukasevangeliet" --chapter 2

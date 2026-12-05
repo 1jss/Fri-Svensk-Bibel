@@ -47,6 +47,10 @@ DEFAULT_XML = ROOT / "data" / "translation" / "notes.xml"
 DEFAULT_EMBED = ROOT / "data" / "build" / "FSB_with_notes.xml"
 NOTE_ID_RE = re.compile(r"^n\d{2}-\d{3}-\d{3}-\d{2}$")
 
+# Note types where an external source is needed to support the claim. For
+# culture/comment/omitted/other an empty source is allowed by policy.
+SOURCE_REQUIRED_TYPES = frozenset({"variant", "measure", "coin", "wordplay"})
+
 
 def next_note_id(rows: list[dict[str, str]], book: int, chapter: int, verse: int) -> str:
     used = {row["id"] for row in rows}
@@ -117,8 +121,8 @@ def validate_rows(
             errors.append(f"{prefix}: text får inte innehålla tabb eller radbrytning")
         if row["type"] == "variant" and not row["reading"].strip():
             warnings.append(f"{prefix}: variantnot saknar grekisk läsning")
-        if not row["source"].strip():
-            warnings.append(f"{prefix}: källa saknas")
+        if row["type"] in SOURCE_REQUIRED_TYPES and not row["source"].strip():
+            warnings.append(f"{prefix}: källa saknas för {row['type']}-not")
 
         anchor = row["anchor"].strip()
         if anchor and anchor not in verse_map[verse]:
@@ -470,8 +474,11 @@ def main() -> int:
             "note": row,
             "count": len(candidate),
             "xml_output": str(DEFAULT_XML.relative_to(ROOT)),
+            "warnings": warnings,
         }
         if args.format == "text":
+            for warning in warnings:
+                print(f"Varning: {warning}")
             print(f"Lade till {note_id} ({book.swedish_name} {chapter}:{verse}).")
         else:
             print_json(success("notes", data), pretty=args.pretty)
@@ -502,8 +509,11 @@ def main() -> int:
             "note": rows[index],
             "count": len(rows),
             "xml_output": str(DEFAULT_XML.relative_to(ROOT)),
+            "warnings": warnings,
         }
         if args.format == "text":
+            for warning in warnings:
+                print(f"Varning: {warning}")
             print(f"Uppdaterade {args.id}.")
         else:
             print_json(success("notes", data), pretty=args.pretty)

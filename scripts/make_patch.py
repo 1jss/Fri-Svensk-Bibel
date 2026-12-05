@@ -5,6 +5,18 @@ The tool never applies the patch and never modifies ``data/bibles/FSB.xml``.
 It reads a draft, compares it with the current FSB text and writes a patch
 with the current chapter hash so ``edit_chapter.py`` can verify the base.
 
+Draft format (TSV), one verse per line::
+
+    verse<TAB>text
+    1<TAB>Ny text för vers 1.
+    2<TAB>Ny text för vers 2.
+
+The header line ``verse<TAB>text`` is optional. Blank lines and lines that
+start with ``#`` are ignored. The verse number must be an integer and the
+text may not contain tabs or line breaks. Files ending in ``.tsv`` and input
+whose first non-whitespace character is not ``{`` or ``[`` are read as TSV;
+use ``--input-format json`` or ``--input-format tsv`` to override.
+
 Draft format (object)::
 
     {"updates": {"1": "Ny text för vers 1.", "2": "Ny text för vers 2."}}
@@ -27,10 +39,15 @@ Verses that already match the FSB text are left out unless
       "updates": {"1": "Ny text för vers 1."}
     }
 
+``--output`` must not already exist; use ``--force`` to overwrite it.
+``--summary`` prints a compact text summary instead of the JSON result, and
+``--quiet`` suppresses the success output entirely.
+
 Examples:
-    python3 scripts/make_patch.py "Lukas 2" --input draft.json --output patch.json
-    cat draft.json | python3 scripts/make_patch.py "Lukasevangeliet" 2 --input - --output patch.json
+    python3 scripts/make_patch.py "Lukas 2" --input draft.tsv --output patch.json
+    cat draft.tsv | python3 scripts/make_patch.py "Lukasevangeliet" 2 --input - --output patch.json
     python3 scripts/make_patch.py "Lukas 2" --input draft.json --output patch.json --keep-unchanged --pretty
+    python3 scripts/make_patch.py "Lukas 2" --input draft.tsv --output patch.json --summary --force
 """
 
 from __future__ import annotations
@@ -52,7 +69,6 @@ from cli import (
     add_output_options,
     emit_failure,
     print_json,
-    read_json_input,
     success,
 )
 
@@ -105,6 +121,58 @@ def parse_input(raw: Any) -> dict[int, str]:
     raise ValueError("indata saknar ett giltigt updates-fält")
 
 
+def parse_tsv(text: str) -> dict[int, str]:
+    updates: dict[int, str] = {}
+    for line_number, line in enumerate(text.splitlines(), start=1):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        if "\t" not in line:
+            raise ValueError(
+                f"rad {line_number}: förväntade 'versnummer<TAB>text'"
+            )
+        verse_raw, verse_text = line.split("\t", 1)
+        verse_raw = verse_raw.strip()
+        if verse_raw.lower() == "verse":
+            continue
+        try:
+            verse = int(verse_raw)
+        except ValueError as exc:
+            raise ValueError(
+                f"rad {line_number}: ogiltigt versnummer: {verse_raw!r}"
+            ) from exc
+        if "\t" in verse_text:
+            raise ValueError(
+                f"rad {line_number}: texten får inte innehålla tabb"
+            )
+        updates[verse] = verse_text
+    if not updates:
+        raise ValueError("indata innehåller inga verser")
+    return updates
+
+
+def looks_like_json(text: str) -> bool:
+    stripped = text.lstrip()
+    return bool(stripped) and stripped[0] in "{["
+
+
+def read_updates(path: str, input_format: str) -> dict[int, str]:
+    if path == "-":
+        text = sys.stdin.read()
+        suffix = ""
+    else:
+        source = Path(path)
+        text = source.read_text(encoding="utf-8")
+        suffix = source.suffix.lower()
+
+    resolved = input_format
+    if resolved == "auto":
+        resolved = "tsv" if suffix == ".tsv" or not looks_like_json(text) else "json"
+    if resolved == "tsv":
+        return parse_tsv(text)
+    return parse_input(json.loads(text))
+
+
 def render_text(data: dict[str, Any]) -> str:
     lines = [data["reference"]]
     lines.append(f"Bas-hash: {data['base_fsb_sha256']}")
@@ -124,6 +192,25 @@ def render_text(data: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def render_summary(data: dict[str, Any]) -> str:
+    def numbers(verses: list[int]) -> str:
+        return ", ".join(str(verse) for verse in verses) or "–"
+
+    unchanged = numbers(data["unchanged"])
+    if not data["keep_unchanged"]:
+        unchanged += "; hoppas över"
+    written = data["written_count"]
+    verse_word = "vers" if written == 1 else "verser"
+    return "\n".join(
+        [
+            data["reference"],
+            f"Ändrade: {data['changed_count']} ({numbers(data['changed'])})",
+            f"Oförändrade: {data['unchanged_count']} ({unchanged})",
+            f"Skrev {written} {verse_word} till {data['output']}",
+        ]
+    )
+
+
 def write_patch(path: Path, patch: dict[str, Any], pretty: bool) -> None:
     if pretty:
         serialized = json.dumps(patch, ensure_ascii=False, indent=2)
@@ -138,9 +225,13 @@ def main() -> int:
         tool=TOOL,
         description="Bygg en patch-JSON åt edit_chapter.py utan att ändra FSB.xml.",
         epilog=(
-            "JSON är standard. Verktyget skriver patchen till --output och en "
-            "sammanfattning till stdout. Exempel: python3 scripts/make_patch.py "
-            "'Lukas 2' --input draft.json --output patch.json"
+            "Indata kan vara JSON eller TSV (versnummer<TAB>text) och formatet "
+            "detekteras automatiskt; --input-format tvingar fram ett format. "
+            "JSON är standard för resultatet. --summary ger en kompakt "
+            "textsammanfattning och --quiet tystar lyckad utdata. Om --output "
+            "redan finns avbryts körningen; använd --force för att skriva över. "
+            "Exempel: python3 scripts/make_patch.py 'Lukas 2' --input draft.tsv "
+            "--output patch.json"
         ),
     )
     parser.add_argument(
@@ -156,12 +247,21 @@ def main() -> int:
     parser.add_argument(
         "--input",
         required=True,
-        help="JSON-fil med utkast, eller - för stdin",
+        help="utkast som JSON eller TSV, eller - för stdin",
+    )
+    parser.add_argument(
+        "--input-format",
+        choices=("auto", "json", "tsv"),
+        default="auto",
+        help=(
+            "indataformat (standard: auto; .tsv och text som inte börjar med "
+            "{ eller [ läses som TSV)"
+        ),
     )
     parser.add_argument(
         "--output",
         required=True,
-        help="fil som patchen skrivs till",
+        help="fil som patchen skrivs till (får inte finnas utan --force)",
     )
     parser.add_argument(
         "--keep-unchanged",
@@ -171,7 +271,17 @@ def main() -> int:
     parser.add_argument(
         "--force",
         action="store_true",
-        help="skriv över en befintlig outputfil",
+        help="skriv över --output även om filen redan finns",
+    )
+    parser.add_argument(
+        "--summary",
+        action="store_true",
+        help="skriv en kompakt textsammanfattning i stället för JSON",
+    )
+    parser.add_argument(
+        "--quiet",
+        action="store_true",
+        help="skriv inget till stdout när patchen har skapats",
     )
     add_output_options(parser)
     args = parser.parse_args()
@@ -203,8 +313,7 @@ def main() -> int:
         )
 
     try:
-        raw_input = read_json_input(args.input)
-        updates = parse_input(raw_input)
+        updates = read_updates(args.input, args.input_format)
     except (OSError, ValueError, json.JSONDecodeError) as exc:
         return emit_failure(TOOL, "invalid_input", str(exc))
 
@@ -277,7 +386,11 @@ def main() -> int:
         "output": str(output),
     }
 
-    if args.format == "text":
+    if args.quiet:
+        return 0
+    if args.summary:
+        print(render_summary(data))
+    elif args.format == "text":
         print(render_text(data))
     else:
         print_json(success(TOOL, data), pretty=args.pretty)

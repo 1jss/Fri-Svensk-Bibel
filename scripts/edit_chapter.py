@@ -45,6 +45,7 @@ from biblelib import (
     load_dataset,
     load_notes,
     notes_for_chapter,
+    quote_issues,
     resolve_book,
     split_reference,
 )
@@ -158,6 +159,82 @@ def diff_payload(
     return changed, unchanged
 
 
+def _quote_issue_payload(
+    issue: dict,
+    before: dict,
+    book,
+    chapter: int,
+    *,
+    blocking: bool,
+) -> dict:
+    labels = {"double": "dubbla", "single": "enkla"}
+    label = labels.get(issue["quote_type"], issue["quote_type"])
+    unclosed_from = issue["unclosed_from"]
+    location = (
+        f"vers {unclosed_from}" if unclosed_from is not None else "okänd vers"
+    )
+    return {
+        "book": {
+            "number": book.number,
+            "name": book.name,
+            "swedish_name": book.swedish_name,
+        },
+        "chapter": chapter,
+        "reference": f"{book.swedish_name} {chapter}",
+        "quote_type": issue["quote_type"],
+        "count": issue["count"],
+        "balanced": issue["balanced"],
+        "blocking": blocking,
+        "verses": list(issue["verses"]),
+        "opening_verses": list(issue["opening_verses"]),
+        "closing_verses": list(issue["closing_verses"]),
+        "unclosed_from": unclosed_from,
+        "before": {
+            "count": before["count"],
+            "balanced": before["balanced"],
+            "unclosed_from": before["unclosed_from"],
+        },
+        "message": (
+            f"{book.name} {chapter}: obalans i {label} citattecken "
+            f"({issue['count']}); citat som öppnas i {location} stängs inte"
+        ),
+    }
+
+
+def analyze_quote_imbalance(
+    old_map: dict[int, str],
+    new_map: dict[int, str],
+    book,
+    chapter: int,
+) -> tuple[list[dict], list[dict]]:
+    """Compare chapter quote balance before and after a patch.
+
+    Existing imbalances in FSB are common, so only a chapter that was balanced
+    before and becomes unbalanced blocks the patch. Remaining imbalances are
+    returned as non-blocking warnings with location details.
+    """
+    before = {issue["quote_type"]: issue for issue in quote_issues(old_map)}
+    after = {issue["quote_type"]: issue for issue in quote_issues(new_map)}
+    warnings: list[dict] = []
+    blocking: list[dict] = []
+    for quote_type in ("double", "single"):
+        old_issue = before[quote_type]
+        new_issue = after[quote_type]
+        if old_issue["balanced"] and not new_issue["balanced"]:
+            blocking.append(
+                _quote_issue_payload(
+                    new_issue, old_issue, book, chapter, blocking=True
+                )
+            )
+        elif not old_issue["balanced"] and not new_issue["balanced"]:
+            warnings.append(
+                _quote_issue_payload(
+                    new_issue, old_issue, book, chapter, blocking=False
+                )
+            )
+    return warnings, blocking
+
+
 def render_text(data: dict) -> str:
     lines = [data["reference"]]
     for item in data["changed"]:
@@ -171,6 +248,9 @@ def render_text(data: dict) -> str:
             "Oförändrade verser: "
             + ", ".join(str(number) for number in data["unchanged"])
         )
+    for warning in data.get("quote_warnings", []):
+        lines.append("")
+        lines.append(f"Varning: {warning['message']}")
     lines.append("")
     if data["dry_run"]:
         lines.append("Provkörning: inget skrevs till FSB.xml.")
@@ -179,6 +259,39 @@ def render_text(data: dict) -> str:
     else:
         lines.append("Inga ändringar behövde skrivas.")
     return "\n".join(lines)
+
+
+def render_summary(data: dict) -> str:
+    def numbers(verses: list[int]) -> str:
+        return ", ".join(str(verse) for verse in verses) or "–"
+
+    changed_verses = [item["verse"] for item in data["changed"]]
+    lines = [
+        data["reference"],
+        f"Ändrade verser: {len(changed_verses)} ({numbers(changed_verses)})",
+        f"Oförändrade verser: {len(data['unchanged'])} "
+        f"({numbers(data['unchanged'])})",
+    ]
+    for warning in data.get("quote_warnings", []):
+        lines.append(f"Varning: {warning['message']}")
+    if data["dry_run"]:
+        lines.append("Provkörning: inget skrevs till FSB.xml.")
+    elif data["applied"]:
+        lines.append("Ändringarna skrevs till FSB.xml och validerades.")
+    else:
+        lines.append("Inga ändringar behövde skrivas.")
+    return "\n".join(lines)
+
+
+def emit_success(data: dict, args: argparse.Namespace) -> None:
+    if args.quiet:
+        return
+    if args.summary:
+        print(render_summary(data))
+    elif args.format == "text":
+        print(render_text(data))
+    else:
+        print_json(success("edit_chapter", data), pretty=args.pretty)
 
 
 def summarize_validation(code: int, payload: dict | None) -> dict:
@@ -211,7 +324,8 @@ def main() -> int:
         tool="edit_chapter",
         description="Tillämpa en JSON-patch på en FSB-verssamling.",
         epilog=(
-            "JSON är standard. Använd --dry-run för att granska utan att skriva. "
+            "JSON är standard. Använd --dry-run för att granska utan att skriva, "
+            "--summary för kompakt text och --quiet för att tysta lyckad utdata. "
             "Exempel: python3 scripts/edit_chapter.py 'Matt 1' --patch patch.json"
         ),
     )
@@ -226,6 +340,19 @@ def main() -> int:
         "--dry-run",
         action="store_true",
         help="validera och visa diff utan att skriva",
+    )
+    parser.add_argument(
+        "--summary",
+        action="store_true",
+        help=(
+            "skriv en kompakt textsammanfattning med ändrade/oförändrade "
+            "verser i stället för gammal och ny text"
+        ),
+    )
+    parser.add_argument(
+        "--quiet",
+        action="store_true",
+        help="skriv inget till stdout när kommandot lyckas",
     )
     add_output_options(parser)
     args = parser.parse_args()
@@ -294,6 +421,9 @@ def main() -> int:
 
     changed, unchanged = diff_payload(old_map, updates)
     if not changed:
+        quote_warnings, _ = analyze_quote_imbalance(
+            old_map, old_map, book, chapter
+        )
         data = {
             "book": {
                 "number": book.number,
@@ -314,15 +444,13 @@ def main() -> int:
             },
             "changed": [],
             "unchanged": unchanged,
+            "quote_warnings": quote_warnings,
             "validation": {
                 "xml": {"ok": True, "skipped": True},
                 "notes": {"ok": True, "skipped": True},
             },
         }
-        if args.format == "text":
-            print(render_text(data))
-        else:
-            print_json(success("edit_chapter", data), pretty=args.pretty)
+        emit_success(data, args)
         return 0
 
     try:
@@ -347,6 +475,33 @@ def main() -> int:
             {"notes": broken_anchors},
         )
 
+    quote_warnings, blocking_quotes = analyze_quote_imbalance(
+        old_map, new_map, book, chapter
+    )
+    if blocking_quotes:
+        first = blocking_quotes[0]
+        details = {
+            "book": {
+                "number": book.number,
+                "name": book.name,
+                "swedish_name": book.swedish_name,
+            },
+            "chapter": chapter,
+            "reference": f"{book.swedish_name} {chapter}",
+            "quote_type": first["quote_type"],
+            "count": first["count"],
+            "verses": first["verses"],
+            "unclosed_from": first["unclosed_from"],
+            "issues": blocking_quotes,
+            "quote_warnings": quote_warnings,
+        }
+        return emit_failure(
+            "edit_chapter",
+            "quote_imbalance",
+            "patchen inför en ny citatobalans i kapitlet",
+            details,
+        )
+
     before_fsb_hash = current_fsb_hash
     after_fsb_hash = verse_map_hash(new_map)
     data = {
@@ -369,6 +524,7 @@ def main() -> int:
         },
         "changed": changed,
         "unchanged": unchanged,
+        "quote_warnings": quote_warnings,
         "validation": {
             "xml": {"ok": True, "skipped": bool(args.dry_run)},
             "notes": {"ok": True, "skipped": bool(args.dry_run)},
@@ -377,10 +533,7 @@ def main() -> int:
     }
 
     if args.dry_run:
-        if args.format == "text":
-            print(render_text(data))
-        else:
-            print_json(success("edit_chapter", data), pretty=args.pretty)
+        emit_success(data, args)
         return 0
 
     write_fsb_text(new_text)
@@ -424,10 +577,7 @@ def main() -> int:
         )
 
     data["applied"] = True
-    if args.format == "text":
-        print(render_text(data))
-    else:
-        print_json(success("edit_chapter", data), pretty=args.pretty)
+    emit_success(data, args)
     return 0
 
 

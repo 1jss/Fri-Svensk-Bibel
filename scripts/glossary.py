@@ -14,7 +14,14 @@ Examples:
     python3 scripts/glossary.py show charis
     python3 scripts/glossary.py chapter "Rom 3"
     python3 scripts/glossary.py chapter "Lukas 2" --missing --format text
+    python3 scripts/glossary.py chapter "Lukas 2" --missing --all-words --format text
+    python3 scripts/glossary.py chapter "Lukas 2" --missing --min-count 3 --format text
     python3 scripts/glossary.py export
+
+``chapter --missing`` is a raw lemma inventory, not a to-do list. Function
+words are filtered out by default; add entries only for terms, names,
+measures and coins that need a decision. Use ``--all-words`` for the complete
+inventory and ``--min-count`` to hide rare words.
 """
 
 from __future__ import annotations
@@ -159,11 +166,76 @@ def format_table(rows: list[dict[str, str]]) -> str:
     return "\n".join(lines)
 
 
+# Robinson-style morphology tags that mainly carry grammatical function rather
+# than lexical content. The part before the first "-" is the base tag, so
+# e.g. "T-NSM", "P-1DP" and "ADV-I" are covered.
+FUNCTION_WORD_TAGS = frozenset(
+    {
+        "CONJ",
+        "PREP",
+        "PRT",
+        "COND",
+        "INJ",
+        "ADV",
+        "T",
+        "P",
+        "D",
+        "R",
+        "X",
+        "F",
+        "C",
+        "I",
+        "Q",
+        "K",
+        "S",
+    }
+)
+
+# Swedish definite/article endings used by the simple form heuristic. Longest
+# endings first so that e.g. "sonen" is reduced to "son" before "sonen" -> "sone".
+SWEDISH_FORM_ENDINGS = ("erna", "arna", "orna", "en", "et", "na", "n", "t")
+
+
 def normalize_greek(value: str) -> str:
     value = unicodedata.normalize("NFD", value).lower().replace("ς", "σ")
     value = "".join(char for char in value if not unicodedata.combining(char))
     value = re.sub(r"[^\w]+", " ", value, flags=re.UNICODE)
     return re.sub(r"\s+", " ", value).strip()
+
+
+def is_function_word(function: str) -> bool:
+    """Return True for morphology tags that are function words."""
+    return function.split("-", 1)[0].upper() in FUNCTION_WORD_TAGS
+
+
+def _whole_word_in_text(word: str, text: str) -> bool:
+    return bool(re.search(rf"(?<!\w){re.escape(word)}(?!\w)", text))
+
+
+def swedish_form_match(form: str, text: str) -> str:
+    """Check a Swedish glossary form against lower-cased chapter text.
+
+    Returns ``"exact"`` for a direct (case-insensitive) occurrence, ``"stem"``
+    when a regular definite ending can be stripped and the stem occurs as a
+    whole word, and ``"none"`` otherwise. This is a deliberately simple
+    heuristic, not a full Swedish inflector.
+    """
+    form = form.strip().lower()
+    if not form:
+        return "none"
+    if form in text:
+        return "exact"
+
+    stems = {form}
+    for ending in SWEDISH_FORM_ENDINGS:
+        if form.endswith(ending):
+            stem = form[: -len(ending)]
+            if len(stem) >= 2:
+                stems.add(stem)
+    for stem in sorted(stems, key=len, reverse=True):
+        if stem != form and _whole_word_in_text(stem, text):
+            return "stem"
+    return "none"
 
 
 def strongs_numbers(value: str) -> set[str]:
@@ -195,8 +267,15 @@ def build_missing_words(
     morph: dict[int, list[tuple[str, str, str, str]]],
     rows: list[dict[str, str]],
     limit: int | None = None,
-) -> list[dict]:
-    """Return chapter words that no active glossary entry covers."""
+    content_only: bool = True,
+    min_count: int = 1,
+) -> tuple[list[dict], dict]:
+    """Return chapter words that no active glossary entry covers, with stats.
+
+    ``content_only`` drops lemmas that occur only as function words (articles,
+    pronouns, conjunctions, prepositions and similar). ``min_count`` hides
+    lemmas that occur fewer than that many times in the chapter.
+    """
     covered_strongs, covered_lemmas = glossary_coverage(rows)
 
     aggregates: dict[tuple[str, str], dict] = {}
@@ -218,13 +297,19 @@ def build_missing_words(
                     "lemma": lemma,
                     "strongs": strongs_key,
                     "count": 0,
+                    "content_count": 0,
                     "functions": {},
                 }
                 aggregates[key] = item
             item["count"] += 1
+            if not is_function_word(function):
+                item["content_count"] += 1
             item["functions"][function] = item["functions"].get(function, 0) + 1
 
     missing: list[dict] = []
+    excluded_function_words = 0
+    excluded_function_word_tokens = 0
+    excluded_by_min_count = 0
     for item in aggregates.values():
         functions = item["functions"]
         function = (
@@ -232,6 +317,13 @@ def build_missing_words(
             if functions
             else ""
         )
+        if content_only and item["content_count"] == 0:
+            excluded_function_words += 1
+            excluded_function_word_tokens += item["count"]
+            continue
+        if item["count"] < min_count:
+            excluded_by_min_count += 1
+            continue
         missing.append(
             {
                 "lemma": item["lemma"],
@@ -242,9 +334,22 @@ def build_missing_words(
         )
 
     missing.sort(key=lambda item: (-item["count"], normalize_greek(item["lemma"])))
+    before_limit = len(missing)
     if limit is not None:
         missing = missing[:limit]
-    return missing
+
+    stats = {
+        "missing_total": len(aggregates),
+        "missing_before_limit": before_limit,
+        "missing_count": len(missing),
+        "content_only": content_only,
+        "min_count": min_count,
+        "excluded_function_words": excluded_function_words,
+        "excluded_function_word_tokens": excluded_function_word_tokens,
+        "excluded_by_min_count": excluded_by_min_count,
+        "filtered_count": excluded_function_words + excluded_by_min_count,
+    }
+    return missing, stats
 
 
 def build_chapter_data(
@@ -255,6 +360,8 @@ def build_chapter_data(
     show_all: bool,
     include_missing: bool = False,
     limit: int | None = None,
+    content_only: bool = True,
+    min_count: int = 1,
 ) -> dict:
     fsb_map = chapter_verse_map(book, chapter)
     fsb_text = " ".join(text for text in fsb_map.values()).lower()
@@ -295,6 +402,14 @@ def build_chapter_data(
             continue
 
         forms = [form.strip().lower() for form in row["swedish"].split(" / ")]
+        swedish_match = "none"
+        for form in forms:
+            match = swedish_form_match(form, fsb_text)
+            if match == "exact":
+                swedish_match = "exact"
+                break
+            if match == "stem":
+                swedish_match = "stem"
         entries.append(
             {
                 "id": row["id"],
@@ -305,9 +420,8 @@ def build_chapter_data(
                 "status": row["status"],
                 "present_in_greek": present,
                 "matched_by": matched_by,
-                "swedish_form_found": any(
-                    form and form in fsb_text for form in forms
-                ),
+                "swedish_form_found": swedish_match != "none",
+                "swedish_match": swedish_match,
             }
         )
 
@@ -321,22 +435,36 @@ def build_chapter_data(
         "entries": entries,
     }
     if include_missing:
-        missing = build_missing_words(morph, rows, limit)
+        missing, stats = build_missing_words(
+            morph,
+            rows,
+            limit=limit,
+            content_only=content_only,
+            min_count=min_count,
+        )
         data["missing"] = missing
-        data["missing_count"] = len(missing)
+        data.update(stats)
     return data
 
 
 def render_chapter_text(data: dict) -> str:
     lines = [f"{data['book']['swedish_name']} {data['chapter']}"]
     lines.append(
-        "  ✓ = vald svensk form finns i FSB-kapitlet, "
-        "– = den finns inte. Kontrollera betydelsen manuellt."
+        "  ✓ = vald svensk form finns i FSB-kapitlet (exakt eller enkel "
+        "böjningsmatchning), – = ingen träff."
+    )
+    lines.append(
+        "  Matchningskontrollen är en heuristik; kontrollera betydelsen manuellt."
     )
     lines.append("")
     for entry in data["entries"]:
         marker = "✓" if entry["swedish_form_found"] else "–"
-        detail = f" ({entry['matched_by']})" if entry["matched_by"] else ""
+        detail_parts = []
+        if entry["matched_by"]:
+            detail_parts.append(entry["matched_by"])
+        if entry.get("swedish_match") == "stem":
+            detail_parts.append("stam")
+        detail = f" ({', '.join(detail_parts)})" if detail_parts else ""
         lines.append(
             f"  {entry['id']:<20}  {entry['greek']:<18}  "
             f"{entry['swedish']:<24}  {marker}{detail}"
@@ -347,9 +475,40 @@ def render_chapter_text(data: dict) -> str:
     if "missing" in data:
         missing = data["missing"]
         lines.append("")
-        lines.append("Saknade ordlisteposter (vanligast först):")
+        lines.append("Saknade ordlisteposter (rå lemma-lista, vanligast först):")
+        if data.get("content_only", True):
+            lines.append(
+                "  Funktionsord är bortfiltrerade som standard. Lägg bara till "
+                "poster för termer, namn, mått och mynt som behöver ett beslut."
+            )
+        else:
+            lines.append(
+                "  Alla ord visas (--all-words), inklusive funktionsord. "
+                "Listan är en rå lemma-lista, inte en åtgärdslista."
+            )
+        if data.get("min_count", 1) > 1:
+            lines.append(
+                f"  Endast ord som förekommer minst {data['min_count']} gånger visas."
+            )
+        counts = [
+            f"{data.get('missing_count', len(missing))} av "
+            f"{data.get('missing_total', len(missing))} saknade lemman"
+        ]
+        if data.get("excluded_function_words"):
+            counts.append(
+                f"{data['excluded_function_words']} funktionsord bortfiltrerade"
+            )
+        if data.get("excluded_by_min_count"):
+            counts.append(
+                f"{data['excluded_by_min_count']} under --min-count"
+            )
+        lines.append("  " + "; ".join(counts) + ".")
+        lines.append(
+            "  Använd --all-words för alla ord och --min-count N för att "
+            "filtrera på förekomst."
+        )
         if not missing:
-            lines.append("  Alla ord i kapitlet täcks av ordlistan.")
+            lines.append("  Inga innehållsord saknar ordlistepost.")
         else:
             lemma_width = max(len("Lemma"), *(len(item["lemma"]) for item in missing))
             strongs_labels = [item["strongs"] or "–" for item in missing]
@@ -446,7 +605,30 @@ def main() -> int:
     chapter_parser.add_argument(
         "--missing",
         action="store_true",
-        help="visa grekiska ord i kapitlet som saknar ordlistepost",
+        help=(
+            "visa grekiska ord i kapitlet som saknar ordlistepost "
+            "(rå lemma-lista, funktionsord filtreras bort som standard)"
+        ),
+    )
+    missing_filter = chapter_parser.add_mutually_exclusive_group()
+    missing_filter.add_argument(
+        "--content-only",
+        action="store_true",
+        help=(
+            "visa bara innehållsord (N-, V-, A- m.fl.; standard för --missing)"
+        ),
+    )
+    missing_filter.add_argument(
+        "--all-words",
+        action="store_true",
+        help="visa alla ord, även funktionsord (CONJ, PREP, artiklar, pronomen m.fl.)",
+    )
+    chapter_parser.add_argument(
+        "--min-count",
+        type=int,
+        default=1,
+        metavar="N",
+        help="visa bara ord som förekommer minst N gånger (standard: 1)",
     )
     chapter_parser.add_argument(
         "--limit",
@@ -569,6 +751,10 @@ def main() -> int:
             return emit_failure(
                 "glossary", "invalid_argument", "--limit får inte vara negativt"
             )
+        if args.missing and args.min_count < 1:
+            return emit_failure(
+                "glossary", "invalid_argument", "--min-count måste vara minst 1"
+            )
         data = build_chapter_data(
             dataset,
             rows,
@@ -577,6 +763,8 @@ def main() -> int:
             args.all,
             include_missing=args.missing,
             limit=args.limit,
+            content_only=not args.all_words,
+            min_count=args.min_count,
         )
         if args.format == "text":
             print(render_chapter_text(data))

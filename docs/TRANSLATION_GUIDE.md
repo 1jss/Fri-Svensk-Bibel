@@ -71,6 +71,23 @@ införas.
   stället.
 - **Undvik ordet `samt`.** Använd `och`.
 
+### Citattecken och tal över versgränser
+
+- Citattecken sätts bara i början och slutet av ett sammanhängande tal, även
+  när talet sträcker sig över flera verser. Inga citattecken vid versgränser
+  inuti talet.
+- Om en mening fortsätter i nästa vers börjar nästa vers med liten bokstav,
+  även om den börjar ett nytt versnummer. Om föregående vers avslutar meningen
+  börjar nästa vers med stor bokstav.
+- Inre citat markeras med enkla citattecken.
+- Verser kan därför börja med liten bokstav. Det är avsiktligt och ska inte
+  rättas.
+
+Exempel: ängelns tal i Lukas 1:13–17 är ett sammanhängande citat. Sakarias svar
+i 1:18 är ett eget citat, och ängelns tal fortsätter i 1:19–20. Marias lovsång
+i Lukas 1:46–55 är på samma sätt ett sammanhängande tal. Citattecken sätts
+inte vid versgränserna inuti ett tal.
+
 ## 5. FSB:s roll
 
 FSB är en startpunkt och rådgivare, inte facit.
@@ -213,6 +230,7 @@ En vers är klar först när:
 - inga onödiga sammansättningar finns kvar,
 - inga talstreck eller semikolon finns kvar,
 - ordet `samt` inte används i stället för `och`,
+- citattecken följer talet över versgränser enligt avsnitt 4,
 - XML och citattecken är intakta.
 
 ## 14. Öppna frågor
@@ -221,7 +239,6 @@ Följande är fortsatt öppna:
 
 - ordlistans terminologi växer fram i `data/translation/glossary.tsv`,
 - hebreisk grundtext och GT-principer,
-- slutlig citatteckensstil,
 - eventuell variantapparat för studerande.
 
 Hantering av fotnoter, kommentarer och textvarianter finns i
