@@ -1,7 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLBIBLE>
  <INFORMATION>
-  <title>FSB 25.05</title>
-  <date>2025-05-17</date>
+  <title>FSB 26.05</title>
+  <date>2026-05-11</date>
  </INFORMATION>
  <BIBLEBOOK bname="1 Mose" bnumber="1" bsname="Första Moseboken">
   <CHAPTER cnumber="1">
@@ -33678,4 +33679,4 @@
    <VERS vnumber="21">Herr Jesus, din nåd ska vara med alla.</VERS>
   </CHAPTER>
  </BIBLEBOOK>
-</xml>
+</XMLBIBLE>

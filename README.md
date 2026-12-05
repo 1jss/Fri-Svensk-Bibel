@@ -1,56 +1,73 @@
-# Fri Svensk Bibel
-> Bibel på svenska för fri användning.
+# Fri Svensk Bibel (FSB)
 
-## Om FSB
-**Fri Svensk Bibel (FSB)** är en svensk helbibel. Översättningen faller tillbaka på 1917 års översättning där ingen ny översättning gjorts än.
+FSB är en svensk helbibel som ska vara fri att använda, ändra och sprida utan
+krav på attribution. Texten är licensierad under **CC0 1.0 Universal**.
 
-Till skillnad från många andra svenska biblar får du fritt ladda ner hela bibeltexten och använda som du vill utan att först be om tillåtelse eller ens hänvisa till FSB. Du kan alltså citera obegränsat utan att hänvisa eller på annat sätt skriva ut vilken översättning du använt. Samma rättighet har du som vill trycka eller publicera delar av eller hela bibeltexten. Det är även tillåtet att använda FSB som grundöversättning i kommande översättningsprojekt utan att hänvisa eller be om lov. I de fall då du modifierat texten så är det dock inte tillåtet att kalla den nya texten för Fri Svensk Bibel.
+## Status
+
+Grundprojektet konsoliderades 2026-12-05.
+
+- `data/bibles/FSB.xml` är den enda kanoniska FSB-källan.
+  - 66 böcker, 31 149 verser.
+  - Senaste textändring: commit `d694b9b`, 2026-05-11.
+- `data/bibles/1917.xml` är en fast referens. 1917 års text ändras inte.
+- All äldre moderniserings-, LLM-, HTML- och databaspipeline är flyttad till
+  `archive/`.
+- Ingen bibeltext ändrades vid konsolideringen. Endast XML-rot, metadata och
+  filstruktur rensades.
+- Nästa fas är en ny gransknings- och översättningspipeline för revision mot
+  grekisk grundtext. Den är inte påbörjad i detta steg.
+
+## Struktur
+
+```
+data/bibles/FSB.xml     Kanonisk FSB-text
+data/bibles/1917.xml    Fast 1917-referens
+scripts/validate.py     Strukturell validering av båda XML-filerna
+docs/                   Provenance, cleanup, pipeline och beslut
+archive/                Äldre verktyg, versioner och snapshots
+LICENSE                 CC0 1.0
+```
+
+## Validering
+
+Kör:
+
+```sh
+python3 scripts/validate.py
+```
+
+Scriptet kontrollerar bland annat:
+
+- att båda filerna är välformade XML-filer med `<XMLBIBLE>` som rot,
+- att det finns 66 böcker och 31 149 verser,
+- att FSB och 1917 har samma versnycklar,
+- dubbletter, versluckor och tomma verser,
+- citatteckenbalans per bok (varning).
+
+Fel ger exitkod 1. Varningar påverkar inte exitkoden om du inte kör
+`--strict`.
+
+## Dokumentation
+
+- [`docs/INVENTORY.md`](docs/INVENTORY.md) – inventering av text, struktur och
+  kvarstående kvalitetsfrågor.
+- [`docs/PROVENANCE.md`](docs/PROVENANCE.md) – vilken version som är kanonisk
+  och varför.
+- [`docs/CLEANUP.md`](docs/CLEANUP.md) – vad som flyttades och varför.
+- [`docs/PIPELINE.md`](docs/PIPELINE.md) – regler för grundprojektet och nästa
+  fas.
+- [`docs/DECISIONS.md`](docs/DECISIONS.md) – beslutlogg.
+
+## Varför `archive/`?
+
+Arkivet finns för att gamla verktyg, statistik, HTML-byggen och snapshots inte
+ska blandas ihop med den kanoniska texten. Inget i `archive/` är en källa.
+Flyttade filer kan återställas med git om de behövs igen.
 
 ## Licens
-Texten är i sin helhet och i alla versioner licenserad under Creative Commmons Zero (CC0). Läs mer om licensen på `https://creativecommons.org/publicdomain/zero/1.0/`
 
-## Översättning
-
-Översättningen sker i filen `FSB.xml`.
-
-Det finns en enkel läsare/editor `index.php` som kan köras som en hemsida. Starta hemsidan lokalt på din dator med följande kommando:
-
-```sh
-php -S localhost:8000
-```
-
-Gå sedan till `http://localhost:8000` i valfri webläsare och klicka på den vers du vill ändra.
-
-Ändringarna skrivs till filen `diff.txt`. För att applicara dina ändringar på `FSB.xml` kör du:
-
-```sh
-php apply_diff.php
-```
-
-eller navigerar till `http://localhost:8000/apply_diff.php` om du fortfarande kör servern.
-
-### Gör om till HTML
-Kör `build_html.php`, så bygger den om html-filerna i mappen `FSB`
-
-```sh
-php build_html.php
-```
-
-
-
-The user wants to create a Swedish Bible translation (Fri Svensk Bibel) based on the 1917 version. The goal is to replace archaic words with simple, modern equivalents while where possible keeping the original word order. The XML format should be kept at all times.
-
-The project involves working on a file containing only one book at a time (`/Users/jesper/GitHub/Fri-Svensk-Bibel/FSB_xml/44.xml`). The user has implicitly approved batches of suggested minimal word replacements.
-
-The assistant has been using the `developer__text_editor` tool with the `str_replace` command to apply changes.
-
-Several replacements have aready been applied such as `nejd` (replaced with `område`), archaic verb forms (`gingo` -> `gick`), and slightly awkward phrasing (`en på var av dem` -> `en på var och en av dem`).
-
-1.  Continue identifying archaic words and suggesting single-word replacements. Avoid longer phrases and make sure output is valid Swedish.
-2.  Apply replacements for words using `str_replace`.
-3.  If a word appears more than once only change the found occurance and leave the other ones for later.
-
-
-
-Fri Svensk Bibel is a modernisation of the 1917 Swedish bible. The goal is to use a simple and modern vocabulary without slang and yet stay close to the sources. This is done by just replacing single old words. Apart from this the original translation is minimally changed or modified. Several replacements have aready been applied such as `nejd` (replaced with `område`), archaic verb forms (`gingo` -> `gick`). More previous edits: "fränka" to "släkting", "menen" to "menar", "omtalade" to "berättade", "allahanda" to "alla slags", "Vid pass"->"Omkring", "funno"->"fann", and "frågen" to "frågar". The task is now to keep reading the input file and look for similar old words and replace with new ones. The format of the xml document should stay untouched. If a word occures multiple times, just replace the first one and keep going. Don't remove redundant words. Only look for archaic word forms.
-/Users/jesper/GitHub/Fri-Svensk-Bibel/FSB_xml/42.xml
+Hela texten och alla versioner av FSB är licensierade under CC0 1.0 Universal.
+Se [`LICENSE`](LICENSE). Du får citera, publicera, ändra och sprida texten utan
+att hänvisa till FSB. Om du ändrar texten får den nya texten inte kallas för
+Fri Svensk Bibel.

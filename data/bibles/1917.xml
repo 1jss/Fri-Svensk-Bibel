@@ -1,7 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLBIBLE>
   <INFORMATION>
-    <title>FSB 20.03</title>
-    <date>2020-03-30</date>
+    <title>Svenska 1917</title>
+    <date>1917</date>
   </INFORMATION>
   <BIBLEBOOK bname="1 Mose" bnumber="1" bsname="1Mo">
     <CHAPTER cnumber="1">

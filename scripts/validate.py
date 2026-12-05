@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Validate the canonical FSB XML and the fixed 1917 reference.
+
+This script intentionally has no third-party dependencies. It checks the
+structural invariants that the project relies on:
+
+- both files are well-formed XML with an <XMLBIBLE> root
+- 66 books with bnumber 1..66
+- no duplicate verse keys
+- FSB and 1917 have the same verse keys
+- verse numbering gaps and empty verses are reported
+- quotation marks are balanced per book (warning)
+
+Errors make the script exit with status 1. Warnings do not.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+import xml.etree.ElementTree as ET
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
+REF_PATH = ROOT / "data" / "bibles" / "1917.xml"
+
+
+class Result:
+    def __init__(self, label: str, path: Path) -> None:
+        self.label = label
+        self.path = path
+        self.errors: list[str] = []
+        self.warnings: list[str] = []
+        self.verses: list[tuple[int, int, int, str]] = []
+        self.books: list[ET.Element] = []
+        self.root: ET.Element | None = None
+
+    def error(self, message: str) -> None:
+        self.errors.append(message)
+
+    def warn(self, message: str) -> None:
+        self.warnings.append(message)
+
+
+def parse_file(label: str, path: Path) -> Result:
+    result = Result(label, path)
+    try:
+        root = ET.parse(path).getroot()
+    except ET.ParseError as exc:
+        result.error(f"XML parse error: {exc}")
+        return result
+
+    result.root = root
+    if root.tag != "XMLBIBLE":
+        result.error(f"root element is <{root.tag}>, expected <XMLBIBLE>")
+
+    info = root.find("INFORMATION")
+    if info is None:
+        result.error("missing <INFORMATION>")
+    else:
+        for field in ("title", "date"):
+            if info.find(field) is None or not (info.findtext(field) or "").strip():
+                result.warn(f"<INFORMATION> is missing a non-empty <{field}>")
+
+    books = root.findall("BIBLEBOOK")
+    result.books = books
+    if len(books) != 66:
+        result.error(f"found {len(books)} books, expected 66")
+
+    numbers: list[int] = []
+    for book in books:
+        raw = book.get("bnumber")
+        try:
+            number = int(raw or "")
+        except ValueError:
+            result.error(f"invalid bnumber {raw!r}")
+            continue
+        numbers.append(number)
+
+        if not (book.get("bname") or "").strip():
+            result.error(f"book {number} has no bname")
+        if not (book.get("bsname") or "").strip():
+            result.error(f"book {number} has no bsname")
+
+        chapters = book.findall("CHAPTER")
+        if not chapters:
+            result.error(f"book {number} has no chapters")
+        chapter_numbers: list[int] = []
+        for chapter in chapters:
+            raw_chapter = chapter.get("cnumber")
+            try:
+                chapter_number = int(raw_chapter or "")
+            except ValueError:
+                result.error(f"book {number} has invalid cnumber {raw_chapter!r}")
+                continue
+            chapter_numbers.append(chapter_number)
+
+            verse_numbers: list[int] = []
+            for verse in chapter.findall("VERS"):
+                raw_verse = verse.get("vnumber")
+                try:
+                    verse_number = int(raw_verse or "")
+                except ValueError:
+                    result.error(
+                        f"book {number} chapter {chapter_number} has invalid vnumber {raw_verse!r}"
+                    )
+                    continue
+                verse_numbers.append(verse_number)
+                text = "".join(verse.itertext())
+                result.verses.append((number, chapter_number, verse_number, text))
+
+            if verse_numbers and verse_numbers != list(range(1, max(verse_numbers) + 1)):
+                missing = sorted(set(range(1, max(verse_numbers) + 1)) - set(verse_numbers))
+                result.warn(
+                    f"book {number} chapter {chapter_number} has verse gaps: {missing}"
+                )
+            if verse_numbers != sorted(verse_numbers):
+                result.error(
+                    f"book {number} chapter {chapter_number} has unsorted verse numbers"
+                )
+
+        if chapter_numbers and chapter_numbers != list(range(1, max(chapter_numbers) + 1)):
+            missing = sorted(set(range(1, max(chapter_numbers) + 1)) - set(chapter_numbers))
+            result.error(f"book {number} has chapter gaps: {missing}")
+
+    expected = list(range(1, 67))
+    if numbers != expected:
+        result.error(f"bnumber sequence is not 1..66: {numbers}")
+
+    keys = [(b, c, v) for b, c, v, _ in result.verses]
+    duplicates = [key for key, count in Counter(keys).items() if count > 1]
+    if duplicates:
+        result.error(f"{len(duplicates)} duplicate verse keys, first: {duplicates[:10]}")
+
+    return result
+
+
+def quote_balance(result: Result) -> None:
+    if result.root is None:
+        return
+    for book in result.books:
+        text = "".join(book.itertext())
+        for char, name in (('"', "double"), ("'", "single")):
+            count = text.count(char)
+            if count % 2:
+                result.warn(
+                    f"{book.get('bname')}: odd number of {name} quotes ({count})"
+                )
+
+
+def compare(fsb: Result, ref: Result) -> None:
+    fsb_keys = {(b, c, v) for b, c, v, _ in fsb.verses}
+    ref_keys = {(b, c, v) for b, c, v, _ in ref.verses}
+    only_fsb = sorted(fsb_keys - ref_keys)
+    only_ref = sorted(ref_keys - fsb_keys)
+    if only_fsb:
+        fsb.error(f"{len(only_fsb)} verse keys only in FSB, first: {only_fsb[:10]}")
+    if only_ref:
+        fsb.error(f"{len(only_ref)} verse keys only in 1917, first: {only_ref[:10]}")
+
+
+def print_result(result: Result) -> None:
+    print(f"\n{result.label}: {result.path.relative_to(ROOT)}")
+    print(f"  books: {len(result.books)}")
+    print(f"  verses: {len(result.verses)}")
+    empty = [f"{b}:{c}:{v}" for b, c, v, text in result.verses if not text.strip()]
+    print(f"  empty verse texts: {len(empty)}")
+    if empty:
+        preview = ", ".join(empty[:16])
+        print(f"    {preview}{' ...' if len(empty) > 16 else ''}")
+
+    if result.warnings:
+        print(f"  warnings: {len(result.warnings)}")
+        for warning in result.warnings[:10]:
+            print(f"    - {warning}")
+        if len(result.warnings) > 10:
+            print(f"    ... and {len(result.warnings) - 10} more")
+
+    if result.errors:
+        print(f"  errors: {len(result.errors)}")
+        for error in result.errors:
+            print(f"    ! {error}")
+    else:
+        print("  errors: 0")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="exit with status 1 if there are warnings as well as errors",
+    )
+    args = parser.parse_args()
+
+    fsb = parse_file("FSB", FSB_PATH)
+    ref = parse_file("1917", REF_PATH)
+
+    if not fsb.errors and not ref.errors:
+        compare(fsb, ref)
+
+    quote_balance(fsb)
+    quote_balance(ref)
+
+    print_result(fsb)
+    print_result(ref)
+
+    errors = len(fsb.errors) + len(ref.errors)
+    warnings = len(fsb.warnings) + len(ref.warnings)
+    print(f"\nSummary: {errors} error(s), {warnings} warning(s)")
+    if errors or (args.strict and warnings):
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,16 @@
+{
+  "name": "director",
+  "version": "1.0.0",
+  "description": "",
+  "main": "prompter.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@lmstudio/sdk": "^1.5.0",
+    "sqlite3": "^5.1.6"
+  }
+}

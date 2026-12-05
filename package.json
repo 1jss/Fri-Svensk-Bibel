@@ -1,16 +1,10 @@
 {
-  "name": "director",
-  "version": "1.0.0",
-  "description": "",
-  "main": "prompter.js",
+  "name": "fri-svensk-bibel",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Fri Svensk Bibel (CC0) – konsoliderat grundprojekt",
+  "license": "CC0-1.0",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "@lmstudio/sdk": "^1.5.0",
-    "sqlite3": "^5.1.6"
+    "validate": "python3 scripts/validate.py"
   }
 }
