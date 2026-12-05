@@ -9,9 +9,12 @@ Examples:
     python3 scripts/chapter.py "Matt 1"
     python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
     python3 scripts/chapter.py "Matt 1" --format text
+    python3 scripts/chapter.py "Matt 1" --xml
     python3 scripts/chapter.py "Matt 1" --format json | python3 -m json.tool
 
-The 1917 reference is deliberately not included.
+``--xml`` prints the raw ``<CHAPTER>`` block from ``FSB.xml`` unchanged. It is
+a read-only view, not an editing path. The 1917 reference is deliberately not
+included.
 """
 
 from __future__ import annotations
@@ -31,6 +34,7 @@ from biblelib import (
     load_notes,
     load_status,
     notes_for_chapter,
+    raw_chapter_xml,
     resolve_book,
     split_reference,
 )
@@ -247,6 +251,11 @@ def main() -> int:
         action="store_true",
         help="inkludera ord-för-ord-morfologi",
     )
+    parser.add_argument(
+        "--xml",
+        action="store_true",
+        help="skriv ut kapitlets råa XML-block från FSB.xml (skrivskyddat)",
+    )
     add_output_options(parser, default_format=None)
     args = parser.parse_args()
     output_format = args.format or default_format()
@@ -269,6 +278,19 @@ def main() -> int:
             f"{book.swedish_name} har inget kapitel {chapter}",
             {"available_chapters": available},
         )
+
+    if args.xml:
+        if args.verses or args.morph:
+            return emit_failure(
+                "chapter",
+                "usage_error",
+                "--xml kan inte kombineras med --verses eller --morph",
+            )
+        try:
+            print(raw_chapter_xml(book.number, chapter))
+        except (KeyError, ValueError) as exc:
+            return emit_failure("chapter", "xml_export_error", str(exc))
+        return 0
 
     fsb_map = chapter_verse_map(book, chapter)
     greek_map = dataset.greek.get((book.number, chapter), {})

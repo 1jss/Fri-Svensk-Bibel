@@ -16,6 +16,16 @@ Utan `--format` väljer `chapter.py` text för terminal och JSON för pipe.
 `make_patch.py` fyller i rätt `base_fsb_sha256` när patchen byggs, så du
 behöver inte kopiera hashen för hand.
 
+Behöver du kapitlets råa XML (t.ex. för att kontrollera struktur eller
+citattecken), ta den via verktyget:
+
+```sh
+python3 scripts/chapter.py "Lukas 2" --xml
+```
+
+`--xml` skriver ut rätt `<CHAPTER>`-block utan att formatera om det. Öppna
+inte `data/bibles/FSB.xml` direkt och ändra den aldrig för hand.
+
 ## 2. Ordlista
 
 Läs de ordlisteposter som förekommer i kapitlet:
@@ -147,6 +157,8 @@ python3 scripts/notes.py edit n42-002-014-01 --status approved
 
 ## Regler
 
+- Läs `data/bibles/FSB.xml` via `chapter.py` (`--xml` för rå XML). Öppna den
+  inte direkt.
 - Ändra inte `data/bibles/FSB.xml` för hand.
 - Kör alltid validering före `self_checked`.
 - Läs bara projekthistorik när den behövs: `archive/project-history/`.

@@ -17,6 +17,8 @@ Följ arbetsflödet i docs/ARBETSFLODE.md. Läs kapitlet, kontrollera ordlistan,
 
 Regler:
 - Ändra bara texten i <VERS>. Inga strukturella ändringar.
+- Läs kapitlet via `chapter.py`. Behöver du rå XML, använd `--xml`. Öppna inte
+  `data/bibles/FSB.xml` direkt.
 - Ändra inte data/bibles/FSB.xml för hand och inte andra kapitel.
 - Läs inte projekthistorik.
 - Kör hela valideringen före self_checked.

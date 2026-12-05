@@ -348,6 +348,37 @@ def chapter_verse_map(book: Book, chapter: int) -> dict[int, str]:
     return dict(book.chapters.get(chapter, ()))
 
 
+def raw_chapter_xml(book_number: int, chapter: int) -> str:
+    """Return the raw ``<CHAPTER>`` block for one chapter from ``FSB.xml``.
+
+    The block is sliced directly from the canonical file without parsing or
+    reformatting, so indentation, escaping and attribute order are preserved.
+    This is a read-only view. Use the patch tools to change the text.
+    """
+    text = FSB_PATH.read_text(encoding="utf-8-sig")
+    book_match = re.search(
+        rf'<BIBLEBOOK\b[^>]*\bbnumber="{book_number}"[^>]*>', text
+    )
+    if not book_match:
+        raise KeyError(f"boken {book_number} finns inte i FSB")
+    book_start = book_match.end()
+    book_end = text.find("</BIBLEBOOK>", book_start)
+    if book_end == -1:
+        raise ValueError(f"BIBLEBOOK {book_number} saknar slutmarkering i FSB")
+
+    chapter_match = re.search(
+        rf'<CHAPTER\b[^>]*\bcnumber="{chapter}"[^>]*>', text[book_start:book_end]
+    )
+    if not chapter_match:
+        raise KeyError(f"kapitlet {book_number}:{chapter} finns inte i FSB")
+    chapter_start = book_start + chapter_match.start()
+    chapter_end = text.find("</CHAPTER>", book_start + chapter_match.end())
+    if chapter_end == -1 or chapter_end > book_end:
+        raise ValueError(f"CHAPTER {chapter} i boken {book_number} saknar slutmarkering")
+    chapter_end += len("</CHAPTER>")
+    return text[chapter_start:chapter_end]
+
+
 def _hash_rows(rows: Iterable[tuple[int, str]]) -> str:
     payload = "\n".join(f"{number}\t{text}" for number, text in sorted(rows))
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
