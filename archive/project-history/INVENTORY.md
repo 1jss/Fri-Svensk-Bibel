@@ -74,12 +74,23 @@ Dessa är inte åtgärdade i kompletteringen. De kräver en separat textgranskni
 | Statistik | `word_stats.json` med 688 171 ord, stale mot nuvarande 704 348. |
 | LLM-workflows | Alla gamla moderniserings- och QA-flöden. |
 
+## Översättningsstöd tillagt 2026-12-05
+
+- `scripts/chapter.py` läser ett kapitel med Nestle 1904 och FSB sida vid sida.
+  `--morph`, `--verses` och `--json` finns.
+- `scripts/track.py` håller status per nytestamentligt kapitel.
+- `data/translation/status.json` är statusfilen. Granskade kapitel sparar
+  SHA-256-hashar för FSB- och grekisk text, så ändringar gör kapitlet
+  inaktuellt.
+- Se `docs/ARBETSFLODE.md`.
+
 ## Uppskjutet till nästa fas
 
 - Versalignment och interlineärdata.
-- Ny tracker för översättningsstatus.
-- Ordlista.
-- Fotnots- och variantpolicy.
+- Ordlista och termbas.
+- Fotnots- och variantpolicy, inklusive XML-format.
+- Säkert kapitelbaserat redigeringsflöde.
+- Stil- och QA-kontroll utöver `scripts/validate.py`.
 - Hebreisk grundtext för Gamla testamentet.
 
 Språkguiden finns i `docs/TRANSLATION_GUIDE.md` (principdokument version 0.3).

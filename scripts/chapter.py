@@ -1,0 +1,315 @@
+#!/usr/bin/env python3
+"""Read one Bible chapter with Nestle 1904, FSB and notes.
+
+Machine interface (default): JSON on stdout.
+Human interface: ``--format text``.
+
+Examples:
+    python3 scripts/chapter.py "Matt 1"
+    python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
+    python3 scripts/chapter.py "Matt 1" --format text
+
+The 1917 reference is deliberately not included.
+"""
+
+from __future__ import annotations
+
+import argparse
+import shutil
+import sys
+import textwrap
+
+from biblelib import (
+    STATUS_LABELS,
+    chapter_hashes,
+    chapter_state,
+    chapter_verse_map,
+    load_dataset,
+    load_morph_chapter,
+    load_notes,
+    load_status,
+    notes_for_chapter,
+    resolve_book,
+    split_reference,
+)
+from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
+
+
+def terminal_width() -> int:
+    width = shutil.get_terminal_size((100, 24)).columns
+    return max(60, min(width, 110))
+
+
+def text_block(label: str, text: str, width: int) -> str:
+    prefix = f"  {label:<3} "
+    return textwrap.fill(
+        text,
+        width=width,
+        initial_indent=prefix,
+        subsequent_indent=" " * len(prefix),
+    )
+
+
+def parse_verses(spec: str, available: list[int]) -> list[int]:
+    selected: set[int] = set()
+    for part in spec.split(","):
+        part = part.strip()
+        if not part:
+            continue
+        if "-" in part:
+            start_text, end_text = part.split("-", 1)
+            selected.update(range(int(start_text), int(end_text) + 1))
+        else:
+            selected.add(int(part))
+    unknown = sorted(selected - set(available))
+    if unknown:
+        raise ValueError(
+            "följande verser finns inte i kapitlet: "
+            + ", ".join(str(number) for number in unknown)
+        )
+    return [number for number in available if number in selected]
+
+
+def note_payload(row: dict[str, str]) -> dict[str, str]:
+    return {
+        "id": row["id"],
+        "type": row["type"],
+        "anchor": row["anchor"],
+        "text": row["text"],
+        "source": row["source"],
+        "reading": row["reading"],
+        "status": row["status"],
+    }
+
+
+def build_payload(
+    dataset,
+    book,
+    chapter: int,
+    state: str,
+    verse_numbers: list[int],
+    fsb_map: dict[int, str],
+    greek_map: dict[int, str],
+    morph: dict[int, list[tuple[str, str, str, str]]],
+    include_morph: bool,
+    notes_rows: list[dict[str, str]],
+    warnings: list[str],
+) -> dict:
+    osis = next(
+        (
+            name
+            for name, number in dataset.osis_to_bnumber.items()
+            if number == book.number
+        ),
+        None,
+    )
+    notes_by_verse: dict[int, list[dict[str, str]]] = {}
+    for row in notes_for_chapter(notes_rows, book.number, chapter):
+        notes_by_verse.setdefault(int(row["verse"]), []).append(note_payload(row))
+
+    fsb_hash, greek_hash, notes_digest = chapter_hashes(
+        dataset, book.number, chapter, notes_rows=notes_rows
+    )
+
+    verses = []
+    for verse in verse_numbers:
+        item = {
+            "verse": verse,
+            "reference": f"{osis or book.number} {chapter}:{verse}",
+            "greek": greek_map.get(verse),
+            "fsb": fsb_map.get(verse),
+            "greek_present": verse in greek_map,
+            "fsb_present": verse in fsb_map,
+            "fsb_empty": verse in fsb_map and not fsb_map[verse].strip(),
+        }
+        notes = notes_by_verse.get(verse)
+        if notes:
+            item["notes"] = notes
+        if include_morph:
+            item["morph"] = [
+                {
+                    "text": text,
+                    "function": function,
+                    "lemma": lemma,
+                    "strongs": strongs,
+                }
+                for text, function, lemma, strongs in morph.get(verse, [])
+            ]
+        verses.append(item)
+
+    data = {
+        "book": {
+            "number": book.number,
+            "swedish_name": book.swedish_name,
+            "osis": osis,
+        },
+        "chapter": chapter,
+        "status": state,
+        "verses": verses,
+        "hashes": {
+            "fsb_sha256": fsb_hash,
+            "greek_sha256": greek_hash,
+            "notes_sha256": notes_digest,
+        },
+    }
+    if warnings:
+        data["warnings"] = warnings
+    return data
+
+
+def render_text(data: dict) -> str:
+    width = terminal_width()
+    book = data["book"]
+    chapter = data["chapter"]
+    lines = [
+        f"{book['swedish_name']} {chapter} (bok {book['number']})",
+        f"Status: {STATUS_LABELS[data['status']]} · {len(data['verses'])} verser",
+    ]
+    for warning in data.get("warnings", []):
+        lines.append(f"Varning: {warning}")
+    if data["status"] == "stale":
+        lines.append(
+            "Kapitlet har ändrats efter granskningen. Markera det som granskat igen "
+            "när texten är kontrollerad."
+        )
+
+    for item in data["verses"]:
+        verse = item["verse"]
+        lines.append("")
+        lines.append(f"{chapter}:{verse}")
+        if item["greek"] is None:
+            greek_display = "– (saknas i Nestle 1904)"
+        else:
+            greek_display = item["greek"]
+        lines.append(text_block("GR", greek_display, width))
+        if item["fsb"] is None:
+            fsb_display = "– (saknas i FSB)"
+        elif item["fsb_empty"]:
+            fsb_display = "– (tom vers)"
+        else:
+            fsb_display = item["fsb"]
+        lines.append(text_block("FSB", fsb_display, width))
+        for note in item.get("notes", []):
+            detail = f"[{note['type']}] {note['text']}"
+            if note["anchor"]:
+                detail += f" (ankare: {note['anchor']})"
+            lines.append(text_block("NOT", detail, width))
+        for word in item.get("morph", []):
+            detail = (
+                f"{word['text']}  [{word['function']}]  "
+                f"{word['lemma']}  {word['strongs']}"
+            ).rstrip()
+            lines.append(
+                textwrap.fill(
+                    detail,
+                    width=width,
+                    initial_indent="       · ",
+                    subsequent_indent="         ",
+                )
+            )
+    return "\n".join(lines)
+
+
+def main() -> int:
+    parser = JsonArgumentParser(
+        tool="chapter",
+        description="Läs ett kapitel med Nestle 1904, FSB och noter.",
+        epilog=(
+            "JSON är standard. Använd --format text för mänsklig läsning. "
+            "Exempel: python3 scripts/chapter.py 'Matt 1' --verses 1-4 --morph"
+        ),
+    )
+    parser.add_argument(
+        "reference",
+        help="bok och kapitel, t.ex. 'Matt 1' eller '1 Johannes 3'",
+    )
+    parser.add_argument(
+        "chapter",
+        nargs="?",
+        type=int,
+        help="kapitel, om det inte anges i referensen",
+    )
+    parser.add_argument(
+        "--verses",
+        metavar="N",
+        help="visa bara vissa verser, t.ex. 1-5 eller 1,3,5",
+    )
+    parser.add_argument(
+        "--morph",
+        action="store_true",
+        help="inkludera ord-för-ord-morfologi",
+    )
+    add_output_options(parser)
+    args = parser.parse_args()
+
+    try:
+        if args.chapter is None:
+            book_raw, chapter = split_reference(args.reference)
+        else:
+            book_raw, chapter = args.reference, args.chapter
+        dataset = load_dataset()
+        book = resolve_book(dataset, book_raw)
+    except ValueError as exc:
+        return emit_failure("chapter", "invalid_reference", str(exc))
+
+    if chapter not in book.chapters:
+        available = sorted(book.chapters)
+        return emit_failure(
+            "chapter",
+            "chapter_not_found",
+            f"{book.swedish_name} har inget kapitel {chapter}",
+            {"available_chapters": available},
+        )
+
+    fsb_map = chapter_verse_map(book, chapter)
+    greek_map = dataset.greek.get((book.number, chapter), {})
+    verse_numbers = sorted(set(fsb_map) | set(greek_map))
+    if args.verses:
+        try:
+            verse_numbers = parse_verses(args.verses, verse_numbers)
+        except ValueError as exc:
+            return emit_failure("chapter", "invalid_verse_selection", str(exc))
+    if not verse_numbers:
+        return emit_failure(
+            "chapter", "empty_chapter", f"{book.swedish_name} {chapter} har inga verser"
+        )
+
+    warnings: list[str] = []
+    try:
+        notes_rows = load_notes()
+    except ValueError as exc:
+        notes_rows = []
+        warnings.append(str(exc))
+
+    try:
+        status_data = load_status()
+        state = chapter_state(
+            dataset, status_data, book.number, chapter, notes_rows=notes_rows
+        )
+    except (OSError, ValueError) as exc:
+        return emit_failure("chapter", "status_error", str(exc))
+
+    morph = load_morph_chapter(dataset, book.number, chapter) if args.morph else {}
+    data = build_payload(
+        dataset,
+        book,
+        chapter,
+        state,
+        verse_numbers,
+        fsb_map,
+        greek_map,
+        morph,
+        args.morph,
+        notes_rows,
+        warnings,
+    )
+
+    if args.format == "text":
+        print(render_text(data))
+    else:
+        print_json(success("chapter", data), pretty=args.pretty)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,8 +1,9 @@
 # Språkguide för Fri Svensk Bibel (FSB)
 
-**Status:** principdokument, version 0.3, 2026-12-05.  
-**Gäller:** revision av Nya testamentet mot Nestle 1904.  
-**Målgrupp:** en kompetent översättare. Guiden är inte en nybörjarmanual i svenska.
+**Status:** principdokument, version 0.4, 2026-12-05.
+**Gäller:** revision av Nya testamentet mot Nestle 1904.
+**Målgrupp:** en kompetent översättare, människa eller LLM-agent. Guiden är
+inte en nybörjarmanual i svenska.
 
 ## 1. Källhierarki
 
@@ -149,8 +150,8 @@ Utgå från grekiskan och kontexten.
   `imorgon`.
 - Behåll tomma versnummer.
 - Fyll inte ut tomma verser från andra handskrifter eller översättningar.
-- Viktiga textvarianter kan markeras i fotnot. Detaljerna låses i en senare
-  fotnotspolicy.
+- Viktiga textvarianter kan markeras i fotnot. Format och policy finns i
+  [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ## 10. Fotnoter
 
@@ -164,6 +165,8 @@ kan förstå utan hjälp:
 
 Fotnoter ska inte användas för rutinförklaringar eller för att lägga in
 tolkningar som hör hemma i texten.
+
+Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ## 11. Omfattning och ordning
 
@@ -184,6 +187,8 @@ tolkningar som hör hemma i texten.
 7. Ändra endast textinnehållet i `<VERS>`.
 8. Kör `python3 scripts/validate.py`.
 9. Dokumentera större principbeslut.
+10. Låt en annan LLM-agent dubbelkolla kapitlet innan det markeras som
+    `reviewed`.
 
 ## 13. Kvalitetskrav
 
@@ -205,14 +210,14 @@ En vers är klar först när:
 
 ## 14. Öppna frågor
 
-Följande ska lösas i nästa steg:
+Följande är fortsatt öppna:
 
-- fotnotspolicy och fotnotsformat,
-- ordlistans exakta terminologi och namnformer,
-- hantering av viktiga textvarianter i Nestle 1904,
+- ordlistans terminologi växer fram i `data/translation/glossary.tsv`,
 - hebreisk grundtext och GT-principer,
 - slutlig citatteckensstil,
 - eventuell variantapparat för studerande.
+
+Hantering av fotnoter och textvarianter finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ## 15. Bakgrund
 

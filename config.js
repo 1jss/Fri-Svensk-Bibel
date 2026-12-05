@@ -12,5 +12,11 @@ module.exports = {
       verses: path.join(__dirname, 'data/greek/nestle1904-verses.tsv'),
       bookMap: path.join(__dirname, 'data/greek/osis_to_fsb.json'),
     },
+    translation: {
+      status: path.join(__dirname, 'data/translation/status.json'),
+      glossary: path.join(__dirname, 'data/translation/glossary.tsv'),
+      notes: path.join(__dirname, 'data/translation/notes.tsv'),
+      notesXml: path.join(__dirname, 'data/translation/notes.xml'),
+    },
   },
 };

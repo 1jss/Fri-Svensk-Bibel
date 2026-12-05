@@ -17,6 +17,7 @@ Errors make the script exit with status 1. Warnings do not.
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -201,12 +202,47 @@ def print_result(result: Result) -> None:
         print("  errors: 0")
 
 
+def result_payload(result: Result, details: bool = False) -> dict:
+    payload = {
+        "path": str(result.path.relative_to(ROOT)),
+        "books": len(result.books),
+        "verses": len(result.verses),
+        "empty_verses": sum(1 for _, _, _, text in result.verses if not text.strip()),
+        "errors": len(result.errors),
+        "warnings": len(result.warnings),
+    }
+    if details:
+        payload["empty_verse_texts"] = [
+            f"{book}:{chapter}:{verse}"
+            for book, chapter, verse, text in result.verses
+            if not text.strip()
+        ]
+        payload["error_messages"] = result.errors
+        payload["warning_messages"] = result.warnings
+    return payload
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--strict",
         action="store_true",
         help="exit with status 1 if there are warnings as well as errors",
+    )
+    parser.add_argument(
+        "--json",
+        action="store_true",
+        help="write machine-readable JSON instead of text",
+    )
+    parser.add_argument(
+        "--pretty",
+        action="store_true",
+        help="indent JSON output",
+    )
+    parser.add_argument(
+        "--details",
+        action="store_true",
+        help="include full warning and error lists in JSON output",
     )
     args = parser.parse_args()
 
@@ -219,13 +255,41 @@ def main() -> int:
     quote_balance(fsb)
     quote_balance(ref)
 
+    errors = len(fsb.errors) + len(ref.errors)
+    warnings = len(fsb.warnings) + len(ref.warnings)
+    failed = bool(errors or (args.strict and warnings))
+
+    if args.json:
+        payload = {
+            "ok": not failed,
+            "tool": "validate",
+            "data": {
+                "fsb": result_payload(fsb, details=args.details),
+                "ref": result_payload(ref, details=args.details),
+                "summary": {
+                    "errors": errors,
+                    "warnings": warnings,
+                    "strict": bool(args.strict),
+                },
+            },
+        }
+        if args.pretty:
+            print(json.dumps(payload, ensure_ascii=False, indent=2))
+        else:
+            print(
+                json.dumps(
+                    payload,
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                )
+            )
+        return 1 if failed else 0
+
     print_result(fsb)
     print_result(ref)
 
-    errors = len(fsb.errors) + len(ref.errors)
-    warnings = len(fsb.warnings) + len(ref.warnings)
     print(f"\nSummary: {errors} error(s), {warnings} warning(s)")
-    if errors or (args.strict and warnings):
+    if failed:
         return 1
     return 0
 

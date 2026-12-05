@@ -3,5 +3,6 @@
 temp
 temp_context.xml
 /node_modules
+data/build/
 __pycache__/
 *.pyc

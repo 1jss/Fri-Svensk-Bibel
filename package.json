@@ -5,7 +5,14 @@
   "description": "Fri Svensk Bibel (CC0) – konsoliderat grundprojekt",
   "license": "CC0-1.0",
   "scripts": {
-    "validate": "python3 scripts/validate.py",
-    "parse-greek": "python3 scripts/parse_greek.py --verify-source"
+    "validate": "python3 scripts/validate.py --json",
+    "check": "python3 scripts/validate.py --json && python3 scripts/notes.py validate && python3 scripts/glossary.py validate",
+    "parse-greek": "python3 scripts/parse_greek.py --verify-source",
+    "chapter": "python3 scripts/chapter.py",
+    "edit-chapter": "python3 scripts/edit_chapter.py",
+    "track": "python3 scripts/track.py",
+    "status": "python3 scripts/track.py",
+    "glossary": "python3 scripts/glossary.py",
+    "notes": "python3 scripts/notes.py"
   }
 }

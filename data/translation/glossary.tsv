@@ -1,0 +1,42 @@
+id	category	greek	strongs	swedish	status	decision	references
+charis	term	χάρις	5485	nåd	approved	Kärnterm enligt språkguiden.	guide §6
+dikaiosyne	term	δικαιοσύνη	1343	rättfärdighet	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
+diatheke	term	διαθήκη	1242	förbund	approved	Kärnterm enligt språkguiden.	guide §6
+metanoia	term	μετάνοια	3341	omvändelse	approved	Kärnterm enligt språkguiden.	guide §6
+katallage	term	καταλλαγή	2643	försoning	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
+hamartia	term	ἁμαρτία	266	synd	approved	Kärnterm enligt språkguiden.	guide §6
+soteria	term	σωτηρία	4991	frälsning	approved	Kärnterm enligt språkguiden.	guide §6
+sozo	term	σῴζω	4982	frälsa	approved	Verbformen av frälsning; perfektparticip kan återges frälst.	guide §6
+hagios	term	ἅγιος	40	helig	approved	Kärnterm enligt språkguiden.	guide §6
+prophetes	term	προφήτης	4396	profet	approved	Kärnterm enligt språkguiden.	guide §6
+apostolos	term	ἀπόστολος	652	apostel	approved	Kärnterm enligt språkguiden.	guide §6
+mathetes	term	μαθητής	3101	lärjunge	approved	Kärnterm enligt språkguiden.	guide §6
+ekklesia	term	ἐκκλησία	1577	församling	approved	Kärnterm enligt språkguiden.	guide §6
+euangelion	term	εὐαγγέλιον	2098	evangelium	approved	Kärnterm enligt språkguiden.	guide §6
+adelphoi	term	ἀδελφός	80	bröder / syskon	approved	Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet.	guide §8
+mose	name	Μωϋσῆς	3475	Mose	approved	Etablerad svensk form.	guide §7
+jesus	name	Ἰησοῦς	2424	Jesus	approved	Etablerad svensk form.	guide §7
+josef	name	Ἰωσήφ	2501	Josef	approved	Etablerad svensk form.	guide §7
+maria	name	Μαρία	3137	Maria	approved	Maria i Nya testamentet; Mirjam i Gamla testamentet.	guide §7
+noa	name	Νῶε	3575	Noa	approved	Etablerad svensk form.	guide §7
+isak	name	Ἰσαάκ	2464	Isak	approved	Etablerad svensk form.	guide §7
+jakob	name	Ἰακώβ	2384	Jakob	approved	Etablerad svensk form.	guide §7
+sion	name	Σιών	4622	Sion	approved	Etablerad svensk form.	guide §7
+kristus	name	Χριστός	5547	Kristus	approved	Etablerad svensk form.	guide §7
+paulus	name	Παῦλος	3972	Paulus	approved	Etablerad svensk form.	guide §7
+petrus	name	Πέτρος	4074	Petrus	approved	Etablerad svensk form.	guide §7
+johannes	name	Ἰωάννης	2491	Johannes	approved	Etablerad svensk form.	guide §7
+gud	divine-title	θεός	2316	Gud	approved	Gud om Israels Gud; gudar om andra gudar.	guide §7
+herren	divine-title	κύριος	2962	Herren	approved	Inte HERREN och inte Jehova.	guide §7
+fadern	divine-title	πατήρ	3962	Fadern	approved	Titel med versal när den syftar på Gud.	guide §7
+sonen	divine-title	υἱός	5207	Sonen	approved	Titel med versal när den syftar på Kristus.	guide §7
+anden	divine-title	πνεῦμα	4151	Anden	approved	Titel med versal när den syftar på den helige Ande.	guide §7
+ordet	divine-title	λόγος	3056	Ordet	approved	Titel med versal när den syftar på Kristus.	guide §7
+pneuma-hagion	divine-title	πνεῦμα ἅγιον	4151,40	den helige Ande	approved	Enhetlig form enligt språkguiden.	guide §7
+pechys	measure	πῆχυς	4083	aln	proposed	Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+talanton	coin	τάλαντον	5007	talent	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+denarion	coin	δηνάριον	1220	denar	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+drachme	coin	δραχμή	1406	drakma	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+stadion	measure	στάδιον	4712	stadion	proposed	Behåll antika mått i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+milion	measure	μίλιον	3400	mil	proposed	Romersk mil. Behåll antikt mått och överväg fotnot för att undvika sammanblandning med svensk mil.	guide §9
+samt	style			och	approved	Använd och i stället för samt.	guide §4

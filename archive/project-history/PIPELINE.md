@@ -9,6 +9,9 @@
 4. **Språkguide:** `docs/TRANSLATION_GUIDE.md` (principdokument version 0.3).
 5. **Validering:** `python3 scripts/validate.py`.
 6. **Greek parser:** `python3 scripts/parse_greek.py`.
+7. **Kapitelläsning:** `python3 scripts/chapter.py "Bok KAP"`.
+8. **Status per kapitel:** `python3 scripts/track.py` och
+   `data/translation/status.json`.
 
 Det finns ingen aktiv databas, ingen aktiv HTML-build och ingen aktiv
 LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
@@ -20,6 +23,9 @@ LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
   normerande.
 - `data/bibles/1917.xml` är read-only och endast historisk referens. Den ingår
   inte i språkguidens källhierarki.
+- `data/translation/status.json` är enda källan för granskningsstatus. Ett
+  granskat kapitel sparar hashar för FSB- och grekisk text. Ändras någon av
+  dem blir kapitlet inaktuellt och måste granskas om.
 - Derivat (databas, HTML, statistik) får aldrig redigeras direkt. De ska kunna
   genereras om från den kanoniska källan.
 - Textändringar kräver ett uttryckligt beslut och ska dokumenteras. Strukturella
@@ -30,18 +36,17 @@ LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
 
 ## Nästa fas
 
-Nästa fas är en ny gransknings- och översättningspipeline för revision av Nya
-testamentet mot Nestle 1904. Grundtexten är vald och inlagd i `data/greek/`,
-men själva revisionsflödet är inte påbörjat.
+Nästa fas är revision av Nya testamentet mot Nestle 1904. Grundtexten,
+kapitelläsaren och status trackern finns på plats, men själva revisionen är
+inte påbörjad.
 
 Följande är medvetet uppskjutet:
 
 - versalignment och interlineärdata,
-- ny tracker för översättningsstatus,
-- ordlista,
-- fotnots- och variantpolicy.
+- ordlista och termbas,
+- fotnots- och variantpolicy, inklusive XML-format,
+- säkert kapitelbaserat redigeringsflöde,
+- stil- och QA-kontroll utöver `scripts/validate.py`.
 
 Språkguiden finns i `docs/TRANSLATION_GUIDE.md` (version 0.3) och ska läsas
-tillsammans med ordlistan när den tas fram.
-
-Beslut om dessa ska fattas i nästa fas, inte i cleanup-fasen.
+tillsammans med `docs/ARBETSFLODE.md` och ordlistan när den tas fram.
