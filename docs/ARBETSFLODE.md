@@ -40,10 +40,18 @@ Visa grekiska ord som saknar ordlistepost:
 python3 scripts/glossary.py chapter "Lukas 2" --missing
 ```
 
-`--missing` visar som standard innehållsord. `--all-words` tar med alla ord och
-`--min-count` filtrerar på förekomst. Listan är en rå lemma-lista, inte en
-översättningsnyckel. Lägg bara till termer, namn, mått och mynt som behöver ett
-beslut.
+`--missing` visar som standard innehållsord. Saknade lemman delas upp i termer
+och egennamn. Standardvyn visar termerna och anger hur många namn som döljs.
+Visa namn med `--names` eller bara termer med `--terms`:
+
+```sh
+python3 scripts/glossary.py chapter "Lukas 3" --missing --names
+python3 scripts/glossary.py chapter "Lukas 3" --missing --terms
+```
+
+`--all-words` tar med alla ord och `--min-count` filtrerar på förekomst. Listan
+är en rå lemma-lista, inte en översättningsnyckel. Lägg bara till termer, namn,
+mått och mynt som behöver ett beslut.
 
 Följ valda termer. Lägg till eller ändra en term med `glossary.py add` /
 `glossary.py edit` när något behöver beslutas.
@@ -91,11 +99,24 @@ Kapitelfiltrerad validering:
 python3 scripts/validate.py --json --details --chapter "Lukas 2"
 ```
 
-Vid kapitelfiltrering rapporteras citatbalans per kapitel med vers i stället
-för per bok, eftersom ett tal kan sträcka sig över flera verser. `--chapter` är
-en snabb vy under arbetet. Kör alltid hela valideringen utan `--chapter` före
-`self_checked`, så att globala fel inte kan döljas. Kontrollera också noter och
-ordlista:
+Citatbalans rapporteras per kapitel med vers, eftersom ett tal kan sträcka sig
+över flera verser. `--chapter` är en snabb vy under arbetet. Kör alltid hela
+valideringen utan `--chapter`, gärna med `--baseline`, före `self_checked`, så
+att globala fel inte kan döljas.
+
+Valideringen omfattar som standard bara FSB. 1917 ingår inte. Använd
+`--include-1917` bara när referensen uttryckligen behövs.
+
+Jämför mot HEAD för att bara se nya och åtgärdade fel och varningar:
+
+```sh
+python3 scripts/validate.py --json --baseline
+python3 scripts/validate.py --json --baseline --chapter "Lukas 2"
+```
+
+Exitkoden i baseline-läget styrs av nya fel, och av nya varningar endast med
+`--strict`. `--details` tar med fullständiga listor och citatdiagnostik.
+Kontrollera också noter och ordlista:
 
 ```sh
 python3 scripts/notes.py validate
@@ -128,7 +149,7 @@ det är `self_checked` och valideringen går igenom.
 python3 scripts/track.py
 ```
 
-Använd `--books` för per-bok-tabellen.
+Använd `python3 scripts/track.py status --books` för per-bok-tabellen.
 
 ## Noter
 
@@ -162,5 +183,7 @@ python3 scripts/notes.py edit n42-002-014-01 --status approved
 - Ändra inte `data/bibles/FSB.xml` för hand.
 - Kör alltid validering före `self_checked`.
 - Läs bara projekthistorik när den behövs: `archive/project-history/`.
+- `archive/` är historik och ingår inte i standardsökningar. Använd
+  `rg --no-ignore` vid behov.
 - Stilguiden i [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md) är riktlinjer som
   översättaren själv bedömer. Det finns ingen automatisk stilcheck.

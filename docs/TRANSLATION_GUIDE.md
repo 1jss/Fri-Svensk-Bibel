@@ -48,6 +48,11 @@ eller teologiska begrepp.
 
 - Använd korta meningar och vanliga ord.
 - Dela långa meningar när det behövs.
+- **Släktkedjor och listor.** Upprepade kedjor som `son till ...` får behållas
+  som en lista. Dela inte en kedja som fortsätter över en versgräns i
+  meningsfragment. Använd hellre kommatecken eller listformat när kedjan
+  fortsätter. Harmonisera inte släktregister med parallellställen. Detta är en
+  riktlinje, inte en fast regel.
 - Undvik krångliga bisatskedjor och tunga nominaliseringar.
 - Läs texten högt. Om en vanlig läsare stakar sig är den inte klar.
 - Undvik slang, modeord, arkaismer och akademisk jargong.
@@ -79,9 +84,17 @@ införas.
 - Om en mening fortsätter i nästa vers börjar nästa vers med liten bokstav,
   även om den börjar ett nytt versnummer. Om föregående vers avslutar meningen
   börjar nästa vers med stor bokstav.
-- Inre citat markeras med enkla citattecken.
+- Inre citat markeras med enkla citattecken. Det yttre citatet är dubbla
+  citattecken och omsluter hela det sammanhängande talet eller skriftcitatet.
+  Det inre citatet öppnas och stängs runt den inre repliken, även när repliken
+  sträcker sig över en versgräns. Det yttre citatet stängs först efter det inre.
 - Verser kan därför börja med liten bokstav. Det är avsiktligt och ska inte
   rättas.
+
+Exempel på inre citat: "En röst ropar i öknen: 'Bana väg för Herren.'" Hela
+skriftcitatet står inom dubbla citattecken, medan rösten talar inom enkla. Om
+den inre repliken fortsätter i nästa vers, stängs den enkla citatteckningen
+först där repliken slutar, och därefter stängs det dubbla citatet.
 
 Exempel: ängelns tal i Lukas 1:13–17 är ett sammanhängande citat. Sakarias svar
 i 1:18 är ett eget citat, och ängelns tal fortsätter i 1:19–20. Marias lovsång
@@ -139,8 +152,12 @@ Använd etablerade svenska former:
 - `Kristus`
 - `Paulus`, `Petrus`, `Johannes`
 
-Normalisera inkonsekventa former när de inte är en del av en fast formel.
-Gamla namn-genitiver undviks; se avsnitt 4.
+Använd etablerade svenska former när de finns. Normalisera inkonsekventa
+FSB-former när de inte är en del av en fast formel. Saknas en självklar form
+får namnet en konsekvent translitterering, och valet dokumenteras i ordlistan.
+Översätt inte namn utifrån en gissad betydelse. Exempel där en sådan bedömning
+kan behövas är `Ituréen`, `Trakonitis` och `Kainam`. Ordlistan är projektets
+beslutslogg för sådana val. Gamla namn-genitiver undviks; se avsnitt 4.
 
 Gudsbeteckningar:
 

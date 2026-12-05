@@ -1,24 +1,31 @@
 #!/usr/bin/env python3
-"""Validate the canonical FSB XML and the fixed 1917 reference.
+"""Validate the canonical FSB XML, optionally against the 1917 reference.
 
 This script intentionally has no third-party dependencies. It checks the
 structural invariants that the project relies on:
 
-- both files are well-formed XML with an <XMLBIBLE> root
+- the file is well-formed XML with an <XMLBIBLE> root
 - 66 books with bnumber 1..66
 - no duplicate verse keys
-- FSB and 1917 have the same verse keys
 - verse numbering gaps and empty verses are reported
-- quotation marks are balanced per book, with chapter-level diagnostics
-  available when the report is filtered to one chapter (warning)
+- quotation marks are balanced per chapter (warning)
+
+By default only ``data/bibles/FSB.xml`` is validated. With ``--include-1917``
+the fixed 1917 reference is parsed as before, its verse keys are compared with
+FSB, and a ``ref`` section is added to the JSON report. Quote warnings are not
+emitted for 1917 because its apostrophes make them misleading.
+
+With ``--baseline`` the current FSB report is compared with the FSB file at git
+HEAD (``git show HEAD:data/bibles/FSB.xml``). Only new and fixed errors and
+warnings are reported, and the exit status depends on the new issues rather
+than on pre-existing ones.
 
 With ``--chapter "Lukas 2"`` the full Bible is still validated, but the report
-is filtered to that chapter and quotation warnings are reported for that
-chapter, including the verse where an unclosed quotation starts. In the full
-report quotation warnings remain at book level so that existing imbalances are
-not multiplied per chapter.
+is filtered to that chapter. Quotation warnings are always per chapter and
+include the verse where an unclosed quotation starts.
 
-Errors make the script exit with status 1. Warnings do not.
+Errors make the script exit with status 1. Warnings do not, unless ``--strict``
+is used.
 """
 
 from __future__ import annotations
@@ -26,6 +33,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 from collections import Counter
@@ -37,6 +45,7 @@ from cli import failure, print_json
 ROOT = Path(__file__).resolve().parents[1]
 FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
 REF_PATH = ROOT / "data" / "bibles" / "1917.xml"
+BASELINE_SOURCE = f"HEAD:{FSB_PATH.relative_to(ROOT).as_posix()}"
 
 # FSB follows Nestle 1904's versification in Luke 17: the critical text has an
 # empty 17:36 and the "Where, Lord?" saying at 17:37. The 1917 reference keeps
@@ -64,14 +73,7 @@ class Result:
         self.warnings.append(message)
 
 
-def parse_file(label: str, path: Path) -> Result:
-    result = Result(label, path)
-    try:
-        root = ET.parse(path).getroot()
-    except ET.ParseError as exc:
-        result.error(f"XML parse error: {exc}")
-        return result
-
+def _validate_root(result: Result, root: ET.Element) -> Result:
     result.root = root
     if root.tag != "XMLBIBLE":
         result.error(f"root element is <{root.tag}>, expected <XMLBIBLE>")
@@ -161,68 +163,70 @@ def parse_file(label: str, path: Path) -> Result:
     return result
 
 
-def _book_quote_counts(
-    result: Result, book_number: int
-) -> dict[str, int]:
-    counts = {"double": 0, "single": 0}
-    for (number, _chapter), issues in result.quote_details.items():
-        if number != book_number:
-            continue
-        for issue in issues:
-            counts[issue["quote_type"]] += issue["count"]
-    return counts
+def parse_text(label: str, text: str, path: Path) -> Result:
+    """Parse XML from an in-memory string, used for the git baseline."""
+    result = Result(label, path)
+    try:
+        root = ET.fromstring(text)
+    except ET.ParseError as exc:
+        result.error(f"XML parse error: {exc}")
+        return result
+    return _validate_root(result, root)
 
 
-def quote_balance(result: Result) -> None:
-    """Add book-level quote warnings for the full report.
+def parse_file(label: str, path: Path) -> Result:
+    result = Result(label, path)
+    try:
+        root = ET.parse(path).getroot()
+    except OSError as exc:
+        result.error(f"could not read {path}: {exc}")
+        return result
+    except ET.ParseError as exc:
+        result.error(f"XML parse error: {exc}")
+        return result
+    return _validate_root(result, root)
 
-    Chapter diagnostics are stored in ``result.quote_details`` so that a
-    filtered report can replace the book-level warning with a chapter-specific
-    one. Keeping the book-level warning in the full report avoids one warning
-    per unbalanced chapter.
-    """
-    if result.root is None:
-        return
+
+def _book_names(result: Result) -> dict[int, str]:
+    names: dict[int, str] = {}
     for book in result.books:
         number = _book_number(book)
         if number is None:
             continue
-        counts = _book_quote_counts(result, number)
-        for name in ("double", "single"):
-            count = counts[name]
-            if count % 2:
-                result.warn(
-                    f"{book.get('bname')}: odd number of {name} quotes ({count})"
-                )
+        names[number] = (book.get("bname") or "").strip() or str(number)
+    return names
 
 
-def chapter_quote_warnings(
-    result: Result, book_number: int, chapter: int
-) -> list[str]:
-    """Return chapter-specific quote warnings for one chapter."""
-    issues = result.quote_details.get((book_number, chapter), [])
-    book = next(
-        (item for item in result.books if _book_number(item) == book_number),
-        None,
+def _quote_warning(
+    book_label: str, chapter: int, issue: dict
+) -> str:
+    unclosed_from = issue["unclosed_from"]
+    location = (
+        f"verse {unclosed_from}"
+        if unclosed_from is not None
+        else "an unknown verse"
     )
-    book_label = (book.get("bname") if book is not None else None) or str(
-        book_number
+    return (
+        f"{book_label} {chapter}: unbalanced {issue['quote_type']} quotes "
+        f"({issue['count']}); quote opened in {location} is not closed"
     )
-    warnings: list[str] = []
-    for issue in issues:
-        if issue["balanced"]:
-            continue
-        unclosed_from = issue["unclosed_from"]
-        location = (
-            f"verse {unclosed_from}"
-            if unclosed_from is not None
-            else "an unknown verse"
-        )
-        warnings.append(
-            f"{book_label} {chapter}: unbalanced {issue['quote_type']} quotes "
-            f"({issue['count']}); quote opened in {location} is not closed"
-        )
-    return warnings
+
+
+def quote_balance(result: Result) -> None:
+    """Add one warning per unbalanced quote type and chapter.
+
+    Diagnostics are stored in ``result.quote_details`` so that both the full
+    report and a chapter-filtered report can describe the same chapter without
+    falling back to book-level totals.
+    """
+    if result.root is None:
+        return
+    names = _book_names(result)
+    for (number, chapter), issues in sorted(result.quote_details.items()):
+        book_label = names.get(number, str(number))
+        for issue in issues:
+            if not issue["balanced"]:
+                result.warn(_quote_warning(book_label, chapter, issue))
 
 
 def compare(fsb: Result, ref: Result) -> None:
@@ -251,6 +255,10 @@ def _book_number(book: ET.Element) -> int | None:
         return None
 
 
+def _is_quote_warning(message: str) -> bool:
+    return ": unbalanced " in message and " quotes (" in message
+
+
 def _matches_reference(
     message: str,
     book_number: int,
@@ -265,15 +273,15 @@ def _matches_reference(
         if (int(match.group(1)), int(match.group(2))) == (book_number, chapter):
             return True
     for name in book_names:
-        if name and message.startswith(f"{name}: odd number of "):
+        if name and message.startswith(f"{name} {chapter}: unbalanced "):
             return True
     return False
 
 
 def _is_other_book_quote(message: str, names: tuple[str, ...]) -> bool:
-    return any(
-        name and message.startswith(f"{name}: odd number of ") for name in names
-    )
+    if not _is_quote_warning(message):
+        return False
+    return any(name and message.startswith(f"{name} ") for name in names)
 
 
 def _is_chapter_specific(message: str) -> bool:
@@ -283,20 +291,13 @@ def _is_chapter_specific(message: str) -> bool:
     )
 
 
-def filter_result(
-    result: Result,
-    book_number: int,
-    chapter: int,
-    chapter_quotes: bool = True,
-) -> Result:
+def filter_result(result: Result, book_number: int, chapter: int) -> Result:
     """Return a view of ``result`` limited to one chapter.
 
     Messages that are chapter- or book-specific for other parts of the Bible
     are removed. Global structural messages are kept so that a chapter view
-    cannot hide a broken file. When ``chapter_quotes`` is true the selected
-    book's book-level quote warnings are replaced by chapter-specific ones.
-    The 1917 reference uses ``'`` mainly as an apostrophe, so its chapter quote
-    diagnostics are not meaningful and are omitted in filtered reports.
+    cannot hide a broken file. Quote warnings are already per chapter, so the
+    selected chapter's warnings are simply kept and other chapters are dropped.
     """
     selected_books = [
         book for book in result.books if _book_number(book) == book_number
@@ -316,11 +317,10 @@ def filter_result(
     )
 
     def keep(message: str) -> bool:
-        # Book-level quote warnings are replaced by chapter-specific ones below.
-        if _is_other_book_quote(message, names):
-            return False
         if _matches_reference(message, book_number, chapter, names):
             return True
+        if _is_other_book_quote(message, names):
+            return False
         if _is_other_book_quote(message, other_names):
             return False
         if _is_chapter_specific(message):
@@ -342,14 +342,14 @@ def filter_result(
     }
     filtered.errors = [message for message in result.errors if keep(message)]
     filtered.warnings = [message for message in result.warnings if keep(message)]
-    if chapter_quotes:
-        filtered.warnings.extend(
-            chapter_quote_warnings(result, book_number, chapter)
-        )
     return filtered
 
 
-def print_result(result: Result, reference: str | None = None) -> None:
+def print_result(
+    result: Result,
+    reference: str | None = None,
+    show_warnings: bool = True,
+) -> None:
     suffix = f" ({reference})" if reference else ""
     print(f"\n{result.label}: {result.path.relative_to(ROOT)}{suffix}")
     print(f"  books: {len(result.books)}")
@@ -362,10 +362,13 @@ def print_result(result: Result, reference: str | None = None) -> None:
 
     if result.warnings:
         print(f"  warnings: {len(result.warnings)}")
-        for warning in result.warnings[:10]:
-            print(f"    - {warning}")
-        if len(result.warnings) > 10:
-            print(f"    ... and {len(result.warnings) - 10} more")
+        if show_warnings:
+            for warning in result.warnings[:10]:
+                print(f"    - {warning}")
+            if len(result.warnings) > 10:
+                print(f"    ... and {len(result.warnings) - 10} more")
+        else:
+            print("    (visas inte i baseline-läget; se baseline-avsnittet)")
 
     if result.errors:
         print(f"  errors: {len(result.errors)}")
@@ -373,6 +376,28 @@ def print_result(result: Result, reference: str | None = None) -> None:
             print(f"    ! {error}")
     else:
         print("  errors: 0")
+
+
+def quote_payload(result: Result) -> list[dict]:
+    """Return per-chapter quote diagnostics for the JSON details view."""
+    names = _book_names(result)
+    rows: list[dict] = []
+    for (book_number, chapter), issues in sorted(result.quote_details.items()):
+        book_name = names.get(book_number, str(book_number))
+        for issue in issues:
+            rows.append(
+                {
+                    "book": book_number,
+                    "book_name": book_name,
+                    "chapter": chapter,
+                    "quote_type": issue["quote_type"],
+                    "count": issue["count"],
+                    "balanced": issue["balanced"],
+                    "unclosed_from": issue["unclosed_from"],
+                    "verses": issue["verses"],
+                }
+            )
+    return rows
 
 
 def result_payload(
@@ -398,7 +423,116 @@ def result_payload(
         ]
         payload["error_messages"] = result.errors
         payload["warning_messages"] = result.warnings
+        payload["quotes"] = quote_payload(result)
     return payload
+
+
+def _git_show(path: Path, label: str) -> tuple[str | None, str | None]:
+    source = f"HEAD:{path.relative_to(ROOT).as_posix()}"
+    try:
+        completed = subprocess.run(
+            ["git", "show", source],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+    except FileNotFoundError:
+        return None, "git finns inte; --baseline kräver git"
+    if completed.returncode != 0:
+        detail = completed.stderr.strip() or (
+            f"git avslutades med kod {completed.returncode}"
+        )
+        return None, f"kunde inte läsa {label} från git HEAD: {detail}"
+    return completed.stdout, None
+
+
+def load_head_result() -> tuple[Result | None, str | None]:
+    """Load and validate FSB from git HEAD, or return a clear error."""
+    text, error = _git_show(FSB_PATH, "FSB")
+    if error is not None:
+        return None, error
+    return parse_text("FSB (HEAD)", text or "", FSB_PATH), None
+
+
+def load_head_ref() -> tuple[Result | None, str | None]:
+    """Load the 1917 reference from git HEAD for an opted-in baseline."""
+    text, error = _git_show(REF_PATH, "1917")
+    if error is not None:
+        return None, error
+    return parse_text("1917 (HEAD)", text or "", REF_PATH), None
+
+
+def diff_messages(
+    current: list[str], baseline: list[str]
+) -> tuple[list[str], list[str]]:
+    """Return ``(new, fixed)`` messages, preserving order and duplicates."""
+    current_counts = Counter(current)
+    baseline_counts = Counter(baseline)
+    new_counts = current_counts - baseline_counts
+    fixed_counts = baseline_counts - current_counts
+
+    def ordered(messages: list[str], counts: Counter) -> list[str]:
+        remaining = Counter(counts)
+        result: list[str] = []
+        for message in messages:
+            if remaining[message] > 0:
+                result.append(message)
+                remaining[message] -= 1
+        return result
+
+    return ordered(current, new_counts), ordered(baseline, fixed_counts)
+
+
+def baseline_report(
+    current: Result, baseline: Result, reference: str | None = None
+) -> dict:
+    """Build the JSON baseline object for new and fixed issues."""
+    new_errors, fixed_errors = diff_messages(current.errors, baseline.errors)
+    new_warnings, fixed_warnings = diff_messages(
+        current.warnings, baseline.warnings
+    )
+    report = {
+        "source": BASELINE_SOURCE,
+        "errors": {
+            "new": new_errors,
+            "fixed": fixed_errors,
+            "new_count": len(new_errors),
+            "fixed_count": len(fixed_errors),
+        },
+        "warnings": {
+            "new": new_warnings,
+            "fixed": fixed_warnings,
+            "new_count": len(new_warnings),
+            "fixed_count": len(fixed_warnings),
+        },
+        "current": {
+            "errors": len(current.errors),
+            "warnings": len(current.warnings),
+        },
+    }
+    if reference:
+        report["reference"] = reference
+    return report
+
+
+def print_baseline(report: dict, reference: str | None = None) -> None:
+    suffix = f" ({reference})" if reference else ""
+    print(f"\nBaseline: {report['source']}{suffix}")
+    print(
+        f"  current: {report['current']['errors']} error(s), "
+        f"{report['current']['warnings']} warning(s)"
+    )
+    for key in ("errors", "warnings"):
+        marker = "!" if key == "errors" else "-"
+        for change in ("new", "fixed"):
+            messages = report[key][change]
+            print(f"  {change} {key}: {len(messages)}")
+            for message in messages[:10]:
+                print(f"    {marker} {message}")
+            if len(messages) > 10:
+                print(f"    ... and {len(messages) - 10} more")
 
 
 def main() -> int:
@@ -421,7 +555,18 @@ def main() -> int:
     parser.add_argument(
         "--details",
         action="store_true",
-        help="include full warning and error lists in JSON output",
+        help="include full warning/error lists and quote details in JSON output",
+    )
+    parser.add_argument(
+        "--include-1917",
+        dest="include_1917",
+        action="store_true",
+        help="also validate the 1917 reference and compare its verse keys with FSB",
+    )
+    parser.add_argument(
+        "--baseline",
+        action="store_true",
+        help="compare FSB with git HEAD and report only new and fixed issues",
     )
     parser.add_argument(
         "--chapter",
@@ -459,25 +604,61 @@ def main() -> int:
         reference = f"{book.swedish_name} {filter_chapter}"
 
     fsb = parse_file("FSB", FSB_PATH)
-    ref = parse_file("1917", REF_PATH)
-
-    if not fsb.errors and not ref.errors:
-        compare(fsb, ref)
-
     quote_balance(fsb)
-    quote_balance(ref)
+
+    ref = None
+    if args.include_1917:
+        ref = parse_file("1917", REF_PATH)
+        if not fsb.errors and not ref.errors:
+            compare(fsb, ref)
+
+    baseline = None
+    if args.baseline:
+        baseline, baseline_error = load_head_result()
+        if baseline_error is not None:
+            if args.json:
+                print_json(
+                    failure("validate", "baseline_unavailable", baseline_error)
+                )
+            else:
+                print(f"validate: {baseline_error}", file=sys.stderr)
+            return 1
+        quote_balance(baseline)
+        if args.include_1917:
+            baseline_ref, baseline_error = load_head_ref()
+            if baseline_error is not None:
+                if args.json:
+                    print_json(
+                        failure(
+                            "validate", "baseline_unavailable", baseline_error
+                        )
+                    )
+                else:
+                    print(f"validate: {baseline_error}", file=sys.stderr)
+                return 1
+            if not baseline.errors and not baseline_ref.errors:
+                compare(baseline, baseline_ref)
 
     if reference is not None:
-        fsb = filter_result(
-            fsb, filter_book, filter_chapter, chapter_quotes=True
-        )
-        ref = filter_result(
-            ref, filter_book, filter_chapter, chapter_quotes=False
-        )
+        fsb = filter_result(fsb, filter_book, filter_chapter)
+        if ref is not None:
+            ref = filter_result(ref, filter_book, filter_chapter)
+        if baseline is not None:
+            baseline = filter_result(baseline, filter_book, filter_chapter)
 
-    errors = len(fsb.errors) + len(ref.errors)
-    warnings = len(fsb.warnings) + len(ref.warnings)
-    failed = bool(errors or (args.strict and warnings))
+    baseline_data = None
+    if baseline is not None:
+        baseline_data = baseline_report(fsb, baseline, reference)
+
+    errors = len(fsb.errors) + (len(ref.errors) if ref is not None else 0)
+    warnings = len(fsb.warnings) + (len(ref.warnings) if ref is not None else 0)
+    if baseline_data is not None:
+        failed = bool(
+            baseline_data["errors"]["new_count"]
+            or (args.strict and baseline_data["warnings"]["new_count"])
+        )
+    else:
+        failed = bool(errors or (args.strict and warnings))
 
     if args.json:
         summary = {
@@ -487,18 +668,26 @@ def main() -> int:
         }
         if reference is not None:
             summary["reference"] = reference
+        data = {
+            "fsb": result_payload(
+                fsb, details=args.details, reference=reference
+            ),
+        }
+        if ref is not None:
+            data["ref"] = result_payload(
+                ref, details=args.details, reference=reference
+            )
+        if baseline_data is not None:
+            summary["new_errors"] = baseline_data["errors"]["new_count"]
+            summary["fixed_errors"] = baseline_data["errors"]["fixed_count"]
+            summary["new_warnings"] = baseline_data["warnings"]["new_count"]
+            summary["fixed_warnings"] = baseline_data["warnings"]["fixed_count"]
+            data["baseline"] = baseline_data
+        data["summary"] = summary
         payload = {
             "ok": not failed,
             "tool": "validate",
-            "data": {
-                "fsb": result_payload(
-                    fsb, details=args.details, reference=reference
-                ),
-                "ref": result_payload(
-                    ref, details=args.details, reference=reference
-                ),
-                "summary": summary,
-            },
+            "data": data,
         }
         if args.pretty:
             print(json.dumps(payload, ensure_ascii=False, indent=2))
@@ -512,13 +701,25 @@ def main() -> int:
             )
         return 1 if failed else 0
 
-    print_result(fsb, reference=reference)
-    print_result(ref, reference=reference)
+    show_current_warnings = baseline_data is None
+    print_result(fsb, reference=reference, show_warnings=show_current_warnings)
+    if ref is not None:
+        print_result(ref, reference=reference, show_warnings=show_current_warnings)
+    if baseline_data is not None:
+        print_baseline(baseline_data, reference=reference)
 
     summary_suffix = f" ({reference})" if reference else ""
     print(
         f"\nSummary{summary_suffix}: {errors} error(s), {warnings} warning(s)"
     )
+    if baseline_data is not None:
+        print(
+            f"Baseline{summary_suffix}: "
+            f"{baseline_data['errors']['new_count']} new error(s), "
+            f"{baseline_data['warnings']['new_count']} new warning(s), "
+            f"{baseline_data['errors']['fixed_count']} fixed error(s), "
+            f"{baseline_data['warnings']['fixed_count']} fixed warning(s)"
+        )
     if failed:
         return 1
     return 0

@@ -21,6 +21,10 @@ Regler:
   `data/bibles/FSB.xml` direkt.
 - Ändra inte data/bibles/FSB.xml för hand och inte andra kapitel.
 - Läs inte projekthistorik.
+- 1917 ingår inte i valideringen som standard. Använd `--include-1917` bara när
+  referensen uttryckligen behövs.
+- Använd `validate.py --baseline` för att skilja nya fel och varningar från
+  befintliga.
 - Kör hela valideringen före self_checked.
 - Behåll hellre ambiguitet som finns i grundtexten. När svenskan kräver en
   formulering, dokumentera alternativa läsarter som comment-not enligt
