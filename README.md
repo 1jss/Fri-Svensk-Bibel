@@ -18,18 +18,22 @@ Grundprojektet konsoliderades 2026-12-05.
   filstruktur rensades.
 - Språkguiden finns som principdokument i `docs/TRANSLATION_GUIDE.md`
   (version 0.3).
+- Nestle 1904 finns i `data/greek/` som word-level TSV och genererad
+  verse-level TSV.
 - Nästa fas är en ny gransknings- och översättningspipeline för revision mot
   Nestle 1904. Den är inte påbörjad i detta steg.
 
 ## Struktur
 
 ```
-data/bibles/FSB.xml     Kanonisk FSB-text
-data/bibles/1917.xml    Historisk 1917-referens
-scripts/validate.py     Strukturell validering av båda XML-filerna
-docs/                   Provenance, cleanup, pipeline och beslut
-archive/                Äldre verktyg, versioner och snapshots
-LICENSE                 CC0 1.0
+data/bibles/FSB.xml          Kanonisk FSB-text
+data/bibles/1917.xml         Historisk 1917-referens
+data/greek/                  Nestle 1904, word-level och verse-level
+scripts/validate.py          Strukturell validering av XML-filerna
+scripts/parse_greek.py       Bygger verse-level TSV från Nestle 1904
+docs/                        Provenance, cleanup, pipeline och beslut
+archive/                     Äldre verktyg, versioner och snapshots
+LICENSE                      CC0 1.0
 ```
 
 ## Validering
@@ -51,6 +55,12 @@ Scriptet kontrollerar bland annat:
 Fel ger exitkod 1. Varningar påverkar inte exitkoden om du inte kör
 `--strict`.
 
+För att bygga om den grekiska versfilen:
+
+```sh
+python3 scripts/parse_greek.py
+```
+
 ## Dokumentation
 
 - [`docs/INVENTORY.md`](docs/INVENTORY.md) – inventering av text, struktur och
@@ -59,6 +69,8 @@ Fel ger exitkod 1. Varningar påverkar inte exitkoden om du inte kör
   och varför.
 - [`docs/TRANSLATION_GUIDE.md`](docs/TRANSLATION_GUIDE.md) – språkguiden för
   revision mot Nestle 1904.
+- [`data/greek/README.md`](data/greek/README.md) – källa, licens, format och
+  kända alignmentskillnader för Nestle 1904.
 - [`docs/CLEANUP.md`](docs/CLEANUP.md) – vad som flyttades och varför.
 - [`docs/PIPELINE.md`](docs/PIPELINE.md) – regler för grundprojektet och nästa
   fas.

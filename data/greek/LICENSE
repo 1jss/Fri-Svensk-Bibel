@@ -1,0 +1,28 @@
+Nestle 1904 Greek New Testament
+================================
+
+The Greek text of the Nestle 1904 New Testament is in the public domain.
+The transcription by Diego Renato dos Santos is declared public domain by its
+source.
+
+The morphology, lemmatization, and Strong's numbers in
+`nestle1904-morph.tsv` come from biblicalhumanities.org and are released under
+CC0 1.0 Universal:
+
+  To the extent possible under law, biblicalhumanities.org has waived all
+  copyright and related or neighboring rights to the biblicalhumanities.org
+  Nestle 1904 Morphology. This work is published from: United States.
+
+The XML markup in the upstream repository is licensed CC BY-SA 4.0. It is not
+included here; this repository uses only the morphology file.
+
+Source:
+https://github.com/biblicalhumanities/Nestle1904
+Commit: 713f28a3b7d4d66132f5aa809fa223fe79762e5d
+File: morph/Nestle1904.csv
+
+Attribution:
+- Eberhard Nestle, 1904 Greek New Testament.
+- Diego Renato dos Santos, transcription of the base text.
+- Ulrik Sandborg-Petersen, morphology, lemmatization, and Strong's numbers.
+- Jonathan Robie, XML markup in the upstream repository (not used here).

@@ -13,8 +13,10 @@ gammalt material som inte längre är relevant för nästa fas.
 
 ```
 data/bibles/FSB.xml            Kanonisk FSB-text
-data/bibles/1917.xml           Fast 1917-referens
+data/bibles/1917.xml           Historisk 1917-referens
+data/greek/                    Nestle 1904, word-level och verse-level
 scripts/validate.py            Validering
+scripts/parse_greek.py         Bygger grekisk verse-level TSV
 docs/                          Dokumentation
 archive/                       Legacy, snapshots och gamla byggen
 README.md
@@ -50,7 +52,8 @@ package.json
 ## Kvar i aktivt träd
 
 - `data/bibles/FSB.xml` och `data/bibles/1917.xml`.
-- `scripts/validate.py`.
+- `data/greek/` med Nestle 1904.
+- `scripts/validate.py` och `scripts/parse_greek.py`.
 - `docs/`.
 - `README.md`, `LICENSE`.
 - Minimala `config.js` och `package.json` för framtida skript.

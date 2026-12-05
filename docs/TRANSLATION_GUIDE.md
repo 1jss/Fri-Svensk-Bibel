@@ -7,7 +7,9 @@
 ## 1. Källhierarki
 
 1. **Nestle 1904** är normerande. Den grekiska texten avgör betydelse,
-   struktur, bildspråk och ambiguitet.
+   struktur, bildspråk och ambiguitet. Texten finns i
+   `data/greek/nestle1904-verses.tsv` (word-level i
+   `data/greek/nestle1904-morph.tsv`).
 2. **FSB** är en rådgivande svensk referens. FSB är en startpunkt och ett stöd
    för naturlig svensk formulering, men aldrig normerande.
 3. **1917** ingår inte i källhierarkin. Den är historisk bakgrund och används

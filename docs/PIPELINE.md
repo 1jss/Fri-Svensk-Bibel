@@ -4,8 +4,11 @@
 
 1. **Kanonisk FSB-text:** `data/bibles/FSB.xml`.
 2. **Historisk referens:** `data/bibles/1917.xml` (används inte som norm).
-3. **Språkguide:** `docs/TRANSLATION_GUIDE.md` (principdokument version 0.3).
-4. **Validering:** `python3 scripts/validate.py`.
+3. **Grekisk grundtext:** `data/greek/nestle1904-morph.tsv` och genererad
+   `data/greek/nestle1904-verses.tsv`.
+4. **Språkguide:** `docs/TRANSLATION_GUIDE.md` (principdokument version 0.3).
+5. **Validering:** `python3 scripts/validate.py`.
+6. **Greek parser:** `python3 scripts/parse_greek.py`.
 
 Det finns ingen aktiv databas, ingen aktiv HTML-build och ingen aktiv
 LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
@@ -28,7 +31,8 @@ LLM-pipeline i grundprojektet. Allt sådant ligger i `archive/`.
 ## Nästa fas
 
 Nästa fas är en ny gransknings- och översättningspipeline för revision av Nya
-testamentet mot Nestle 1904. Den är inte påbörjad här.
+testamentet mot Nestle 1904. Grundtexten är vald och inlagd i `data/greek/`,
+men själva revisionsflödet är inte påbörjat.
 
 Följande är medvetet uppskjutet:
 

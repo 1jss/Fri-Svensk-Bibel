@@ -18,6 +18,25 @@ avser den kanoniska `data/bibles/FSB.xml` och den fasta referensen
 - Versluckor finns i Luk 23:17 och Apg 28:29 i båda filerna.
 - XML-filerna är nu välformade och har `<XMLBIBLE>` som rot.
 
+## Grekisk grundtext
+
+- **Nestle 1904** finns i `data/greek/`.
+  - 27 böcker, 7 943 verser, 137 779 ord.
+  - Word-level: `data/greek/nestle1904-morph.tsv`.
+  - Verse-level: `data/greek/nestle1904-verses.tsv`.
+  - Källa: `biblicalhumanities/Nestle1904`, commit `713f28a`.
+  - Licens: texten är public domain, morfologin CC0.
+- FSB har 7 936 nytestamentliga versnycklar. Nestle 1904 har 7 943.
+  Skillnaden beror delvis på versnumrering och delvis på textluckor.
+- Versnumreringen är inte alltid 1:1 mot FSB. Se `data/greek/README.md`.
+- **Känd textlucka i FSB:** Kolosserbrevet 3:25 och hela 4:2–18 saknas i FSB
+  men finns i Nestle 1904. Det är 18 verser som måste hanteras i en separat
+  textgranskning.
+- **Luk 17:36/37** är förskjutet: FSB:s 17:36 motsvarar Nestle 1904:s 17:37.
+- **Mark 16:99** är ett specialblock i Nestle 1904, inte en vanlig vers.
+- **Tomma FSB-verser:** 12 av FSB:s tomma nytestamentliga verser saknas i
+  Nestle 1904. **Joh 5:4** är tom i FSB men har text i Nestle 1904.
+
 ## Kvarstående kvalitetsfrågor i texten
 
 Dessa är inte åtgärdade i cleanup-fasen. De kräver en separat textgranskning.
