@@ -34,7 +34,7 @@ from biblelib import (
     resolve_book,
     split_reference,
 )
-from cli import JsonArgumentParser, emit_failure, print_json, success
+from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
 
 
 def default_format() -> str:
@@ -247,17 +247,7 @@ def main() -> int:
         action="store_true",
         help="inkludera ord-för-ord-morfologi",
     )
-    parser.add_argument(
-        "--format",
-        choices=("json", "text"),
-        default=None,
-        help="utdataformat (standard: text på en terminal, annars json)",
-    )
-    parser.add_argument(
-        "--pretty",
-        action="store_true",
-        help="indentera JSON-utdata",
-    )
+    add_output_options(parser, default_format=None)
     args = parser.parse_args()
     output_format = args.format or default_format()
 

@@ -63,27 +63,21 @@ class JsonArgumentParser(argparse.ArgumentParser):
         raise SystemExit(2)
 
 
-def add_output_options(parser: argparse.ArgumentParser) -> None:
+def add_output_options(
+    parser: argparse.ArgumentParser,
+    default_format: str | None = "json",
+) -> None:
     parser.add_argument(
         "--format",
         choices=("json", "text"),
-        default="json",
-        help="output format (default: json)",
+        default=default_format,
+        help="output format",
     )
     parser.add_argument(
         "--pretty",
         action="store_true",
         help="indent JSON output",
     )
-
-
-def add_common_output_options(parser: argparse.ArgumentParser) -> None:
-    """Add --format/--pretty to a parser and all of its subparsers."""
-    add_output_options(parser)
-    for action in parser._actions:
-        if isinstance(action, argparse._SubParsersAction):
-            for subparser in action.choices.values():
-                add_output_options(subparser)
 
 
 def emit_failure(

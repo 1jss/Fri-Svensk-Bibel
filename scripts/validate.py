@@ -12,11 +12,11 @@ structural invariants that the project relies on:
 - quotation marks are balanced per book, with chapter-level diagnostics
   available when the report is filtered to one chapter (warning)
 
-With ``--reference "Lukas 2"`` (or its alias ``--chapter "Lukas 2"``) the
-full Bible is still validated, but the report is filtered to that chapter and
-quotation warnings are reported for that chapter, including the verse where an
-unclosed quotation starts. In the full report quotation warnings remain at book
-level so that existing imbalances are not multiplied per chapter.
+With ``--chapter "Lukas 2"`` the full Bible is still validated, but the report
+is filtered to that chapter and quotation warnings are reported for that
+chapter, including the verse where an unclosed quotation starts. In the full
+report quotation warnings remain at book level so that existing imbalances are
+not multiplied per chapter.
 
 Errors make the script exit with status 1. Warnings do not.
 """
@@ -424,14 +424,10 @@ def main() -> int:
         help="include full warning and error lists in JSON output",
     )
     parser.add_argument(
-        "--reference",
         "--chapter",
         dest="reference",
-        metavar="REFERENS",
-        help=(
-            "filtrera rapporten till ett kapitel, t.ex. \"Lukas 2\"; "
-            "--chapter är ett alias för --reference"
-        ),
+        metavar="KAPITEL",
+        help='filtrera rapporten till ett kapitel, t.ex. "Lukas 2"',
     )
     args = parser.parse_args()
 

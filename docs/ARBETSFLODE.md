@@ -81,11 +81,11 @@ Kapitelfiltrerad validering:
 python3 scripts/validate.py --json --details --chapter "Lukas 2"
 ```
 
-`--chapter` är ett alias för `--reference`. Vid kapitelfiltrering rapporteras
-citatbalans per kapitel med vers i stället för per bok, eftersom ett tal kan
-sträcka sig över flera verser. `--reference` är en snabb vy under arbetet. Kör
-alltid hela valideringen utan `--reference` före `self_checked`, så att globala
-fel inte kan döljas. Kontrollera också noter och ordlista:
+Vid kapitelfiltrering rapporteras citatbalans per kapitel med vers i stället
+för per bok, eftersom ett tal kan sträcka sig över flera verser. `--chapter` är
+en snabb vy under arbetet. Kör alltid hela valideringen utan `--chapter` före
+`self_checked`, så att globala fel inte kan döljas. Kontrollera också noter och
+ordlista:
 
 ```sh
 python3 scripts/notes.py validate

@@ -610,15 +610,7 @@ def main() -> int:
             "(rå lemma-lista, funktionsord filtreras bort som standard)"
         ),
     )
-    missing_filter = chapter_parser.add_mutually_exclusive_group()
-    missing_filter.add_argument(
-        "--content-only",
-        action="store_true",
-        help=(
-            "visa bara innehållsord (N-, V-, A- m.fl.; standard för --missing)"
-        ),
-    )
-    missing_filter.add_argument(
+    chapter_parser.add_argument(
         "--all-words",
         action="store_true",
         help="visa alla ord, även funktionsord (CONJ, PREP, artiklar, pronomen m.fl.)",
