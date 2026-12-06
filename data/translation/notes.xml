@@ -117,6 +117,16 @@
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n61-002-004-01" book="61" chapter="2" verse="4" type="variant" status="proposed" anchor="mörkrets hålor">
+  <TEXT>Vissa handskrifter har här σειραῖς, 'kedjor', i stället för σειροῖς, 'hålor'. Enligt dem störtades änglarna ner i mörkrets kedjor.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>σειραῖς ζόφου</READING>
+ </NOTE>
+ <NOTE id="n61-002-013-01" book="61" chapter="2" verse="13" type="variant" status="proposed" anchor="njuter av sina bedrägerier">
+  <TEXT>Vissa handskrifter har här ἀγάπαις, 'kärleksmåltider', i stället för ἀπάταις, 'bedrägerier'. Enligt dem är det vid kärleksmåltiderna som de festar tillsammans med er.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἐν ταῖς ἀγάπαις αὐτῶν</READING>
+ </NOTE>
  <NOTE id="n62-004-016-01" book="62" chapter="4" verse="16" type="comment" status="proposed" anchor="den kärlek som Gud har i oss">
   <TEXT>Grundtextens ἐν ἡμῖν kan också förstås som ’bland oss’ eller ’till oss’.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
