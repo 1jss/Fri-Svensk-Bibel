@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 85.
+Antal poster: 86.
 
 ## Termer
 
@@ -35,6 +35,7 @@ Antal poster: 85.
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. | Matt 6:24 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
+| metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11, Matt 1:12, Matt 1:17 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
 | praus | πραΰς | 4239 | ödmjuk | proposed | Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare. | Matt 5:5 |
 | prophetes | προφήτης | 4396 | profet | approved | Kärnterm enligt språkguiden. | guide §6 |
