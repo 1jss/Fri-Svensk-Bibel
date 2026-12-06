@@ -78,7 +78,8 @@ eller teologiska begrepp.
 **Vanliga moderniseringar.** `sade` → `sa`, `skedde` → `hände`,
 `svarade och sa` → `svarade`,
 `bättring` → `omvändelse`, `hylla` → `tillbe`, `skor` → `sandaler`,
-`sannerligen` → `Jag säger er sanningen` i amen-formeln, `ty` → `för`,
+`sannerligen` → `Jag säger dig/er sanningen` i amen-formeln; dubbelt amen
+återges `Jag säger verkligen sanningen till dig/er`, `ty` → `för`,
 `såsom` → `som`, `icke` → `inte`, pronomenet `eder` → `er`. `Messias` →
 `Kristus` utom när grekiskan har Μεσσίας och texten förklarar termen.
 `Guds son` → `Guds Son` som titel och `den Helige Ande` → `den helige Ande`.
