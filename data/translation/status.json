@@ -137,6 +137,13 @@
     "52:1": {
       "date": "2026-12-06",
       "status": "in_progress"
+    },
+    "64:1": {
+      "date": "2026-12-06",
+      "fsb_sha256": "bb118d080de1e5a451a9768999da719efbd3560088ed4538c386f285b5fd9b46",
+      "greek_sha256": "b9cb9b8830738ce499cd6bb13aea6d580ea6eb847be187b6019e4ba01f9ccb32",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
     }
   },
   "scope": "NT",
