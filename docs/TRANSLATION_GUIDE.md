@@ -1,6 +1,6 @@
 # Språkguide för Fri Svensk Bibel (FSB)
 
-**Status:** principdokument, version 0.5, 2026-12-06.
+**Status:** principdokument, version 0.6, 2026-12-06.
 **Gäller:** revision av Nya testamentet mot Nestle 1904.
 **Målgrupp:** en kompetent översättare, människa eller LLM-agent. Guiden är
 inte en nybörjarmanual i svenska.
@@ -79,10 +79,37 @@ eller teologiska begrepp.
 `svarade och sa` → `svarade`,
 `bättring` → `omvändelse`, `hylla` → `tillbe`, `skor` → `sandaler`,
 `sannerligen` → `Jag säger er sanningen` i amen-formeln, `ty` → `för`,
-`såsom` → `som`, `icke` → `inte`, `eder` → `er`. `Messias` → `Kristus` utom
-när grekiskan har Μεσσίας och texten förklarar termen. `Guds son` → `Guds Son`
-som titel och `den Helige Ande` → `den helige Ande`. Fasta uttryck finns i
-avsnitt 4.1.
+`såsom` → `som`, `icke` → `inte`, pronomenet `eder` → `er`. `Messias` →
+`Kristus` utom när grekiskan har Μεσσίας och texten förklarar termen.
+`Guds son` → `Guds Son` som titel och `den Helige Ande` → `den helige Ande`.
+Fasta uttryck finns i avsnitt 4.1.
+
+### 3.1 Arkaismer och biblisk stelhet
+
+Leta inte bara efter enskilda gamla ord. Leta också efter konstruktioner som är
+begripliga men inte naturliga i nutida svenska. Läs meningen högt och pröva om
+en vanlig svensk skulle säga den i en tidning.
+
+| Typ | Leta efter | Exempel | Modernare |
+|---|---|---|---|
+| Formella småord | `varmed`, `varom`, `fördenskull`, `likväl`, `sålunda`, `tillika` | `varmed ska det saltas?` | `vad ska man salta det med?` |
+| Stela nominal- och formelfraser | `få ... i sin ägo`, `giva till känna`, `vara i tillfälle` | `få jorden i sin ägo` | `ärva jorden` |
+| Bibliska verbformer | `hungrar och törstar` | `hungrar och törstar efter rättfärdighet` | `är hungriga och törstiga efter rättfärdighet` |
+| Bibliska imperativformer | `Gläd er` | `Gläd er och jubla` | `Var glada och jubla` |
+| Ogenomskinliga traditionalismer | `tinnar` | `templets tinnar` | `en avsats högt uppe på templet` |
+| Stelt ordval | `befäl om` | `ge sina änglar befäl om dig` | `ge sina änglar befallning om dig` |
+
+Byt formen, inte betydelsen. Om uttrycket bär en teologisk term, en konkret bild
+eller ett antikt mått ska det stå kvar och förklaras i stället.
+
+### 3.2 Sådant som inte ska moderniseras bort
+
+| Behåll | Skäl |
+|---|---|
+| `eder` i `infria dina eder` | Det är substantivet `ed` i plural, inte pronomenet `eder`. |
+| `sades` | Kan vara en normal passiv av `säga`; byt bara när formen känns stel i sammanhanget. |
+| `fullkomlig`, `rättfärdighet`, `nåd`, `helig` | Teologiska kärntermer. |
+| `Gehenna`, `skäppa`, `kvadrans`, `romersk mil` | Antika namn, mått och mynt som ska behållas och förklaras. |
 
 Stilråden i denna guide är riktlinjer. Översättaren bedömer själv hur de
 tillämpas i varje vers. Det finns ingen automatisk stilcheck för dessa råd.
@@ -286,14 +313,19 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 1. Läs den grekiska versen i sitt sammanhang.
 2. Jämför med FSB som svensk referens.
-3. Skriv en naturlig svensk version utifrån grekiskan.
-4. Kontrollera betydelse, namn, platser, siffror, negation och subjekt/objekt.
-5. Läs högt och förenkla där det behövs.
-6. Kontrollera terminologi och namn mot ordlistan.
-7. Ändra endast textinnehållet i `<VERS>`.
-8. Validera enligt [`ARBETSFLODE.md`](ARBETSFLODE.md).
-9. Dokumentera större principbeslut.
-10. Markera kapitlet som `self_checked` när kontrollen är klar.
+3. Kör `python3 scripts/wordstats.py chapter "<BOK> <KAP>" --format text` och
+   notera ovanliga ord samt skillnaden mot baslinjen. Listan är ett underlag;
+   byt bara ord när grekiskan och språkguiden stöder det.
+4. Skriv en naturlig svensk version utifrån grekiskan.
+5. Kontrollera betydelse, namn, platser, siffror, negation och subjekt/objekt.
+6. Läs högt, gör arkaismkontroll enligt §3.1 och förenkla där det behövs.
+7. Kör samma `wordstats.py chapter` med `--changes-only` och kontrollera att
+   inga oavsiktliga arkaismer eller nya udda ord har tillkommit.
+8. Kontrollera terminologi och namn mot ordlistan.
+9. Ändra endast textinnehållet i `<VERS>`.
+10. Validera enligt [`ARBETSFLODE.md`](ARBETSFLODE.md).
+11. Dokumentera större principbeslut.
+12. Markera kapitlet som `self_checked` när kontrollen är klar.
 
 ## 13. Kvalitetskrav
 
@@ -306,8 +338,11 @@ En vers är klar först när:
 - inga nya tolkningar eller förklaringar har lagts till,
 - texten är enkel och begriplig när den läses högt,
 - inga slanguttryck eller arkaismer har smugit in,
+- inga ålderdomliga småord som `varmed`, `varom`, `fördenskull`, `likväl` eller `sålunda` finns kvar,
+- inga stela nominal- eller formelfraser som `få ... i sin ägo` finns kvar,
 - den moderna basen och de fasta uttrycken i avsnitt 3–4.1 följs,
-- inga `sade`, `svarade och sa`, `ty`, `såsom`, `icke` eller `eder` finns kvar,
+- inga `sade`, `svarade och sa`, `ty`, `såsom` eller `icke` finns kvar,
+- pronomenet `eder` är utbytt mot `er`; substantivet `eder` (plural av `ed`) behålls,
 - `Messias`, `Guds Son` och `den helige Ande` följer term- och versalreglerna,
 - tal är utskrivna där det är naturligt,
 - terminologin är konsekvent,
@@ -316,6 +351,8 @@ En vers är klar först när:
 - inga talstreck eller semikolon finns kvar,
 - ordet `samt` inte används i stället för `och`,
 - citattecken följer talet över vers- och kapitelgränser enligt avsnitt 4,
+- kapitlet är kontrollerat med `wordstats.py chapter` före och `--changes-only`
+  efter, och kvarvarande ovanliga ord är medvetna val,
 - XML och citattecken är intakta.
 
 ## 14. Öppna frågor

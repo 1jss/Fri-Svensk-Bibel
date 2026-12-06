@@ -41,7 +41,61 @@ byter port och `--no-watch` stänger av den automatiska ombyggnaden. Servern
 har ingen inloggning och ska bara köras på ett betrott nät. Utseendet är
 hämtat från läsaren på `stighem.se/bibeln`.
 
-## 2. Ordlista
+## 2. Ordstatistik
+
+Ordstatistiken hjälper dig att hitta ovanliga och ålderdomliga ord och att
+följa moderniseringen mot baslinjen. Baslinjen är `FSB.xml` omedelbart före den
+grekiska revisionen. Revisionen anges i `data/translation/baseline.json` och
+läses från git, så ingen separat textkopia behöver underhållas. Verktyget
+ändrar aldrig bibeltexten.
+
+Kör kapitelvyn innan du skriver utkastet. Den visar ovanliga ord, deras
+percentil och skillnaden mot baslinjens kapitel:
+
+```sh
+python3 scripts/wordstats.py chapter "Matt 5" --format text
+```
+
+Kör samma vy med `--changes-only` efter ändringarna. Då syns vilka ord som
+faktiskt försvann och tillkom i kapitlet:
+
+```sh
+python3 scripts/wordstats.py chapter "Matt 5" --changes-only --format text
+```
+
+Hela bibeln eller bara Nya testamentet:
+
+```sh
+python3 scripts/wordstats.py report --format text
+python3 scripts/wordstats.py report --scope nt --format text
+python3 scripts/wordstats.py compare --scope nt --limit 30 --format text
+```
+
+Kapitelöversikt för pågående arbete:
+
+```sh
+python3 scripts/wordstats.py chapters --format text
+python3 scripts/wordstats.py chapters --book "Matteus" --all --format text
+```
+
+Språkguidens kända uppmärksamhetsord (`sade`, `ty`, `såsom`, `icke`, `samt`) med
+antal och kapitelreferenser:
+
+```sh
+python3 scripts/wordstats.py watch --format text
+python3 scripts/wordstats.py watch --scope nt --format text
+```
+
+`Perc.` är percentilen bland unika ord. Låg percentil betyder att ordet är
+ovanligt. `Bas` är antalet i baslinjens kapitel och `Δ` är ändringen. Använd
+listan som underlag tillsammans med språkguiden. Verktyget föreslår inga
+automatiska byten: nya ord kan vara korrekta facktermer, namn eller
+översättningsval och ska inte bytas bara för att de är ovanliga.
+
+Använd `--baseline-rev` eller `--baseline-file` om du tillfälligt vill jämföra
+mot en annan revision eller en sparad XML-fil.
+
+## 3. Ordlista
 
 Läs de ordlisteposter som förekommer i kapitlet:
 
@@ -71,7 +125,7 @@ mått och mynt som behöver ett beslut.
 Följ valda termer. Lägg till eller ändra en term med `glossary.py add` /
 `glossary.py edit` när något behöver beslutas.
 
-## 3. Ändra
+## 4. Ändra
 
 Skriv utkastet i `draft.json`:
 
@@ -106,7 +160,7 @@ python3 scripts/edit_chapter.py "Lukas 2" --patch patch.json
 hash, XML, att bara kapitlet ändras, notankare och validering. Det återställer
 FSB.xml om något misslyckas.
 
-## 4. Kontrollera
+## 5. Kontrollera
 
 Kapitelfiltrerad validering:
 
@@ -154,7 +208,7 @@ python3 scripts/notes.py validate
 python3 scripts/glossary.py chapter "Lukas 2" --missing
 ```
 
-## 5. Markera
+## 6. Markera
 
 Samma referenssyntax som `chapter.py`:
 
@@ -174,7 +228,7 @@ Statusar:
 Statusordningen är hård: `in_progress` → `self_checked`. Kapitlet är klart när
 det är `self_checked` och valideringen går igenom.
 
-## 6. Nästa
+## 7. Nästa
 
 ```sh
 python3 scripts/track.py
@@ -203,6 +257,7 @@ python3 scripts/notes.py edit n42-002-014-01 --status approved
 
 - `data/translation/glossary.tsv`
 - `data/translation/notes.tsv`
+- `data/translation/baseline.json` (baslinjerevision för `wordstats.py`)
 - `docs/GLOSSARY.md` (genererad, redigera inte)
 - `data/translation/notes.xml` (genererad)
 - `data/build/FSB_with_notes.xml` (genererad)
@@ -218,3 +273,4 @@ python3 scripts/notes.py edit n42-002-014-01 --status approved
   `rg --no-ignore` vid behov.
 - Stilguiden i [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md) är riktlinjer som
   översättaren själv bedömer. Det finns ingen automatisk stilcheck.
+  `wordstats.py` är ett analysstöd och föreslår inga byten.

@@ -1,0 +1,7 @@
+{
+  "revision": "7adb0d81502e6df930f04b6e7eca5be05911a78f",
+  "path": "data/bibles/FSB.xml",
+  "label": "FSB före grekisk revision",
+  "commit_date": "2026-12-05",
+  "description": "FSB.xml omedelbart före 3a17bdc, den första revisionen mot Nestle 1904 (Lukas 1)."
+}

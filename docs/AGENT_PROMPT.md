@@ -12,8 +12,11 @@ Läs först:
 - docs/ARBETSFLODE.md (arbetsordning och kommandon)
 - docs/NOTES_POLICY.md (när noter behövs)
 
-Följ arbetsflödet i docs/ARBETSFLODE.md. Läs kapitlet, kontrollera ordlistan,
-ändra bara versens text via patch och validera före self_checked.
+Följ arbetsflödet i docs/ARBETSFLODE.md. Läs kapitlet, kör
+`wordstats.py chapter "<BOK> <KAP>"` och kontrollera ordlistan innan du
+skriver. Efter ändringarna kör du `wordstats.py chapter "<BOK> <KAP>"
+--changes-only` för att se vilka ord som faktiskt försvann och tillkom. Ändra
+bara versens text via patch och validera före self_checked.
 
 Regler:
 - Ändra bara texten i <VERS>. Inga strukturella ändringar.
@@ -30,6 +33,11 @@ Regler:
   formulering, dokumentera alternativa läsarter som comment-not enligt
   docs/NOTES_POLICY.md.
 - Följ den moderna basen i guide §3 och de fasta uttrycken i §4.1.
+- Kör `python3 scripts/wordstats.py chapter "<BOK> <KAP>" --format text` före
+  utkastet och `--changes-only` efter ändringarna. Jämför mot baslinjen i
+  `data/translation/baseline.json`. `wordstats.py watch` visar språkguidens
+  kända arkaismer. Listorna är underlag, inte åtgärdslistor; verktyget föreslår
+  inga automatiska byten.
 - Stilguiden är riktlinjer som du själv bedömer. Det finns ingen automatisk
   stilcheck och ingen sådan ska införas.
 - Citattecken sätts bara kring ett sammanhängande tal, även över vers- och
@@ -52,5 +60,7 @@ kvarvarande osäkerheter.
 - Noter hanteras i `notes.tsv`, inte i verstexten.
 - Ordlistan är en beslutslogg, inte en automatisk översättare.
 - Modern bas och fasta uttryck enligt guide §3 och §4.1.
+- `wordstats.py chapter` körs före utkastet och `--changes-only` efter;
+  bytes bedöms mot grekiskan och språkguiden.
 - Tider, mått och mynt behålls i texten och förklaras i not.
 - Stil bedöms av översättaren. Ingen automatisk stilcheck.
