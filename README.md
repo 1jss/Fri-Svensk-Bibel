@@ -23,6 +23,27 @@ Arbeta kapitel för kapitel. Fullständig genomgång av läsning, patch,
 validering, status, ordlista och noter finns i
 [`docs/ARBETSFLODE.md`](docs/ARBETSFLODE.md).
 
+## Läsa på telefon
+
+Bygg en read-only HTML-utgåva och servera den bara på det lokala nätet:
+
+```sh
+npm run serve
+# eller: python3 scripts/serve.py
+```
+
+Skriptet skriver ut adresser som `http://air.local:8000/` och
+`http://192.168.x.x:8000/`. Öppna någon av dem i telefonens webbläsare.
+Startsidan går direkt till Matteusevangeliet 1. Byt bok och kapitel med
+knappen uppe till vänster; inställningsknappen byter textstorlek och tema.
+Sidan byggs om automatiskt när `data/bibles/FSB.xml` ändras.
+
+Utseendet är hämtat från läsaren på `stighem.se/bibeln`. Servern har ingen
+inloggning, visar bara genererad HTML och ska bara köras på ett betrott nät.
+Öppna inte porten mot internet. Genererade filer ligger i `data/build/html/`
+och checkas inte in. Använd `npm run build-html` om du bara vill bygga
+filerna.
+
 ## Dokumentation
 
 - [`docs/ARBETSFLODE.md`](docs/ARBETSFLODE.md) – arbetsflödet och alla

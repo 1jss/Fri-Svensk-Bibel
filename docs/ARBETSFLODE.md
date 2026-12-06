@@ -26,6 +26,21 @@ python3 scripts/chapter.py "Lukas 2" --xml
 `--xml` skriver ut rätt `<CHAPTER>`-block utan att formatera om det. Öppna
 inte `data/bibles/FSB.xml` direkt och ändra den aldrig för hand.
 
+### Läsa i webbläsare
+
+```sh
+python3 scripts/serve.py
+```
+
+Kommandot bygger en read-only HTML-utgåva i `data/build/html/` och startar en
+webbserver på det lokala nätet. Adressen skrivs ut, oftast som
+`http://air.local:8000/`. Startsidan går direkt till Matteusevangeliet 1, och
+bokväljaren uppe till vänster byter bok och kapitel. Sidan byggs om
+automatiskt när FSB.xml ändras. `--build-only` bygger bara filerna, `--port`
+byter port och `--no-watch` stänger av den automatiska ombyggnaden. Servern
+har ingen inloggning och ska bara köras på ett betrott nät. Utseendet är
+hämtat från läsaren på `stighem.se/bibeln`.
+
 ## 2. Ordlista
 
 Läs de ordlisteposter som förekommer i kapitlet:

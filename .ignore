@@ -1,2 +1,5 @@
 # Historik används bara vid behov; se docs/ARBETSFLODE.md.
 archive/
+
+# Genererad läsutgåva; byggs med scripts/serve.py.
+data/build/
