@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 103.
+Antal poster: 104.
 
 ## Termer
 
@@ -53,6 +53,7 @@ Antal poster: 103.
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19 |
 | porneia | πορνεία | 4202 | sexuell omoral | proposed | Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32. | Matt 5:32 |
 | praus | πραΰς | 4239 | ödmjuk | proposed | Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare. | Matt 5:5 |
+| presbyteros | πρεσβύτερος | 4245 | äldste / äldre | proposed | I 1 Pet 5:1 om församlingsledare (’de äldste’, ’en av de äldste’); i 5:5 om ålder (’de äldre’). | 1 Pet 5:1, 5:5 |
 | prophetes | προφήτης | 4396 | profet | approved | Kärnterm enligt språkguiden. | guide §6 |
 | psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26 |
 | pterygion | πτερύγιον | 4419 | avsats | proposed | Hög, utskjutande del av templet. Matt 4:5 använder ’avsats’; Lukas 4:9 är ännu inte harmoniserad. | Matt 4:5; Luk 4:9 |

@@ -168,9 +168,16 @@
     },
     "60:4": {
       "date": "2026-12-06",
-      "fsb_sha256": "ae813daa8045b3cf4e61d9b7f9f1f29d92d098340d00197b609a2c050b15007",
+      "fsb_sha256": "ae813daa8045b3cf4e61d9b7f9f1f29dd92d098340d00197b609a2c050b15007",
       "greek_sha256": "297083f5ca842d7d5cb573d8212aeabe507530b8dee05028335181c1d39f4435",
       "notes_sha256": "7505a45c37544b972037ae042d82dec4cdbcfe98c975a41844b39963c139b787",
+      "status": "self_checked"
+    },
+    "60:5": {
+      "date": "2026-12-06",
+      "fsb_sha256": "4df206e23f87679583eadf4e48a06fecf1c76a54cf880924fc5b72bdca38e55a",
+      "greek_sha256": "2ed9a539d04d507bd6f6fb475043ed89645ab761ad1277b846e2fd1f7a8c3392",
+      "notes_sha256": "7ac40c8ee9c3e03824d005c5e512b5de23cc57570f719b81801a19422a27349e",
       "status": "self_checked"
     },
     "61:1": {
