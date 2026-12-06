@@ -75,7 +75,8 @@ eller teologiska begrepp.
 - Lättläst betyder inte barnsligt eller platt. Behåll värdighet och tyngd där
   källan har det.
 
-**Vanliga moderniseringar.** `sade` → `sa`, `svarade och sa` → `svarade`,
+**Vanliga moderniseringar.** `sade` → `sa`, `skedde` → `hände`,
+`svarade och sa` → `svarade`,
 `bättring` → `omvändelse`, `hylla` → `tillbe`, `skor` → `sandaler`,
 `sannerligen` → `Jag säger er sanningen` i amen-formeln, `ty` → `för`,
 `såsom` → `som`, `icke` → `inte`, `eder` → `er`. `Messias` → `Kristus` utom
