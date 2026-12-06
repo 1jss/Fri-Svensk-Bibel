@@ -62,8 +62,9 @@ eller teologiska begrepp.
   källan har det.
 
 Stilråden i denna guide är riktlinjer. Översättaren bedömer själv hur de
-tillämpas i varje vers. Det finns ingen automatisk stilcheck och ingen sådan ska
-införas.
+tillämpas i varje vers. Det finns ingen automatisk stilcheck för dessa råd.
+Däremot kontrollerar valideringen mekaniska saker som XML, citatbalans och att
+en vers som börjar med litet `och` inte föregås av en punkt.
 
 ## 4. Ordval, namn och interpunktion
 
@@ -75,6 +76,10 @@ införas.
 - **Undvik talstreck och semikolon.** Använd punkt, kolon eller komma i
   stället.
 - **Undvik ordet `samt`.** Använd `och`.
+- **Meningar över versgränser.** Om en vers fortsätter föregående mening med
+  litet `och` ska föregående vers inte avslutas med punkt. Behåll `och` i nästa
+  vers och ta bort punkten. Exempel: Matteus 2:1 slutar utan punkt eftersom
+  2:2 börjar med `och sa`.
 
 ### Citattecken och tal över vers- och kapitelgränser
 

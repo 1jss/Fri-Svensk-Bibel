@@ -10,6 +10,8 @@ structural invariants that the project relies on:
 - verse numbering gaps and empty verses are reported
 - double quotation marks are balanced across each book; single quotes are
   balanced per chapter (warning)
+- a verse that starts with lowercase ``och`` does not follow a verse ending
+  with a period (warning)
 
 By default only ``data/bibles/FSB.xml`` is validated. With ``--include-1917``
 the fixed 1917 reference is parsed as before, its verse keys are compared with
@@ -42,6 +44,7 @@ from collections import Counter
 from pathlib import Path
 
 from biblelib import (
+    continuation_issues,
     double_quote_status,
     load_dataset,
     quote_issues,
@@ -73,6 +76,8 @@ class Result:
         self.root: ET.Element | None = None
         # Chapter quote diagnostics keyed by (book number, chapter number).
         self.quote_details: dict[tuple[int, int], list[dict]] = {}
+        # Continuation diagnostics keyed by the previous verse's chapter.
+        self.continuation_details: dict[tuple[int, int], list[dict]] = {}
 
     def error(self, message: str) -> None:
         self.errors.append(message)
@@ -172,6 +177,16 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
                     issue["balanced"] = True
                     issue["unclosed_from"] = None
 
+        for issue in continuation_issues(book_chapters):
+            if not issue["fixable"]:
+                # Question marks and exclamation marks can belong to a quoted
+                # sentence inside a larger continuation. They need a human
+                # decision and are only reported by fix_continuations.py.
+                continue
+            result.continuation_details.setdefault(
+                (number, issue["chapter"]), []
+            ).append(issue)
+
         if chapter_numbers and chapter_numbers != list(range(1, max(chapter_numbers) + 1)):
             missing = sorted(set(range(1, max(chapter_numbers) + 1)) - set(chapter_numbers))
             result.error(f"book {number} has chapter gaps: {missing}")
@@ -252,6 +267,50 @@ def quote_balance(result: Result) -> None:
         for issue in issues:
             if not issue["balanced"]:
                 result.warn(_quote_warning(book_label, chapter, issue))
+
+
+PUNCTUATION_LABELS = {
+    ".": "period",
+    "!": "exclamation mark",
+    "?": "question mark",
+}
+
+
+def _continuation_warning(book_number: int, issue: dict) -> str:
+    previous = (
+        f"book {book_number} chapter {issue['chapter']} verse {issue['verse']}"
+    )
+    if issue["next_chapter"] == issue["chapter"]:
+        following = f"verse {issue['next_verse']}"
+    else:
+        following = (
+            f"book {book_number} chapter {issue['next_chapter']} "
+            f"verse {issue['next_verse']}"
+        )
+    label = PUNCTUATION_LABELS.get(
+        issue["punctuation"], repr(issue["punctuation"])
+    )
+    article = "an" if issue["punctuation"] == "!" else "a"
+    return (
+        f"{previous}: sentence continues in {following} with \"och\" "
+        f"but ends with {article} {label}"
+    )
+
+
+def continuation_warnings(result: Result) -> None:
+    """Warn when a verse ends with a period before a lowercase ``och``.
+
+    A lowercase ``och`` at the start of a verse marks a continued sentence, so
+    the previous verse must not end with a period. The preferred fix is to
+    remove the period and keep ``och``. Question marks and exclamation marks are
+    left to ``fix_continuations.py`` because they can be part of a quoted
+    sentence inside a larger continuation.
+    """
+    if result.root is None:
+        return
+    for (number, _chapter), issues in sorted(result.continuation_details.items()):
+        for issue in issues:
+            result.warn(_continuation_warning(number, issue))
 
 
 def compare(fsb: Result, ref: Result) -> None:
@@ -365,6 +424,17 @@ def filter_result(result: Result, book_number: int, chapter: int) -> Result:
         for key, details in result.quote_details.items()
         if key == (book_number, chapter)
     }
+    filtered.continuation_details = {}
+    for (number, issue_chapter), details in result.continuation_details.items():
+        if number != book_number:
+            continue
+        kept = [
+            issue
+            for issue in details
+            if issue_chapter == chapter or issue["next_chapter"] == chapter
+        ]
+        if kept:
+            filtered.continuation_details[(number, issue_chapter)] = kept
     filtered.errors = [message for message in result.errors if keep(message)]
     filtered.warnings = [message for message in result.warnings if keep(message)]
     return filtered
@@ -425,6 +495,24 @@ def quote_payload(result: Result) -> list[dict]:
     return rows
 
 
+def continuation_payload(result: Result) -> list[dict]:
+    """Return per-chapter continuation diagnostics for the JSON details view."""
+    names = _book_names(result)
+    rows: list[dict] = []
+    for (book_number, chapter), issues in sorted(
+        result.continuation_details.items()
+    ):
+        for issue in issues:
+            rows.append(
+                {
+                    "book": book_number,
+                    "book_name": names.get(book_number, str(book_number)),
+                    **issue,
+                }
+            )
+    return rows
+
+
 def result_payload(
     result: Result,
     details: bool = False,
@@ -449,6 +537,7 @@ def result_payload(
         payload["error_messages"] = result.errors
         payload["warning_messages"] = result.warnings
         payload["quotes"] = quote_payload(result)
+        payload["continuations"] = continuation_payload(result)
     return payload
 
 
@@ -630,6 +719,7 @@ def main() -> int:
 
     fsb = parse_file("FSB", FSB_PATH)
     quote_balance(fsb)
+    continuation_warnings(fsb)
 
     ref = None
     if args.include_1917:
@@ -649,6 +739,7 @@ def main() -> int:
                 print(f"validate: {baseline_error}", file=sys.stderr)
             return 1
         quote_balance(baseline)
+        continuation_warnings(baseline)
         if args.include_1917:
             baseline_ref, baseline_error = load_head_ref()
             if baseline_error is not None:

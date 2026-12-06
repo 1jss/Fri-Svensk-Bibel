@@ -276,6 +276,71 @@ def split_verse_reference(value: str) -> tuple[str, int, int]:
 
 QUOTE_TYPES = (('"', "double"), ("'", "single"))
 
+# A verse that continues a sentence starts with a lowercase letter. The check
+# below is deliberately limited to ``och``; other lowercase continuations need
+# a different rewrite and are not fixed automatically.
+CONTINUATION_MARKER = re.compile(r"^och\b", re.UNICODE)
+SENTENCE_END = re.compile(r"([.!?])([\"'”’»)\]]*)$")
+
+
+def continuation_issues(
+    chapters: Iterable[tuple[int, dict[int, str]]],
+) -> list[dict]:
+    """Return verse pairs where a sentence continues with lowercase ``och``.
+
+    The project convention is that a sentence which continues in the next verse
+    starts with a lowercase letter there. If the previous verse still ends with
+    sentence punctuation, the punctuation contradicts the continuation.
+
+    The check is limited to ``och`` so that lists and other continuations are
+    not rewritten automatically. Each entry contains the previous and next
+    verse location, the marker, the ending punctuation and any closing quote or
+    bracket after it. ``fixable`` is true when the punctuation is a period; the
+    preferred fix is to remove it and keep ``och`` at the start of the next
+    verse.
+    """
+    flat: list[tuple[int, int, str]] = []
+    for chapter_number, verses in chapters:
+        for verse_number in sorted(verses):
+            text = (verses[verse_number] or "").strip()
+            if text:
+                flat.append((chapter_number, verse_number, text))
+
+    issues: list[dict] = []
+    for (chapter, verse, text), (next_chapter, next_verse, next_text) in zip(
+        flat, flat[1:]
+    ):
+        if not CONTINUATION_MARKER.match(next_text):
+            continue
+        match = SENTENCE_END.search(text)
+        if not match:
+            continue
+        punctuation, closing = match.group(1), match.group(2)
+        issues.append(
+            {
+                "chapter": chapter,
+                "verse": verse,
+                "next_chapter": next_chapter,
+                "next_verse": next_verse,
+                "marker": "och",
+                "punctuation": punctuation,
+                "closing": closing,
+                "fixable": punctuation == ".",
+            }
+        )
+    return issues
+
+
+def remove_final_period(text: str) -> str:
+    """Remove a sentence-ending period, preserving closing quotes and spacing."""
+    stripped = text.rstrip()
+    trailing = text[len(stripped):]
+    match = SENTENCE_END.search(stripped)
+    if not match or match.group(1) != ".":
+        return text
+    without_period = stripped[: match.start(1)] + match.group(2)
+    return without_period + trailing
+
 
 def quote_issues(verses: dict[int, str]) -> list[dict]:
     """Return quotation-mark diagnostics per quote type for one chapter.

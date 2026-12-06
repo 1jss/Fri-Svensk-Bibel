@@ -120,6 +120,21 @@ kapitelgränser. `--chapter` är en snabb vy under arbetet. Kör alltid hela
 valideringen utan `--chapter`, gärna med `--baseline`, före `self_checked`, så
 att globala fel inte kan döljas.
 
+Valideringen varnar också när en vers börjar med litet `och` men föregående
+vers slutar med punkt. En sådan vers fortsätter nästa mening, och föregående
+vers ska då inte avslutas. Kontrollera hela bibeln och rätta perioderna
+automatiskt:
+
+```sh
+python3 scripts/fix_continuations.py --format text
+python3 scripts/fix_continuations.py --apply --format text
+```
+
+Första kommandot är en provkörning. `--apply` tar bort slutpunkten men behåller
+`och` i nästa vers. Frågetecken och utropstecken lämnas för manuell bedömning;
+verktyget listar dem separat. Verktyget validerar och rullar tillbaka om något
+går fel. Använd `--details` för att lista varje ändrad vers.
+
 Valideringen omfattar som standard bara FSB. 1917 ingår inte. Använd
 `--include-1917` bara när referensen uttryckligen behövs.
 

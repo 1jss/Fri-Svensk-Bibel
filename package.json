@@ -13,6 +13,7 @@
     "build-html": "python3 scripts/serve.py --build-only",
     "edit-chapter": "python3 scripts/edit_chapter.py",
     "make-patch": "python3 scripts/make_patch.py",
+    "fix-continuations": "python3 scripts/fix_continuations.py",
     "track": "python3 scripts/track.py",
     "status": "python3 scripts/track.py",
     "glossary": "python3 scripts/glossary.py",
