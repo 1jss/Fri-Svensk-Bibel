@@ -29,6 +29,7 @@ Regler:
 - Behåll hellre ambiguitet som finns i grundtexten. När svenskan kräver en
   formulering, dokumentera alternativa läsarter som comment-not enligt
   docs/NOTES_POLICY.md.
+- Följ den moderna basen i guide §3 och de fasta uttrycken i §4.1.
 - Stilguiden är riktlinjer som du själv bedömer. Det finns ingen automatisk
   stilcheck och ingen sådan ska införas.
 - Citattecken sätts bara kring ett sammanhängande tal, även över vers- och
@@ -50,4 +51,6 @@ kvarvarande osäkerheter.
   börjar med liten bokstav.
 - Noter hanteras i `notes.tsv`, inte i verstexten.
 - Ordlistan är en beslutslogg, inte en automatisk översättare.
+- Modern bas och fasta uttryck enligt guide §3 och §4.1.
+- Tider, mått och mynt behålls i texten och förklaras i not.
 - Stil bedöms av översättaren. Ingen automatisk stilcheck.

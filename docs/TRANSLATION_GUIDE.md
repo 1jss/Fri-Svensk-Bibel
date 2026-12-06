@@ -1,6 +1,6 @@
 # Språkguide för Fri Svensk Bibel (FSB)
 
-**Status:** principdokument, version 0.4, 2026-12-05.
+**Status:** principdokument, version 0.5, 2026-12-06.
 **Gäller:** revision av Nya testamentet mot Nestle 1904.
 **Målgrupp:** en kompetent översättare, människa eller LLM-agent. Guiden är
 inte en nybörjarmanual i svenska.
@@ -44,15 +44,22 @@ eller teologiska begrepp.
 
 ## 3. Språklig nivå
 
-**Enkel och lättläst.**
+**Modern bas med variation. Enkel och lättläst.**
 
-- Använd korta meningar och vanliga ord.
-- Dela långa meningar när det behövs.
-- **Släktkedjor och listor.** Upprepade kedjor som `son till ...` får behållas
-  som en lista. Dela inte en kedja som fortsätter över en versgräns i
-  meningsfragment. Använd hellre kommatecken eller listformat när kedjan
-  fortsätter. Harmonisera inte släktregister med parallellställen. Detta är en
-  riktlinje, inte en fast regel.
+- Grunden är nutida svenska: modern ortografi, ordföljd och idiom. Arkaismer,
+  kanslispråk och grekiska eller semitiska konstruktioner som inte fungerar på
+  svenska skrivs om.
+- Modernisera formen, inte betydelsen. Behåll teologiska kärntermer, egennamn,
+  konkreta bilder och ambiguitet.
+- Använd korta meningar och vanliga ord. En huvudhandling per mening. Dela
+  grekiska participkedjor och genitivus absolutus.
+- Variera meningslängd och inledning. Undvik att tre meningar i rad börjar med
+  `Då`, `Och` eller `Men`. Variationen ska följa genre och sammanhang.
+- Anpassa rytmen efter genre: berättelse är kort och rörlig, lära är klar och
+  direkt, poesi får behålla rytm och bildspråk, brev behåller logiska bindeord.
+- **Släktkedjor och listor.** Använd `X fick Y` och `X fick Y med Z` i
+  släktkedjor. Dela inte en kedja som fortsätter över en versgräns i
+  meningsfragment. Harmonisera inte släktregister med parallellställen.
 - Undvik krångliga bisatskedjor och tunga nominaliseringar.
 - Läs texten högt. Om en vanlig läsare stakar sig är den inte klar.
 - Undvik slang, modeord, arkaismer och akademisk jargong.
@@ -67,6 +74,14 @@ eller teologiska begrepp.
 - Poesi får behålla rytm och bildspråk, men ska fortfarande vara begriplig.
 - Lättläst betyder inte barnsligt eller platt. Behåll värdighet och tyngd där
   källan har det.
+
+**Vanliga moderniseringar.** `sade` → `sa`, `svarade och sa` → `svarade`,
+`bättring` → `omvändelse`, `hylla` → `tillbe`, `skor` → `sandaler`,
+`sannerligen` → `Jag säger er sanningen` i amen-formeln, `ty` → `för`,
+`såsom` → `som`, `icke` → `inte`, `eder` → `er`. `Messias` → `Kristus` utom
+när grekiskan har Μεσσίας och texten förklarar termen. `Guds son` → `Guds Son`
+som titel och `den Helige Ande` → `den helige Ande`. Fasta uttryck finns i
+avsnitt 4.1.
 
 Stilråden i denna guide är riktlinjer. Översättaren bedömer själv hur de
 tillämpas i varje vers. Det finns ingen automatisk stilcheck för dessa råd.
@@ -86,7 +101,27 @@ en vers som börjar med litet `och` inte föregås av en punkt.
 - **Meningar över versgränser.** Om en vers fortsätter föregående mening med
   litet `och` ska föregående vers inte avslutas med punkt. Behåll `och` i nästa
   vers och ta bort punkten. Exempel: Matteus 2:1 slutar utan punkt eftersom
-  2:2 börjar med `och sa`.
+  2:2 börjar med `och sa`, och 2:19 avslutas utan punkt eftersom 2:20 börjar
+  med `och sa`.
+- **Tal.** Skriv ut tal med bokstäver när det är naturligt, även antal dagar
+  och år: `fjorton generationer`, `två år`, `fyrtio dagar`. Siffror kan
+  användas för stora summar och i noter. Var konsekvent inom en enhet.
+
+### Fasta uttryck
+
+Följ dessa formler konsekvent och harmonisera inte parallellställen. Variation
+får inte bryta en formel.
+
+| Funktion | Svenskt uttryck | Exempel |
+|---|---|---|
+| Släktkedja | `X fick Y`; `X fick Y med Z` | Matt 1:2–6 |
+| Deportation | `deportationen till Babylon` | Matt 1:11–12, 1:17 |
+| Ängel och Ande | `Herrens ängel`; `den helige Ande`; `Guds Ande` | Matt 1:20; 3:11, 3:16 |
+| Riket | `himmelriket`; `Guds rike` | Matt 3:2; 12:28 |
+| Omvändelse och tillbedjan | `Omvänd er`; `tillbe` | Matt 3:2; 2:2, 2:8, 2:11 |
+| Uppfyllelse | `för att det som Herren hade sagt genom profeten skulle uppfyllas`; `Då uppfylldes det som var sagt genom …` | Matt 1:22; 2:17 |
+| Citat och tal | `Det står:`; `Jag säger er sanningen:` | Matt 4:4; 5:18 |
+| Svar och titlar | `svarade`; `Davids son`; `Människosonen` | Matt 3:15; 1:1; 8:20 |
 
 ### Citattecken och tal över vers- och kapitelgränser
 
@@ -172,6 +207,12 @@ får namnet en konsekvent translitterering, och valet dokumenteras i ordlistan.
 kan behövas är `Ituréen`, `Trakonitis` och `Kainam`. Ordlistan är projektets
 beslutslogg för sådana val. Gamla namn-genitiver undviks; se avsnitt 4.
 
+Nytestamentliga namn följer grekiskans form i Nestle 1904 och etablerat
+svenskt bruk, inte hebreiska eller engelska former. Exempel: `Peres`, `Sera`,
+`Jekonja`, `Sorobabel`; `Judeen`, `Betlehem`, `Nasaret`. Behåll grundtextens
+beteckning vid omskrivningar, t.ex. `Urias hustru` (Matt 1:6). Fullständig
+lista finns i ordlistan.
+
 Gudsbeteckningar:
 
 - `Gud` om Israels Gud; `gudar` om andra gudar
@@ -179,7 +220,12 @@ Gudsbeteckningar:
 - `Fadern`, `Sonen`, `Anden` och `Ordet` som titlar
 - `den helige Ande` som enhetlig form
 
-Var konsekvent med versaler. Gemener används för vanliga substantiv.
+Var konsekvent med versaler. `Guds Son` och `min älskade Son` är
+kristologiska titlar och skrivs med versal; `Davids son` skrivs med gemen.
+`den helige Ande` har gemen `helige` och versal `Ande`. `himmelriket` är ett
+ord med gemen; `Guds rike` har versal `Guds`. I GT-citat kan `son` vara gemen
+när det inte är en kristologisk titel, t.ex. Matt 2:15. Gemener används annars
+för vanliga substantiv.
 
 ## 8. Inkluderande språk
 
@@ -201,6 +247,10 @@ Utgå från grekiskan och kontexten.
 - Räkna inte om `aln` till meter eller `talent` till kilo i versen.
 - Modernisera tidsuttryck när det är naturligt, t.ex. `morgondagen` →
   `imorgon`.
+- Behåll antika tidsangivelser i texten, t.ex. `tredje timmen`. Förklara i en
+  not vilken västerländsk klocktid uttrycket motsvarar, t.ex. att tredje
+  timmen motsvarar ungefär klockan nio. Räkna inte om tiden i versen, på samma
+  sätt som mått och mynt behålls.
 - Behåll tomma versnummer.
 - Fyll inte ut tomma verser från andra handskrifter eller översättningar.
 - Viktiga textvarianter kan markeras i fotnot. Format och policy finns i
@@ -212,7 +262,7 @@ Fotnoter ska vara sparsamma och användas för sådant som läsaren inte rimlige
 kan förstå utan hjälp:
 
 - viktiga textvarianter,
-- antika mått och mynt,
+- antika mått, mynt och tidsangivelser,
 - ordlekar eller ord som inte kan återges,
 - kulturella eller historiska upplysningar som behövs för förståelsen,
 - översättningsosäkerhet eller alternativa läsarter som läsaren bör se
@@ -255,6 +305,10 @@ En vers är klar först när:
 - inga nya tolkningar eller förklaringar har lagts till,
 - texten är enkel och begriplig när den läses högt,
 - inga slanguttryck eller arkaismer har smugit in,
+- den moderna basen och de fasta uttrycken i avsnitt 3–4.1 följs,
+- inga `sade`, `svarade och sa`, `ty`, `såsom`, `icke` eller `eder` finns kvar,
+- `Messias`, `Guds Son` och `den helige Ande` följer term- och versalreglerna,
+- tal är utskrivna där det är naturligt,
 - terminologin är konsekvent,
 - inga gamla namn-genitiver finns kvar,
 - inga onödiga sammansättningar finns kvar,
