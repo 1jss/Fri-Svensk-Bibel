@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 87.
+Antal poster: 89.
 
 ## Termer
 
@@ -124,4 +124,6 @@ Antal poster: 87.
 
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| besudla |  |  | smutsa ner / nedsmutsad | approved | Ålderdomligt besudla moderniseras: besudlar → smutsar ner, besudlad → nedsmutsad. | guide §3.1; Judas 1:8,23 |
 | samt |  |  | och | approved | Använd och i stället för samt. | guide §4 |
+| smada |  |  | håna / hån / hånfull | approved | Ålderdomligt smäda moderniseras: smäda → håna, smädar → hånar, smädande → hånfull; smädelse → hån, smädare → hånare, smädligt → hånfullt. | guide §3.1; Judas 1:8–10 |
