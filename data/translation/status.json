@@ -72,10 +72,10 @@
       "status": "self_checked"
     },
     "40:4": {
-      "date": "2026-12-05",
-      "fsb_sha256": "3cec0b04656f4ee849226d82a4e886b0f39bfe2581d45750b40b94f6b0a6ae8a",
+      "date": "2026-12-06",
+      "fsb_sha256": "911f3766fd6c30c9eb98b0783e149de6ebb7983f86afa125ca57d5a5d2d46b4b",
       "greek_sha256": "556737d05c5e1a661cfb70aabfa885c0d8e1df7b0c91386c7cc8b848cd3fba4e",
-      "notes_sha256": "b13820ae4ad24ac3ac69e5c17b886d79e17e10b903ae31cf4837384f48346343",
+      "notes_sha256": "edca23ac8e7fff495e5ea157aed96d18784406b88de123a28be465d86b1582ad",
       "status": "self_checked"
     },
     "40:5": {
