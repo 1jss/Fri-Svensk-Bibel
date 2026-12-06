@@ -56,6 +56,13 @@ eller teologiska begrepp.
 - Undvik krångliga bisatskedjor och tunga nominaliseringar.
 - Läs texten högt. Om en vanlig läsare stakar sig är den inte klar.
 - Undvik slang, modeord, arkaismer och akademisk jargong.
+- **Att-sats i stället för formell infinitivkonstruktion.** Skriv `han såg att
+  folket kom` hellre än `han såg folket komma` när infinitivkonstruktionen
+  känns stel eller ålderdomlig.
+- **Relativsats i stället för participattribut.** Skriv hellre `vreden som
+  kommer` än `den kommande vreden` när participformen känns stel eller
+  ålderdomlig. Undvik tunga participattribut som härmar engelskans
+  presensparticip.
 - Direkt tal får vara naturligt och levande, men inte slangartat.
 - Poesi får behålla rytm och bildspråk, men ska fortfarande vara begriplig.
 - Lättläst betyder inte barnsligt eller platt. Behåll värdighet och tyngd där
