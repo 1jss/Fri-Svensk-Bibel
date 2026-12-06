@@ -7,6 +7,7 @@ användas, ändras och spridas utan attributionskrav.
 
 - `data/bibles/FSB.xml` – kanonisk FSB-text, 66 böcker och 31 168 verser.
 - `data/greek/` – Nestle 1904, ordnivå och versnivå.
+- `data/hebrew/` – UXLC (Leningradcodex), ordnivå och versnivå.
 - `data/translation/` – status, ordlista och noter.
 - `archive/` – historik och äldre verktyg. Inte aktivt arbetsmaterial.
 
@@ -16,6 +17,7 @@ Läs ett kapitel och kontrollera projektet:
 
 ```sh
 python3 scripts/chapter.py "Matt 1"
+python3 scripts/chapter.py "Ps 1" --hebrew
 python3 scripts/wordstats.py chapter "Matt 1" --format text
 python3 scripts/validate.py --json
 ```
@@ -59,6 +61,8 @@ filerna.
 - [`data/translation/README.md`](data/translation/README.md) – datafilerna.
 - [`data/greek/README.md`](data/greek/README.md) – källa och format för
   Nestle 1904.
+- [`data/hebrew/README.md`](data/hebrew/README.md) – källa och format för
+  UXLC.
 - `archive/project-history/` – projekthistorik. Läs bara vid behov.
 
 ## Licens

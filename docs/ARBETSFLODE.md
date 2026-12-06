@@ -26,6 +26,19 @@ python3 scripts/chapter.py "Lukas 2" --xml
 `--xml` skriver ut rätt `<CHAPTER>`-block utan att formatera om det. Öppna
 inte `data/bibles/FSB.xml` direkt och ändra den aldrig för hand.
 
+### Läsa GT med hebreisk grundtext
+
+Gamla testamentet läses mot UXLC (Leningradcodex):
+
+```sh
+python3 scripts/chapter.py "Ps 1" --hebrew
+```
+
+`--hebrew` visar `HB`-rader. Källa, format och versnumrering finns i
+[`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
+numrering skiljer sig i några böcker; jämför med
+`python3 scripts/parse_hebrew.py --details`.
+
 ### Läsa i webbläsare
 
 ```sh

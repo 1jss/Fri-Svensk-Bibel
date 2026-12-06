@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Read one Bible chapter with Nestle 1904, FSB and notes.
+"""Read one Bible chapter with the original-language text, FSB and notes.
 
-Output format: ``text`` when stdout is a terminal, ``json`` when stdout is
-piped or redirected. Use ``--format text`` or ``--format json`` to force a
-format. JSON output is always valid, machine-readable JSON on stdout.
+The New Testament uses Nestle 1904. The Old Testament uses the Unicode/XML
+Leningrad Codex (UXLC); pass ``--hebrew`` to include it. Output format is
+``text`` when stdout is a terminal and ``json`` when stdout is piped or
+redirected. Use ``--format text`` or ``--format json`` to force a format. JSON
+output is always valid, machine-readable JSON on stdout.
 
 Examples:
     python3 scripts/chapter.py "Matt 1"
     python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
+    python3 scripts/chapter.py "Ps 1" --hebrew
     python3 scripts/chapter.py "Matt 1" --format text
     python3 scripts/chapter.py "Matt 1" --xml
     python3 scripts/chapter.py "Matt 1" --format json | python3 -m json.tool
@@ -39,6 +42,12 @@ from biblelib import (
     split_reference,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
+
+
+HEBREW_VERSIFICATION_WARNINGS = {
+    29: "Joel: svensk 3 motsvarar hebreisk 4; hebreisk 3 motsvarar svensk 2:28–32.",
+    39: "Malaki: svensk 4 motsvarar hebreisk 3:19–24.",
+}
 
 
 def default_format() -> str:
@@ -100,8 +109,10 @@ def build_payload(
     verse_numbers: list[int],
     fsb_map: dict[int, str],
     greek_map: dict[int, str],
+    hebrew_map: dict[int, str],
     morph: dict[int, list[tuple[str, str, str, str]]],
     include_morph: bool,
+    include_hebrew: bool,
     notes_rows: list[dict[str, str]],
     warnings: list[str],
 ) -> dict:
@@ -132,6 +143,9 @@ def build_payload(
             "fsb_present": verse in fsb_map,
             "fsb_empty": verse in fsb_map and not fsb_map[verse].strip(),
         }
+        if include_hebrew:
+            item["hebrew"] = hebrew_map.get(verse)
+            item["hebrew_present"] = verse in hebrew_map
         notes = notes_by_verse.get(verse)
         if notes:
             item["notes"] = notes
@@ -188,10 +202,14 @@ def render_text(data: dict) -> str:
         lines.append("")
         lines.append(f"{chapter}:{verse}")
         if item["greek"] is None:
-            greek_display = "– (saknas i Nestle 1904)"
+            if item.get("hebrew") is None:
+                lines.append(
+                    text_block("GR", "– (saknas i Nestle 1904)", width)
+                )
         else:
-            greek_display = item["greek"]
-        lines.append(text_block("GR", greek_display, width))
+            lines.append(text_block("GR", item["greek"], width))
+        if item.get("hebrew") is not None:
+            lines.append(text_block("HB", item["hebrew"], width))
         if item["fsb"] is None:
             fsb_display = "– (saknas i FSB)"
         elif item["fsb_empty"]:
@@ -223,12 +241,12 @@ def render_text(data: dict) -> str:
 def main() -> int:
     parser = JsonArgumentParser(
         tool="chapter",
-        description="Läs ett kapitel med Nestle 1904, FSB och noter.",
+        description="Läs ett kapitel med grundtext, FSB och noter.",
         epilog=(
             "Standard: text när stdout är en terminal, annars JSON (lämpat för "
             "piping). Använd --format text eller --format json för att tvinga "
-            "fram ett format. Exempel: python3 scripts/chapter.py 'Matt 1' "
-            "--verses 1-4 --morph"
+            "fram ett format. NT använder Nestle 1904; GT använder UXLC med "
+            "--hebrew. Exempel: python3 scripts/chapter.py 'Ps 1' --hebrew"
         ),
     )
     parser.add_argument(
@@ -250,6 +268,11 @@ def main() -> int:
         "--morph",
         action="store_true",
         help="inkludera ord-för-ord-morfologi",
+    )
+    parser.add_argument(
+        "--hebrew",
+        action="store_true",
+        help="inkludera hebreisk grundtext (UXLC) för Gamla testamentet",
     )
     parser.add_argument(
         "--xml",
@@ -280,11 +303,11 @@ def main() -> int:
         )
 
     if args.xml:
-        if args.verses or args.morph:
+        if args.verses or args.morph or args.hebrew:
             return emit_failure(
                 "chapter",
                 "usage_error",
-                "--xml kan inte kombineras med --verses eller --morph",
+                "--xml kan inte kombineras med --verses, --morph eller --hebrew",
             )
         try:
             print(raw_chapter_xml(book.number, chapter))
@@ -294,7 +317,10 @@ def main() -> int:
 
     fsb_map = chapter_verse_map(book, chapter)
     greek_map = dataset.greek.get((book.number, chapter), {})
+    hebrew_map = dataset.hebrew.get((book.number, chapter), {})
     verse_numbers = sorted(set(fsb_map) | set(greek_map))
+    if args.hebrew:
+        verse_numbers = sorted(set(verse_numbers) | set(hebrew_map))
     if args.verses:
         try:
             verse_numbers = parse_verses(args.verses, verse_numbers)
@@ -306,6 +332,19 @@ def main() -> int:
         )
 
     warnings: list[str] = []
+    if args.hebrew and book.number <= 39:
+        if book.number in HEBREW_VERSIFICATION_WARNINGS:
+            warnings.append(HEBREW_VERSIFICATION_WARNINGS[book.number])
+        elif not hebrew_map:
+            warnings.append(
+                f"Hebreisk text saknas för {book.swedish_name} {chapter}; "
+                "kontrollera versnumreringen."
+            )
+        elif set(fsb_map) != set(hebrew_map):
+            warnings.append(
+                f"Hebreisk och svensk versnumrering skiljer sig i "
+                f"{book.swedish_name} {chapter}; HB-raderna kan avse andra verser."
+            )
     try:
         notes_rows = load_notes()
     except ValueError as exc:
@@ -329,8 +368,10 @@ def main() -> int:
         verse_numbers,
         fsb_map,
         greek_map,
+        hebrew_map,
         morph,
         args.morph,
+        args.hebrew,
         notes_rows,
         warnings,
     )

@@ -1,0 +1,28 @@
+Unicode/XML Leningrad Codex (UXLC 2.6)
+======================================
+
+All biblical Hebrew text, in any format, may be viewed or copied without
+restriction. Citation of the source is appreciated:
+
+  Unicode/XML Leningrad Codex: UXLC 2.6 (27.7), Tanach.us Inc.,
+  West Redding, CT, USA, Oct 2026.
+
+The official Tanach.xml.zip also contains images, pages, fonts and the
+look-and-feel of the tanach.us site. Those files are copyrighted by their
+respective owners and are not included here. Only the biblical text has been
+extracted.
+
+The underlying Westminster Leningrad Codex (WLC 4.20) is described by the
+J. Alan Groves Center for Advanced Biblical Research as public domain. The
+WLC morphology and syntax datasets are separate works with their own
+licenses and are not included here.
+
+Source:
+https://www.tanach.us/Books/Tanach.xml.zip
+SHA-256: 423469bdcc4bfe36d7666f8e76fbd02c1674d77469093c06cee9779c0fba83e3
+Version: UXLC 2.6, build 27.7, 18 Oct 2026.
+
+Attribution:
+- Shemu'el ben Ya'akov and Aharon ben-Mosheh ben-Asher, Leningrad Codex.
+- Christopher V. Kimball, Tanach.us Inc., UXLC transcription.
+- The J. Alan Groves Center for Advanced Biblical Research, WLC 4.20.

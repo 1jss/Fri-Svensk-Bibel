@@ -5,3 +5,8 @@
 # documented SHA-256 checksum stays valid. Trailing tabs are part of the
 # seven-field format, so do not report them as whitespace errors.
 data/greek/nestle1904-morph.tsv -text -whitespace
+
+# Vendored Hebrew source: preserve the exact bytes so the documented
+# SHA-256 checksums stay valid. The files are generated with LF.
+data/hebrew/uxlc-words.tsv -text -whitespace
+data/hebrew/uxlc-verses.tsv -text -whitespace

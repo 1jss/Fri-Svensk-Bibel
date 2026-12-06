@@ -6,3 +6,7 @@ temp_context.xml
 data/build/
 __pycache__/
 *.pyc
+
+# The official UXLC zip contains copyrighted non-text files. Download it
+# outside the repository or keep it ignored here.
+data/hebrew/*.zip

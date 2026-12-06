@@ -27,6 +27,8 @@ FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
 GREEK_VERSES_PATH = ROOT / "data" / "greek" / "nestle1904-verses.tsv"
 GREEK_MORPH_PATH = ROOT / "data" / "greek" / "nestle1904-morph.tsv"
 BOOK_MAP_PATH = ROOT / "data" / "greek" / "osis_to_fsb.json"
+HEBREW_VERSES_PATH = ROOT / "data" / "hebrew" / "uxlc-verses.tsv"
+HEBREW_BOOK_MAP_PATH = ROOT / "data" / "hebrew" / "osis_to_fsb.json"
 STATUS_PATH = Path(
     os.environ.get("FSB_STATUS_FILE", ROOT / "data" / "translation" / "status.json")
 )
@@ -37,6 +39,8 @@ GLOSSARY_PATH = Path(
     os.environ.get("FSB_GLOSSARY_FILE", ROOT / "data" / "translation" / "glossary.tsv")
 )
 
+OT_FIRST = 1
+OT_LAST = 39
 NT_FIRST = 40
 NT_LAST = 66
 STATUSES = ("not_started", "in_progress", "self_checked")
@@ -155,6 +159,7 @@ class Book:
 class Dataset:
     books: dict[int, Book]
     greek: dict[tuple[int, int], dict[int, str]]
+    hebrew: dict[tuple[int, int], dict[int, str]]
     osis_to_bnumber: dict[str, int]
     aliases: dict[str, int]
 
@@ -194,9 +199,11 @@ def _load_fsb() -> dict[int, Book]:
     return books
 
 
-def _load_greek() -> dict[tuple[int, int], dict[int, str]]:
-    greek: dict[tuple[int, int], dict[int, str]] = {}
-    with GREEK_VERSES_PATH.open(encoding="utf-8", newline="") as handle:
+def _load_verses(path: Path) -> dict[tuple[int, int], dict[int, str]]:
+    verses: dict[tuple[int, int], dict[int, str]] = {}
+    if not path.exists():
+        return verses
+    with path.open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle, delimiter="\t")
         for row in reader:
             try:
@@ -205,8 +212,16 @@ def _load_greek() -> dict[tuple[int, int], dict[int, str]]:
                 verse = int(row["verse"])
             except (KeyError, TypeError, ValueError):
                 continue
-            greek.setdefault((book, chapter), {})[verse] = row["text"]
-    return greek
+            verses.setdefault((book, chapter), {})[verse] = row["text"]
+    return verses
+
+
+def _load_greek() -> dict[tuple[int, int], dict[int, str]]:
+    return _load_verses(GREEK_VERSES_PATH)
+
+
+def _load_hebrew() -> dict[tuple[int, int], dict[int, str]]:
+    return _load_verses(HEBREW_VERSES_PATH)
 
 
 def _build_aliases(
@@ -233,9 +248,19 @@ def load_dataset() -> Dataset:
         name: int(number)
         for name, number in json.loads(BOOK_MAP_PATH.read_text(encoding="utf-8")).items()
     }
+    if HEBREW_BOOK_MAP_PATH.exists():
+        osis_to_bnumber.update(
+            {
+                name: int(number)
+                for name, number in json.loads(
+                    HEBREW_BOOK_MAP_PATH.read_text(encoding="utf-8")
+                ).items()
+            }
+        )
     return Dataset(
         books=books,
         greek=_load_greek(),
+        hebrew=_load_hebrew(),
         osis_to_bnumber=osis_to_bnumber,
         aliases=_build_aliases(books, osis_to_bnumber),
     )
@@ -660,6 +685,8 @@ def load_morph_chapter(
     Returns a mapping from verse number to tuples of
     ``(word_form, function_tag, lemma, strongs)``.
     """
+    if book_number < NT_FIRST or book_number > NT_LAST:
+        return {}
     osis_name = next(
         (
             name

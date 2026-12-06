@@ -305,8 +305,8 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 ## 11. Omfattning och ordning
 
 - **Nya testamentet revideras först** mot Nestle 1904.
-- **Gamla testamentet** behålls som FSB-referens till en senare fas med
-  hebreisk grundtext.
+- **Gamla testamentet** läses mot UXLC i `data/hebrew/` (Leningradcodex).
+  FSB är svensk referens tills GT-principerna är utformade.
 - Guiden gäller i första hand Nya testamentet. GT-principerna utformas när den
   hebreiska fasen börjar.
 
@@ -361,7 +361,7 @@ En vers är klar först när:
 Följande är fortsatt öppna:
 
 - ordlistans terminologi växer fram i `data/translation/glossary.tsv`,
-- hebreisk grundtext och GT-principer,
+- GT-principer och versmappning mellan hebreisk och svensk numrering,
 - eventuell variantapparat för studerande.
 
 Hantering av fotnoter, kommentarer och textvarianter finns i
