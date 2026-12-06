@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 99.
+Antal poster: 100.
 
 ## Termer
 
@@ -20,6 +20,7 @@ Antal poster: 99.
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | chrisma | χρῖσμα | 5545 | smörjelse | proposed | χρῖσμα återges smörjelse i 1 Joh 2:20 och 2:27. Bilden av smörjelsen behålls; ordet avser den andliga smörjelsen, inte en yttre ceremoni. | 1 Joh 2:20,27 |
+| christianos | Χριστιανός | 5546 | kristen | approved | Beteckning för Jesu efterföljare. Återges kristen; första förekomsten i NT. | 1 Pet 4:16 |
 | daimonion | δαιμόνιον | 1140 | ond ande | approved | Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36. | Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
