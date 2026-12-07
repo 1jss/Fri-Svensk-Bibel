@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 104.
+Antal poster: 105.
 
 ## Termer
 
@@ -33,7 +33,7 @@ Antal poster: 104.
 | epiousios | ἐπιούσιος | 1967 | daglig | approved | Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’. | Matt 6:11 |
 | episkopos | ἐπίσκοπος | 1985 | tillsyningsman | proposed | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman. | 1 Pet 2:25 |
 | euangelion | εὐαγγέλιον | 2098 | evangelium | approved | Kärnterm enligt språkguiden. | guide §6 |
-| geenna | γέεννα | 1067 | Gehenna | proposed | Gehenna behålls som egennamn. I Matteusevangeliet används det som bild för förtappelsens plats. | Matt 5:22,29,30 |
+| geenna | γέεννα | 1067 | Gehenna | proposed | Gehenna behålls som egennamn. I Matteusevangeliet används det som bild för förtappelsens plats. | Matt 5:22,29,30; 23:15,33 |
 | hades | ᾅδης | 86 | dödsriket | approved | ᾅδης återges dödsriket, i linje med FSB. | Matt 16:18 |
 | hagios | ἅγιος | 40 | helig | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
@@ -55,6 +55,7 @@ Antal poster: 104.
 | praus | πραΰς | 4239 | ödmjuk | proposed | Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare. | Matt 5:5 |
 | presbyteros | πρεσβύτερος | 4245 | äldste / äldre | proposed | I 1 Pet 5:1 om församlingsledare (’de äldste’, ’en av de äldste’); i 5:5 om ålder (’de äldre’). | 1 Pet 5:1, 5:5 |
 | prophetes | προφήτης | 4396 | profet | approved | Kärnterm enligt språkguiden. | guide §6 |
+| proselytos | προσήλυτος | 4339 | proselyt | proposed | προσήλυτος återges proselyt, det vill säga en person som övergått till judendomen. FSB hade ’anhängare’ i Matt 23:15, vilket är för vagt. | Matt 23:15 |
 | psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26 |
 | pterygion | πτερύγιον | 4419 | avsats | proposed | Hög, utskjutande del av templet. Matt 4:5 använder ’avsats’; Lukas 4:9 är ännu inte harmoniserad. | Matt 4:5; Luk 4:9 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
