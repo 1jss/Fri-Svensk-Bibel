@@ -121,12 +121,56 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>Υἱοῦ Θεοῦ</READING>
  </NOTE>
+ <NOTE id="n41-002-007-01" book="41" chapter="2" verse="7" type="comment" status="proposed" anchor="Gud ensam">
+  <TEXT>Grundtextens εἷς ὁ θεός kan förstås som ’Gud ensam’ eller ’den ende Guden’. Här återges det som ’Gud ensam’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-002-016-01" book="41" chapter="2" verse="16" type="variant" status="proposed" anchor="fariséernas skriftlärda">
+  <TEXT>Nestle 1904 läser ’de skriftlärda som hörde till fariséerna’. En del handskrifter har i stället ’de skriftlärda och fariséerna’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>οἱ γραμματεῖς τῶν Φαρισαίων</READING>
+ </NOTE>
+ <NOTE id="n41-002-026-01" book="41" chapter="2" verse="26" type="comment" status="proposed" anchor="Abjatar">
+  <TEXT>Enligt 1 Sam 21:1–6 var Ahimelek överstepräst när David åt skådebröden. Att Jesus säger ’när Abjatar var överstepräst’ kan förstås som att händelsen hör till det avsnitt som handlar om Abjatar, eller att Abjatar redan då hade en ledande roll.</TEXT>
+  <SOURCE>1 Sam 21:1–6</SOURCE>
+ </NOTE>
  <NOTE id="n41-003-014-01" book="41" chapter="3" verse="14" type="comment" status="proposed" anchor="utsåg han tolv">
   <TEXT>Grundtexten säger ordagrant ’han gjorde tolv’. Här återges det som ’utsåg’. En del handskrifter har tillägget ’som han också kallade apostlar’.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
  <NOTE id="n41-003-021-01" book="41" chapter="3" verse="21" type="comment" status="proposed" anchor="hans närmaste">
   <TEXT>Grundtexten οἱ παρ’ αὐτοῦ kan avse hans familj eller hans närmaste medarbetare.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-004-012-01" book="41" chapter="4" verse="12" type="comment" status="proposed" anchor="så att de inte vänder om">
+  <TEXT>Citatet bygger på Jes 6:9–10. Grundtextens μήποτε kan också förstås som en farhåga: ’om de inte skulle vända om och få förlåtelse’. Här återges det som ett resultat.</TEXT>
+  <SOURCE>Nestle 1904; Jes 6:9–10</SOURCE>
+ </NOTE>
+ <NOTE id="n41-005-001-01" book="41" chapter="5" verse="1" type="variant" status="proposed" anchor="gerasenernas">
+  <TEXT>En del handskrifter har 'gadarenerna' eller 'gergesenarna' i stället för 'gerasenerna'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Γαδαρηνῶν / Γεργεσηνῶν</READING>
+ </NOTE>
+ <NOTE id="n41-006-008-01" book="41" chapter="6" verse="8" type="comment" status="proposed" anchor="en stav">
+  <TEXT>Markus har 'utom en stav'. Matteus 10:10 och Lukas 9:3 tillåter inte någon stav. Skillnaden återges här utan att harmoniseras.</TEXT>
+  <SOURCE>Nestle 1904; Matt 10:10; Luk 9:3</SOURCE>
+ </NOTE>
+ <NOTE id="n41-006-011-01" book="41" chapter="6" verse="11" type="variant" status="proposed" anchor="som ett vittnesbörd mot dem">
+  <TEXT>Nestle 1904 avslutar versen med 'som ett vittnesbörd mot dem'. En del handskrifter tillägger: 'Amen, jag säger er: det ska gå Sodom och Gomorra lindrigare på domens dag än den staden.'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόρροις ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ</READING>
+ </NOTE>
+ <NOTE id="n41-006-022-01" book="41" chapter="6" verse="22" type="variant" status="proposed" anchor="Herodias dotter">
+  <TEXT>Nestle 1904 har 'Herodias egen dotter'. En del handskrifter har 'hans dotter Herodias', vilket gör flickan till en dotter som också heter Herodias.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>τῆς θυγατρὸς αὐτοῦ τῆς Ἡρῳδιάδος</READING>
+ </NOTE>
+ <NOTE id="n41-006-037-01" book="41" chapter="6" verse="37" type="coin" status="proposed" anchor="tvåhundra denarer">
+  <TEXT>En denar motsvarade ungefär en dagslön. Tvåhundra denarer var alltså omkring tvåhundra dagslöner.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-006-048-01" book="41" chapter="6" verse="48" type="culture" status="proposed" anchor="fjärde nattväkten">
+  <TEXT>Den fjärde nattväkten var den sista av nattens fyra vakter och motsvarade ungefär klockan tre till sex på morgonen.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
