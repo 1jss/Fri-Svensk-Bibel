@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 109.
+Antal poster: 110.
 
 ## Termer
 
@@ -91,6 +91,7 @@ Antal poster: 109.
 | josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7 |
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
 | kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7 |
+| kyrene | Κυρηναῖος | 2956 | Kyrene | approved | Etablerad svensk form för person från Κυρήνη; FSB hade Cyrene. | guide §7; Matt 27:32 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
 | mose | Μωϋσῆς | 3475 | Mose | approved | Etablerad svensk form. | guide §7 |
