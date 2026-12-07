@@ -80,6 +80,11 @@
   <TEXT>Grundtextens ψυχή kan betyda både ’liv’ och ’själ’. I v. 25 återges det som ’liv’ och här som ’själ’.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n40-024-036-01" book="40" chapter="24" verse="36" type="variant" status="proposed" anchor="inte heller Sonen">
+  <TEXT>En del handskrifter saknar orden ’inte heller Sonen’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὁ Υἱός (saknas i vissa handskrifter)</READING>
+ </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
   <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
