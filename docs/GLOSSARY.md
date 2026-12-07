@@ -48,6 +48,7 @@ Antal poster: 105.
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11, Matt 1:12, Matt 1:17 |
 | parakletos | παράκλητος | 3875 | Hjälpare / förespråkare | proposed | Kontextstyrt: Hjälpare i Jesu avskedstal (Joh 14–16) och förespråkare i 1 Joh 2:1, där den juridiska bilden med Fadern dominerar. | Joh 14:16,26; 15:26; 16:7; 1 Joh 2:1 |
+| parousia | παρουσία | 3952 | återkomst | proposed | παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen. | Matt 24:3, 27, 37, 39 |
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19 |
