@@ -121,6 +121,11 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>Υἱοῦ Θεοῦ</READING>
  </NOTE>
+ <NOTE id="n41-005-001-01" book="41" chapter="5" verse="1" type="variant" status="proposed" anchor="gerasenernas">
+  <TEXT>En del handskrifter har 'gadarenerna' eller 'gergesenarna' i stället för 'gerasenerna'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Γαδαρηνῶν / Γεργεσηνῶν</READING>
+ </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
   <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
