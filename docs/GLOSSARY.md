@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 104.
+Antal poster: 106.
 
 ## Termer
 
@@ -131,8 +131,10 @@ Antal poster: 104.
 |---|---|---|---|---|---|---|
 | assarion | ἀσσάριον | 787 | assarion | approved | Assarion (ἀσσάριον) var ett litet romerskt kopparmynt. Myntet behålls i texten i stället för att räknas om till svenskt mynt. | Matt 10:29; Luk 12:6 |
 | denarion | δηνάριον | 1220 | denar | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
+| didrachmon | δίδραχμον | 1323 | tempelskatt | proposed | δίδραχμον avser den årliga tempelskatten på två drakmer. Här återgiven som 'tempelskatten' för klarhet. | guide §9; Matt 17:24 |
 | drachme | δραχμή | 1406 | drakma | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 | kvadrans | κοδράντης | 2835 | kvadrans | proposed | Kvadrans (κοδράντης) var ett litet romerskt kopparmynt, en fjärdedels as. Myntet behålls i texten i stället för att räknas om till svenskt mynt. | Matt 5:26 |
+| stater | στατήρ | 4715 | statér | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. En statér var ett silvermynt som motsvarade fyra drakmer, alltså två didrakmer. | guide §9; Matt 17:27 |
 | talanton | τάλαντον | 5007 | talent | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 
 ## Stilval
