@@ -134,7 +134,7 @@ Antal poster: 105.
 | denarion | δηνάριον | 1220 | denar | approved | Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9. | guide §9; Matt 22:19 |
 | drachme | δραχμή | 1406 | drakma | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 | kvadrans | κοδράντης | 2835 | kvadrans | proposed | Kvadrans (κοδράντης) var ett litet romerskt kopparmynt, en fjärdedels as. Myntet behålls i texten i stället för att räknas om till svenskt mynt. | Matt 5:26 |
-| talanton | τάλαντον | 5007 | talent | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
+| talanton | τάλαντον | 5007 | talent | approved | Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här. | guide §9; Matt 25:14–30 |
 
 ## Stilval
 
