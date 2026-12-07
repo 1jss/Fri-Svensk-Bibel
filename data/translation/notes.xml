@@ -256,6 +256,32 @@
   <TEXT>Grundtextens ἐγώ εἰμι kan återges både som ’Jag är’ och som ’Jag är det’.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n41-015-023-01" book="41" chapter="15" verse="23" type="culture" status="proposed" anchor="myrra">
+  <TEXT>Myrra är en välluktande harts. Vin blandat med myrra kunde ges som smärtlindring.</TEXT>
+ </NOTE>
+ <NOTE id="n41-015-025-01" book="41" chapter="15" verse="25" type="culture" status="proposed" anchor="den tredje timmen">
+  <TEXT>Den tredje timmen motsvarar ungefär klockan nio på morgonen.</TEXT>
+ </NOTE>
+ <NOTE id="n41-015-028-01" book="41" chapter="15" verse="28" type="omitted" status="proposed">
+  <TEXT>Vers 28 saknas i Nestle 1904. Den finns i en del handskrifter och citerar Jes 53:12.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-015-033-01" book="41" chapter="15" verse="33" type="culture" status="proposed" anchor="den sjätte timmen">
+  <TEXT>Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.</TEXT>
+ </NOTE>
+ <NOTE id="n41-015-035-01" book="41" chapter="15" verse="35" type="wordplay" status="proposed" anchor="Elias">
+  <TEXT>De som hörde ropet uppfattade Eloi som ett rop på Elia, eftersom namnen lät lika.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-015-039-01" book="41" chapter="15" verse="39" type="comment" status="proposed" anchor="Guds Son">
+  <TEXT>Grundtextens υἱὸς θεοῦ kan förstås som titeln 'Guds Son' eller som 'en son till Gud'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-016-020-01" book="41" chapter="16" verse="20" type="variant" status="proposed">
+  <TEXT>Markusevangeliets avslutning 16:9–20 är textkritiskt omstridd. Nestle 1904 sätter avsnittet inom dubbla klamrar, och det saknas i en del handskrifter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>[[16:9–20]]</READING>
+ </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
   <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
