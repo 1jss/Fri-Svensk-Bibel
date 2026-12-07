@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 113.
+Antal poster: 114.
 
 ## Termer
 
@@ -44,6 +44,7 @@ Antal poster: 113.
 | koinonia | κοινωνία | 2842 | gemenskap | approved | Kärnterm i 1 Johannesbrevet; återges konsekvent med gemenskap. | 1 Joh 1:3, 1 Joh 1:6, 1 Joh 1:7 |
 | koinoo | κοινόω | 2840 | göra oren | approved | κοινόω avser rituell orenhet och återges ’göra oren’ i Matt 15:11, 18 och 20. | Matt 15:11, 18, 20 |
 | kophos | κωφός | 2974 | stum / döv | approved | Kontextstyrt: återges som stum när healingen leder till att personen talar, som i Matt 12:22 och 15:30–31. | guide §2; Matt 12:22; 15:30–31 |
+| legion | λεγιών | 3003 | legion | approved | Romersk militärenhet om cirka 6 000 soldater. Behålls som ’legion’ i texten. | Matt 26:53; Mark 5:9; Luk 8:30 |
 | makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. | Matt 6:24 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6 |
