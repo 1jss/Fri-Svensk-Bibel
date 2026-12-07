@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 115.
+Antal poster: 122.
 
 ## Termer
 
@@ -19,6 +19,7 @@ Antal poster: 115.
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6 |
+| archisynagogos | ἀρχισυνάγωγος | 752 | synagogföreståndare | approved | Ledare för en synagoga. Återges 'synagogföreståndare'. | Mark 5:22; Mark 5:35; Mark 5:36; Mark 5:38 |
 | arete | ἀρετή | 703 | dygd / härliga gärningar | proposed | Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk. | 1 Pet 2:9; 2 Pet 1:3,5 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | chrisma | χρῖσμα | 5545 | smörjelse | proposed | χρῖσμα återges smörjelse i 1 Joh 2:20 och 2:27. Bilden av smörjelsen behålls; ordet avser den andliga smörjelsen, inte en yttre ceremoni. | 1 Joh 2:20,27 |
@@ -64,10 +65,12 @@ Antal poster: 115.
 | psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26 |
 | pterygion | πτερύγιον | 4419 | avsats | proposed | Hög, utskjutande del av templet. Matt 4:5 använder ’avsats’; Lukas 4:9 är ännu inte harmoniserad. | Matt 4:5; Luk 4:9 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
+| sophroneo | σωφρονέω | 4993 | vid sina sinnen | approved | Återger σωφρονοῦντα 'vid sina sinnen', det vill säga återställd och klar i sinnet. | Mark 5:15; Luk 8:35 |
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
 | sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. | guide §6 |
 | syndoulos | σύνδουλος | 4889 | medtjänare | approved | Används konsekvent i liknelsen i Matt 18 för σύνδουλος, till skillnad från FSB:s växlande 'medarbetare' och 'kollega'. | Matt 18:28–33 |
+| talita-koum | ταλιθὰ κοῦμ | 5008 | Talita koum | approved | Arameiska som Mark översätter: 'Flicka, jag säger dig: stå upp.' Translittereras 'Talita koum' och översätts i versen. | Mark 5:41 |
 | tapeinos | ταπεινός | 5011 | anspråkslös | proposed | ταπεινός återges anspråkslös i Matt 11:29 för att skilja det från πραΰς, som enligt ordlistan återges ödmjuk. | Matt 11:29 |
 | telones | τελώνης | 5057 | tulltjänsteman | approved | Tulltjänsteman är projektets enhetliga form för τελώνης, i linje med FSB. Används bland annat i Matt 9:10–11 och Luk 3:12. | Matt 5:46; 9:10–11; Luk 3:12 |
 | tetrark | τετραάρχης | 5076 | tetrark | approved | Historisk titel för en fjärdedelsfurste. Återges tetrark. | Matt 14:1 |
@@ -80,14 +83,18 @@ Antal poster: 115.
 | beelsebul | Βεελζεβούλ | 954 | Beelsebul | approved | Etablerad svensk form för grekiskans Βεελζεβούλ. | guide §7; Matt 12:24 |
 | bethsaida | Βηθσαϊδά | 966 | Betsaida | approved | Etablerad svensk form; FSB har Betsaida i Matt 11:21. | guide §7; Matt 11:21 |
 | chorazin | Χοραζίν | 5523 | Korasin | approved | Etablerad svensk form; FSB har Korasin i Matt 11:21. | guide §7; Matt 11:21 |
+| dekapolis | Δεκάπολις | 1179 | Dekapolis | approved | Område med tio städer öster om Jordan och Galileiska sjön. Namnet behålls i texten och förklaras inte där. | Mark 5:20; Mark 7:31; Matt 4:25 |
 | elia | Ἠλίας | 2243 | Elias | approved | Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia. | guide §7; Matt 11:14 |
 | elisabet | Ἐλεισάβετ | 1665 | Elisabet | approved | Etablerad svensk form. | guide §7 |
 | filippus | Φίλιππος | 5376 | Filippus | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | gennesaret | Γεννησαρέτ | 1082 | Gennesaret | approved | Etablerad svensk form för platsen. | guide §7; Matt 14:34 |
+| gerasener | Γερασηνός | 01086 | gerasener | approved | Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν. | Mark 5:1; Matt 8:28; Luk 8:26 |
 | herodes | Ἡρῴδης | 2264 | Herodes | approved | Etablerad svensk form. | guide §7; Matt 14:1 |
 | herodias | Ἡρῳδιάς | 2266 | Herodias | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
+| iakobos | Ἰάκωβος | 2385 | Jakob | approved | Aposteln Jakob. Samma svenska form som patriarken Jakob (Ἰακώβ, strongs 2384). | Mark 5:37; Mark 1:19; Mark 3:17 |
 | immanuel | Ἐμμανουήλ | 1694 | Immanuel | approved | Etablerad svensk form; FSB hade Emmanuel i Matt 1:23. | guide §7; Matt 1:23 |
 | isak | Ἰσαάκ | 2464 | Isak | approved | Etablerad svensk form. | guide §7 |
+| jairus | Ἰάϊρος | 2383 | Jairus | approved | Etablerad svensk form av grekiskans Ἰάϊρος. | Mark 5:22 |
 | jakob | Ἰακώβ | 2384 | Jakob | approved | Etablerad svensk form. | guide §7 |
 | jekonja | Ἰεχονίας | 2423 | Jekonja | approved | Etablerad svensk form; enhetlig i Matt 1:11–12 (FSB hade Jekonia/Jekonias). | guide §7; Matt 1:11–12 |
 | jesus | Ἰησοῦς | 2424 | Jesus | approved | Etablerad svensk form. | guide §7 |
