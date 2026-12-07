@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 122.
+Antal poster: 133.
 
 ## Termer
 
@@ -15,6 +15,7 @@ Antal poster: 122.
 |---|---|---|---|---|---|---|
 | adelphoi | ἀδελφός | 80 | bröder / syskon | approved | Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet. | guide §8 |
 | adikia | ἀδικία | 93 | orättfärdighet | proposed | ἀδικία återges orättfärdighet i 1 Joh 5:17 för att skilja det från vardaglig orättvisa och knyta det till rättfärdighet. | 1 Joh 5:17 |
+| agnaphos | ἄγναφος | 46 | okrympt | approved | ἄγναφος avser tyg som inte valkats eller krympt. Återges okrympt som fackterm; jfr Matt 9:16. | Mark 2:21; Matt 9:16 |
 | anomia | ἀνομία | 458 | laglöshet | approved | Återges laglöshet som term; verbalt kan det uttryckas bryta mot lagen. | 1 Joh 3:4 |
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
@@ -45,14 +46,17 @@ Antal poster: 122.
 | koinonia | κοινωνία | 2842 | gemenskap | approved | Kärnterm i 1 Johannesbrevet; återges konsekvent med gemenskap. | 1 Joh 1:3, 1 Joh 1:6, 1 Joh 1:7 |
 | koinoo | κοινόω | 2840 | göra oren | approved | κοινόω avser rituell orenhet och återges ’göra oren’ i Matt 15:11, 18 och 20. | Matt 15:11, 18, 20 |
 | kophos | κωφός | 2974 | stum / döv | approved | Kontextstyrt: återges som stum när healingen leder till att personen talar, som i Matt 12:22 och 15:30–31. | guide §2; Matt 12:22; 15:30–31 |
+| krabattos | κράβαττος | 2895 | bädd | approved | κράβαττος återges bädd konsekvent i Mark 2:4,9,11,12. FSB växlade mellan ’säng’ och ’bädd’. | Mark 2:4,9,11,12 |
 | legion | λεγιών | 3003 | legion | approved | Romersk militärenhet om cirka 6 000 soldater. Behålls som ’legion’ i texten. | Matt 26:53; Mark 5:9; Luk 8:30 |
 | makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. | Matt 6:24 |
+| manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31, 8:38 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11, Matt 1:12, Matt 1:17 |
 | paliggenesia | παλιγγενεσία | 3824 | pånyttfödelse | proposed | παλιγγενεσία återges pånyttfödelse i Matt 19:28. Termen avser förnyelsen av allt; FSB:s ’världen blir ny’ är en omskrivning. | Matt 19:28 |
 | parakletos | παράκλητος | 3875 | Hjälpare / förespråkare | proposed | Kontextstyrt: Hjälpare i Jesu avskedstal (Joh 14–16) och förespråkare i 1 Joh 2:1, där den juridiska bilden med Fadern dominerar. | Joh 14:16,26; 15:26; 16:7; 1 Joh 2:1 |
+| paralytikos | παραλυτικός | 3885 | förlamad | approved | παραλυτικός återges förlamad, inte skadad eller lam. FSB hade ’skadad’ i Mark 2:3–4, ’lam’ i 2:5,11 och ’den som inte kan gå’ i 2:9. | Mark 2:3–5,9,11 |
 | parousia | παρουσία | 3952 | återkomst | proposed | παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen. | Matt 24:3, 27, 37, 39 |
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
@@ -62,6 +66,7 @@ Antal poster: 122.
 | presbyteros | πρεσβύτερος | 4245 | äldste / äldre | proposed | I 1 Pet 5:1 om församlingsledare (’de äldste’, ’en av de äldste’); i 5:5 om ålder (’de äldre’). | 1 Pet 5:1, 5:5 |
 | prophetes | προφήτης | 4396 | profet | approved | Kärnterm enligt språkguiden. | guide §6 |
 | proselytos | προσήλυτος | 4339 | proselyt | proposed | προσήλυτος återges proselyt, det vill säga en person som övergått till judendomen. FSB hade ’anhängare’ i Matt 23:15, vilket är för vagt. | Matt 23:15 |
+| prothesis | πρόθεσις | 4286 | skådebröd | approved | ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet. | Mark 2:26 |
 | psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26 |
 | pterygion | πτερύγιον | 4419 | avsats | proposed | Hög, utskjutande del av templet. Matt 4:5 använder ’avsats’; Lukas 4:9 är ännu inte harmoniserad. | Matt 4:5; Luk 4:9 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
@@ -79,13 +84,16 @@ Antal poster: 122.
 
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| abiathar | Ἀβιαθάρ | 8 | Abjatar | approved | Etablerad svensk form för Ἀβιαθάρ. Grundtexten har Abjatar även om 1 Sam 21:1–6 anger Ahimelek som överstepräst. | Mark 2:26 |
 | barjona | Βαριωνᾶ | 920 | Barjona | approved | Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not. | Matt 16:17 |
 | beelsebul | Βεελζεβούλ | 954 | Beelsebul | approved | Etablerad svensk form för grekiskans Βεελζεβούλ. | guide §7; Matt 12:24 |
 | bethsaida | Βηθσαϊδά | 966 | Betsaida | approved | Etablerad svensk form; FSB har Betsaida i Matt 11:21. | guide §7; Matt 11:21 |
 | chorazin | Χοραζίν | 5523 | Korasin | approved | Etablerad svensk form; FSB har Korasin i Matt 11:21. | guide §7; Matt 11:21 |
+| dalmanuta | Δαλμανουθά | 1148 | Dalmanuta | approved | Platsen är okänd och namnet är en hapax i NT. Formen följer Nestle 1904 och FSB. | Mark 8:10 |
 | dekapolis | Δεκάπολις | 1179 | Dekapolis | approved | Område med tio städer öster om Jordan och Galileiska sjön. Namnet behålls i texten och förklaras inte där. | Mark 5:20; Mark 7:31; Matt 4:25 |
 | elia | Ἠλίας | 2243 | Elias | approved | Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia. | guide §7; Matt 11:14 |
 | elisabet | Ἐλεισάβετ | 1665 | Elisabet | approved | Etablerad svensk form. | guide §7 |
+| farise | Φαρισαῖος | 5330 | farisé | approved | Gruppbeteckning; singular farisé, plural fariséerna. | Mark 8:11, 8:15 |
 | filippus | Φίλιππος | 5376 | Filippus | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | gennesaret | Γεννησαρέτ | 1082 | Gennesaret | approved | Etablerad svensk form för platsen. | guide §7; Matt 14:34 |
 | gerasener | Γερασηνός | 01086 | gerasener | approved | Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν. | Mark 5:1; Matt 8:28; Luk 8:26 |
@@ -102,6 +110,7 @@ Antal poster: 122.
 | josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7 |
 | judeen | Ἰουδαία | 2449 | Judeen | approved | Etablerad svensk form för Ἰουδαία. FSB hade 'det judiska området' i Mark 1:5. | guide §7; Mark 1:5 |
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
+| kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
 | kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7 |
 | kyrene | Κυρηναῖος | 2956 | Kyrene | approved | Etablerad svensk form för person från Κυρήνη; FSB hade Cyrene. | guide §7; Matt 27:32 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
@@ -113,6 +122,7 @@ Antal poster: 122.
 | petrus | Πέτρος | 4074 | Petrus | approved | Etablerad svensk form. | guide §7 |
 | rahab | Ῥαχάβ | 4477 | Rahab | approved | Etablerad svensk form; FSB hade Rakab i Matt 1:5. | guide §7; Matt 1:5 |
 | salomo | Σολομών | 4672 | Salomo | approved | Etablerad svensk form. | Matt 6:29 |
+| satan | Σατανᾶς | 4567 | Satan | approved | Egennamn och tilltal. Behålls oförändrat i Mark 8:33. | Mark 8:33 |
 | sera | Ζαρά | 2196 | Sera | approved | Etablerad svensk form för Ζαρά, skild från Sara (Σάρρα); FSB hade Sara i Matt 1:3. | guide §7; Matt 1:3 |
 | sidon | Σιδών | 4605 | Sidon | approved | Etablerad svensk form; används i Matt 11:21–22 och 15:21. | guide §7; Matt 11:21–22; 15:21 |
 | sion | Σιών | 4622 | Sion | approved | Etablerad svensk form. | guide §7 |
@@ -136,9 +146,10 @@ Antal poster: 122.
 
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| metron | μέτρον | 3358 | mått | proposed | Allmänt mått. I Mark 4:24 används det bildligt om den måttstock man mäter med. Måttet behålls i texten. | Mark 4:24 |
 | milion | μίλιον | 3400 | romersk mil | proposed | Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten. | Matt 5:41 |
 | pechys | πῆχυς | 4083 | aln | approved | Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan. | guide §9; Matt 6:27 |
-| skappa | μόδιος | 3426 | skäppa | proposed | Skäppa återger μόδιος, ett antikt rymdmått. Måttet behålls i texten. | Matt 5:15 |
+| skappa | μόδιος | 3426 | skäppa | proposed | Skäppa återger μόδιος, ett antikt rymdmått på omkring 8,75 liter. Måttet behålls i texten och förklaras här. Används i Matt 5:15 och Mark 4:21. | Matt 5:15; Mark 4:21 |
 | stadion | στάδιον | 4712 | stadion | approved | Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här. | guide §9; Matt 14:24 |
 
 ## Mynt
