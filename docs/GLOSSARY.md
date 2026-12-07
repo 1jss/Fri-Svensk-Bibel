@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 104.
+Antal poster: 105.
 
 ## Termer
 
@@ -61,6 +61,7 @@ Antal poster: 104.
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
 | sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. | guide §6 |
+| syndoulos | σύνδουλος | 4889 | medtjänare | approved | Används konsekvent i liknelsen i Matt 18 för σύνδουλος, till skillnad från FSB:s växlande 'medarbetare' och 'kollega'. | Matt 18:28–33 |
 | tapeinos | ταπεινός | 5011 | anspråkslös | proposed | ταπεινός återges anspråkslös i Matt 11:29 för att skilja det från πραΰς, som enligt ordlistan återges ödmjuk. | Matt 11:29 |
 | telones | τελώνης | 5057 | tulltjänsteman | approved | Tulltjänsteman är projektets enhetliga form för τελώνης, i linje med FSB. Används bland annat i Matt 9:10–11 och Luk 3:12. | Matt 5:46; 9:10–11; Luk 3:12 |
 | tetrark | τετραάρχης | 5076 | tetrark | approved | Historisk titel för en fjärdedelsfurste. Återges tetrark. | Matt 14:1 |
