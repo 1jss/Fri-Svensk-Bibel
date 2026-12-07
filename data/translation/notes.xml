@@ -151,6 +151,58 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>Γαδαρηνῶν / Γεργεσηνῶν</READING>
  </NOTE>
+ <NOTE id="n41-006-008-01" book="41" chapter="6" verse="8" type="comment" status="proposed" anchor="en stav">
+  <TEXT>Markus har 'utom en stav'. Matteus 10:10 och Lukas 9:3 tillåter inte någon stav. Skillnaden återges här utan att harmoniseras.</TEXT>
+  <SOURCE>Nestle 1904; Matt 10:10; Luk 9:3</SOURCE>
+ </NOTE>
+ <NOTE id="n41-006-011-01" book="41" chapter="6" verse="11" type="variant" status="proposed" anchor="som ett vittnesbörd mot dem">
+  <TEXT>Nestle 1904 avslutar versen med 'som ett vittnesbörd mot dem'. En del handskrifter tillägger: 'Amen, jag säger er: det ska gå Sodom och Gomorra lindrigare på domens dag än den staden.'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόρροις ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ</READING>
+ </NOTE>
+ <NOTE id="n41-006-022-01" book="41" chapter="6" verse="22" type="variant" status="proposed" anchor="Herodias dotter">
+  <TEXT>Nestle 1904 har 'Herodias egen dotter'. En del handskrifter har 'hans dotter Herodias', vilket gör flickan till en dotter som också heter Herodias.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>τῆς θυγατρὸς αὐτοῦ τῆς Ἡρῳδιάδος</READING>
+ </NOTE>
+ <NOTE id="n41-006-037-01" book="41" chapter="6" verse="37" type="coin" status="proposed" anchor="tvåhundra denarer">
+  <TEXT>En denar motsvarade ungefär en dagslön. Tvåhundra denarer var alltså omkring tvåhundra dagslöner.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-006-048-01" book="41" chapter="6" verse="48" type="culture" status="proposed" anchor="fjärde nattväkten">
+  <TEXT>Den fjärde nattväkten var den sista av nattens fyra vakter och motsvarade ungefär klockan tre till sex på morgonen.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-007-003-01" book="41" chapter="7" verse="3" type="comment" status="proposed" anchor="noggrant">
+  <TEXT>Grundtextens πυγμῇ betyder ordagrant ’med näven’ och kan avse att händerna tvättades noggrant, kanske genom att man gnuggade dem med knuten hand.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-007-019-01" book="41" chapter="7" verse="19" type="comment" status="proposed" anchor="förklarade han all mat som ren">
+  <TEXT>Grundtextens καθαρίζων kan syfta på Jesus, ’därmed förklarade han all mat som ren’, eller på det som går ut ur människan, ’så att all mat blir ren’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-007-022-01" book="41" chapter="7" verse="22" type="culture" status="proposed" anchor="ett ont öga">
+  <TEXT>’Ett ont öga’ är ett judiskt uttryck för avund eller snålhet.</TEXT>
+ </NOTE>
+ <NOTE id="n41-007-026-01" book="41" chapter="7" verse="26" type="comment" status="proposed" anchor="grekiska">
+  <TEXT>Grundtextens Ἑλληνίς kan betyda ’grekisk kvinna’ men används här sannolikt i betydelsen ’hednisk kvinna’. Hon var syrofeniciska till börden.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-008-011-01" book="41" chapter="8" verse="11" type="culture" status="proposed" anchor="från himlen">
+  <TEXT>I judiskt språkbruk kan 'från himlen' betyda 'från Gud'.</TEXT>
+ </NOTE>
+ <NOTE id="n41-008-015-01" book="41" chapter="8" verse="15" type="comment" status="proposed" anchor="surdeg">
+  <TEXT>Surdeg används här bildligt om fariseernas och Herodes påverkan.</TEXT>
+ </NOTE>
+ <NOTE id="n41-008-026-01" book="41" chapter="8" verse="26" type="variant" status="proposed" anchor="Gå inte ens in i byn">
+  <TEXT>En del handskrifter har i stället: 'och berätta det inte för någon i byn'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>μηδὲ εἴπῃς τινὶ ἐν τῇ κώμῃ</READING>
+ </NOTE>
+ <NOTE id="n41-008-033-01" book="41" chapter="8" verse="33" type="comment" status="proposed" anchor="Gå bakom mig">
+  <TEXT>Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
  <NOTE id="n41-009-023-01" book="41" chapter="9" verse="23" type="comment" status="proposed" anchor="Om du kan">
   <TEXT>Grekiskan kan också förstås som en fråga: 'Om du kan?'</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
@@ -162,6 +214,10 @@
  </NOTE>
  <NOTE id="n41-009-043-01" book="41" chapter="9" verse="43" type="culture" status="proposed" anchor="Gehenna">
   <TEXT>Gehenna var en dal utanför Jerusalem. Namnet används här som bild för förtappelsens plats.</TEXT>
+ </NOTE>
+ <NOTE id="n41-011-022-01" book="41" chapter="11" verse="22" type="comment" status="proposed" anchor="Ha tro på Gud">
+  <TEXT>Grundtextens πίστιν θεοῦ kan också förstås som ’Guds trohet’ eller ’tro från Gud’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
   <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
