@@ -67,7 +67,7 @@ assarion	coin	ἀσσάριον	787	assarion	approved	Assarion (ἀσσάριο�
 chorazin	name	Χοραζίν	5523	Korasin	approved	Etablerad svensk form; FSB har Korasin i Matt 11:21.	guide §7; Matt 11:21
 bethsaida	name	Βηθσαϊδά	966	Betsaida	approved	Etablerad svensk form; FSB har Betsaida i Matt 11:21.	guide §7; Matt 11:21
 kafarnaum	name	Καφαρναούμ	2584	Kapernaum	approved	Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23.	guide §7; Matt 4:13; 8:5; 11:23
-tyrus	name	Τύρος	5184	Tyrus	approved	Etablerad svensk form. FSB har Tyrus i Matt 11:21–22 men Tyros i Matt 15:21; enhetlig form är Tyrus.	guide §7; Matt 11:21–22; 15:21
+tyrus	name	Τύρος	5184	Tyrus	approved	Etablerad svensk form. FSB har Tyrus i Matt 11:21–22 men Tyros i Matt 15:21 och Mark 7:24,31; enhetlig form är Tyrus.	guide §7; Matt 11:21–22; 15:21; Mark 7:24,31
 sidon	name	Σιδών	4605	Sidon	approved	Etablerad svensk form; används i Matt 11:21–22 och 15:21.	guide §7; Matt 11:21–22; 15:21
 sodom	name	Σόδομα	4670	Sodom	approved	Etablerad svensk form; används i Matt 10:15 och 11:23–24.	guide §7; Matt 10:15; 11:23–24
 elia	name	Ἠλίας	2243	Elias	approved	Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia.	guide §7; Matt 11:14
@@ -127,3 +127,8 @@ krabattos	term	κράβαττος	2895	bädd	approved	κράβαττος återge
 agnaphos	term	ἄγναφος	46	okrympt	approved	ἄγναφος avser tyg som inte valkats eller krympt. Återges okrympt som fackterm; jfr Matt 9:16.	Mark 2:21; Matt 9:16
 prothesis	term	πρόθεσις	4286	skådebröd	approved	ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet.	Mark 2:26
 abiathar	name	Ἀβιαθάρ	8	Abjatar	approved	Etablerad svensk form för Ἀβιαθάρ. Grundtexten har Abjatar även om 1 Sam 21:1–6 anger Ahimelek som överstepräst.	Mark 2:26
+paradosis	term	παράδοσις	3862	tradition	approved	παράδοσις återges ’tradition’ i Mark 7:3–13, inte ’föreskrifter’ eller ’regler’, för att behålla motsättningen mellan Guds bud och människors tradition.	Mark 7:3–13
+korban	term	κορβᾶν	2878	korban	approved	Arameiskt/hebreiskt ord som betyder ’gåva’ och avser något som invigts åt Gud. Behålls i texten och förklaras där: ’det vill säga en gåva’.	Mark 7:11
+kynarion	term	κυνάριον	2952	liten hund	approved	Diminutiv av κύων, ’hund’. Återges ’små hundar’ i Mark 7:27–28 för att behålla bilden av husets hundar.	Mark 7:27–28
+syrofoinikissa	name	Συροφοινίκισσα	4949	syrofeniciska	approved	Syrofeniciska, det vill säga från Syrien-Fenicien. Namnet behålls i texten.	Mark 7:26
+hellenis	term	Ἑλληνίς	1674	grekiska / hednisk kvinna	approved	Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska.	Mark 7:26
