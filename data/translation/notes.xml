@@ -121,6 +121,19 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>Υἱοῦ Θεοῦ</READING>
  </NOTE>
+ <NOTE id="n41-002-007-01" book="41" chapter="2" verse="7" type="comment" status="proposed" anchor="Gud ensam">
+  <TEXT>Grundtextens εἷς ὁ θεός kan förstås som ’Gud ensam’ eller ’den ende Guden’. Här återges det som ’Gud ensam’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-002-016-01" book="41" chapter="2" verse="16" type="variant" status="proposed" anchor="fariséernas skriftlärda">
+  <TEXT>Nestle 1904 läser ’de skriftlärda som hörde till fariséerna’. En del handskrifter har i stället ’de skriftlärda och fariséerna’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>οἱ γραμματεῖς τῶν Φαρισαίων</READING>
+ </NOTE>
+ <NOTE id="n41-002-026-01" book="41" chapter="2" verse="26" type="comment" status="proposed" anchor="Abjatar">
+  <TEXT>Enligt 1 Sam 21:1–6 var Ahimelek överstepräst när David åt skådebröden. Att Jesus säger ’när Abjatar var överstepräst’ kan förstås som att händelsen hör till det avsnitt som handlar om Abjatar, eller att Abjatar redan då hade en ledande roll.</TEXT>
+  <SOURCE>1 Sam 21:1–6</SOURCE>
+ </NOTE>
  <NOTE id="n41-003-014-01" book="41" chapter="3" verse="14" type="comment" status="proposed" anchor="utsåg han tolv">
   <TEXT>Grundtexten säger ordagrant ’han gjorde tolv’. Här återges det som ’utsåg’. En del handskrifter har tillägget ’som han också kallade apostlar’.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
@@ -128,6 +141,27 @@
  <NOTE id="n41-003-021-01" book="41" chapter="3" verse="21" type="comment" status="proposed" anchor="hans närmaste">
   <TEXT>Grundtexten οἱ παρ’ αὐτοῦ kan avse hans familj eller hans närmaste medarbetare.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-004-012-01" book="41" chapter="4" verse="12" type="comment" status="proposed" anchor="så att de inte vänder om">
+  <TEXT>Citatet bygger på Jes 6:9–10. Grundtextens μήποτε kan också förstås som en farhåga: ’om de inte skulle vända om och få förlåtelse’. Här återges det som ett resultat.</TEXT>
+  <SOURCE>Nestle 1904; Jes 6:9–10</SOURCE>
+ </NOTE>
+ <NOTE id="n41-005-001-01" book="41" chapter="5" verse="1" type="variant" status="proposed" anchor="gerasenernas">
+  <TEXT>En del handskrifter har 'gadarenerna' eller 'gergesenarna' i stället för 'gerasenerna'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Γαδαρηνῶν / Γεργεσηνῶν</READING>
+ </NOTE>
+ <NOTE id="n41-009-023-01" book="41" chapter="9" verse="23" type="comment" status="proposed" anchor="Om du kan">
+  <TEXT>Grekiskan kan också förstås som en fråga: 'Om du kan?'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-009-029-01" book="41" chapter="9" verse="29" type="variant" status="proposed" anchor="bön">
+  <TEXT>Några handskrifter har också 'och fasta'.</TEXT>
+  <SOURCE>Nestle 1904 (apparat)</SOURCE>
+  <READING>ἐν προσευχῇ καὶ νηστείᾳ</READING>
+ </NOTE>
+ <NOTE id="n41-009-043-01" book="41" chapter="9" verse="43" type="culture" status="proposed" anchor="Gehenna">
+  <TEXT>Gehenna var en dal utanför Jerusalem. Namnet används här som bild för förtappelsens plats.</TEXT>
  </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
   <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
