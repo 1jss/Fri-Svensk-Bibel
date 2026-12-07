@@ -121,6 +121,19 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>Υἱοῦ Θεοῦ</READING>
  </NOTE>
+ <NOTE id="n41-002-007-01" book="41" chapter="2" verse="7" type="comment" status="proposed" anchor="Gud ensam">
+  <TEXT>Grundtextens εἷς ὁ θεός kan förstås som ’Gud ensam’ eller ’den ende Guden’. Här återges det som ’Gud ensam’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n41-002-016-01" book="41" chapter="2" verse="16" type="variant" status="proposed" anchor="fariséernas skriftlärda">
+  <TEXT>Nestle 1904 läser ’de skriftlärda som hörde till fariséerna’. En del handskrifter har i stället ’de skriftlärda och fariséerna’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>οἱ γραμματεῖς τῶν Φαρισαίων</READING>
+ </NOTE>
+ <NOTE id="n41-002-026-01" book="41" chapter="2" verse="26" type="comment" status="proposed" anchor="Abjatar">
+  <TEXT>Enligt 1 Sam 21:1–6 var Ahimelek överstepräst när David åt skådebröden. Att Jesus säger ’när Abjatar var överstepräst’ kan förstås som att händelsen hör till det avsnitt som handlar om Abjatar, eller att Abjatar redan då hade en ledande roll.</TEXT>
+  <SOURCE>1 Sam 21:1–6</SOURCE>
+ </NOTE>
  <NOTE id="n42-001-035-01" book="42" chapter="1" verse="35" type="comment" status="proposed" anchor="det heliga som föds">
   <TEXT>Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
