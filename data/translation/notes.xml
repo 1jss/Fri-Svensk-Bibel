@@ -593,6 +593,19 @@
  <NOTE id="n42-018-025-01" book="42" chapter="18" verse="25" type="comment" status="proposed" anchor="nålsöga">
   <TEXT>Bilden är medvetet överdriven. Med ’nålsöga’ menas bokstavligen synålens öga, inte en stadsport.</TEXT>
  </NOTE>
+ <NOTE id="n42-022-020-01" book="42" chapter="22" verse="20" type="variant" status="proposed">
+  <TEXT>En del handskrifter har en kortare text som saknar orden om kalken och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>saknas i vissa handskrifter</READING>
+ </NOTE>
+ <NOTE id="n42-022-025-01" book="42" chapter="22" verse="25" type="culture" status="proposed" anchor="välgörare">
+  <TEXT>Välgörare (grekiska εὐεργέτης) var en hederstitel som kungar och härskare kunde få.</TEXT>
+ </NOTE>
+ <NOTE id="n42-022-043-01" book="42" chapter="22" verse="43" type="variant" status="proposed">
+  <TEXT>Verserna 43–44 är textkritiskt omstridda. De saknas i flera tidiga handskrifter men finns i Nestle 1904.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὤφθη … ἐπὶ τὴν γῆν (saknas i vissa handskrifter)</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
