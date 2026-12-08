@@ -1,25 +1,17 @@
 id	book	chapter	verse	type	anchor	text	source	reading	status
-n42-002-014-01	42	2	14	comment	som han har välbehag i	Grundtextens εὐδοκίας kan förstås som ’människor som har Guds välbehag’ eller ’människor av god vilja’. Här återges det som ’människor som han har välbehag i’.	Nestle 1904		proposed
-n42-002-037-01	42	2	37	comment	åttiofyra år gammal	Grundtexten kan också förstås så att Hanna hade varit änka i åttiofyra år, inte att hon var åttiofyra år gammal.	Nestle 1904		proposed
-n42-002-038-01	42	2	38	comment	om barnet	Grundtextens ’honom’ kan syfta på Gud eller på barnet Jesus.	Nestle 1904		proposed
-n42-002-049-01	42	2	49	comment	i min Fars hus	Grundtexten lyder ordagrant ’i min Fars’ och kan avse min Fars hus eller min Fars angelägenheter.	Nestle 1904		proposed
-n42-001-035-01	42	1	35	comment	det heliga som föds	Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.	Nestle 1904		proposed
-n42-001-069-01	42	1	69	culture	ett frälsningens horn	Hornet är en bild av styrka och makt.	Nestle 1904		proposed
-n42-003-022-01	42	3	22	variant	min älskade Son	Vissa handskrifter har här i stället: 'Du är min Son, i dag har jag fött dig.'	Nestle 1904	υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε	proposed
-n42-003-023-01	42	3	23	comment	när han började sitt arbete	Grundtextens ord 'begynnande' kan syfta på åldern: Jesus var omkring trettio år. Det kan också syfta på att han började sitt arbete.	Nestle 1904		proposed
 n40-002-002-01	40	2	2	comment	i öster	Grundtextens ἐν τῇ ἀνατολῇ kan också förstås som ’vid sin uppgång’, det vill säga när stjärnan steg upp.	Nestle 1904		proposed
-n40-009-022-01	40	9	22	comment	har botat dig	Grundtextens σῴζω kan betyda både ’bota’ och ’frälsa’.	Nestle 1904		proposed
 n40-004-005-01	40	4	5	comment	avsats	Grundtextens ord betyder egentligen ’liten vinge’ och avser en hög, utskjutande del av templet.	Nestle 1904		proposed
 n40-005-022-01	40	5	22	comment	Du dumbom	Grundtextens första skällsord, ῥακά, är arameiskt och betyder ungefär ’dumbom’. Det andra, μωρέ, betyder ’dåre’.	Nestle 1904		proposed
 n40-005-039-01	40	5	39	comment	det onda	Grundtextens τῷ πονηρῷ kan förstås som ’det onda’, ’den onde’ eller ’en ond människa’.	Nestle 1904		proposed
 n40-006-011-01	40	6	11	comment	dagliga bröd	Grundtextens ἐπιούσιος är omdiskuterat och kan betyda ’daglig’, ’nödvändig’ eller ’för morgondagen’.	Nestle 1904		proposed
 n40-006-013-01	40	6	13	comment	det onda	Grundtextens τοῦ πονηροῦ kan förstås antingen som ’det onda’ i allmänhet eller som ’den onde’, det vill säga Satan.	Nestle 1904		proposed
 n40-006-027-01	40	6	27	comment	förlänga sitt liv	Grundtextens ἡλικία kan betyda både ’livslängd’ och ’kroppslängd’. Här återges det som livslängd, men bilden kan också avse att göra sig en aln längre.	Nestle 1904		proposed
+n40-009-022-01	40	9	22	comment	har botat dig	Grundtextens σῴζω kan betyda både ’bota’ och ’frälsa’.	Nestle 1904		proposed
 n40-010-012-01	40	10	12	comment	hälsa dem som bor där	Grundtexten säger ordagrant ’hälsa det’, alltså huset.	Nestle 1904		proposed
 n40-011-012-01	40	11	12	comment	utsätts himmelriket för våld	Grundtextens βιάζεται kan förstås antingen som ’utsätts för våld’ eller som ’tränger sig fram med kraft’. Här återges det som ’utsätts för våld’.	Nestle 1904		proposed
 n40-011-019-01	40	11	19	variant	gärningar	Nestle 1904 har ἀπὸ τῶν ἔργων αὐτῆς, ’genom sina gärningar’. En del handskrifter har τέκνων, ’barn’, vilket ligger bakom formuleringen ’genom sina barn’.	Nestle 1904	τέκνων	proposed
-n40-012-027-01	40	12	27	comment	era söner	Grundtexten säger ordagrant ’era söner’. Uttrycket kan avse era egna anhängare eller era egna utdrivare av onda andar.	Nestle 1904		proposed
 n40-012-022-01	40	12	22	comment	stum	Grundtextens κωφός kan betyda både ’döv’ och ’stum’. Här återges det som ’stum’ eftersom healingen beskrivs som att mannen började tala.	Nestle 1904		proposed
+n40-012-027-01	40	12	27	comment	era söner	Grundtexten säger ordagrant ’era söner’. Uttrycket kan avse era egna anhängare eller era egna utdrivare av onda andar.	Nestle 1904		proposed
 n40-013-052-01	40	13	52	comment	har blivit lärjunge för himmelriket	Grundtextens μαθητευθεὶς τῇ βασιλείᾳ kan förstås som ’har blivit lärjunge för himmelriket’ eller ’har undervisats om himmelriket’.	Nestle 1904		proposed
 n40-014-033-01	40	14	33	comment	Guds Son	Grundtexten har 'Guds Son' utan bestämd artikel; det kan också förstås som 'en son till Gud'.	Nestle 1904		proposed
 n40-015-005-01	40	15	5	culture	en gåva	En gåva (δῶρον) kunde vara något som helgades åt Gud och därför inte längre ansågs tillgängligt för föräldrarna. Jämför Mark 7:11, där ordet förklaras som ’korban’.	Mark 7:11		proposed
@@ -27,20 +19,6 @@ n40-016-017-01	40	16	17	comment	Barjona	Barjona är ett arameiskt patronymikon s
 n40-016-018-01	40	16	18	wordplay	klippa	Namnet Petrus (Πέτρος) och ordet klippa (πέτρα) hör ihop i grundtexten.	Nestle 1904		proposed
 n40-016-019-01	40	16	19	culture	binder	Att binda och lösa var ett judiskt uttryck för att förbjuda och tillåta.			proposed
 n40-016-026-01	40	16	26	comment	lösen för sin själ	Grundtextens ψυχή kan betyda både ’liv’ och ’själ’. I v. 25 återges det som ’liv’ och här som ’själ’.	Nestle 1904		proposed
-n57-001-011-01	57	1	11	wordplay	nytta	Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.	Nestle 1904		proposed
-n63-001-001-01	63	1	1	comment	den utvalda frun	Grundtextens κυρία kan vara ett egennamn (Kyria) eller en titel, ’fru’ eller ’dam’.	Nestle 1904		proposed
-n62-004-016-01	62	4	16	comment	den kärlek som Gud har i oss	Grundtextens ἐν ἡμῖν kan också förstås som ’bland oss’ eller ’till oss’.	Nestle 1904		proposed
-n62-005-003-01	62	5	3	comment	kärleken till Gud	Grekiskan kan också förstås som 'Guds kärlek' (genitivus subiectivus).	Nestle 1904		proposed
-n62-005-018-01	62	5	18	comment	bevarar honom	Grundtexten är tvetydig. 'Han som är född av Gud' kan syfta på den troende, som då bevarar sig själv, eller på Kristus, som bevarar den troende. 'Honom' syftar på den troende.	Nestle 1904		proposed
-n61-002-004-01	61	2	4	variant	mörkrets hålor	Vissa handskrifter har här σειραῖς, 'kedjor', i stället för σειροῖς, 'hålor'. Enligt dem störtades änglarna ner i mörkrets kedjor.	Nestle 1904	σειραῖς ζόφου	proposed
-n61-002-013-01	61	2	13	variant	njuter av sina bedrägerier	Vissa handskrifter har här ἀγάπαις, 'kärleksmåltider', i stället för ἀπάταις, 'bedrägerier'. Enligt dem är det vid kärleksmåltiderna som de festar tillsammans med er.	Nestle 1904	ἐν ταῖς ἀγάπαις αὐτῶν	proposed
-n61-003-010-01	61	3	10	variant	ska avslöjas	Nestle 1904 har εὑρεθήσεται, 'ska avslöjas'. En del handskrifter har κατακαήσεται, 'ska brinna upp'.	Nestle 1904	κατακαήσεται	proposed
-n60-001-001-01	60	1	1	culture	Diaspora	Diaspora betyder ’förskingringen’ och syftar på de judar som levde utanför Israel. Här används ordet bildligt om de kristna som lever som främlingar bland folken.			proposed
-n60-003-018-01	60	3	18	comment	i anden	Grundtexten kan förstås som att Kristus gjordes levande i sin ande eller i den helige Ande.	Nestle 1904		proposed
-n60-003-007-01	60	3	7	comment	det svagare kärlet	Kärl är här en bild för personen, närmare bestämt hustrun, inte en bokstavlig behållare.	Nestle 1904		proposed
-n60-003-021-01	60	3	21	comment	en vädjan till Gud	Grundtextens ἐπερώτημα kan förstås antingen som en vädjan till Gud eller som en utfästelse inför Gud.	Nestle 1904		proposed
-n60-004-006-01	60	4	6	comment	de döda	Grundtexten är kortfattad och har tolkats på olika sätt. ”De döda” kan avse dem som redan har dött, men också dem som är andligt döda. ”På människors vis i köttet” kan syfta på den kroppsliga döden.	Nestle 1904		proposed
-n60-005-013-01	60	5	13	comment	Församlingen i Babylon	Grundtexten säger ordagrant ’hon i Babylon, den utvalda’. Det kan syfta på församlingen eller på en enskild kvinna.	Nestle 1904		proposed
 n40-018-024-01	40	18	24	coin	tiotusen talenter	En talent var en mycket stor summa. Tiotusen talenter var en enorm skuld. En denar motsvarade ungefär en dagslön, så de hundra denarerna i v. 28 var en liten summa i jämförelse.	Nestle 1904		proposed
 n40-019-009-01	40	19	9	variant	gifter sig med en annan	Nestle 1904 har den kortare läsningen. En del handskrifter tillägger: ’Och den som gifter sig med en frånskild kvinna begår äktenskapsbrott.’	Nestle 1904	καὶ ὁ ἀπολελυμένην γαμήσας μοιχᾶται	proposed
 n40-019-017-01	40	19	17	variant	vad som är gott	Nestle 1904 har ’Varför frågar du mig om vad som är gott?’. En del handskrifter har ’Varför kallar du mig god?’.	Nestle 1904	Τί με λέγεις ἀγαθόν;	proposed
@@ -51,47 +29,55 @@ n40-024-036-01	40	24	36	variant	inte heller Sonen	En del handskrifter saknar ord
 n40-027-045-01	40	27	45	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.			proposed
 n40-027-062-01	40	27	62	culture	förberedelsedagen	Förberedelsedagen var dagen före sabbaten, alltså fredagen.			proposed
 n41-001-001-01	41	1	1	variant	Guds Son	Orden 'Guds Son' är textkritiskt osäkra. Nestle 1904 sätter dem inom parentes, och de saknas i en del handskrifter.	Nestle 1904	Υἱοῦ Θεοῦ	proposed
-n41-003-014-01	41	3	14	comment	utsåg han tolv	Grundtexten säger ordagrant ’han gjorde tolv’. Här återges det som ’utsåg’. En del handskrifter har tillägget ’som han också kallade apostlar’.	Nestle 1904		proposed
-n41-003-021-01	41	3	21	comment	hans närmaste	Grundtexten οἱ παρ’ αὐτοῦ kan avse hans familj eller hans närmaste medarbetare.	Nestle 1904		proposed
-n41-005-001-01	41	5	1	variant	gerasenernas	En del handskrifter har 'gadarenerna' eller 'gergesenarna' i stället för 'gerasenerna'.	Nestle 1904	Γαδαρηνῶν / Γεργεσηνῶν	proposed
-n41-004-012-01	41	4	12	comment	så att de inte vänder om	Citatet bygger på Jes 6:9–10. Grundtextens μήποτε kan också förstås som en farhåga: ’om de inte skulle vända om och få förlåtelse’. Här återges det som ett resultat.	Nestle 1904; Jes 6:9–10		proposed
 n41-002-007-01	41	2	7	comment	Gud ensam	Grundtextens εἷς ὁ θεός kan förstås som ’Gud ensam’ eller ’den ende Guden’. Här återges det som ’Gud ensam’.	Nestle 1904		proposed
 n41-002-016-01	41	2	16	variant	fariséernas skriftlärda	Nestle 1904 läser ’de skriftlärda som hörde till fariséerna’. En del handskrifter har i stället ’de skriftlärda och fariséerna’.	Nestle 1904	οἱ γραμματεῖς τῶν Φαρισαίων	proposed
 n41-002-026-01	41	2	26	comment	Abjatar	Enligt 1 Sam 21:1–6 var Ahimelek överstepräst när David åt skådebröden. Att Jesus säger ’när Abjatar var överstepräst’ kan förstås som att händelsen hör till det avsnitt som handlar om Abjatar, eller att Abjatar redan då hade en ledande roll.	1 Sam 21:1–6		proposed
-n41-009-043-01	41	9	43	culture	Gehenna	Gehenna var en dal utanför Jerusalem. Namnet används här som bild för förtappelsens plats.			proposed
-n41-009-023-01	41	9	23	comment	Om du kan	Grekiskan kan också förstås som en fråga: 'Om du kan?'	Nestle 1904		proposed
-n41-009-029-01	41	9	29	variant	bön	Några handskrifter har också 'och fasta'.	Nestle 1904 (apparat)	ἐν προσευχῇ καὶ νηστείᾳ	proposed
+n41-003-014-01	41	3	14	comment	utsåg han tolv	Grundtexten säger ordagrant ’han gjorde tolv’. Här återges det som ’utsåg’. En del handskrifter har tillägget ’som han också kallade apostlar’.	Nestle 1904		proposed
+n41-003-021-01	41	3	21	comment	hans närmaste	Grundtexten οἱ παρ’ αὐτοῦ kan avse hans familj eller hans närmaste medarbetare.	Nestle 1904		proposed
+n41-004-012-01	41	4	12	comment	så att de inte vänder om	Citatet bygger på Jes 6:9–10. Grundtextens μήποτε kan också förstås som en farhåga: ’om de inte skulle vända om och få förlåtelse’. Här återges det som ett resultat.	Nestle 1904; Jes 6:9–10		proposed
+n41-005-001-01	41	5	1	variant	gerasenernas	En del handskrifter har 'gadarenerna' eller 'gergesenarna' i stället för 'gerasenerna'.	Nestle 1904	Γαδαρηνῶν / Γεργεσηνῶν	proposed
+n41-006-008-01	41	6	8	comment	en stav	Markus har 'utom en stav'. Matteus 10:10 och Lukas 9:3 tillåter inte någon stav. Skillnaden återges här utan att harmoniseras.	Nestle 1904; Matt 10:10; Luk 9:3		proposed
+n41-006-011-01	41	6	11	variant	som ett vittnesbörd mot dem	Nestle 1904 avslutar versen med 'som ett vittnesbörd mot dem'. En del handskrifter tillägger: 'Amen, jag säger er: det ska gå Sodom och Gomorra lindrigare på domens dag än den staden.'	Nestle 1904	ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόρροις ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ	proposed
+n41-006-022-01	41	6	22	variant	Herodias dotter	Nestle 1904 har 'Herodias egen dotter'. En del handskrifter har 'hans dotter Herodias', vilket gör flickan till en dotter som också heter Herodias.	Nestle 1904	τῆς θυγατρὸς αὐτοῦ τῆς Ἡρῳδιάδος	proposed
+n41-006-037-01	41	6	37	coin	tvåhundra denarer	En denar motsvarade ungefär en dagslön. Tvåhundra denarer var alltså omkring tvåhundra dagslöner.	Nestle 1904		proposed
+n41-006-048-01	41	6	48	culture	fjärde nattväkten	Den fjärde nattväkten var den sista av nattens fyra vakter och motsvarade ungefär klockan tre till sex på morgonen.	Nestle 1904		proposed
 n41-007-003-01	41	7	3	comment	noggrant	Grundtextens πυγμῇ betyder ordagrant ’med näven’ och kan avse att händerna tvättades noggrant, kanske genom att man gnuggade dem med knuten hand.	Nestle 1904		proposed
 n41-007-019-01	41	7	19	comment	förklarade han all mat som ren	Grundtextens καθαρίζων kan syfta på Jesus, ’därmed förklarade han all mat som ren’, eller på det som går ut ur människan, ’så att all mat blir ren’.	Nestle 1904		proposed
 n41-007-022-01	41	7	22	culture	ett ont öga	’Ett ont öga’ är ett judiskt uttryck för avund eller snålhet.			proposed
 n41-007-026-01	41	7	26	comment	grekiska	Grundtextens Ἑλληνίς kan betyda ’grekisk kvinna’ men används här sannolikt i betydelsen ’hednisk kvinna’. Hon var syrofeniciska till börden.	Nestle 1904		proposed
-n41-006-008-01	41	6	8	comment	en stav	Markus har 'utom en stav'. Matteus 10:10 och Lukas 9:3 tillåter inte någon stav. Skillnaden återges här utan att harmoniseras.	Nestle 1904; Matt 10:10; Luk 9:3		proposed
-n41-006-022-01	41	6	22	variant	Herodias dotter	Nestle 1904 har 'Herodias egen dotter'. En del handskrifter har 'hans dotter Herodias', vilket gör flickan till en dotter som också heter Herodias.	Nestle 1904	τῆς θυγατρὸς αὐτοῦ τῆς Ἡρῳδιάδος	proposed
-n41-006-011-01	41	6	11	variant	som ett vittnesbörd mot dem	Nestle 1904 avslutar versen med 'som ett vittnesbörd mot dem'. En del handskrifter tillägger: 'Amen, jag säger er: det ska gå Sodom och Gomorra lindrigare på domens dag än den staden.'	Nestle 1904	ἀμὴν λέγω ὑμῖν, ἀνεκτότερον ἔσται Σοδόμοις ἢ Γομόρροις ἐν ἡμέρᾳ κρίσεως ἢ τῇ πόλει ἐκείνῃ	proposed
-n41-006-037-01	41	6	37	coin	tvåhundra denarer	En denar motsvarade ungefär en dagslön. Tvåhundra denarer var alltså omkring tvåhundra dagslöner.	Nestle 1904		proposed
-n41-006-048-01	41	6	48	culture	fjärde nattväkten	Den fjärde nattväkten var den sista av nattens fyra vakter och motsvarade ungefär klockan tre till sex på morgonen.	Nestle 1904		proposed
 n41-008-011-01	41	8	11	culture	från himlen	I judiskt språkbruk kan 'från himlen' betyda 'från Gud'.			proposed
 n41-008-015-01	41	8	15	comment	surdeg	Surdeg används här bildligt om fariseernas och Herodes påverkan.			proposed
 n41-008-026-01	41	8	26	variant	Gå inte ens in i byn	En del handskrifter har i stället: 'och berätta det inte för någon i byn'.	Nestle 1904	μηδὲ εἴπῃς τινὶ ἐν τῇ κώμῃ	proposed
 n41-008-033-01	41	8	33	comment	Gå bakom mig	Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.	Nestle 1904		proposed
+n41-009-023-01	41	9	23	comment	Om du kan	Grekiskan kan också förstås som en fråga: 'Om du kan?'	Nestle 1904		proposed
+n41-009-029-01	41	9	29	variant	bön	Några handskrifter har också 'och fasta'.	Nestle 1904 (apparat)	ἐν προσευχῇ καὶ νηστείᾳ	proposed
+n41-009-043-01	41	9	43	culture	Gehenna	Gehenna var en dal utanför Jerusalem. Namnet används här som bild för förtappelsens plats.			proposed
+n41-010-025-01	41	10	25	comment	nålsöga	Bilden är medvetet överdriven. Med ”nålsöga” menas bokstavligen synålens öga, inte en stadsport.			proposed
+n41-010-051-01	41	10	51	comment	Rabbuni	Rabbuni är en arameisk tilltalsform som betyder ”min mästare” eller ”min lärare”.			proposed
 n41-011-022-01	41	11	22	comment	Ha tro på Gud	Grundtextens πίστιν θεοῦ kan också förstås som ’Guds trohet’ eller ’tro från Gud’.	Nestle 1904		proposed
 n41-012-042-01	41	12	42	coin	två kopparmynt	Ett lepton var det minsta judiska myntet. Två lepta motsvarade en kvadrans, den minsta romerska myntvalören.	Nestle 1904		proposed
 n41-013-009-01	41	13	9	comment	till ett vittnesbörd för dem	Grundtextens εἰς μαρτύριον αὐτοῖς kan förstås som 'till ett vittnesbörd för dem' eller 'till ett vittnesbörd mot dem'.	Nestle 1904		proposed
 n41-013-014-01	41	13	14	comment	stå där den inte borde stå	Grundtexten har ett maskulint particip, ἑστηκότα, trots att βδέλυγμα är neutrum. Det kan antyda att styggelsen uppfattas som en personlig gestalt.	Nestle 1904		proposed
 n41-013-029-01	41	13	29	comment	det är nära	Grundtexten har inget uttryckligt subjekt till ἐστιν. 'Det' kan syfta på det som ska ske eller på Människosonen.	Nestle 1904		proposed
 n41-013-035-01	41	13	35	culture	vid tuppens galande	Tuppens galande var den tredje av nattens fyra vakter och motsvarade ungefär midnatt till klockan tre på morgonen.			proposed
-n41-010-025-01	41	10	25	comment	nålsöga	Bilden är medvetet överdriven. Med ”nålsöga” menas bokstavligen synålens öga, inte en stadsport.			proposed
-n41-010-051-01	41	10	51	comment	Rabbuni	Rabbuni är en arameisk tilltalsform som betyder ”min mästare” eller ”min lärare”.			proposed
-n41-014-062-01	41	14	62	comment	Jag är	Grundtextens ἐγώ εἰμι kan återges både som ’Jag är’ och som ’Jag är det’.	Nestle 1904		proposed
-n41-014-041-01	41	14	41	comment	Sover ni fortfarande	Grundtextens καθεύδετε … ἀναπαύεσθε kan också förstås som en uppmaning: ’Sov vidare och vila er.’	Nestle 1904		proposed
 n41-014-036-01	41	14	36	culture	Abba	Abba är ett arameiskt ord för ’far’ eller ’pappa’. Mark behåller det och lägger till den grekiska översättningen ’Fader’.	Nestle 1904		proposed
-n41-016-020-01	41	16	20	variant		Markusevangeliets avslutning 16:9–20 är textkritiskt omstridd. Nestle 1904 sätter avsnittet inom dubbla klamrar, och det saknas i en del handskrifter.	Nestle 1904	[[16:9–20]]	proposed
+n41-014-041-01	41	14	41	comment	Sover ni fortfarande	Grundtextens καθεύδετε … ἀναπαύεσθε kan också förstås som en uppmaning: ’Sov vidare och vila er.’	Nestle 1904		proposed
+n41-014-062-01	41	14	62	comment	Jag är	Grundtextens ἐγώ εἰμι kan återges både som ’Jag är’ och som ’Jag är det’.	Nestle 1904		proposed
 n41-015-023-01	41	15	23	culture	myrra	Myrra är en välluktande harts. Vin blandat med myrra kunde ges som smärtlindring.			proposed
 n41-015-025-01	41	15	25	culture	den tredje timmen	Den tredje timmen motsvarar ungefär klockan nio på morgonen.			proposed
 n41-015-028-01	41	15	28	omitted		Vers 28 saknas i Nestle 1904. Den finns i en del handskrifter och citerar Jes 53:12.	Nestle 1904		proposed
 n41-015-033-01	41	15	33	culture	den sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.			proposed
 n41-015-035-01	41	15	35	wordplay	Elias	De som hörde ropet uppfattade Eloi som ett rop på Elia, eftersom namnen lät lika.	Nestle 1904		proposed
 n41-015-039-01	41	15	39	comment	Guds Son	Grundtextens υἱὸς θεοῦ kan förstås som titeln 'Guds Son' eller som 'en son till Gud'.	Nestle 1904		proposed
+n41-016-020-01	41	16	20	variant		Markusevangeliets avslutning 16:9–20 är textkritiskt omstridd. Nestle 1904 sätter avsnittet inom dubbla klamrar, och det saknas i en del handskrifter.	Nestle 1904	[[16:9–20]]	proposed
+n42-001-035-01	42	1	35	comment	det heliga som föds	Grundtexten kan också förstås så att det som föds ska kallas heligt och Guds Son.	Nestle 1904		proposed
+n42-001-069-01	42	1	69	culture	ett frälsningens horn	Hornet är en bild av styrka och makt.	Nestle 1904		proposed
+n42-002-014-01	42	2	14	comment	som han har välbehag i	Grundtextens εὐδοκίας kan förstås som ’människor som har Guds välbehag’ eller ’människor av god vilja’. Här återges det som ’människor som han har välbehag i’.	Nestle 1904		proposed
+n42-002-037-01	42	2	37	comment	åttiofyra år gammal	Grundtexten kan också förstås så att Hanna hade varit änka i åttiofyra år, inte att hon var åttiofyra år gammal.	Nestle 1904		proposed
+n42-002-038-01	42	2	38	comment	om barnet	Grundtextens ’honom’ kan syfta på Gud eller på barnet Jesus.	Nestle 1904		proposed
+n42-002-049-01	42	2	49	comment	i min Fars hus	Grundtexten lyder ordagrant ’i min Fars’ och kan avse min Fars hus eller min Fars angelägenheter.	Nestle 1904		proposed
+n42-003-022-01	42	3	22	variant	min älskade Son	Vissa handskrifter har här i stället: 'Du är min Son, i dag har jag fött dig.'	Nestle 1904	υἱός μου εἶ σύ, ἐγὼ σήμερον γεγέννηκά σε	proposed
+n42-003-023-01	42	3	23	comment	när han började sitt arbete	Grundtextens ord 'begynnande' kan syfta på åldern: Jesus var omkring trettio år. Det kan också syfta på att han började sitt arbete.	Nestle 1904		proposed
 n42-004-019-01	42	4	19	culture	ett nådens år	Ett nådens år syftar på jubelåret, då skulder avskrevs och fångar släpptes fria (3 Mos 25).	3 Mos 25		proposed
 n42-004-044-01	42	4	44	variant	Judeen	Vissa handskrifter har 'Galileen' i stället för 'Judeen'.	Nestle 1904	Γαλιλαίας	proposed
 n42-005-014-01	42	5	14	comment	till bevis för dem	Grundtextens εἰς μαρτύριον αὐτοῖς kan syfta på prästerna eller på folket: offert skulle bli ett bevis för dem.	Nestle 1904		proposed
@@ -106,9 +92,9 @@ n42-007-011-01	42	7	11	comment	Därefter	Grundtextens ἐν τῷ ἑξῆς kan
 n42-007-029-01	42	7	29	comment	gav Gud rätt	Det är oklart om vers 29–30 är evangelistens kommentar eller en fortsättning av Jesu tal. Här återges de som evangelistens kommentar.	Nestle 1904		proposed
 n42-007-041-01	42	7	41	coin	femhundra denarer	En denar motsvarade ungefär en dagslön. Femhundra denarer var alltså omkring femhundra dagslöner.	Nestle 1904		proposed
 n42-007-050-01	42	7	50	comment	räddat dig	Grundtextens σῴζω kan betyda både ’rädda’ och ’frälsa’.	Nestle 1904		proposed
+n42-008-026-01	42	8	26	variant	gerasenernas	Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.	Nestle 1904	Γεργεσηνῶν / Γαδαρηνῶν	proposed
 n42-008-030-01	42	8	30	culture	Legion	Legion var en romersk militärenhet på flera tusen soldater. Namnet antyder att det var mycket många andar.			proposed
 n42-008-031-01	42	8	31	culture	avgrunden	Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.			proposed
-n42-008-026-01	42	8	26	variant	gerasenernas	Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.	Nestle 1904	Γεργεσηνῶν / Γαδαρηνῶν	proposed
 n42-008-043-01	42	8	43	variant	blödningar	Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.	Nestle 1904	ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι	proposed
 n42-009-031-01	42	9	31	wordplay	uttåg	Grekiskans ἔξοδος betyder ’utgång’ eller ’uttåg’ och för tanken till Israels uttåg ur Egypten.	Nestle 1904	ἔξοδος	proposed
 n42-009-035-01	42	9	35	variant	utvalde	Vissa handskrifter har ’den älskade’ i stället för ’den utvalde’.	Nestle 1904	ὁ ἀγαπητός	proposed
@@ -133,17 +119,17 @@ n42-012-025-02	42	12	25	comment	förlänga sitt liv	Grundtextens ἡλικία k
 n42-012-038-01	42	12	38	culture	nattväkten	Judisk tideräkning delade natten i väkter. Den andra väkten var ungefär klockan 21–24 och den tredje ungefär klockan 0–3.			proposed
 n42-012-053-01	42	12	53	comment	svärdotter	Grundtextens νύμφη kan betyda både brud och svärdotter. Här avses svärdotter.	Nestle 1904		proposed
 n42-012-059-01	42	12	59	coin	sista skärvan	Ett lepton (skärva) var det minsta judiska kopparmyntet.	Nestle 1904		proposed
-n42-013-021-01	42	13	21	measure	tre skäppor	Tre skäppor (σάτα τρία) var ett antikt rymdmått, sammanlagt omkring 22 liter mjöl.	Nestle 1904		proposed
-n42-013-035-01	42	13	35	variant	ert hus lämnas åt er	Vissa handskrifter tillägger ’övergivet’ (ἔρημος) efter ’ert hus’.	Nestle 1904	ἔρημος	proposed
-n42-013-032-01	42	13	32	comment	är jag färdig	Grundtextens τελειοῦμαι kan betyda ’avslutas’ eller ’fullbordas’ och kan också förstås som ’fullkomnas’. Här återges det som ’är färdig’.	Nestle 1904		proposed
 n42-013-011-01	42	13	11	comment	sjukdomsande	Grundtexten talar om ’en sjukdomsande’, det vill säga en ande som orsakade hennes svaghet. Samma sak kan återges som att hon led av en sjukdom.	Nestle 1904		proposed
 n42-013-016-01	42	13	16	culture	en dotter till Abraham	Att kallas ’Abrahams dotter’ innebär att hon hör till Guds folk, Israels barn.			proposed
-n42-014-005-01	42	14	5	variant	son	Nestle 1904 har 'son eller oxe'. Flera handskrifter har 'åsna eller oxe' (ὄνος), vilket FSB tidigare följde.	Nestle 1904	ὄνος	proposed
+n42-013-021-01	42	13	21	measure	tre skäppor	Tre skäppor (σάτα τρία) var ett antikt rymdmått, sammanlagt omkring 22 liter mjöl.	Nestle 1904		proposed
+n42-013-032-01	42	13	32	comment	är jag färdig	Grundtextens τελειοῦμαι kan betyda ’avslutas’ eller ’fullbordas’ och kan också förstås som ’fullkomnas’. Här återges det som ’är färdig’.	Nestle 1904		proposed
+n42-013-035-01	42	13	35	variant	ert hus lämnas åt er	Vissa handskrifter tillägger ’övergivet’ (ἔρημος) efter ’ert hus’.	Nestle 1904	ἔρημος	proposed
 n42-014-002-01	42	14	2	comment	ödem	Ödem innebär att vätska har samlats i kroppen och ger svullnad. Den äldre svenska termen är vattusot.	Nestle 1904		proposed
+n42-014-005-01	42	14	5	variant	son	Nestle 1904 har 'son eller oxe'. Flera handskrifter har 'åsna eller oxe' (ὄνος), vilket FSB tidigare följde.	Nestle 1904	ὄνος	proposed
 n42-014-012-01	42	14	12	culture	lunch eller en middag	ἄριστον var dagens måltid vid middagstid och δεῖπνον kvällens huvudmåltid. Här avses alltså två olika måltider.	Nestle 1904		proposed
 n42-014-015-01	42	14	15	culture	äta bröd i Guds rike	Att äta bröd i Guds rike syftar på den messianska festmåltiden, en bild av gemenskapen med Gud i den kommande tiden.			proposed
-n42-014-026-01	42	14	26	comment	hatar	Det semitiska uttrycket 'hata' kan här betyda att sätta någon före eller älska mindre (jfr Matt 10:37), inte nödvändigtvis bokstavligt hat.	Nestle 1904		proposed
 n42-014-023-01	42	14	23	comment	vägar och stigar	Grundtextens φραγμός betyder egentligen hägnad eller stängsel. 'Stigar' avser de vägar som löper längs hägnaderna utanför staden.	Nestle 1904		proposed
+n42-014-026-01	42	14	26	comment	hatar	Det semitiska uttrycket 'hata' kan här betyda att sätta någon före eller älska mindre (jfr Matt 10:37), inte nödvändigtvis bokstavligt hat.	Nestle 1904		proposed
 n42-015-008-01	42	15	8	coin	tio drakmer	En drakma var ett grekiskt silvermynt som ungefär motsvarade en dagslön. Tio drakmer var alltså omkring tio dagslöner.	Nestle 1904		proposed
 n42-015-015-01	42	15	15	culture	valla grisar	Grisar var orena djur enligt den judiska lagen (3 Mos 11:7). Att valla grisar var därför djupt förnedrande för en judisk man.	3 Mos 11:7		proposed
 n42-015-016-01	42	15	16	culture	johannesbröd	Johannesbröd är frukterna från johannesbrödträdet (carob). De användes som djurfoder och kunde ätas i nödfall.			proposed
@@ -155,9 +141,9 @@ n42-016-012-01	42	16	12	variant	det som är vårt	Nestle 1904 har τὸ ἡμέ�
 n42-016-016-01	42	16	16	comment	alla tränger sig in i det	Grundtextens βιάζεται kan förstås som att alla tränger sig in i riket, eller som att riket utsätts för våld. Här återges det som att alla tränger sig in.	Nestle 1904		proposed
 n42-016-017-01	42	16	17	culture	en enda liten hake	En hake (κεραία) var ett litet streck eller en krok på en bokstav i den hebreiska skriften. Bilden betonar att lagen består i minsta detalj.	Nestle 1904		proposed
 n42-016-022-01	42	16	22	culture	Abrahams famn	Att vila i Abrahams famn var en bild av den saliga gemenskapen med fäderna efter döden.			proposed
+n42-017-014-01	42	17	14	culture	visa er för prästerna	Enligt den mosaiska lagen skulle den som hade varit spetälsk och blivit frisk visa sig för prästen, som fastställde att personen var ren (3 Mos 14:2–32).	3 Mos 14:2–32		proposed
 n42-017-020-01	42	17	20	comment	kan iakttas	Grundtextens μετὰ παρατηρήσεως kan förstås dels som 'på ett sätt som kan iakttas', dels som 'med yttre tecken'. Översättningen har valt den första betydelsen.	Nestle 1904		proposed
 n42-017-021-01	42	17	21	comment	inom er	Grundtextens ἐντὸς ὑμῶν kan betyda både 'inom er' (i ert inre) och 'bland er' eller 'i er mitt'. Översättningen 'inom er' bevarar en del av denna ambiguitet.	Nestle 1904		proposed
-n42-017-014-01	42	17	14	culture	visa er för prästerna	Enligt den mosaiska lagen skulle den som hade varit spetälsk och blivit frisk visa sig för prästen, som fastställde att personen var ren (3 Mos 14:2–32).	3 Mos 14:2–32		proposed
 n42-017-037-01	42	17	37	comment	rovfåglarna	Grundordet ἀετοί betyder egentligen 'örnar', men bilden avser rovfåglar som samlas kring en död kropp. Därför återges det här som 'rovfåglar'.	Nestle 1904		proposed
 n42-018-005-01	42	18	5	wordplay	slita ut	Grundtextens ὑπωπιάζω betyder ordagrant ’slå under ögat’ och används bildligt om att slita ut eller trötta ut någon. Här återges den bildliga betydelsen.	Nestle 1904		proposed
 n42-018-007-01	42	18	7	comment	låta dem vänta länge	Grundtextens μακροθυμεῖ ἐπ’ αὐτοῖς kan förstås som ’har tålamod med dem’ men också som ’dröjer med dem’. Här återges den senare innebörden, eftersom liknelsen handlar om att be tålmodigt under Guds dröjsmål.	Nestle 1904		proposed
@@ -167,17 +153,17 @@ n42-019-012-01	42	19	12	culture	kunglig värdighet	Liknelsen påminner om hur en
 n42-019-013-01	42	19	13	coin	tio pund	Ett pund (μνᾶ) var ett grekiskt silvermynt som motsvarade omkring 100 drakmer, alltså ungefär 100 dagslöner. Tio pund var därför en betydande summa.	Nestle 1904		proposed
 n42-019-031-01	42	19	31	comment	Herren behöver den	Grundtextens ὁ κύριος αὐτοῦ χρείαν ἔχει kan förstås som 'Herren behöver den' eller 'dess ägare behöver den'. Här återges det som 'Herren behöver den'. Samma uttryck återkommer i v. 34.	Nestle 1904		proposed
 n42-019-044-01	42	19	44	comment	den tid då Gud såg till dig	Grundtextens ἐπισκοπή kan betyda 'besök' eller 'hemsökelse' och rymmer både Guds nådefulla tillsyn och hans dom. Här återges det som 'den tid då Gud såg till dig'.	Nestle 1904		proposed
-n42-020-030-01	42	20	30	comment	Och den andre	I Nestle 1904 består vers 30 bara av orden ’och den andre’. Verbet är underförstått från sammanhanget och från vers 31.	Nestle 1904		proposed
 n42-020-024-01	42	20	24	coin	en denar	En denar var ett romerskt silvermynt som vanligen motsvarade en dagslön för en arbetare.	Nestle 1904		proposed
-n42-021-024-01	42	21	24	comment	hedningarnas tider	Med 'hedningarnas tider' avses den period då Jerusalem är under främmande folks herravälde.			proposed
+n42-020-030-01	42	20	30	comment	Och den andre	I Nestle 1904 består vers 30 bara av orden ’och den andre’. Verbet är underförstått från sammanhanget och från vers 31.	Nestle 1904		proposed
 n42-021-002-01	42	21	2	coin	två kopparmynt	Ett lepton var det minsta judiska kopparmyntet. Två lepta motsvarade en kvadrans, den minsta romerska myntvalören.	Nestle 1904		proposed
 n42-021-019-01	42	21	19	comment	själar	Grundtextens ψυχή kan betyda både 'liv' och 'själ'. Här återges det som 'själar'.	Nestle 1904		proposed
-n42-022-043-01	42	22	43	variant		Verserna 43–44 är textkritiskt omstridda. De saknas i flera tidiga handskrifter men finns i Nestle 1904.	Nestle 1904	ὤφθη … ἐπὶ τὴν γῆν (saknas i vissa handskrifter)	proposed
+n42-021-024-01	42	21	24	comment	hedningarnas tider	Med 'hedningarnas tider' avses den period då Jerusalem är under främmande folks herravälde.			proposed
 n42-022-020-01	42	22	20	variant		En del handskrifter har en kortare text som saknar orden om kalken och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.	Nestle 1904	saknas i vissa handskrifter	proposed
 n42-022-025-01	42	22	25	culture	välgörare	Välgörare (grekiska εὐεργέτης) var en hederstitel som kungar och härskare kunde få.			proposed
+n42-022-043-01	42	22	43	variant		Verserna 43–44 är textkritiskt omstridda. De saknas i flera tidiga handskrifter men finns i Nestle 1904.	Nestle 1904	ὤφθη … ἐπὶ τὴν γῆν (saknas i vissa handskrifter)	proposed
 n42-023-034-01	42	23	34	variant	Far, förlåt dem	Bönen 'Far, förlåt dem' saknas i en del tidiga handskrifter.	Nestle 1904	Πάτερ, ἄφες αὐτοῖς saknas	proposed
-n42-023-044-01	42	23	44	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.			proposed
 n42-023-043-01	42	23	43	comment	idag	Grundtexten kan också förstås så att 'idag' hör till inledningen: 'Jag säger dig idag: du ska vara med mig i paradiset.'	Nestle 1904		proposed
+n42-023-044-01	42	23	44	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.			proposed
 n42-024-012-01	42	24	12	variant		Vers 12 är textkritiskt omstridd. Den saknas i flera tidiga handskrifter men finns i Nestle 1904.	Nestle 1904	Ὁ δὲ Πέτρος … τὸ γεγονός (saknas i vissa handskrifter)	proposed
 n42-024-013-01	42	24	13	measure	sextio stadier	En stadion var ett antikt längdmått på omkring 185 meter. Sextio stadier motsvarar alltså ungefär elva kilometer.	Nestle 1904		proposed
 n42-024-036-01	42	24	36	variant	Frid med er	Hälsningen 'Frid med er' står inom dubbla klammer i Nestle 1904 och saknas i vissa handskrifter.	Nestle 1904	καὶ λέγει αὐτοῖς Εἰρήνη ὑμῖν (saknas i vissa handskrifter)	proposed
@@ -198,4 +184,19 @@ n43-009-024-01	43	9	24	culture	Ge Gud äran	Uttrycket ”Ge Gud äran” är en 
 n43-017-015-01	43	17	15	comment	det onda	Grundtextens τοῦ πονηροῦ kan förstås antingen som ’det onda’ i allmänhet eller som ’den onde’, det vill säga Satan.	Nestle 1904		proposed
 n43-019-014-01	43	19	14	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv.			proposed
 n43-021-015-01	43	21	15	comment	mer än de här	I verserna 15–17 växlar grundtexten mellan de två grekiska verben ἀγαπάω och φιλέω för att älska. Båda återges här med ’älska’.	Nestle 1904		proposed
+n44-002-015-01	44	2	15	culture	tredje timmen	Den tredje timmen motsvarar ungefär klockan nio på morgonen.			proposed
 n44-003-001-01	44	3	1	culture	den nionde timmen	Den nionde timmen motsvarar ungefär klockan tre på eftermiddagen.			proposed
+n57-001-011-01	57	1	11	wordplay	nytta	Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.	Nestle 1904		proposed
+n60-001-001-01	60	1	1	culture	Diaspora	Diaspora betyder ’förskingringen’ och syftar på de judar som levde utanför Israel. Här används ordet bildligt om de kristna som lever som främlingar bland folken.			proposed
+n60-003-007-01	60	3	7	comment	det svagare kärlet	Kärl är här en bild för personen, närmare bestämt hustrun, inte en bokstavlig behållare.	Nestle 1904		proposed
+n60-003-018-01	60	3	18	comment	i anden	Grundtexten kan förstås som att Kristus gjordes levande i sin ande eller i den helige Ande.	Nestle 1904		proposed
+n60-003-021-01	60	3	21	comment	en vädjan till Gud	Grundtextens ἐπερώτημα kan förstås antingen som en vädjan till Gud eller som en utfästelse inför Gud.	Nestle 1904		proposed
+n60-004-006-01	60	4	6	comment	de döda	Grundtexten är kortfattad och har tolkats på olika sätt. ”De döda” kan avse dem som redan har dött, men också dem som är andligt döda. ”På människors vis i köttet” kan syfta på den kroppsliga döden.	Nestle 1904		proposed
+n60-005-013-01	60	5	13	comment	Församlingen i Babylon	Grundtexten säger ordagrant ’hon i Babylon, den utvalda’. Det kan syfta på församlingen eller på en enskild kvinna.	Nestle 1904		proposed
+n61-002-004-01	61	2	4	variant	mörkrets hålor	Vissa handskrifter har här σειραῖς, 'kedjor', i stället för σειροῖς, 'hålor'. Enligt dem störtades änglarna ner i mörkrets kedjor.	Nestle 1904	σειραῖς ζόφου	proposed
+n61-002-013-01	61	2	13	variant	njuter av sina bedrägerier	Vissa handskrifter har här ἀγάπαις, 'kärleksmåltider', i stället för ἀπάταις, 'bedrägerier'. Enligt dem är det vid kärleksmåltiderna som de festar tillsammans med er.	Nestle 1904	ἐν ταῖς ἀγάπαις αὐτῶν	proposed
+n61-003-010-01	61	3	10	variant	ska avslöjas	Nestle 1904 har εὑρεθήσεται, 'ska avslöjas'. En del handskrifter har κατακαήσεται, 'ska brinna upp'.	Nestle 1904	κατακαήσεται	proposed
+n62-004-016-01	62	4	16	comment	den kärlek som Gud har i oss	Grundtextens ἐν ἡμῖν kan också förstås som ’bland oss’ eller ’till oss’.	Nestle 1904		proposed
+n62-005-003-01	62	5	3	comment	kärleken till Gud	Grekiskan kan också förstås som 'Guds kärlek' (genitivus subiectivus).	Nestle 1904		proposed
+n62-005-018-01	62	5	18	comment	bevarar honom	Grundtexten är tvetydig. 'Han som är född av Gud' kan syfta på den troende, som då bevarar sig själv, eller på Kristus, som bevarar den troende. 'Honom' syftar på den troende.	Nestle 1904		proposed
+n63-001-001-01	63	1	1	comment	den utvalda frun	Grundtextens κυρία kan vara ett egennamn (Kyria) eller en titel, ’fru’ eller ’dam’.	Nestle 1904		proposed
