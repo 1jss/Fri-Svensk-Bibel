@@ -353,6 +353,7 @@ Antal poster: 344.
 |---|---|---|---|---|---|---|
 | batos | βάτος | 943 | fat | approved | βάτος (bat) var ett judiskt rymdmått för vätska, omkring 22 liter. I Luk 16:6 återges det ”fat”. | Luk 16:6 |
 | koros | κόρος | 2884 | kor | approved | κόρος (kor) var ett judiskt rymdmått för torra varor, omkring 220 liter, alltså omkring tio gånger ett bat. I Luk 16:7 återges det ”kor”. | Luk 16:7 |
+| metretes | μετρητής | 3355 | metretes | approved | μετρητής är ett antikt grekiskt rymdmått, omkring 39 liter. Måttet behålls i texten och förklaras här. I Joh 2:6 rymde varje kruka två eller tre metretes. | guide §9; Joh 2:6 |
 | metron | μέτρον | 3358 | mått | proposed | Allmänt mått. I Mark 4:24 används det bildligt om den måttstock man mäter med. Måttet behålls i texten. | Mark 4:24 |
 | milion | μίλιον | 3400 | romersk mil | proposed | Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten. | Matt 5:41 |
 | pechys | πῆχυς | 4083 | aln | approved | Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan. | guide §9; Matt 6:27 |
