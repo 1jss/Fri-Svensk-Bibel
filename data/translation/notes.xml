@@ -689,6 +689,14 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>προσκυνήσαντες αὐτόν (saknas i vissa handskrifter)</READING>
  </NOTE>
+ <NOTE id="n43-001-018-01" book="43" chapter="1" verse="18" type="variant" status="proposed" anchor="Den ende Guden">
+  <TEXT>Nestle 1904 har 'den ende Guden' (μονογενὴς Θεός). En del handskrifter har 'den ende Sonen' (μονογενὴς υἱός).</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>μονογενὴς υἱός</READING>
+ </NOTE>
+ <NOTE id="n43-001-039-01" book="43" chapter="1" verse="39" type="culture" status="proposed" anchor="tionde timmen">
+  <TEXT>Den tionde timmen motsvarar ungefär klockan fyra på eftermiddagen.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>

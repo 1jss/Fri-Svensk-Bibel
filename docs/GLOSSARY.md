@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 343.
+Antal poster: 344.
 
 ## Termer
 
@@ -286,6 +286,7 @@ Antal poster: 343.
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
 | kaisar | Καῖσαρ | 2541 | kejsare | approved | Καῖσαρ återges ’kejsaren’ som härskartitel, i linje med FSB och etablerat svenskt bruk. Καῖσαρ återges 'kejsaren' som titel för den romerske kejsaren. | Luk 20:22,24,25; Matt 22:17,21; Luk 23:2; Mark 12:14,17 |
 | kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
+| kefas | Κηφᾶς | 2786 | Kefas | proposed | Etablerad svensk form för Κηφᾶς. FSB har tidigare Cefas; formen normaliseras till Kefas. | Joh 1:42 |
 | kleopas | Κλεοπᾶς | 2810 | Kleopas | approved | Etablerad svensk form för Κλεοπᾶς. En av de två lärjungarna på vägen till Emmaus (Luk 24:18). | Luk 24:18 |
 | kranion | Κρανίον | 2898 | Skalleplatsen | approved | Κρανίον betyder 'skalle' och återges 'Skalleplatsen' i Luk 23:33, i linje med Mark 15:22. | Mark 15:22; Luk 23:33 |
 | kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7; Luk 9:20; Luk 23:2,35,39 |
