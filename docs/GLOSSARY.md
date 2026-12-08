@@ -20,6 +20,7 @@ Antal poster: 264.
 | agnaphos | ἄγναφος | 46 | okrympt | approved | ἄγναφος avser tyg som inte valkats eller krympt. Återges okrympt som fackterm; jfr Matt 9:16. | Mark 2:21; Matt 9:16 |
 | akathartos | ἀκάθαρτος | 169 | oren | approved | Återges 'oren' om andar i Luk 4:33,36. πνεῦμα ἀκάθαρτον återges ’oren ande’ i Luk 8:29, medan δαιμόνιον återges ’ond ande’. | Luk 4:33,36; Luk 8:29; Luk 9:42 |
 | alabastron | ἀλάβαστρον | 211 | alabasterflaska | approved | Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten. | Mark 14:3 |
+| allogenes | ἀλλογενής | 241 | främling | proposed | Ἀλλογενής betyder 'av annat folk, utlänning' och återges 'främling' i Luk 17:18. | Luk 17:18 |
 | anaklino | ἀνακλίνω | 347 | sitta till bords | proposed | ἀνακλίνω avser att lägga sig till bords vid en måltid. Återges ’sitta till bords’. | Luk 13:29 |
 | analempsis | ἀνάλημψις | 354 | upptagande | approved | ἀνάλημψις återges ’upptagande’ i Luk 9:51 och syftar på att Jesus skulle tas upp till himlen. | Luk 9:51 |
 | anaperos | ἀνάπηρος | 376 | funktionsnedsatt | approved | ἀνάπηρος betyder lytt eller handikappad. Återges 'funktionsnedsatt' i Luk 14:13,21 för tydlighet och konsekvens. | Luk 14:13,21 |
@@ -53,7 +54,7 @@ Antal poster: 264.
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doche | δοχή | 1403 | fest | approved | δοχή avser ett gästabud eller en festmåltid. Återges 'fest' i Luk 14:13. | Luk 14:13 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
-| doulos | δοῦλος | 1401 | slav | approved | δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant. | Mark 10:43–44; Matt 8:6–9; Luk 7:2,10 |
+| doulos | δοῦλος | 1401 | slav | approved | δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant. | Mark 10:43–44; Matt 8:6–9; Luk 7:2,10; Luk 17:7–10 |
 | efemeria | ἐφημερία | 2183 | prästavdelning | approved | Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning. | Luk 1:5,8 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
 | eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27 |
@@ -62,7 +63,7 @@ Antal poster: 264.
 | entole | ἐντολή | 1785 | bud | approved | Återges bud, inte uppmaning. | 1 Joh 3:22-24 |
 | epiousios | ἐπιούσιος | 1967 | daglig | approved | Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’. | Matt 6:11; Luk 11:3 |
 | episkopos | ἐπίσκοπος | 1985 | tillsyningsman | proposed | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman. | 1 Pet 2:25 |
-| epistates | ἐπιστάτης | 1988 | Mästare | approved | Ἐπιστάτης återges Mästare som tilltal till Jesus i Luk 5:5 och skiljs från κύριος → Herre. | Luk 5:5; Luk 9:33,49 |
+| epistates | ἐπιστάτης | 1988 | Mästare | approved | Ἐπιστάτης återges Mästare som tilltal till Jesus i Luk 5:5 och skiljs från κύριος → Herre. | Luk 5:5; Luk 9:33,49; Luk 17:13 |
 | epitropos | ἐπίτροπος | 2012 | förvaltare | approved | Återges ’förvaltare’ i Luk 8:3 i stället för ’fogde’. Avser en förvaltare i Herodes hushåll. | Luk 8:3; Gal 4:2 |
 | euangelion | εὐαγγέλιον | 2098 | evangelium | approved | Kärnterm enligt språkguiden. | guide §6 |
 | euangelizo | εὐαγγελίζω | 2097 | förkunna glädjebudskap | approved | εὐαγγελίζω återges ”förkunna glädjebudskap” i Luk 4:18 och 4:43. I Luk 16:16 återges det med ”förkunnas” om evangeliet om Guds rike. | Luk 4:18,43; Luk 9:6; Luk 16:16 |
@@ -83,7 +84,7 @@ Antal poster: 264.
 | hydropsikos | ὑδρωπικός | 5203 | ödem | approved | ὑδρωπικός betyder 'som har ödem' (vattusot). Återges 'ödem' i Luk 14:2; den äldre termen vattusot används inte i texten. | Luk 14:2 |
 | hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
-| katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27 |
+| katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27; Luk 17:14,17 |
 | kenturion | κεντυρίων | 2760 | officer | proposed | En romersk befälhavare över omkring hundra soldater; återges officer i linje med Matt 27:54. | Mark 15:39,44,45 |
 | keration | κεράτιον | 2769 | johannesbröd | approved | κεράτιον är frukten från johannesbrödträdet (carob), som användes som djurfoder. Återges 'johannesbröd'. | Luk 15:16 |
 | kerysso | κηρύσσω | 2784 | predika | approved | 'predika' i berättelsen och 'utropa' i Jesaja-citatet (Luk 4:18–19). | Luk 4:18,19,44; Luk 9:2 |
@@ -98,7 +99,7 @@ Antal poster: 264.
 | latreuo | λατρεύω | 3000 | tjäna | approved | Återges 'tjäna' om gudstjänst i Luk 4:8. | Luk 4:8 |
 | legion | λεγιών | 3003 | legion | approved | Romersk militärenhet om cirka 6 000 soldater. Behålls som ’legion’ i texten. | Matt 26:53; Mark 5:9; Luk 8:30 |
 | lepra | λέπρα | 3014 | spetälska | approved | λέπρα återges spetälska. Beteckningen omfattar olika hudsjukdomar och ska inte jämställas enbart med Hansens sjukdom. | Luk 5:12,13 |
-| lepros | λεπρός | 3015 | spetälsk | approved | Återges 'spetälska' i Luk 4:27. | Luk 4:27 |
+| lepros | λεπρός | 3015 | spetälsk | approved | Återges 'spetälska' i Luk 4:27. | Luk 4:27; Luk 17:12 |
 | lestes | λῃστής | 3027 | rövare | approved | λῃστής återges rövare, i linje med Matt 27:38 och 27:44. | Mark 15:27; Matt 27:38,44 |
 | lithoboleo | λιθοβολέω | 3036 | stena | approved | λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar. | Luk 13:34 |
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
@@ -131,6 +132,7 @@ Antal poster: 264.
 | paralyo | παραλύω | 3886 | förlamad | approved | Participet παραλελυμένος återges förlamad, i linje med παραλυτικός → förlamad. | Luk 5:18,24 |
 | paralytikos | παραλυτικός | 3885 | förlamad | approved | παραλυτικός återges förlamad, inte skadad eller lam. FSB hade ’skadad’ i Mark 2:3–4, ’lam’ i 2:5,11 och ’den som inte kan gå’ i 2:9. | Mark 2:3–5,9,11 |
 | paraskeue | παρασκευή | 3904 | förberedelsedagen | approved | Fredagen, dagen före sabbaten; Mark förklarar uttrycket i texten. | Mark 15:42; Matt 27:62 |
+| parateresis | παρατήρησις | 3907 | iakttagelse | proposed | Παρατήρησις betyder 'iakttagelse' och återges i Luk 17:20 som 'på ett sätt som kan iakttas'. Möjlig tolkning är också 'med yttre tecken'. | Luk 17:20 |
 | parousia | παρουσία | 3952 | återkomst | proposed | παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen. | Matt 24:3,27,37,39 |
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
@@ -147,7 +149,7 @@ Antal poster: 264.
 | prothesis | πρόθεσις | 4286 | skådebröd | approved | ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet. | Mark 2:26 |
 | protoklisia | πρωτοκλισία | 4411 | främsta plats | approved | πρωτοκλισία avser den främsta platsen vid bordet, närmast värden. Återges 'främsta plats' i Luk 14:7–8. | Luk 14:7–8 |
 | pseudochristos | ψευδόχριστος | 5580 | falsk kristus | approved | Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'. | Mark 13:22 |
-| psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26; Luk 9:24 |
+| psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26; Luk 9:24; Luk 17:33 |
 | pterygion | πτερύγιον | 4419 | avsats | approved | Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'. | Matt 4:5; Luk 4:9 |
 | pyretos | πυρετός | 4446 | feber | approved | Återges 'feber'. | Luk 4:38,39 |
 | rabbouni | ῥαββουνί | 4462 | Rabbuni | proposed | Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’. | Mark 10:51 |
@@ -157,7 +159,7 @@ Antal poster: 264.
 | sophroneo | σωφρονέω | 4993 | vid sina sinnen | approved | Återger σωφρονοῦντα 'vid sina sinnen', det vill säga återställd och klar i sinnet. | Mark 5:15; Luk 8:35 |
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
-| sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48). | guide §6; Luk 9:24; Luk 13:23 |
+| sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48). | guide §6; Luk 9:24; Luk 13:23; Luk 17:19 |
 | speira | σπεῖρα | 4686 | vaktstyrka | approved | En romersk militär enhet (cohort) på omkring 600 man; återges vaktstyrka. | Mark 15:16; Matt 27:27 |
 | symballo | συμβάλλω | 4820 | dra ut i krig | approved | συμβαλεῖν εἰς πόλεμον betyder att dra ut i krig mot någon, inte att slå sig samman. Återges 'drar ut i krig mot' i Luk 14:31. | Luk 14:31 |
 | synagoge | συναγωγή | 4864 | synagoga | approved | Återges 'synagoga'. | Luk 4:15,16,20,28,31,33,44; 13:10 |
@@ -197,7 +199,7 @@ Antal poster: 264.
 | farise | Φαρισαῖος | 5330 | farisé | approved | Gruppbeteckning; singular farisé, plural fariséerna. | Mark 8:11,8:15; Luk 11:37–53; Luk 13:31; Luk 16:14 |
 | filippus | Φίλιππος | 5376 | Filippus | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | galilaios | Γαλιλαῖος | 1057 | galilé | approved | Invånare i Galileen. Singular galilé, plural galiléer. | Luk 13:1,2 |
-| galilea | Γαλιλαία | 1056 | Galileen | approved | Etablerad svensk bestämd form Galileen för Γαλιλαία. | Luk 4:14,31; Luk 5:17; Luk 8:26 |
+| galilea | Γαλιλαία | 1056 | Galileen | approved | Etablerad svensk bestämd form Galileen för Γαλιλαία. | Luk 4:14,31; Luk 5:17; Luk 8:26; Luk 17:11 |
 | gennesaret | Γεννησαρέτ | 1082 | Gennesaret | approved | Etablerad svensk form för platsen. | guide §7; Matt 14:34 |
 | gerasener | Γερασηνός | 01086 | gerasener | approved | Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν. | Mark 5:1; Matt 8:28; Luk 8:26 |
 | golgata | Γολγοθᾶ | 1115 | Golgata | approved | Etablerad svensk form av Γολγοθᾶ; betyder Skalleplatsen och förklaras i texten. | Mark 15:22; Matt 27:33 |
@@ -232,6 +234,7 @@ Antal poster: 264.
 | lasarus | Λάζαρος | 2976 | Lasarus | approved | Etablerad svensk form. | Luk 16:20,23,24,25,30 |
 | levi | Λευί | 3018 | Levi | approved | Etablerad svensk form för Λευί, tulltjänstemannen som Jesus kallar. | Luk 5:27,29 |
 | levit | Λευίτης | 3019 | levit | approved | Återges levit, etablerad svensk form för Λευίτης. | Luk 10:32 |
+| lot | Λώτ | 3091 | Lot | approved | Etablerad svensk form för Λώτ. Genitiv skrivs 'Lots' (Luk 17:28,29,32). | Luk 17:28,29,32 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
 | magdalena | Μαγδαληνή | 3094 | Magdalena | approved | Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena. | Luk 8:2 |
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
@@ -250,7 +253,8 @@ Antal poster: 264.
 | pilatus | Πιλᾶτος | 4091 | Pilatus | approved | Etablerad svensk form. | Luk 13:1 |
 | rahab | Ῥαχάβ | 4477 | Rahab | approved | Etablerad svensk form; FSB hade Rakab i Matt 1:5. | guide §7; Matt 1:5 |
 | salomo | Σολομών | 4672 | Salomo | approved | Etablerad svensk form. | Matt 6:29; Luk 11:31 |
-| samarit | Σαμαρίτης | 4541 | samaritan | approved | Σαμαρίτης återges samaritan. Adjektivet återges ’samaritisk’ (jfr Luk 9:52). | Luk 9:52; Luk 10:33 |
+| samaria | Σαμάρεια | 4540 | Samarien | approved | Etablerad svensk bestämd form för regionen Σαμάρεια; skiljs från Σαμαρίτης → samaritan. | Luk 17:11 |
+| samarit | Σαμαρίτης | 4541 | samaritan | approved | Σαμαρίτης återges samaritan. Adjektivet återges ’samaritisk’ (jfr Luk 9:52). | Luk 9:52; Luk 10:33; Luk 17:16 |
 | sarepta | Σάρεπτα | 4558 | Sarepta | approved | Etablerad svensk form för Σάρεπτα; orten låg i Sidons land. | Luk 4:26 |
 | satan | Σατανᾶς | 4567 | Satan | approved | Egennamn och tilltal. Behålls oförändrat i Mark 8:33. | Mark 8:33; Luk 13:16 |
 | sebedaios | Ζεβεδαῖος | 2199 | Sebedeus | approved | Etablerad svensk form för Ζεβεδαῖος. | Luk 5:10 |
@@ -260,7 +264,7 @@ Antal poster: 264.
 | siloam | Σιλωάμ | 4611 | Siloam | approved | Siloam avser området vid dammen Siloam i Jerusalem. Namnet behålls. | Luk 13:4 |
 | simon | Σίμων | 4613 | Simon | approved | Etablerad svensk form för Σίμων. Avser Simon Petrus i Luk 4:38 och 5:3–10, Simon Seloten i Luk 6:15 och fariséen som bjuder in Jesus i Luk 7:40. | Luk 4:38; Luk 5:3,5,8,10; Luk 6:14–15; Luk 7:40,43 |
 | sion | Σιών | 4622 | Sion | approved | Etablerad svensk form. | guide §7 |
-| sodom | Σόδομα | 4670 | Sodom | approved | Etablerad svensk form; används i Matt 10:15 och 11:23–24. | guide §7; Matt 10:15; 11:23–24 |
+| sodom | Σόδομα | 4670 | Sodom | approved | Etablerad svensk form; används i Matt 10:15 och 11:23–24. | guide §7; Matt 10:15; 11:23–24; Luk 17:29 |
 | susanna | Σουσάννα | 4677 | Susanna | approved | Etablerad svensk form för Σουσάννα. | Luk 8:3 |
 | syrofoinikissa | Συροφοινίκισσα | 4949 | syrofeniciska | approved | Syrofeniciska, det vill säga från Syrien-Fenicien. Namnet behålls i texten. | Mark 7:26 |
 | syros | Σύρος | 4948 | syrier | approved | Σύρος återges 'från Syrien' i Luk 4:27. | Luk 4:27 |
