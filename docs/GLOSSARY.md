@@ -103,6 +103,7 @@ Antal poster: 234.
 | nymphios | νυμφίος | 3566 | brudgum | approved | νυμφίος återges brudgum. | Luk 5:34,35 |
 | nymphon | υἱοὶ τοῦ νυμφῶνος | 3567,5207 | bröllopsgäster | approved | Idiomet υἱοὶ τοῦ νυμφῶνος, ordagrant ’brudkammarens söner’, återges bröllopsgäster. | Luk 5:34 |
 | odin | ὠδίν | 5604 | födslovåndor | approved | Bild för den begynnande nöden. Plural 'födslovåndorna' behålls. | Mark 13:8 |
+| oikonomos | οἰκονόμος | 3623 | förvaltare | approved | Οἰκονόμος återges förvaltare i Luk 12:42. Skiljs från ἐπίτροπος, som också återges förvaltare (Luk 8:3). | Luk 12:42 |
 | oiktirmon | οἰκτίρμων | 3629 | barmhärtig | proposed | Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam. | Luk 6:36 |
 | ophrys | ὀφρῦς | 3790 | brant | approved | ὀφρῦς återges 'branten' i Luk 4:29. | Luk 4:29 |
 | paliggenesia | παλιγγενεσία | 3824 | pånyttfödelse | proposed | παλιγγενεσία återges pånyttfödelse i Matt 19:28. Termen avser förnyelsen av allt; FSB:s ’världen blir ny’ är en omskrivning. | Matt 19:28 |
@@ -269,6 +270,7 @@ Antal poster: 234.
 | didrachmon | δίδραχμον | 1323 | tempelskatt | proposed | δίδραχμον avser den årliga tempelskatten på två drakmer. Här återgiven som 'tempelskatten' för klarhet. | guide §9; Matt 17:24 |
 | drachme | δραχμή | 1406 | drakma | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
 | kvadrans | κοδράντης | 2835 | kvadrans | approved | Används i Mark 12:42 för κοδράντης; två kopparmynt (lepta) motsvarar en kvadrans. | Matt 5:26 |
+| lepton | λεπτόν | 3016 | skärva | approved | Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 används kopparmynt. | Mark 12:42; Luk 12:59 |
 | stater | στατήρ | 4715 | statér | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. En statér var ett silvermynt som motsvarade fyra drakmer, alltså två didrakmer. | guide §9; Matt 17:27 |
 | talanton | τάλαντον | 5007 | talent | approved | Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här. | guide §9; Matt 25:14–30 |
 
