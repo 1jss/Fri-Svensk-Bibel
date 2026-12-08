@@ -500,6 +500,30 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἔρημος</READING>
  </NOTE>
+ <NOTE id="n42-014-002-01" book="42" chapter="14" verse="2" type="comment" status="proposed" anchor="ödem">
+  <TEXT>Ödem innebär att vätska har samlats i kroppen och ger svullnad. Den äldre svenska termen är vattusot.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-014-005-01" book="42" chapter="14" verse="5" type="variant" status="proposed" anchor="son">
+  <TEXT>Nestle 1904 har 'son eller oxe'. Flera handskrifter har 'åsna eller oxe' (ὄνος), vilket FSB tidigare följde.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὄνος</READING>
+ </NOTE>
+ <NOTE id="n42-014-012-01" book="42" chapter="14" verse="12" type="culture" status="proposed" anchor="lunch eller en middag">
+  <TEXT>ἄριστον var dagens måltid vid middagstid och δεῖπνον kvällens huvudmåltid. Här avses alltså två olika måltider.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-014-015-01" book="42" chapter="14" verse="15" type="culture" status="proposed" anchor="äta bröd i Guds rike">
+  <TEXT>Att äta bröd i Guds rike syftar på den messianska festmåltiden, en bild av gemenskapen med Gud i den kommande tiden.</TEXT>
+ </NOTE>
+ <NOTE id="n42-014-023-01" book="42" chapter="14" verse="23" type="comment" status="proposed" anchor="vägar och stigar">
+  <TEXT>Grundtextens φραγμός betyder egentligen hägnad eller stängsel. 'Stigar' avser de vägar som löper längs hägnaderna utanför staden.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-014-026-01" book="42" chapter="14" verse="26" type="comment" status="proposed" anchor="hatar">
+  <TEXT>Det semitiska uttrycket 'hata' kan här betyda att sätta någon före eller älska mindre (jfr Matt 10:37), inte nödvändigtvis bokstavligt hat.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
