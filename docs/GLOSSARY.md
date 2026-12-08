@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 253.
+Antal poster: 264.
 
 ## Termer
 
@@ -21,28 +21,35 @@ Antal poster: 253.
 | alabastron | ἀλάβαστρον | 211 | alabasterflaska | approved | Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten. | Mark 14:3 |
 | anaklino | ἀνακλίνω | 347 | sitta till bords | proposed | ἀνακλίνω avser att lägga sig till bords vid en måltid. Återges ’sitta till bords’. | Luk 13:29 |
 | analempsis | ἀνάλημψις | 354 | upptagande | approved | ἀνάλημψις återges ’upptagande’ i Luk 9:51 och syftar på att Jesus skulle tas upp till himlen. | Luk 9:51 |
+| anaperos | ἀνάπηρος | 376 | funktionsnedsatt | approved | ἀνάπηρος betyder lytt eller handikappad. Återges 'funktionsnedsatt' i Luk 14:13,21 för tydlighet och konsekvens. | Luk 14:13,21 |
 | anomia | ἀνομία | 458 | laglöshet | approved | Återges laglöshet som term; verbalt kan det uttryckas bryta mot lagen. | 1 Joh 3:4 |
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
+| apartismos | ἀπαρτισμός | 535 | fullbordan | approved | ἀπαρτισμός betyder fullbordande eller slutförande. I Luk 14:28 återges εἰς ἀπαρτισμόν 'att fullborda det'. | Luk 14:28 |
 | aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'. | Luk 4:18 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10 |
+| apotasso | ἀποτάσσω | 657 | ge upp / avstå från | approved | ἀποτάσσεται πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν betyder att ta farväl av eller avstå från allt man äger. Återges 'ger upp' i Luk 14:33. | Luk 14:33 |
 | archisynagogos | ἀρχισυνάγωγος | 752 | synagogföreståndare | approved | Ledare för en synagoga. Återges 'synagogföreståndare'. | Mark 5:22,35,36,38; Luk 13:14 |
 | arete | ἀρετή | 703 | dygd / härliga gärningar | proposed | Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk. | 1 Pet 2:9; 2 Pet 1:3,5 |
+| ariston | ἄριστον | 712 | lunch | approved | ἄριστον avser dagens måltid vid middagstid och skiljs från δεῖπνον, kvällens huvudmåltid. Återges 'lunch' i Luk 14:12. | Luk 14:12 |
 | askos | ἀσκός | 779 | skinnpåse | approved | ἀσκός återges skinnpåse, inte flaska, för att behålla bilden av lädersäckar för vin. | Luk 5:37,38 |
 | baptistes | βαπτιστής | 910 | Döparen | approved | Βαπτιστής återges Döparen som binamn till Johannes, med versal. | Luk 7:20,33; Luk 9:19 |
 | basileia | βασιλεία | 932 | rike | approved | 'Guds rike' enligt språkguiden. | Luk 4:43; Luk 9:2,11,27,60,62; 13:18,20,28,29 |
 | bdelugma | βδέλυγμα | 946 | förödelsens styggelse | approved | Fast återgivning av βδέλυγμα τῆς ἐρημώσεως, en anspelning på Dan 9:27; 11:31; 12:11. Frasen behålls oförändrad. | Mark 13:14; Dan 9:27 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. | guide §6 |
+| cholos | χωλός | 5560 | halt | approved | χωλός återges 'halt' i Luk 14:13,21. FSB växlade mellan halta och lama; här används halt genomgående. | Luk 14:13,21 |
 | chreopheiletes | χρεοφειλέτης | 5533 | gäldenär | approved | Χρεοφειλέτης återges gäldenär i liknelsen i Luk 7:41. | Luk 7:41 |
 | chrisma | χρῖσμα | 5545 | smörjelse | proposed | χρῖσμα återges smörjelse i 1 Joh 2:20 och 2:27. Bilden av smörjelsen behålls; ordet avser den andliga smörjelsen, inte en yttre ceremoni. | 1 Joh 2:20,27 |
 | christianos | Χριστιανός | 5546 | kristen | approved | Beteckning för Jesu efterföljare. Återges kristen; första förekomsten i NT. | 1 Pet 4:16 |
 | daimonion | δαιμόνιον | 1140 | ond ande | approved | Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36. | Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36; Luk 9:1,42,49; 13:32 |
 | danistes | δανιστής | 1157 | långivare | approved | Δανιστής återges långivare i liknelsen i Luk 7:41. | Luk 7:41 |
+| deipnon | δεῖπνον | 1173 | middag / festmåltid | approved | δεῖπνον avser kvällens huvudmåltid. Återges 'middag' i Luk 14:12,17,24 och 'festmiddag' i 14:16. | Luk 14:12,16–17,24 |
 | diabolos | διάβολος | 1228 | djävulen | approved | Återges 'djävulen' i Luk 4. | Luk 4:2,3,5,6,13 |
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
+| doche | δοχή | 1403 | fest | approved | δοχή avser ett gästabud eller en festmåltid. Återges 'fest' i Luk 14:13. | Luk 14:13 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
 | doulos | δοῦλος | 1401 | slav | approved | δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant. | Mark 10:43–44; Matt 8:6–9; Luk 7:2,10 |
 | efemeria | ἐφημερία | 2183 | prästavdelning | approved | Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning. | Luk 1:5,8 |
@@ -71,6 +78,7 @@ Antal poster: 253.
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. | Luk 4:9 |
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
+| hydropsikos | ὑδρωπικός | 5203 | ödem | approved | ὑδρωπικός betyder 'som har ödem' (vattusot). Återges 'ödem' i Luk 14:2; den äldre termen vattusot används inte i texten. | Luk 14:2 |
 | hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27 |
@@ -118,6 +126,7 @@ Antal poster: 253.
 | parousia | παρουσία | 3952 | återkomst | proposed | παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen. | Matt 24:3,27,37,39 |
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
+| phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. | Luk 14:23 |
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19 |
 | porneia | πορνεία | 4202 | sexuell omoral | proposed | Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32. | Matt 5:32 |
 | porphyra | πορφύρα | 4209 | purpurfärgad mantel | approved | Purpurfärgat plagg; återges purpurfärgad mantel i Mark 15:17 och 15:20. | Mark 15:17,20 |
@@ -128,6 +137,7 @@ Antal poster: 253.
 | proselytos | προσήλυτος | 4339 | proselyt | proposed | προσήλυτος återges proselyt, det vill säga en person som övergått till judendomen. FSB hade ’anhängare’ i Matt 23:15, vilket är för vagt. | Matt 23:15 |
 | proskyneo | προσκυνέω | 4352 | tillbe | approved | Kärnterm enligt språkguiden; återges 'tillbe'. | guide §4.1; Luk 4:7,8 |
 | prothesis | πρόθεσις | 4286 | skådebröd | approved | ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet. | Mark 2:26 |
+| protoklisia | πρωτοκλισία | 4411 | främsta plats | approved | πρωτοκλισία avser den främsta platsen vid bordet, närmast värden. Återges 'främsta plats' i Luk 14:7–8. | Luk 14:7–8 |
 | pseudochristos | ψευδόχριστος | 5580 | falsk kristus | approved | Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'. | Mark 13:22 |
 | psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26; Luk 9:24 |
 | pterygion | πτερύγιον | 4419 | avsats | approved | Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'. | Matt 4:5; Luk 4:9 |
@@ -140,6 +150,7 @@ Antal poster: 253.
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
 | sozo | σῴζω | 4982 | frälsa | approved | Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48). | guide §6; Luk 9:24; Luk 13:23 |
 | speira | σπεῖρα | 4686 | vaktstyrka | approved | En romersk militär enhet (cohort) på omkring 600 man; återges vaktstyrka. | Mark 15:16; Matt 27:27 |
+| symballo | συμβάλλω | 4820 | dra ut i krig | approved | συμβαλεῖν εἰς πόλεμον betyder att dra ut i krig mot någon, inte att slå sig samman. Återges 'drar ut i krig mot' i Luk 14:31. | Luk 14:31 |
 | synagoge | συναγωγή | 4864 | synagoga | approved | Återges 'synagoga'. | Luk 4:15,16,20,28,31,33,44; 13:10 |
 | syndoulos | σύνδουλος | 4889 | medtjänare | approved | Används konsekvent i liknelsen i Matt 18 för σύνδουλος, till skillnad från FSB:s växlande 'medarbetare' och 'kollega'. | Matt 18:28–33 |
 | synedrion | συνέδριον | 4892 | Stora rådet | approved | συνέδριον återges Stora rådet, judarnas högsta råd. | Mark 15:1 |
