@@ -51,11 +51,14 @@ Antal poster: 264.
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38 |
+| dikaioo | δικαιόω | 1344 | rättfärdig (göra rättfärdig) | approved | δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom. | Luk 18:14 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doche | δοχή | 1403 | fest | approved | δοχή avser ett gästabud eller en festmåltid. Återges 'fest' i Luk 14:13. | Luk 14:13 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
 | doulos | δοῦλος | 1401 | slav | approved | δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant. | Mark 10:43–44; Matt 8:6–9; Luk 7:2,10; Luk 17:7–10 |
 | efemeria | ἐφημερία | 2183 | prästavdelning | approved | Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning. | Luk 1:5,8 |
+| ekdikeo | ἐκδικέω | 1556 | ge rätt | approved | I liknelsen om änkan återges ἐκδικέω ’ge rätt’ (skipa rätt), inte ’hämnas’. Rättvisa, inte hämnd, är avsikten. | Luk 18:3; Luk 18:5 |
+| ekdikesis | ἐκδίκησις | 1557 | rätt (ge rätt) | approved | ἐκδίκησις återges ’rätt’ i förbindelsen ’ge rätt’ (Luk 18:7–8), i linje med ἐκδικέω. | Luk 18:7; Luk 18:8 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
 | eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27 |
 | eleemosyne | ἐλεημοσύνη | 1654 | allmosa | approved | ἐλεημοσύνη återges allmosa. | Luk 11:41 |
@@ -77,6 +80,7 @@ Antal poster: 264.
 | hagios | ἅγιος | 40 | helig | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:26 |
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartolos | ἁμαρτωλός | 268 | syndare | approved | Återges syndare, i linje med kärntermen synd. | Luk 6:32–34; 13:2 |
+| harpax | ἅρπαξ | 727 | rövare | proposed | ἅρπαξ återges ’rövare’ (girig, rovlysten) i fariséens uppräkning, i stället för det snävare ’tjuv’. | Luk 18:11 |
 | hekatontarches | ἑκατοντάρχης | 1543 | officer | approved | Ἑκατοντάρχης återges officer i linje med Matt 8:5–13 och Luk 23:47. Titeln avser befälhavare över omkring hundra soldater. | Matt 8:5–13; Luk 7:2,6; 23:47 |
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. | Luk 4:9 |
@@ -111,6 +115,7 @@ Antal poster: 264.
 | metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11,Matt 1:12,Matt 1:17 |
 | misthios | μίσθιος | 3407 | daglönare | approved | μίσθιος är en anställd daglönare och skiljs från δοῦλος (tjänare/slav). Återges 'daglönare'. | Luk 15:17, 19 |
 | moicheuo | μοιχεύω | 3431 | begå äktenskapsbrott | proposed | μοιχεύω återges konsekvent ’begå äktenskapsbrott’ i Mark 10:11–12 och 10:19, i stället för det vagare ’otrohet’. | Mark 10:11–12,10:19 |
+| moichos | μοιχός | 3432 | äktenskapsbrytare | proposed | μοιχός (substantiv) återges ’äktenskapsbrytare’, i linje med verbet μοιχεύω ’begå äktenskapsbrott’. | Luk 18:11 |
 | monogenes | μονογενής | 3439 | enda barn | approved | μονογενής återges ’enda barn’ i Luk 9:38. I andra sammanhang kan ’enfödd’ övervägas. | Luk 9:38 |
 | moschos | μόσχος | 3448 | kalv | approved | μόσχος betyder kalv, särskilt om slaktkalv. Återges 'kalv' i 'gödkalven'. | Luk 15:23, 27, 30 |
 | myron | μύρον | 3464 | smörjelse | approved | Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46. | Luk 7:37–38,46 |
@@ -127,6 +132,7 @@ Antal poster: 264.
 | oiktirmon | οἰκτίρμων | 3629 | barmhärtig | proposed | Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam. | Luk 6:36 |
 | ophrys | ὀφρῦς | 3790 | brant | approved | ὀφρῦς återges 'branten' i Luk 4:29. | Luk 4:29 |
 | paliggenesia | παλιγγενεσία | 3824 | pånyttfödelse | proposed | παλιγγενεσία återges pånyttfödelse i Matt 19:28. Termen avser förnyelsen av allt; FSB:s ’världen blir ny’ är en omskrivning. | Matt 19:28 |
+| parabole | παραβολή | 3850 | liknelse | approved | παραβολή återges ’liknelse’, inte det vagare ’jämförelse’ (jfr Luk 18:9). | Luk 18:1; Luk 18:9 |
 | paradosis | παράδοσις | 3862 | tradition | approved | παράδοσις återges ’tradition’ i Mark 7:3–13, inte ’föreskrifter’ eller ’regler’, för att behålla motsättningen mellan Guds bud och människors tradition. | Mark 7:3–13 |
 | parakletos | παράκλητος | 3875 | Hjälpare / förespråkare | proposed | Kontextstyrt: Hjälpare i Jesu avskedstal (Joh 14–16) och förespråkare i 1 Joh 2:1, där den juridiska bilden med Fadern dominerar. | Joh 14:16,26; 15:26; 16:7; 1 Joh 2:1 |
 | paralyo | παραλύω | 3886 | förlamad | approved | Participet παραλελυμένος återges förlamad, i linje med παραλυτικός → förlamad. | Luk 5:18,24 |
@@ -166,6 +172,7 @@ Antal poster: 264.
 | syndoulos | σύνδουλος | 4889 | medtjänare | approved | Används konsekvent i liknelsen i Matt 18 för σύνδουλος, till skillnad från FSB:s växlande 'medarbetare' och 'kollega'. | Matt 18:28–33 |
 | synedrion | συνέδριον | 4892 | Stora rådet | approved | συνέδριον återges Stora rådet, judarnas högsta råd. | Mark 15:1 |
 | talita-koum | ταλιθὰ κοῦμ | 5008 | Talita koum | approved | Arameiska som Mark översätter: 'Flicka, jag säger dig: stå upp.' Translittereras 'Talita koum' och översätts i versen. | Mark 5:41 |
+| tapeinoo | ταπεινόω | 5013 | förödmjuka | approved | ταπεινόω återges ’förödmjuka’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | tapeinos | ταπεινός | 5011 | anspråkslös | proposed | ταπεινός återges anspråkslös i Matt 11:29 för att skilja det från πραΰς, som enligt ordlistan återges ödmjuk. | Matt 11:29 |
 | tekton | τέκτων | 5045 | snickare | approved | τέκτων betecknar en hantverkare, vanligen snickare. Återges snickare i Mark 6:3 enligt etablerat svenskt bruk. | Mark 6:3 |
 | teleioo | τελειόω | 5048 | fullborda / fullkomna | proposed | τελειόω kan betyda avsluta, fullborda eller fullkomna. I Luk 13:32 återges τελειοῦμαι ’är färdig’; se not om ambiguiteten. | Luk 13:32 |
