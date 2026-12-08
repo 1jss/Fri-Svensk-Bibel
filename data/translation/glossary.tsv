@@ -1,7 +1,7 @@
 id	category	greek	strongs	swedish	status	decision	references
 charis	term	χάρις	5485	nåd	approved	Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'.	guide §6; Luk 17:9
 dikaiosyne	term	δικαιοσύνη	1343	rättfärdighet	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
-diatheke	term	διαθήκη	1242	förbund	approved	Kärnterm enligt språkguiden.	guide §6
+diatheke	term	διαθήκη	1242	förbund	approved	Kärnterm enligt språkguiden.	guide §6; Luk 22:20
 metanoia	term	μετάνοια	3341	omvändelse	approved	Kärnterm enligt språkguiden.	guide §6
 katallage	term	καταλλαγή	2643	försoning	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
 hamartia	term	ἁμαρτία	266	synd	approved	Kärnterm enligt språkguiden.	guide §6
@@ -13,7 +13,7 @@ apostolos	term	ἀπόστολος	652	apostel	approved	Kärnterm enligt språk
 mathetes	term	μαθητής	3101	lärjunge	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:14,18,40,43,54; Luk 16:1; Luk 17:1,22; Luk 19:29,37,39
 ekklesia	term	ἐκκλησία	1577	församling	approved	Kärnterm enligt språkguiden.	guide §6
 euangelion	term	εὐαγγέλιον	2098	evangelium	approved	Kärnterm enligt språkguiden.	guide §6
-adelphoi	term	ἀδελφός	80	bröder / syskon	approved	Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet.	guide §8; Luk 17:3
+adelphoi	term	ἀδελφός	80	bröder / syskon	approved	Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet.	guide §8; Luk 17:3; Luk 22:32
 mose	name	Μωϋσῆς	3475	Mose	approved	Etablerad svensk form.	guide §7; Luk 9:30,33; Luk 16:29,31
 jesus	name	Ἰησοῦς	2424	Jesus	approved	Etablerad svensk form.	guide §7
 josef	name	Ἰωσήφ	2501	Josef	approved	Etablerad svensk form.	guide §7
@@ -24,7 +24,7 @@ jakob	name	Ἰακώβ	2384	Jakob	approved	Etablerad svensk form.	guide §7; Lu
 sion	name	Σιών	4622	Sion	approved	Etablerad svensk form.	guide §7
 kristus	name	Χριστός	5547	Kristus	approved	Etablerad svensk form.	guide §7; Luk 9:20
 paulus	name	Παῦλος	3972	Paulus	approved	Etablerad svensk form.	guide §7
-petrus	name	Πέτρος	4074	Petrus	approved	Etablerad svensk form.	guide §7
+petrus	name	Πέτρος	4074	Petrus	approved	Etablerad svensk form.	guide §7; Luk 22:8,54,55,56,57,58,59,60,61
 johannes	name	Ἰωάννης	2491	Johannes	approved	Etablerad svensk form.	guide §7
 gud	divine-title	θεός	2316	Gud	approved	Gud om Israels Gud; gudar om andra gudar.	guide §7; Luk 19:11,37,44
 herren	divine-title	κύριος	2962	Herren	approved	Inte HERREN och inte Jehova.	guide §7; Luk 9:54,61; Luk 19:8,31,34
@@ -102,7 +102,7 @@ diaspora	term	διασπορά	1290	Diaspora	approved	Behålls som term för den
 arete	term	ἀρετή	703	dygd / härliga gärningar	proposed	Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk.	1 Pet 2:9; 2 Pet 1:3,5
 episkopos	term	ἐπίσκοπος	1985	tillsyningsman	proposed	Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman.	1 Pet 2:25
 christianos	term	Χριστιανός	5546	kristen	approved	Beteckning för Jesu efterföljare. Återges kristen; första förekomsten i NT.	1 Pet 4:16
-presbyteros	term	πρεσβύτερος	4245	äldste / äldre	proposed	I 1 Pet 5:1 om församlingsledare (’de äldste’, ’en av de äldste’); i 5:5 om ålder (’de äldre’).	1 Pet 5:1,5:5; Luk 9:22
+presbyteros	term	πρεσβύτερος	4245	äldste / äldre	proposed	I 1 Pet 5:1 om församlingsledare (’de äldste’, ’en av de äldste’); i 5:5 om ålder (’de äldre’).	1 Pet 5:1,5:5; Luk 9:22; Luk 22:52
 syndoulos	term	σύνδουλος	4889	medtjänare	approved	Används konsekvent i liknelsen i Matt 18 för σύνδουλος, till skillnad från FSB:s växlande 'medarbetare' och 'kollega'.	Matt 18:28–33
 parousia	term	παρουσία	3952	återkomst	proposed	παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen.	Matt 24:3,27,37,39
 proselytos	term	προσήλυτος	4339	proselyt	proposed	προσήλυτος återges proselyt, det vill säga en person som övergått till judendomen. FSB hade ’anhängare’ i Matt 23:15, vilket är för vagt.	Matt 23:15
@@ -152,7 +152,7 @@ rabbouni	term	ῥαββουνί	4462	Rabbuni	proposed	Arameisk tilltalsform som 
 doulos	term	δοῦλος	1401	slav	approved	δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant.	Mark 10:43–44; Matt 8:6–9; Luk 7:2,10; Luk 17:7–10; Luk 19:13–22
 alabastron	term	ἀλάβαστρον	211	alabasterflaska	approved	Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten.	Mark 14:3
 nardos	term	νάρδος	3487	nardusolja	approved	Dyrbar olja från nardusväxten. Behålls som nardusolja i texten enligt guide §9.	Mark 14:3
-synedrion	term	συνέδριον	4892	Stora rådet	approved	συνέδριον återges Stora rådet, judarnas högsta råd.	Mark 15:1
+synedrion	term	συνέδριον	4892	Stora rådet	approved	συνέδριον återges Stora rådet, judarnas högsta råd.	Mark 15:1; Luk 22:66
 praitorion	term	πραιτώριον	4232	pretoriet	approved	Den romerske ståthållarens högkvarter; återges pretoriet.	Mark 15:16; Matt 27:27
 speira	term	σπεῖρα	4686	vaktstyrka	approved	En romersk militär enhet (cohort) på omkring 600 man; återges vaktstyrka.	Mark 15:16; Matt 27:27
 kenturion	term	κεντυρίων	2760	officer	proposed	En romersk befälhavare över omkring hundra soldater; återges officer i linje med Matt 27:54.	Mark 15:39,44,45
@@ -207,12 +207,12 @@ hypsistos	term	ὕψιστος	5310	den Högste	approved	Gudsbeteckning; υἱο
 oiktirmon	term	οἰκτίρμων	3629	barmhärtig	proposed	Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam.	Luk 6:36
 zelotes	term	ζηλωτής	2207	Seloten	approved	Bynamn för Simon; återges Seloten enligt etablerat svenskt bruk.	Luk 6:15
 andreas	name	Ἀνδρέας	406	Andreas	approved	Etablerad svensk form.	Luk 6:14
-judas	name	Ἰούδας	2455	Judas	approved	Etablerad svensk form; används om Judas, Jakobs son, och Judas Iskariot.	Luk 6:16
+judas	name	Ἰούδας	2455	Judas	approved	Etablerad svensk form; används om Judas, Jakobs son, och Judas Iskariot.	Luk 6:16; Luk 22:3,47,48
 matteus	name	Μαθθαῖος	3156	Matteus	approved	Etablerad svensk form.	Luk 6:15
 tomas	name	Θωμᾶς	2381	Tomas	approved	Etablerad svensk form.	Luk 6:15
 alfeus	name	Ἁλφαῖος	256	Alfeus	approved	Etablerad svensk form; Jakob, Alfeus son.	Luk 6:15
 bartolomeus	name	Βαρθολομαῖος	918	Bartolomeus	approved	Etablerad svensk form.	Luk 6:14
-iskariot	name	Ἰσκαριώθ	2469	Iskariot	approved	Translittereras som tillnamn; Judas Iskariot.	Luk 6:16
+iskariot	name	Ἰσκαριώθ	2469	Iskariot	approved	Translittereras som tillnamn; Judas Iskariot.	Luk 6:16; Luk 22:3
 david	name	Δαυείδ	1138	David	approved	Etablerad svensk form.	Luk 6:3–4
 hekatontarches	term	ἑκατοντάρχης	1543	officer	approved	Ἑκατοντάρχης återges officer i linje med Matt 8:5–13 och Luk 23:47. Titeln avser befälhavare över omkring hundra soldater.	Matt 8:5–13; Luk 7:2,6; 23:47
 myron	term	μύρον	3464	smörjelse	approved	Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46.	Luk 7:37–38,46
