@@ -50,12 +50,15 @@ Antal poster: 191.
 | eunouchos | εὐνοῦχος | 2135 | eunuck | proposed | Behålls som konkret term i Matt 19:12 (tre gånger). FSB:s omskrivning ’oförmögna att gifta sig’ ersätts med eunuck. | Matt 19:12 |
 | exousia | ἐξουσία | 1849 | fullmakt | approved | ἐξουσία återges fullmakt i Mark 11:28–33, där frågan gäller vilken befogenhet Jesus handlar med. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget. | Mark 11:28,29,33; Luk 4:6,32,36 |
 | geenna | γέεννα | 1067 | Gehenna | approved | Gehenna behålls som egennamn och förklaras i not. Används som bild för förtappelsens plats. | Matt 5:22,29,30; 23:15,33; Mark 9:43,45,47 |
+| grammateus | γραμματεύς | 1122 | skriftlärd | approved | Vedertagen term för de skriftlärda. | Luk 6:7 |
 | hades | ᾅδης | 86 | dödsriket | approved | ᾅδης återges dödsriket, i linje med FSB. | Matt 16:18 |
 | hagios | ἅγιος | 40 | helig | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
+| hamartolos | ἁμαρτωλός | 268 | syndare | approved | Återges syndare, i linje med kärntermen synd. | Luk 6:32–34 |
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. | Luk 4:9 |
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
+| hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27 |
 | kenturion | κεντυρίων | 2760 | officer | proposed | En romersk befälhavare över omkring hundra soldater; återges officer i linje med Matt 27:54. | Mark 15:39,44,45 |
@@ -110,6 +113,7 @@ Antal poster: 191.
 | pyretos | πυρετός | 4446 | feber | approved | Återges 'feber'. | Luk 4:38,39 |
 | rabbouni | ῥαββουνί | 4462 | Rabbuni | proposed | Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’. | Mark 10:51 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
+| sabbat | σάββατον | 4521 | sabbat | approved | Behålls som vedertagen term för den judiska vilodagen. | Luk 6:1–9 |
 | sophroneo | σωφρονέω | 4993 | vid sina sinnen | approved | Återger σωφρονοῦντα 'vid sina sinnen', det vill säga återställd och klar i sinnet. | Mark 5:15; Luk 8:35 |
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
@@ -125,18 +129,23 @@ Antal poster: 191.
 | telonion | τελώνιον | 5058 | tullhus | approved | τελώνιον återges tullhus. Jämför τελώνης → tulltjänsteman. | Luk 5:27 |
 | tetrark | τετραάρχης | 5076 | tetrark | approved | Historisk titel för en fjärdedelsfurste. Återges tetrark. | Matt 14:1 |
 | thlipsis | θλῖψις | 2347 | nöd | approved | Återges 'nöd' i Mark 13:19 och 13:24. Termen hålls samlad i stället för att växla med 'lidande'. | Mark 13:19, 13:24 |
+| zelotes | ζηλωτής | 2207 | Seloten | approved | Bynamn för Simon; återges Seloten enligt etablerat svenskt bruk. | Luk 6:15 |
 
 ## Namn
 
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | abiathar | Ἀβιαθάρ | 8 | Abjatar | approved | Etablerad svensk form för Ἀβιαθάρ. Grundtexten har Abjatar även om 1 Sam 21:1–6 anger Ahimelek som överstepräst. | Mark 2:26 |
+| alfeus | Ἁλφαῖος | 256 | Alfeus | approved | Etablerad svensk form; Jakob, Alfeus son. | Luk 6:15 |
+| andreas | Ἀνδρέας | 406 | Andreas | approved | Etablerad svensk form. | Luk 6:14 |
 | arimatea | Ἀριμαθαία | 707 | Arimatea | approved | Etablerad svensk form av Ἀριμαθαία; används i Matt 27:57 och Mark 15:43. | Mark 15:43; Matt 27:57 |
 | barjona | Βαριωνᾶ | 920 | Barjona | approved | Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not. | Matt 16:17 |
+| bartolomeus | Βαρθολομαῖος | 918 | Bartolomeus | approved | Etablerad svensk form. | Luk 6:14 |
 | beelsebul | Βεελζεβούλ | 954 | Beelsebul | approved | Etablerad svensk form för grekiskans Βεελζεβούλ. | guide §7; Matt 12:24 |
 | bethsaida | Βηθσαϊδά | 966 | Betsaida | approved | Etablerad svensk form; FSB har Betsaida i Matt 11:21. | guide §7; Matt 11:21 |
 | chorazin | Χοραζίν | 5523 | Korasin | approved | Etablerad svensk form; FSB har Korasin i Matt 11:21. | guide §7; Matt 11:21 |
 | dalmanuta | Δαλμανουθά | 1148 | Dalmanuta | approved | Platsen är okänd och namnet är en hapax i NT. Formen följer Nestle 1904 och FSB. | Mark 8:10 |
+| david | Δαυείδ | 1138 | David | approved | Etablerad svensk form. | Luk 6:3–4 |
 | dekapolis | Δεκάπολις | 1179 | Dekapolis | approved | Område med tio städer öster om Jordan och Galileiska sjön. Namnet behålls i texten och förklaras inte där. | Mark 5:20; Mark 7:31; Matt 4:25 |
 | elia | Ἠλίας | 2243 | Elias | approved | Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia. | guide §7; Matt 11:14 |
 | elisa | Ἐλισαῖος | 1666 | Elisa | approved | GT-profetens namn; etablerad svensk form. | Luk 4:27 |
@@ -163,6 +172,7 @@ Antal poster: 191.
 | johannes | Ἰωάννης | 2491 | Johannes | approved | Etablerad svensk form. | guide §7 |
 | josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7 |
 | joses | Ἰωσῆς | 2500 | Joses | approved | Ἰωσῆς återges Joses, till skillnad från Ἰωσήφ (Josef). Formen är etablerad i Mark 15:40 och 15:47. | Mark 6:3; Mark 15:40,47 |
+| judas | Ἰούδας | 2455 | Judas | approved | Etablerad svensk form; används om Judas, Jakobs son, och Judas Iskariot. | Luk 6:16 |
 | judeen | Ἰουδαία | 2449 | Judeen | approved | Etablerad svensk form för Ἰουδαία. FSB hade 'det judiska området' i Mark 1:5. | guide §7; Mark 1:5 |
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
 | kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
@@ -171,6 +181,7 @@ Antal poster: 191.
 | levi | Λευί | 3018 | Levi | approved | Etablerad svensk form för Λευί, tulltjänstemannen som Jesus kallar. | Luk 5:27,29 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
+| matteus | Μαθθαῖος | 3156 | Matteus | approved | Etablerad svensk form. | Luk 6:15 |
 | mose | Μωϋσῆς | 3475 | Mose | approved | Etablerad svensk form. | guide §7 |
 | naiman | Ναιμάν | 3497 | Naiman | approved | Etablerad svensk form för Ναιμάν. | Luk 4:27 |
 | nasarenos | Ναζαρηνός | 3479 | från Nasaret | approved | Ναζαρηνός återges 'från Nasaret' i Luk 4:34; skilt från Ναζωραῖος (nasaré). | Luk 4:34 |
