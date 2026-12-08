@@ -6,7 +6,7 @@ metanoia	term	μετάνοια	3341	omvändelse	approved	Kärnterm enligt språ
 katallage	term	καταλλαγή	2643	försoning	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
 hamartia	term	ἁμαρτία	266	synd	approved	Kärnterm enligt språkguiden.	guide §6
 soteria	term	σωτηρία	4991	frälsning	approved	Kärnterm enligt språkguiden.	guide §6
-sozo	term	σῴζω	4982	frälsa	approved	Verbformen av frälsning; perfektparticip kan återges frälst.	guide §6
+sozo	term	σῴζω	4982	frälsa	approved	Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48).	guide §6
 hagios	term	ἅγιος	40	helig	approved	Kärnterm enligt språkguiden.	guide §6
 prophetes	term	προφήτης	4396	profet	approved	Kärnterm enligt språkguiden.	guide §6
 apostolos	term	ἀπόστολος	652	apostel	approved	Kärnterm enligt språkguiden.	guide §6
@@ -149,7 +149,7 @@ thlipsis	term	θλῖψις	2347	nöd	approved	Återges 'nöd' i Mark 13:19 och 
 lytron	term	λύτρον	3083	lösen	proposed	Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten.	Mark 10:45
 moicheuo	term	μοιχεύω	3431	begå äktenskapsbrott	proposed	μοιχεύω återges konsekvent ’begå äktenskapsbrott’ i Mark 10:11–12 och 10:19, i stället för det vagare ’otrohet’.	Mark 10:11–12, 10:19
 rabbouni	term	ῥαββουνί	4462	Rabbuni	proposed	Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’.	Mark 10:51
-doulos	term	δοῦλος	1401	slav	proposed	δοῦλος återges ’slav’ i Mark 10:44 för att skilja det från διάκονος, ’tjänare’, i 10:43. Skillnaden mellan de två orden behålls.	Mark 10:43–44
+doulos	term	δοῦλος	1401	slav / tjänare	approved	δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant.	Mark 10:43–44; Matt 8:6–9; Luk 7:2,10
 alabastron	term	ἀλάβαστρον	211	alabasterflaska	approved	Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten.	Mark 14:3
 nardos	term	νάρδος	3487	nardusolja	approved	Dyrbar olja från nardusväxten. Behålls som nardusolja i texten enligt guide §9.	Mark 14:3
 synedrion	term	συνέδριον	4892	Stora rådet	approved	συνέδριον återges Stora rådet, judarnas högsta råd.	Mark 15:1
