@@ -385,6 +385,29 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι</READING>
  </NOTE>
+ <NOTE id="n42-010-001-01" book="42" chapter="10" verse="1" type="variant" status="proposed">
+  <TEXT>Nestle 1904 har sjuttio, medan flera handskrifter har sjuttiotvå.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἑβδομήκοντα (70); vissa handskrifter: ἑβδομήκοντα δύο (72)</READING>
+ </NOTE>
+ <NOTE id="n42-010-006-01" book="42" chapter="10" verse="6" type="comment" status="proposed" anchor="en fridens son">
+  <TEXT>Uttrycket ’en fridens son’ är en semitisk omskrivning för en människa som hör till friden eller är öppen för den.</TEXT>
+ </NOTE>
+ <NOTE id="n42-010-013-01" book="42" chapter="10" verse="13" type="culture" status="proposed" anchor="säck och aska">
+  <TEXT>Att sitta i säcktyg och aska var ett tecken på sorg och omvändelse.</TEXT>
+ </NOTE>
+ <NOTE id="n42-010-033-01" book="42" chapter="10" verse="33" type="culture" status="proposed" anchor="samaritan">
+  <TEXT>Samaritanerna hade ett eget tempel på berget Gerisim och levde i spänt förhållande till judarna. Att en samaritan hjälper en jude gör liknelsen särskilt provocerande.</TEXT>
+ </NOTE>
+ <NOTE id="n42-010-035-01" book="42" chapter="10" verse="35" type="coin" status="proposed" anchor="två denarer">
+  <TEXT>En denar motsvarade vanligen en dagslön för en arbetare, så två denarer var ungefär två dagarslöner.</TEXT>
+  <SOURCE>Nestle 1904; jfr Matt 20:2</SOURCE>
+ </NOTE>
+ <NOTE id="n42-010-042-01" book="42" chapter="10" verse="42" type="variant" status="proposed" anchor="få saker som behövs, eller bara en">
+  <TEXT>Nestle 1904 har ’få saker som behövs, eller bara en’, medan många handskrifter bara har ’en’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὀλίγων δέ ἐστιν χρεία ἢ ἑνός; vissa handskrifter: ἑνὸς δέ ἐστιν χρεία</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>

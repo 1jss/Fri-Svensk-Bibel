@@ -110,3 +110,9 @@ n42-008-030-01	42	8	30	culture	Legion	Legion var en romersk militärenhet på fl
 n42-008-031-01	42	8	31	culture	avgrunden	Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.			proposed
 n42-008-026-01	42	8	26	variant	gerasenernas	Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.	Nestle 1904	Γεργεσηνῶν / Γαδαρηνῶν	proposed
 n42-008-043-01	42	8	43	variant	blödningar	Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.	Nestle 1904	ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι	proposed
+n42-010-001-01	42	10	1	variant		Nestle 1904 har sjuttio, medan flera handskrifter har sjuttiotvå.	Nestle 1904	ἑβδομήκοντα (70); vissa handskrifter: ἑβδομήκοντα δύο (72)	proposed
+n42-010-006-01	42	10	6	comment	en fridens son	Uttrycket ’en fridens son’ är en semitisk omskrivning för en människa som hör till friden eller är öppen för den.			proposed
+n42-010-013-01	42	10	13	culture	säck och aska	Att sitta i säcktyg och aska var ett tecken på sorg och omvändelse.			proposed
+n42-010-033-01	42	10	33	culture	samaritan	Samaritanerna hade ett eget tempel på berget Gerisim och levde i spänt förhållande till judarna. Att en samaritan hjälper en jude gör liknelsen särskilt provocerande.			proposed
+n42-010-035-01	42	10	35	coin	två denarer	En denar motsvarade vanligen en dagslön för en arbetare, så två denarer var ungefär två dagarslöner.	Nestle 1904; jfr Matt 20:2		proposed
+n42-010-042-01	42	10	42	variant	få saker som behövs, eller bara en	Nestle 1904 har ’få saker som behövs, eller bara en’, medan många handskrifter bara har ’en’.	Nestle 1904	ὀλίγων δέ ἐστιν χρεία ἢ ἑνός; vissa handskrifter: ἑνὸς δέ ἐστιν χρεία	proposed

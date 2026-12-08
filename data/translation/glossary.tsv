@@ -35,7 +35,7 @@ ordet	divine-title	λόγος	3056	Ordet	approved	Titel med versal när den syf
 pneuma-hagion	divine-title	πνεῦμα ἅγιον	4151,40	den helige Ande	approved	Enhetlig form enligt språkguiden.	guide §7
 pechys	measure	πῆχυς	4083	aln	approved	Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan.	guide §9; Matt 6:27
 talanton	coin	τάλαντον	5007	talent	approved	Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här.	guide §9; Matt 25:14–30
-denarion	coin	δηνάριον	1220	denar	approved	Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9.	guide §9; Matt 22:19
+denarion	coin	δηνάριον	1220	denar	approved	Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9.	guide §9; Matt 22:19; Luk 10:35
 drachme	coin	δραχμή	1406	drakma	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
 stadion	measure	στάδιον	4712	stadion	approved	Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här.	guide §9; Matt 14:24
 milion	measure	μίλιον	3400	romersk mil	proposed	Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten.	Matt 5:41
@@ -228,3 +228,8 @@ kusas	name	Χουζᾶς	5529	Kusas	approved	Formen Kusas följer FSB och etable
 epitropos	term	ἐπίτροπος	2012	förvaltare	approved	Återges ’förvaltare’ i Luk 8:3 i stället för ’fogde’. Avser en förvaltare i Herodes hushåll.	Luk 8:3; Gal 4:2
 abyssos	term	ἄβυσσος	12	avgrund	approved	Återges ’avgrunden’ i Luk 8:31. Se noten om avgrunden som de onda andarnas tillhåll.	Luk 8:31
 kraspedon	term	κράσπεδον	2899	frans	approved	Återges ’frans’ i Luk 8:44. Avser tofsen eller fransen i mantelns hörn.	Luk 8:44
+marta	name	Μάρθα	3136	Marta	approved	Etablerad svensk form för Μάρθα.	Luk 10:38,40,41
+jeriko	name	Ἰεριχώ	2410	Jeriko	approved	Etablerad svensk form för Ἰεριχώ.	Luk 10:30
+levit	name	Λευίτης	3019	levit	approved	Återges levit, etablerad svensk form för Λευίτης.	Luk 10:32
+samaritan	name	Σαμαρίτης	4541	samaritan	approved	Återges samaritan.	Luk 10:33
+nomikos	term	νομικός	3544	lagklok	approved	νομικός återges lagklok, i linje med FSB, och skiljs från nomodidaskalos (laglärare).	Luk 10:25
