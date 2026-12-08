@@ -88,6 +88,7 @@ Antal poster: 317.
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartolos | ἁμαρτωλός | 268 | syndare | approved | Återges syndare, i linje med kärntermen synd. | Luk 6:32–34; 13:2; Luk 19:7 |
 | harpax | ἅρπαξ | 727 | rövare | proposed | ἅρπαξ återges ’rövare’ (girig, rovlysten) i fariséens uppräkning, i stället för det snävare ’tjuv’. | Luk 18:11 |
+| hegemon | ἡγεμών | 2232 | landshövding (romersk ståthållare) | proposed | ἡγεμών återges ’landshövding’ om den romerske provinsguvernören (jfr Pilatus) i Luk 20:20, i linje med FSB och etablerat svenskt bruk. | Luk 20:20 |
 | hekatontarches | ἑκατοντάρχης | 1543 | officer | approved | Ἑκατοντάρχης återges officer i linje med Matt 8:5–13 och Luk 23:47. Titeln avser befälhavare över omkring hundra soldater. | Matt 8:5–13; Luk 7:2,6; 23:47 |
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. | Luk 4:9; Luk 19:45,47 |
@@ -262,6 +263,7 @@ Antal poster: 317.
 | judas | Ἰούδας | 2455 | Judas | approved | Etablerad svensk form; används om Judas, Jakobs son, och Judas Iskariot. | Luk 6:16 |
 | judeen | Ἰουδαία | 2449 | Judeen | approved | Etablerad svensk form för Ἰουδαία. FSB hade 'det judiska området' i Mark 1:5. | guide §7; Mark 1:5 |
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
+| kaisar | Καῖσαρ | 2541 | kejsare | approved | Καῖσαρ återges ’kejsaren’ som härskartitel, i linje med FSB och etablerat svenskt bruk. | Luk 20:22,24,25; Matt 22:17,21 |
 | kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
 | kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7; Luk 9:20 |
 | kusas | Χουζᾶς | 5529 | Kusas | approved | Formen Kusas följer FSB och etablerat svenskt bruk för Χουζᾶς, Herodes förvaltare. | Luk 8:3 |
@@ -287,6 +289,7 @@ Antal poster: 317.
 | petrus | Πέτρος | 4074 | Petrus | approved | Etablerad svensk form. | guide §7 |
 | pilatus | Πιλᾶτος | 4091 | Pilatus | approved | Etablerad svensk form. | Luk 13:1 |
 | rahab | Ῥαχάβ | 4477 | Rahab | approved | Etablerad svensk form; FSB hade Rakab i Matt 1:5. | guide §7; Matt 1:5 |
+| saddoukaios | Σαδδουκαῖος | 4523 | sadducé | approved | Σαδδουκαῖος återges ’sadducé’, gruppen som ’sadducéer’. Etablerad svensk form. | Luk 20:27; Matt 22:23 |
 | salomo | Σολομών | 4672 | Salomo | approved | Etablerad svensk form. | Matt 6:29; Luk 11:31 |
 | samaria | Σαμάρεια | 4540 | Samarien | approved | Etablerad svensk bestämd form för regionen Σαμάρεια; skiljs från Σαμαρίτης → samaritan. | Luk 17:11 |
 | samarit | Σαμαρίτης | 4541 | samaritan | approved | Σαμαρίτης återges samaritan. Adjektivet återges ’samaritisk’ (jfr Luk 9:52). | Luk 9:52; Luk 10:33; Luk 17:16 |
@@ -339,7 +342,7 @@ Antal poster: 317.
 |---|---|---|---|---|---|---|
 | assarion | ἀσσάριον | 787 | assarion | approved | Assarion (ἀσσάριον) var ett litet romerskt kopparmynt. Myntet behålls i texten i stället för att räknas om till svenskt mynt. | Matt 10:29; Luk 12:6 |
 | chalkos | χαλκός | 5475 | kopparmynt | approved | χαλκός avser koppar och därmed kopparmynt. Återges kopparmynt i Mark 6:8 för att inte sammanblandas med koppar som metall. | Mark 6:8 |
-| denarion | δηνάριον | 1220 | denar | approved | Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9. | guide §9; Matt 22:19; Luk 10:35 |
+| denarion | δηνάριον | 1220 | denar | approved | Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9. | guide §9; Matt 22:19; Luk 10:35; Luk 20:24 |
 | didrachmon | δίδραχμον | 1323 | tempelskatt | proposed | δίδραχμον avser den årliga tempelskatten på två drakmer. Här återgiven som 'tempelskatten' för klarhet. | guide §9; Matt 17:24 |
 | drachme | δραχμή | 1406 | drakma | approved | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. Grekiskt silvermynt. Återges 'drakma'; värdet förklaras i not. | guide §9; Luk 15:8–9 |
 | kvadrans | κοδράντης | 2835 | kvadrans | approved | Används i Mark 12:42 för κοδράντης; två kopparmynt (lepta) motsvarar en kvadrans. | Matt 5:26 |
