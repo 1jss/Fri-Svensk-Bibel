@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 253.
+Antal poster: 267.
 
 ## Termer
 
@@ -19,10 +19,12 @@ Antal poster: 253.
 | agnaphos | ἄγναφος | 46 | okrympt | approved | ἄγναφος avser tyg som inte valkats eller krympt. Återges okrympt som fackterm; jfr Matt 9:16. | Mark 2:21; Matt 9:16 |
 | akathartos | ἀκάθαρτος | 169 | oren | approved | Återges 'oren' om andar i Luk 4:33,36. πνεῦμα ἀκάθαρτον återges ’oren ande’ i Luk 8:29, medan δαιμόνιον återges ’ond ande’. | Luk 4:33,36; Luk 8:29; Luk 9:42 |
 | alabastron | ἀλάβαστρον | 211 | alabasterflaska | approved | Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten. | Mark 14:3 |
+| anablepo | ἀναβλέπω | 308 | få synen igen | approved | ἀναβλέπω återges ’få synen igen’ i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder ’få din syn tillbaka’, inte allmänt ’se’. | Luk 18:41; Luk 18:42; Luk 18:43 |
 | anaklino | ἀνακλίνω | 347 | sitta till bords | proposed | ἀνακλίνω avser att lägga sig till bords vid en måltid. Återges ’sitta till bords’. | Luk 13:29 |
 | analempsis | ἀνάλημψις | 354 | upptagande | approved | ἀνάλημψις återges ’upptagande’ i Luk 9:51 och syftar på att Jesus skulle tas upp till himlen. | Luk 9:51 |
 | anomia | ἀνομία | 458 | laglöshet | approved | Återges laglöshet som term; verbalt kan det uttryckas bryta mot lagen. | 1 Joh 3:4 |
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
+| antidikos | ἀντίδικος | 476 | motpart | proposed | ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3). | Luk 18:3 |
 | aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'. | Luk 4:18 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10 |
@@ -42,10 +44,13 @@ Antal poster: 253.
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38 |
+| dikaioo | δικαιόω | 1344 | rättfärdig (göra rättfärdig) | approved | δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom. | Luk 18:14 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
 | doulos | δοῦλος | 1401 | slav | approved | δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant. | Mark 10:43–44; Matt 8:6–9; Luk 7:2,10 |
 | efemeria | ἐφημερία | 2183 | prästavdelning | approved | Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning. | Luk 1:5,8 |
+| ekdikeo | ἐκδικέω | 1556 | ge rätt | approved | I liknelsen om änkan återges ἐκδικέω ’ge rätt’ (skipa rätt), inte ’hämnas’. Rättvisa, inte hämnd, är avsikten. | Luk 18:3; Luk 18:5 |
+| ekdikesis | ἐκδίκησις | 1557 | rätt (ge rätt) | approved | ἐκδίκησις återges ’rätt’ i förbindelsen ’ge rätt’ (Luk 18:7–8), i linje med ἐκδικέω. | Luk 18:7; Luk 18:8 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
 | eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27 |
 | eleemosyne | ἐλεημοσύνη | 1654 | allmosa | approved | ἐλεημοσύνη återges allmosa. | Luk 11:41 |
@@ -67,10 +72,13 @@ Antal poster: 253.
 | hagios | ἅγιος | 40 | helig | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:26 |
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartolos | ἁμαρτωλός | 268 | syndare | approved | Återges syndare, i linje med kärntermen synd. | Luk 6:32–34; 13:2 |
+| harpax | ἅρπαξ | 727 | rövare | proposed | ἅρπαξ återges ’rövare’ (girig, rovlysten) i fariséens uppräkning, i stället för det snävare ’tjuv’. | Luk 18:11 |
 | hekatontarches | ἑκατοντάρχης | 1543 | officer | approved | Ἑκατοντάρχης återges officer i linje med Matt 8:5–13 och Luk 23:47. Titeln avser befälhavare över omkring hundra soldater. | Matt 8:5–13; Luk 7:2,6; 23:47 |
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. | Luk 4:9 |
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
+| hupopiazo | ὑπωπιάζω | 5299 | slita ut | proposed | ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not. | Luk 18:5 |
+| hupsoo | ὑψόω | 5312 | upphöja | approved | ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27 |
@@ -91,12 +99,14 @@ Antal poster: 253.
 | lithoboleo | λιθοβολέω | 3036 | stena | approved | λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar. | Luk 13:34 |
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
 | makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11 |
+| makrothumeo | μακροθυμέω | 3114 | dröja / ha tålamod | proposed | μακροθυμέω kan betyda ’ha tålamod’ men också ’dröja’. I Luk 18:7 återges det som ’låta vänta länge’ eftersom liknelsens poäng är Guds dröjsmål; alternativet dokumenteras i not. | Luk 18:7 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. | Matt 6:24 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:14,18,40,43,54 |
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11,Matt 1:12,Matt 1:17 |
 | moicheuo | μοιχεύω | 3431 | begå äktenskapsbrott | proposed | μοιχεύω återges konsekvent ’begå äktenskapsbrott’ i Mark 10:11–12 och 10:19, i stället för det vagare ’otrohet’. | Mark 10:11–12,10:19 |
+| moichos | μοιχός | 3432 | äktenskapsbrytare | proposed | μοιχός (substantiv) återges ’äktenskapsbrytare’, i linje med verbet μοιχεύω ’begå äktenskapsbrott’. | Luk 18:11 |
 | monogenes | μονογενής | 3439 | enda barn | approved | μονογενής återges ’enda barn’ i Luk 9:38. I andra sammanhang kan ’enfödd’ övervägas. | Luk 9:38 |
 | myron | μύρον | 3464 | smörjelse | approved | Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46. | Luk 7:37–38,46 |
 | myrra | σμυρνίζω | 4669 | myrra | approved | σμυρνίζω avser vin blandat med myrra; myrra behålls i texten och förklaras i not. | Mark 15:23 |
@@ -110,6 +120,7 @@ Antal poster: 253.
 | oiktirmon | οἰκτίρμων | 3629 | barmhärtig | proposed | Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam. | Luk 6:36 |
 | ophrys | ὀφρῦς | 3790 | brant | approved | ὀφρῦς återges 'branten' i Luk 4:29. | Luk 4:29 |
 | paliggenesia | παλιγγενεσία | 3824 | pånyttfödelse | proposed | παλιγγενεσία återges pånyttfödelse i Matt 19:28. Termen avser förnyelsen av allt; FSB:s ’världen blir ny’ är en omskrivning. | Matt 19:28 |
+| parabole | παραβολή | 3850 | liknelse | approved | παραβολή återges ’liknelse’, inte det vagare ’jämförelse’ (jfr Luk 18:9). | Luk 18:1; Luk 18:9 |
 | paradosis | παράδοσις | 3862 | tradition | approved | παράδοσις återges ’tradition’ i Mark 7:3–13, inte ’föreskrifter’ eller ’regler’, för att behålla motsättningen mellan Guds bud och människors tradition. | Mark 7:3–13 |
 | parakletos | παράκλητος | 3875 | Hjälpare / förespråkare | proposed | Kontextstyrt: Hjälpare i Jesu avskedstal (Joh 14–16) och förespråkare i 1 Joh 2:1, där den juridiska bilden med Fadern dominerar. | Joh 14:16,26; 15:26; 16:7; 1 Joh 2:1 |
 | paralyo | παραλύω | 3886 | förlamad | approved | Participet παραλελυμένος återges förlamad, i linje med παραλυτικός → förlamad. | Luk 5:18,24 |
@@ -118,6 +129,7 @@ Antal poster: 253.
 | parousia | παρουσία | 3952 | återkomst | proposed | παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen. | Matt 24:3,27,37,39 |
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
+| pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19 |
 | porneia | πορνεία | 4202 | sexuell omoral | proposed | Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32. | Matt 5:32 |
 | porphyra | πορφύρα | 4209 | purpurfärgad mantel | approved | Purpurfärgat plagg; återges purpurfärgad mantel i Mark 15:17 och 15:20. | Mark 15:17,20 |
@@ -129,6 +141,7 @@ Antal poster: 253.
 | proskyneo | προσκυνέω | 4352 | tillbe | approved | Kärnterm enligt språkguiden; återges 'tillbe'. | guide §4.1; Luk 4:7,8 |
 | prothesis | πρόθεσις | 4286 | skådebröd | approved | ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet. | Mark 2:26 |
 | pseudochristos | ψευδόχριστος | 5580 | falsk kristus | approved | Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'. | Mark 13:22 |
+| pseudomartyreo | ψευδομαρτυρέω | 5576 | vittna falskt | approved | ψευδομαρτυρέω återges ’vittna falskt’ i budet, inte det allmänna ’ljuga’. | Luk 18:20 |
 | psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26; Luk 9:24 |
 | pterygion | πτερύγιον | 4419 | avsats | approved | Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'. | Matt 4:5; Luk 4:9 |
 | pyretos | πυρετός | 4446 | feber | approved | Återges 'feber'. | Luk 4:38,39 |
@@ -144,6 +157,7 @@ Antal poster: 253.
 | syndoulos | σύνδουλος | 4889 | medtjänare | approved | Används konsekvent i liknelsen i Matt 18 för σύνδουλος, till skillnad från FSB:s växlande 'medarbetare' och 'kollega'. | Matt 18:28–33 |
 | synedrion | συνέδριον | 4892 | Stora rådet | approved | συνέδριον återges Stora rådet, judarnas högsta råd. | Mark 15:1 |
 | talita-koum | ταλιθὰ κοῦμ | 5008 | Talita koum | approved | Arameiska som Mark översätter: 'Flicka, jag säger dig: stå upp.' Translittereras 'Talita koum' och översätts i versen. | Mark 5:41 |
+| tapeinoo | ταπεινόω | 5013 | förödmjuka | approved | ταπεινόω återges ’förödmjuka’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | tapeinos | ταπεινός | 5011 | anspråkslös | proposed | ταπεινός återges anspråkslös i Matt 11:29 för att skilja det från πραΰς, som enligt ordlistan återges ödmjuk. | Matt 11:29 |
 | tekton | τέκτων | 5045 | snickare | approved | τέκτων betecknar en hantverkare, vanligen snickare. Återges snickare i Mark 6:3 enligt etablerat svenskt bruk. | Mark 6:3 |
 | teleioo | τελειόω | 5048 | fullborda / fullkomna | proposed | τελειόω kan betyda avsluta, fullborda eller fullkomna. I Luk 13:32 återges τελειοῦμαι ’är färdig’; se not om ambiguiteten. | Luk 13:32 |
