@@ -53,7 +53,7 @@ sera	name	Ζαρά	2196	Sera	approved	Etablerad svensk form för Ζαρά, skild
 immanuel	name	Ἐμμανουήλ	1694	Immanuel	approved	Etablerad svensk form; FSB hade Emmanuel i Matt 1:23.	guide §7; Matt 1:23
 jekonja	name	Ἰεχονίας	2423	Jekonja	approved	Etablerad svensk form; enhetlig i Matt 1:11–12 (FSB hade Jekonia/Jekonias).	guide §7; Matt 1:11–12
 daimonion	term	δαιμόνιον	1140	ond ande	approved	Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36.	Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36
-pterygion	term	πτερύγιον	4419	avsats	proposed	Hög, utskjutande del av templet. Matt 4:5 använder ’avsats’; Lukas 4:9 är ännu inte harmoniserad.	Matt 4:5; Luk 4:9
+pterygion	term	πτερύγιον	4419	avsats	approved	Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'.	Matt 4:5; Luk 4:9
 praus	term	πραΰς	4239	ödmjuk	proposed	Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare.	Matt 5:5
 makarios	term	μακάριος	3107	lycklig	proposed	Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska.	Matt 5:3–11
 geenna	term	γέεννα	1067	Gehenna	approved	Gehenna behålls som egennamn och förklaras i not. Används som bild för förtappelsens plats.	Matt 5:22,29,30; 23:15,33; Mark 9:43,45,47
@@ -140,7 +140,7 @@ dalmanuta	name	Δαλμανουθά	1148	Dalmanuta	approved	Platsen är okänd o
 kaisarea-filippi	name	Καισάρεια τῆς Φιλίππου	2542	Cesarea Filippi	approved	Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln.	Mark 8:27
 satan	name	Σατανᾶς	4567	Satan	approved	Egennamn och tilltal. Behålls oförändrat i Mark 8:33.	Mark 8:33
 farise	name	Φαρισαῖος	5330	farisé	approved	Gruppbeteckning; singular farisé, plural fariséerna.	Mark 8:11, 8:15
-exousia	term	ἐξουσία	1849	fullmakt	approved	ἐξουσία återges fullmakt i Mark 11:28–33, där frågan gäller vilken befogenhet Jesus handlar med. Formen används konsekvent i kapitlet.	Mark 11:28,29,33
+exousia	term	ἐξουσία	1849	fullmakt	approved	ἐξουσία återges fullmakt i Mark 11:28–33, där frågan gäller vilken befogenhet Jesus handlar med. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget.	Mark 11:28,29,33; Luk 4:6,32,36
 eklektos	term	ἐκλεκτός	1588	utvald	approved	Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning.	Mark 13:20, 13:22, 13:27
 pseudochristos	term	ψευδόχριστος	5580	falsk kristus	approved	Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'.	Mark 13:22
 odin	term	ὠδίν	5604	födslovåndor	approved	Bild för den begynnande nöden. Plural 'födslovåndorna' behålls.	Mark 13:8
@@ -163,3 +163,30 @@ paraskeue	term	παρασκευή	3904	förberedelsedagen	approved	Fredagen, dag
 porphyra	term	πορφύρα	4209	purpurfärgad mantel	approved	Purpurfärgat plagg; återges purpurfärgad mantel i Mark 15:17 och 15:20.	Mark 15:17,20
 lestes	term	λῃστής	3027	rövare	approved	λῃστής återges rövare, i linje med Matt 27:38 och 27:44.	Mark 15:27; Matt 27:38,44
 eloi-sabaktani	term	Ἐλωῒ Ἐλωῒ λαμὰ σαβαχθανεί	1682,2982,4518	Eloi, Eloi, lema sabaktani	approved	Arameiska som Mark översätter: 'Min Gud, min Gud, varför har du övergett mig?' Translittereras 'Eloi, Eloi, lema sabaktani' och översätts i versen.	Mark 15:34
+iordanes	name	Ἰορδάνης	2446	Jordan	approved	Etablerad svensk form för Ἰορδάνης.	Luk 4:1
+galilea	name	Γαλιλαία	1056	Galileen	approved	Etablerad svensk form för Γαλιλαία.	Luk 4:14,31
+israel	name	Ἰσραήλ	2474	Israel	approved	Etablerad svensk form.	Luk 4:25,27
+simon	name	Σίμων	4613	Simon	approved	Etablerad svensk form; avser Simon Petrus i Luk 4:38.	Luk 4:38
+jerusalem	name	Ἱεροσόλυμα	2419	Jerusalem	approved	Etablerad svensk form.	Luk 4:9
+nasaret	name	Ναζαρά	3478	Nasaret	approved	Etablerad svensk form för Ναζαρά.	Luk 4:16
+nasarenos	name	Ναζαρηνός	3479	från Nasaret	approved	Ναζαρηνός återges 'från Nasaret' i Luk 4:34; skilt från Ναζωραῖος (nasaré).	Luk 4:34
+naiman	name	Ναιμάν	3497	Naiman	approved	Etablerad svensk form för Ναιμάν.	Luk 4:27
+sarepta	name	Σάρεπτα	4558	Sarepta	approved	Etablerad svensk form för Σάρεπτα; orten låg i Sidons land.	Luk 4:26
+sidonios	name	Σιδώνιος	4606	Sidons	approved	Σιδωνία återges 'Sidons land' i Luk 4:26.	Luk 4:26
+syros	name	Σύρος	4948	syrier	approved	Σύρος återges 'från Syrien' i Luk 4:27.	Luk 4:27
+elisa	name	Ἐλισαῖος	1666	Elisa	approved	GT-profetens namn; etablerad svensk form.	Luk 4:27
+jesaja	name	Ἠσαΐας	2268	Jesaja	approved	Etablerad svensk form för Ἠσαΐας.	Luk 4:17
+diabolos	term	διάβολος	1228	djävulen	approved	Återges 'djävulen' i Luk 4.	Luk 4:2,3,5,6,13
+synagoge	term	συναγωγή	4864	synagoga	approved	Återges 'synagoga'.	Luk 4:15,16,20,28,31,33,44
+aphesis	term	ἄφεσις	859	frihet	approved	ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'.	Luk 4:18
+basileia	term	βασιλεία	932	rike	approved	'Guds rike' enligt språkguiden.	Luk 4:43
+euangelizo	term	εὐαγγελίζω	2097	förkunna glädjebudskap	approved	εὐαγγελίζω återges 'förkunna glädjebudskap' i Luk 4:18 och 4:43.	Luk 4:18,43
+kerysso	term	κηρύσσω	2784	predika	approved	'predika' i berättelsen och 'utropa' i Jesaja-citatet (Luk 4:18–19).	Luk 4:18,19,44
+proskyneo	term	προσκυνέω	4352	tillbe	approved	Kärnterm enligt språkguiden; återges 'tillbe'.	guide §4.1; Luk 4:7,8
+latreuo	term	λατρεύω	3000	tjäna	approved	Återges 'tjäna' om gudstjänst i Luk 4:8.	Luk 4:8
+hieron	term	ἱερόν	2411	tempel	approved	ἱερόν återges 'tempel' i Luk 4:9.	Luk 4:9
+akathartos	term	ἀκάθαρτος	169	oren	approved	Återges 'oren' om andar i Luk 4:33,36.	Luk 4:33,36
+ophrys	term	ὀφρῦς	3790	brant	approved	ὀφρῦς återges 'branten' i Luk 4:29.	Luk 4:29
+pyretos	term	πυρετός	4446	feber	approved	Återges 'feber'.	Luk 4:38,39
+lepros	term	λεπρός	3015	spetälsk	approved	Återges 'spetälska' i Luk 4:27.	Luk 4:27
+katharizo	term	καθαρίζω	2511	rena	approved	I Luk 4:27 återges 'blev renad' om spetälska.	Luk 4:27

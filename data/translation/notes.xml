@@ -315,6 +315,15 @@
   <TEXT>Grundtextens ord 'begynnande' kan syfta på åldern: Jesus var omkring trettio år. Det kan också syfta på att han började sitt arbete.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n42-004-019-01" book="42" chapter="4" verse="19" type="culture" status="proposed" anchor="ett nådens år">
+  <TEXT>Ett nådens år syftar på jubelåret, då skulder avskrevs och fångar släpptes fria (3 Mos 25).</TEXT>
+  <SOURCE>3 Mos 25</SOURCE>
+ </NOTE>
+ <NOTE id="n42-004-044-01" book="42" chapter="4" verse="44" type="variant" status="proposed" anchor="Judeen">
+  <TEXT>Vissa handskrifter har 'Galileen' i stället för 'Judeen'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Γαλιλαίας</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
