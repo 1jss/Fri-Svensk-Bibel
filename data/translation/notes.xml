@@ -702,6 +702,12 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἄνωθεν</READING>
  </NOTE>
+ <NOTE id="n43-004-006-01" book="43" chapter="4" verse="6" type="culture" status="proposed" anchor="sjätte timmen">
+  <TEXT>Den sjätte timmen motsvarar ungefär klockan tolv.</TEXT>
+ </NOTE>
+ <NOTE id="n43-004-052-01" book="43" chapter="4" verse="52" type="culture" status="proposed" anchor="sjunde timmen">
+  <TEXT>Den sjunde timmen motsvarar ungefär klockan ett på eftermiddagen.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
