@@ -807,6 +807,16 @@
   <TEXT>Vers 7 saknas i Nestle 1904. I en del handskrifter står det att översten Lysias kom och med våld tog Paulus ifrån dem.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n44-027-009-01" book="44" chapter="27" verse="9" type="culture" status="proposed" anchor="fastedagen">
+  <TEXT>Fastedagen syftar på försoningsdagen, som firades i slutet av september eller början av oktober.</TEXT>
+ </NOTE>
+ <NOTE id="n44-027-017-01" book="44" chapter="27" verse="17" type="culture" status="proposed" anchor="Syrten">
+  <TEXT>Syrten var namnet på farliga sandbankar utanför Nordafrikas kust.</TEXT>
+ </NOTE>
+ <NOTE id="n44-027-028-01" book="44" chapter="27" verse="28" type="measure" status="proposed" anchor="tjugo famnar">
+  <TEXT>En famn var ett antikt längdmått på omkring 1,8 meter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
