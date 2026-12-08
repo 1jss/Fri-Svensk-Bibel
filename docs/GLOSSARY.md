@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 341.
+Antal poster: 343.
 
 ## Termer
 
@@ -32,7 +32,7 @@ Antal poster: 341.
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
 | antidikos | ἀντίδικος | 476 | motpart | proposed | ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3). | Luk 18:3 |
 | apartismos | ἀπαρτισμός | 535 | fullbordan | approved | ἀπαρτισμός betyder fullbordande eller slutförande. I Luk 14:28 återges εἰς ἀπαρτισμόν 'att fullborda det'. | Luk 14:28 |
-| aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'. | Luk 4:18 |
+| aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet' och i Luk 24:47 'syndernas förlåtelse'. | Luk 4:18; Luk 24:47 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10; Luk 17:5; Luk 22:14 |
 | apotasso | ἀποτάσσω | 657 | ge upp / avstå från | approved | ἀποτάσσεται πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν betyder att ta farväl av eller avstå från allt man äger. Återges 'ger upp' i Luk 14:33. | Luk 14:33 |
@@ -252,6 +252,7 @@ Antal poster: 341.
 | elia | Ἠλίας | 2243 | Elias | approved | Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia. | guide §7; Matt 11:14; Luk 9:8,19,30,33 |
 | elisa | Ἐλισαῖος | 1666 | Elisa | approved | GT-profetens namn; etablerad svensk form. | Luk 4:27 |
 | elisabet | Ἐλεισάβετ | 1665 | Elisabet | approved | Etablerad svensk form. | guide §7 |
+| emmaus | Ἐμμαοῦς | 1695 | Emmaus | approved | Etablerad svensk form för Ἐμμαοῦς. Byn låg sextio stadier från Jerusalem (Luk 24:13). | Luk 24:13 |
 | farise | Φαρισαῖος | 5330 | farisé | approved | Gruppbeteckning; singular farisé, plural fariséerna. | Mark 8:11,8:15; Luk 11:37–53; Luk 13:31; Luk 16:14; Luk 17:20; Luk 19:39 |
 | filippus | Φίλιππος | 5376 | Filippus | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | galilaios | Γαλιλαῖος | 1057 | galilé | approved | Invånare i Galileen. Singular galilé, plural galiléer. | Luk 13:1,2; Luk 22:59 |
@@ -285,6 +286,7 @@ Antal poster: 341.
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
 | kaisar | Καῖσαρ | 2541 | kejsare | approved | Καῖσαρ återges ’kejsaren’ som härskartitel, i linje med FSB och etablerat svenskt bruk. Καῖσαρ återges 'kejsaren' som titel för den romerske kejsaren. | Luk 20:22,24,25; Matt 22:17,21; Luk 23:2; Mark 12:14,17 |
 | kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
+| kleopas | Κλεοπᾶς | 2810 | Kleopas | approved | Etablerad svensk form för Κλεοπᾶς. En av de två lärjungarna på vägen till Emmaus (Luk 24:18). | Luk 24:18 |
 | kranion | Κρανίον | 2898 | Skalleplatsen | approved | Κρανίον betyder 'skalle' och återges 'Skalleplatsen' i Luk 23:33, i linje med Mark 15:22. | Mark 15:22; Luk 23:33 |
 | kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7; Luk 9:20; Luk 23:2,35,39 |
 | kusas | Χουζᾶς | 5529 | Kusas | approved | Formen Kusas följer FSB och etablerat svenskt bruk för Χουζᾶς, Herodes förvaltare. | Luk 8:3 |
@@ -294,7 +296,7 @@ Antal poster: 341.
 | levit | Λευίτης | 3019 | levit | approved | Återges levit, etablerad svensk form för Λευίτης. | Luk 10:32 |
 | lot | Λώτ | 3091 | Lot | approved | Etablerad svensk form för Λώτ. Genitiv skrivs 'Lots' (Luk 17:28,29,32). | Luk 17:28,29,32 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
-| magdalena | Μαγδαληνή | 3094 | Magdalena | approved | Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena. | Luk 8:2 |
+| magdalena | Μαγδαληνή | 3094 | Magdalena | approved | Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena. | Luk 8:2; Luk 24:10 |
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
 | marta | Μάρθα | 3136 | Marta | approved | Etablerad svensk form för Μάρθα. | Luk 10:38,40,41 |
 | matteus | Μαθθαῖος | 3156 | Matteus | approved | Etablerad svensk form. | Luk 6:15 |
@@ -355,7 +357,7 @@ Antal poster: 341.
 | pechys | πῆχυς | 4083 | aln | approved | Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan. | guide §9; Matt 6:27 |
 | saton | σάτον | 4568 | skäppa | approved | σάτον är ett antikt rymdmått, omkring 7–8 liter. Tre σάτα återges ’tre skäppor’ enligt svensk tradition; se not. | Luk 13:21 |
 | skappa | μόδιος | 3426 | skäppa | proposed | Skäppa återger μόδιος, ett antikt rymdmått på omkring 8,75 liter. Måttet behålls i texten och förklaras här. Används i Matt 5:15, Mark 4:21 och Luk 11:33. | Matt 5:15; Mark 4:21; Luk 11:33 |
-| stadion | στάδιον | 4712 | stadion | approved | Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här. | guide §9; Matt 14:24 |
+| stadion | στάδιον | 4712 | stadion | approved | Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Sextio stadier motsvarar ungefär elva kilometer (Luk 24:13). Måttet behålls i texten och förklaras här. | guide §9; Matt 14:24; Luk 24:13 |
 
 ## Mynt
 
