@@ -48,6 +48,7 @@ Antal poster: 317.
 | basileia | βασιλεία | 932 | rike | approved | 'Guds rike' enligt språkguiden. | Luk 4:43; Luk 9:2,11,27,60,62; 13:18,20,28,29; Luk 16:16; Luk 17:20–21; Luk 19:11,12,15 |
 | bdelugma | βδέλυγμα | 946 | förödelsens styggelse | approved | Fast återgivning av βδέλυγμα τῆς ἐρημώσεως, en anspelning på Dan 9:27; 11:31; 12:11. Frasen behålls oförändrad. I Luk 16:15 används βδέλυγμα fristående och återges ’styggelse’. | Mark 13:14; Dan 9:27; Luk 16:15 |
 | biazomai | βιάζω | 971 | tränga sig in | proposed | βιάζω i Luk 16:16 återges ”tränger sig in”. Grundtexten kan också förstås som att riket utsätts för våld; se not. | Luk 16:16 |
+| bouleutes | βουλευτής | 1010 | rådsherre | approved | Βουλευτής avser medlem av rådet och återges 'rådsherre'. Skiljs från ἄρχων, 'ledare'. | Mark 15:43; Luk 23:50 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. | guide §6; Luk 17:9 |
 | cholos | χωλός | 5560 | halt | approved | χωλός återges 'halt' i Luk 14:13,21. FSB växlade mellan halta och lama; här används halt genomgående. | Luk 14:13,21 |
 | chreopheiletes | χρεοφειλέτης | 5533 | gäldenär | approved | Χρεοφειλέτης återges gäldenär i liknelsen i Luk 7:41 och i Luk 16:5. | Luk 7:41; Luk 16:5 |
@@ -69,10 +70,10 @@ Antal poster: 317.
 | ekdikeo | ἐκδικέω | 1556 | ge rätt | approved | I liknelsen om änkan återges ἐκδικέω ’ge rätt’ (skipa rätt), inte ’hämnas’. Rättvisa, inte hämnd, är avsikten. | Luk 18:3; Luk 18:5 |
 | ekdikesis | ἐκδίκησις | 1557 | rätt (ge rätt) / hämnd | approved | ἐκδίκησις återges 'rätt' i förbindelsen 'ge rätt' (Luk 18:7–8), i linje med ἐκδικέω. I Luk 21:22 återges ἡμέραι ἐκδικήσεως som 'hämndens dagar'. | Luk 18:7; Luk 18:8; Luk 21:22 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
-| eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27 |
+| eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27; Luk 23:35 |
 | eleemosyne | ἐλεημοσύνη | 1654 | allmosa | approved | ἐλεημοσύνη återges allmosa. | Luk 11:41 |
 | eloi-sabaktani | Ἐλωῒ Ἐλωῒ λαμὰ σαβαχθανεί | 1682,2982,4518 | Eloi, Eloi, lema sabaktani | approved | Arameiska som Mark översätter: 'Min Gud, min Gud, varför har du övergett mig?' Translittereras 'Eloi, Eloi, lema sabaktani' och översätts i versen. | Mark 15:34 |
-| entole | ἐντολή | 1785 | bud | approved | Återges bud, inte uppmaning. | 1 Joh 3:22-24 |
+| entole | ἐντολή | 1785 | bud | approved | Återges bud, inte uppmaning. | 1 Joh 3:22-24; Luk 23:56 |
 | epiousios | ἐπιούσιος | 1967 | daglig | approved | Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’. | Matt 6:11; Luk 11:3 |
 | episkope | ἐπισκοπή | 1984 | tillsyn / hemsökelse | approved | Ἐπισκοπή kan betyda 'besök, tillsyn' och rymmer både Guds nådefulla omsorg och hans dom. I Luk 19:44 återges 'den tid då Gud såg till dig'; se not. | Luk 19:44 |
 | episkopos | ἐπίσκοπος | 1985 | tillsyningsman | proposed | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman. | 1 Pet 2:25 |
@@ -125,7 +126,7 @@ Antal poster: 317.
 | lestes | λῃστής | 3027 | rövare | approved | λῃστής återges rövare, i linje med Matt 27:38 och 27:44. | Mark 15:27; Matt 27:38,44; Luk 19:46 |
 | lithoboleo | λιθοβολέω | 3036 | stena | approved | λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar. | Luk 13:34 |
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
-| makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11 |
+| makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11; Luk 23:29 |
 | makrothumeo | μακροθυμέω | 3114 | dröja / ha tålamod | proposed | μακροθυμέω kan betyda ’ha tålamod’ men också ’dröja’. I Luk 18:7 återges det som ’låta vänta länge’ eftersom liknelsens poäng är Guds dröjsmål; alternativet dokumenteras i not. | Luk 18:7 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. I Luk 16:9,11 används bestämd form ”den orättfärdige Mammon”; i 16:13 står ”Gud och Mammon”. | Matt 6:24; Luk 16:9,11,13 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58; Luk 17:22,24,26,30; Luk 19:10 |
@@ -137,7 +138,7 @@ Antal poster: 317.
 | moichos | μοιχός | 3432 | äktenskapsbrytare | proposed | μοιχός (substantiv) återges ’äktenskapsbrytare’, i linje med verbet μοιχεύω ’begå äktenskapsbrott’. | Luk 18:11 |
 | monogenes | μονογενής | 3439 | enda barn | approved | μονογενής återges ’enda barn’ i Luk 9:38. I andra sammanhang kan ’enfödd’ övervägas. | Luk 9:38 |
 | moschos | μόσχος | 3448 | kalv | approved | μόσχος betyder kalv, särskilt om slaktkalv. Återges 'kalv' i 'gödkalven'. | Luk 15:23, 27, 30 |
-| myron | μύρον | 3464 | smörjelse | approved | Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46. | Luk 7:37–38,46 |
+| myron | μύρον | 3464 | smörjelse | approved | Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46. | Luk 7:37–38,46; Luk 23:56 |
 | myrra | σμυρνίζω | 4669 | myrra | approved | σμυρνίζω avser vin blandat med myrra; myrra behålls i texten och förklaras i not. | Mark 15:23 |
 | nardos | νάρδος | 3487 | nardusolja | approved | Dyrbar olja från nardusväxten. Behålls som nardusolja i texten enligt guide §9. | Mark 14:3 |
 | nomikos | νομικός | 3544 | lagklok | approved | νομικός återges lagklok, i linje med FSB, och skiljs från nomodidaskalos (laglärare). νομικός återges laglärd, skilt från νομοδιδάσκαλος som återges laglärare. | Luk 10:25; Luk 11:45–52 |
@@ -150,19 +151,21 @@ Antal poster: 317.
 | oikonomos | οἰκονόμος | 3623 | förvaltare | approved | Οἰκονόμος återges förvaltare i Luk 12:42 och i Luk 16:1–8. Skiljs från ἐπίτροπος, som också återges förvaltare (Luk 8:3). | Luk 12:42; Luk 16:1,2,3,8 |
 | oiktirmon | οἰκτίρμων | 3629 | barmhärtig | proposed | Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam. | Luk 6:36 |
 | ophrys | ὀφρῦς | 3790 | brant | approved | ὀφρῦς återges 'branten' i Luk 4:29. | Luk 4:29 |
+| oxos | ὄξος | 3690 | surt vin | approved | Ὄξος avser surt vin eller ättika, den dryck som soldaterna gav Jesus. Återges 'surt vin' i linje med Mark 15:36. | Mark 15:36; Luk 23:36; Joh 19:29–30 |
 | paliggenesia | παλιγγενεσία | 3824 | pånyttfödelse | proposed | παλιγγενεσία återges pånyttfödelse i Matt 19:28. Termen avser förnyelsen av allt; FSB:s ’världen blir ny’ är en omskrivning. | Matt 19:28 |
 | parabole | παραβολή | 3850 | liknelse | approved | παραβολή återges ’liknelse’, inte det vagare ’jämförelse’ (jfr Luk 18:9). | Luk 18:1; Luk 18:9; Luk 19:11 |
 | paradosis | παράδοσις | 3862 | tradition | approved | παράδοσις återges ’tradition’ i Mark 7:3–13, inte ’föreskrifter’ eller ’regler’, för att behålla motsättningen mellan Guds bud och människors tradition. | Mark 7:3–13 |
 | parakletos | παράκλητος | 3875 | Hjälpare / förespråkare | proposed | Kontextstyrt: Hjälpare i Jesu avskedstal (Joh 14–16) och förespråkare i 1 Joh 2:1, där den juridiska bilden med Fadern dominerar. | Joh 14:16,26; 15:26; 16:7; 1 Joh 2:1 |
 | paralyo | παραλύω | 3886 | förlamad | approved | Participet παραλελυμένος återges förlamad, i linje med παραλυτικός → förlamad. | Luk 5:18,24 |
 | paralytikos | παραλυτικός | 3885 | förlamad | approved | παραλυτικός återges förlamad, inte skadad eller lam. FSB hade ’skadad’ i Mark 2:3–4, ’lam’ i 2:5,11 och ’den som inte kan gå’ i 2:9. | Mark 2:3–5,9,11 |
-| paraskeue | παρασκευή | 3904 | förberedelsedagen | approved | Fredagen, dagen före sabbaten; Mark förklarar uttrycket i texten. | Mark 15:42; Matt 27:62 |
+| paraskeue | παρασκευή | 3904 | förberedelsedagen | approved | Fredagen, dagen före sabbaten; Mark förklarar uttrycket i texten. | Mark 15:42; Matt 27:62; Luk 23:54 |
 | parateresis | παρατήρησις | 3907 | iakttagelse | proposed | Παρατήρησις betyder 'iakttagelse' och återges i Luk 17:20 som 'på ett sätt som kan iakttas'. Möjlig tolkning är också 'med yttre tecken'. | Luk 17:20 |
 | parousia | παρουσία | 3952 | återkomst | proposed | παρουσία återges återkomst i Matt 24:3, 27, 37 och 39. Ordet betyder ordagrant ’ankomst’ eller ’närvaro’; återkomst används här i den eskatologiska betydelsen. | Matt 24:3,27,37,39 |
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
 | pascha | πάσχα | 3957 | påsk | approved | πάσχα återges påsk som högtidsnamn (22:1), påskmåltid när måltiden avses (22:8,11,13,15) och påsklamm när lammet avses (22:7). | Luk 22:1,7,8,11,13,15 |
 | philargyros | φιλάργυρος | 5366 | penningkär | proposed | φιλάργυρος återges ”penningkär” i Luk 16:14. | Luk 16:14 |
+| phoros | φόρος | 5411 | skatt | approved | Φόρος avser skatt eller tribut till kejsaren och återges 'skatt' i Luk 23:2. | Luk 23:2; Rom 13:6–7 |
 | phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. | Luk 14:23 |
 | pistos | πιστός | 4103 | trogen | approved | πιστός återges ”trogen” i Luk 16:10–12. πιστεύω i 16:11 återges ”anförtro”. | Luk 16:10,11,12; Luk 19:17 |
 | pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
@@ -187,7 +190,8 @@ Antal poster: 317.
 | pyretos | πυρετός | 4446 | feber | approved | Återges 'feber'. | Luk 4:38,39 |
 | rabbouni | ῥαββουνί | 4462 | Rabbuni | proposed | Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’. | Mark 10:51 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
-| sabbat | σάββατον | 4521 | sabbat | approved | Behålls som vedertagen term för den judiska vilodagen. | Luk 6:1–9; 13:10,14,15,16 |
+| sabbat | σάββατον | 4521 | sabbat | approved | Behålls som vedertagen term för den judiska vilodagen. | Luk 6:1–9; 13:10,14,15,16; Luk 23:54,56 |
+| sindon | σινδών | 4616 | linneduk | approved | Σινδών avser en linneduk som användes vid begravning. Återges 'linneduk' i Luk 23:53. | Mark 15:46; Luk 23:53 |
 | siteutos | σιτευτός | 4618 | gödkalv | approved | σιτευτός betyder gödd, om djur som utfodrats för slakt. I frasen ὁ μόσχος ὁ σιτευτός återges 'gödkalven'. | Luk 15:23, 27, 30 |
 | skandalizo | σκανδαλίζω | 4624 | förleda | approved | Σκανδαλίζω återges 'förleda' i Luk 17:2, det vill säga leda någon till fall. 'Förföra' undviks eftersom det lätt får en sexuell innebörd. | Luk 17:2 |
 | skandalon | σκάνδαλον | 4625 | förförelse | proposed | Σκάνδαλον återges 'förförelse' i Luk 17:1. Grundbetydelsen är snubbelsten eller det som leder till fall. | Luk 17:1 |
@@ -225,7 +229,8 @@ Antal poster: 317.
 | abraham | Ἀβραάμ | 11 | Abraham | approved | Etablerad svensk form. | Luk 13:16,28; Luk 16:22,23,24,25,27,29,30; Luk 19:9 |
 | alfeus | Ἁλφαῖος | 256 | Alfeus | approved | Etablerad svensk form; Jakob, Alfeus son. | Luk 6:15 |
 | andreas | Ἀνδρέας | 406 | Andreas | approved | Etablerad svensk form. | Luk 6:14 |
-| arimatea | Ἀριμαθαία | 707 | Arimatea | approved | Etablerad svensk form av Ἀριμαθαία; används i Matt 27:57 och Mark 15:43. | Mark 15:43; Matt 27:57 |
+| arimatea | Ἀριμαθαία | 707 | Arimatea | approved | Etablerad svensk form av Ἀριμαθαία; används i Matt 27:57 och Mark 15:43. | Mark 15:43; Matt 27:57; Luk 23:51 |
+| barabbas | Βαραββᾶς | 912 | Barabbas | approved | Etablerad svensk form för Βαραββᾶς. | Luk 23:18; Matt 27:16–17,20–21,26; Mark 15:7,11,15 |
 | barjona | Βαριωνᾶ | 920 | Barjona | approved | Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not. | Matt 16:17 |
 | bartolomeus | Βαρθολομαῖος | 918 | Bartolomeus | approved | Etablerad svensk form. | Luk 6:14 |
 | beelsebul | Βεελζεβούλ | 954 | Beelsebul | approved | Etablerad svensk form för grekiskans Βεελζεβούλ. | guide §7; Matt 12:24; Luk 11:15–19 |
@@ -247,12 +252,12 @@ Antal poster: 317.
 | gennesaret | Γεννησαρέτ | 1082 | Gennesaret | approved | Etablerad svensk form för platsen. | guide §7; Matt 14:34 |
 | gerasener | Γερασηνός | 01086 | gerasener | approved | Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν. | Mark 5:1; Matt 8:28; Luk 8:26 |
 | golgata | Γολγοθᾶ | 1115 | Golgata | approved | Etablerad svensk form av Γολγοθᾶ; betyder Skalleplatsen och förklaras i texten. | Mark 15:22; Matt 27:33 |
-| herodes | Ἡρῴδης | 2264 | Herodes | approved | Etablerad svensk form. | guide §7; Matt 14:1; Luk 9:7,9; Luk 13:31 |
+| herodes | Ἡρῴδης | 2264 | Herodes | approved | Etablerad svensk form. | guide §7; Matt 14:1; Luk 9:7,9; Luk 13:31; Luk 23:7–12 |
 | herodias | Ἡρῳδιάς | 2266 | Herodias | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | iakobos | Ἰάκωβος | 2385 | Jakob | approved | Aposteln Jakob. Samma svenska form som patriarken Jakob (Ἰακώβ, strongs 2384). | Mark 5:37; Mark 1:19; Mark 3:17 |
 | immanuel | Ἐμμανουήλ | 1694 | Immanuel | approved | Etablerad svensk form; FSB hade Emmanuel i Matt 1:23. | guide §7; Matt 1:23 |
 | iordanes | Ἰορδάνης | 2446 | Jordan | approved | Etablerad svensk form för Ἰορδάνης. | Luk 4:1 |
-| ioudaios | Ἰουδαῖος | 2453 | jude / judisk | approved | Ἰουδαῖος återges jude eller judisk beroende på sammanhang. Skiljs från Ἰουδαία, Judeen. | Luk 7:3 |
+| ioudaios | Ἰουδαῖος | 2453 | jude / judisk | approved | Ἰουδαῖος återges jude eller judisk beroende på sammanhang. Skiljs från Ἰουδαία, Judeen. | Luk 7:3; Luk 23:3,37,38,51 |
 | isak | Ἰσαάκ | 2464 | Isak | approved | Etablerad svensk form. | guide §7; Luk 13:28 |
 | iskariot | Ἰσκαριώθ | 2469 | Iskariot | approved | Translittereras som tillnamn; Judas Iskariot. | Luk 6:16; Luk 22:3 |
 | israel | Ἰσραήλ | 2474 | Israel | approved | Etablerad svensk form. | Luk 4:25,27; Luk 7:9; Luk 22:30 |
@@ -266,16 +271,17 @@ Antal poster: 317.
 | johanna | Ἰωάννα | 2489 | Johanna | approved | Etablerad svensk form för Ἰωάννα. | Luk 8:3 |
 | johannes | Ἰωάννης | 2491 | Johannes | approved | Etablerad svensk form. | guide §7 |
 | jonas | Ἰωνᾶς | 2495 | Jonas | approved | Etablerad svensk form. | Luk 11:29–32 |
-| josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7 |
+| josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7; Luk 23:50 |
 | joses | Ἰωσῆς | 2500 | Joses | approved | Ἰωσῆς återges Joses, till skillnad från Ἰωσήφ (Josef). Formen är etablerad i Mark 15:40 och 15:47. | Mark 6:3; Mark 15:40,47 |
 | judas | Ἰούδας | 2455 | Judas | approved | Etablerad svensk form; används om Judas, Jakobs son, och Judas Iskariot. | Luk 6:16; Luk 22:3,47,48 |
 | judeen | Ἰουδαία | 2449 | Judeen | approved | Etablerad svensk form för Ἰουδαία. FSB hade 'det judiska området' i Mark 1:5. | guide §7; Mark 1:5 |
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
 | kaisar | Καῖσαρ | 2541 | kejsare | approved | Καῖσαρ återges ’kejsaren’ som härskartitel, i linje med FSB och etablerat svenskt bruk. | Luk 20:22,24,25; Matt 22:17,21 |
 | kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
-| kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7; Luk 9:20 |
+| kranion | Κρανίον | 2898 | Skalleplatsen | approved | Κρανίον betyder 'skalle' och återges 'Skalleplatsen' i Luk 23:33, i linje med Mark 15:22. | Mark 15:22; Luk 23:33 |
+| kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7; Luk 9:20; Luk 23:2,35,39 |
 | kusas | Χουζᾶς | 5529 | Kusas | approved | Formen Kusas följer FSB och etablerat svenskt bruk för Χουζᾶς, Herodes förvaltare. | Luk 8:3 |
-| kyrene | Κυρηναῖος | 2956 | Kyrene | approved | Etablerad svensk form för person från Κυρήνη; FSB hade Cyrene. | guide §7; Matt 27:32 |
+| kyrene | Κυρηναῖος | 2956 | Kyrene | approved | Etablerad svensk form för person från Κυρήνη; FSB hade Cyrene. | guide §7; Matt 27:32; Luk 23:26 |
 | lasarus | Λάζαρος | 2976 | Lasarus | approved | Etablerad svensk form. | Luk 16:20,23,24,25,30 |
 | levi | Λευί | 3018 | Levi | approved | Etablerad svensk form för Λευί, tulltjänstemannen som Jesus kallar. | Luk 5:27,29 |
 | levit | Λευίτης | 3019 | levit | approved | Återges levit, etablerad svensk form för Λευίτης. | Luk 10:32 |
