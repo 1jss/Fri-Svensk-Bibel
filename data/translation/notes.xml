@@ -763,6 +763,11 @@
  <NOTE id="n44-010-030-01" book="44" chapter="10" verse="30" type="culture" status="proposed" anchor="nionde timmen">
   <TEXT>Den nionde timmen motsvarar ungefär klockan tre på eftermiddagen.</TEXT>
  </NOTE>
+ <NOTE id="n44-011-020-01" book="44" chapter="11" verse="20" type="variant" status="proposed" anchor="grekerna">
+  <TEXT>En del handskrifter har grekiskan Ἑλληνιστάς, 'hellenister', det vill säga grekisktalande judar, i stället för 'greker'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Ἑλληνιστάς</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
