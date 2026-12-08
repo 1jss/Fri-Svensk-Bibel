@@ -32,7 +32,7 @@ Antal poster: 343.
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
 | antidikos | ἀντίδικος | 476 | motpart | proposed | ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3). | Luk 18:3 |
 | apartismos | ἀπαρτισμός | 535 | fullbordan | approved | ἀπαρτισμός betyder fullbordande eller slutförande. I Luk 14:28 återges εἰς ἀπαρτισμόν 'att fullborda det'. | Luk 14:28 |
-| aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet' och i Luk 24:47 'syndernas förlåtelse'. | Luk 4:18; Luk 24:47 |
+| aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det ’frihet’ och i Luk 24:47 ’syndernas förlåtelse’. | Luk 4:18; Luk 24:47 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10; Luk 17:5; Luk 22:14 |
 | apotasso | ἀποτάσσω | 657 | ge upp / avstå från | approved | ἀποτάσσεται πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν betyder att ta farväl av eller avstå från allt man äger. Återges 'ger upp' i Luk 14:33. | Luk 14:33 |
@@ -80,7 +80,7 @@ Antal poster: 343.
 | episkopos | ἐπίσκοπος | 1985 | tillsyningsman | proposed | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman. | 1 Pet 2:25 |
 | epistates | ἐπιστάτης | 1988 | Mästare | approved | Ἐπιστάτης återges Mästare som tilltal till Jesus i Luk 5:5 och skiljs från κύριος → Herre. | Luk 5:5; Luk 9:33,49; Luk 17:13 |
 | epitropos | ἐπίτροπος | 2012 | förvaltare | approved | Återges ’förvaltare’ i Luk 8:3 i stället för ’fogde’. Avser en förvaltare i Herodes hushåll. | Luk 8:3; Gal 4:2 |
-| ethnos | ἔθνος | 1484 | folk / hedningar | approved | ἔθνος återges kontextstyrt: 'nationer' om folk som reser sig mot folk (Luk 21:10), 'folk' om folken i allmänhet (Luk 21:24,25) och 'hedningarna' i förbindelsen 'hedningarnas tider' (Luk 21:24). | Luk 21:10; Luk 21:24; Luk 21:25 |
+| ethnos | ἔθνος | 1484 | folk / hedningar | approved | ἔθνος återges kontextstyrt: 'nationer' om folk som reser sig mot folk (Luk 21:10), 'folk' om folken i allmänhet (Luk 21:24,25) och 'hedningarna' i förbindelsen 'hedningarnas tider' (Luk 21:24). | Luk 21:10,24,25 |
 | euangelion | εὐαγγέλιον | 2098 | evangelium | approved | Kärnterm enligt språkguiden. | guide §6 |
 | euangelizo | εὐαγγελίζω | 2097 | förkunna glädjebudskap | approved | εὐαγγελίζω återges 'förkunna glädjebudskap' i Luk 4:18 och 4:43. εὐαγγελίζω återges ”förkunna glädjebudskap” i Luk 4:18 och 4:43. I Luk 16:16 återges det med ”förkunnas” om evangeliet om Guds rike. | Luk 4:18,43; Luk 9:6; Luk 16:16 |
 | euergetes | εὐεργέτης | 2110 | välgörare | approved | Hederstitel som kungar och härskare kunde få. Återges välgörare. | Luk 22:25 |
@@ -357,7 +357,7 @@ Antal poster: 343.
 | pechys | πῆχυς | 4083 | aln | approved | Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan. | guide §9; Matt 6:27 |
 | saton | σάτον | 4568 | skäppa | approved | σάτον är ett antikt rymdmått, omkring 7–8 liter. Tre σάτα återges ’tre skäppor’ enligt svensk tradition; se not. | Luk 13:21 |
 | skappa | μόδιος | 3426 | skäppa | proposed | Skäppa återger μόδιος, ett antikt rymdmått på omkring 8,75 liter. Måttet behålls i texten och förklaras här. Används i Matt 5:15, Mark 4:21 och Luk 11:33. | Matt 5:15; Mark 4:21; Luk 11:33 |
-| stadion | στάδιον | 4712 | stadion | approved | Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Sextio stadier motsvarar ungefär elva kilometer (Luk 24:13). Måttet behålls i texten och förklaras här. | guide §9; Matt 14:24; Luk 24:13 |
+| stadion | στάδιον | 4712 | stadion | approved | Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen ’stadier’. Sextio stadier motsvarar ungefär elva kilometer (Luk 24:13). Måttet behålls i texten och förklaras här. | guide §9; Matt 14:24; Luk 24:13 |
 
 ## Mynt
 
