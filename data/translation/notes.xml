@@ -315,6 +315,22 @@
   <TEXT>Grundtextens ord 'begynnande' kan syfta på åldern: Jesus var omkring trettio år. Det kan också syfta på att han började sitt arbete.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n42-008-026-01" book="42" chapter="8" verse="26" type="variant" status="proposed" anchor="gerasenernas">
+  <TEXT>Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Γεργεσηνῶν / Γαδαρηνῶν</READING>
+ </NOTE>
+ <NOTE id="n42-008-030-01" book="42" chapter="8" verse="30" type="culture" status="proposed" anchor="Legion">
+  <TEXT>Legion var en romersk militärenhet på flera tusen soldater. Namnet antyder att det var mycket många andar.</TEXT>
+ </NOTE>
+ <NOTE id="n42-008-031-01" book="42" chapter="8" verse="31" type="culture" status="proposed" anchor="avgrunden">
+  <TEXT>Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.</TEXT>
+ </NOTE>
+ <NOTE id="n42-008-043-01" book="42" chapter="8" verse="43" type="variant" status="proposed" anchor="blödningar">
+  <TEXT>Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
