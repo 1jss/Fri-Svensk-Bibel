@@ -19,8 +19,8 @@ jesus	name	Ἰησοῦς	2424	Jesus	approved	Etablerad svensk form.	guide §7
 josef	name	Ἰωσήφ	2501	Josef	approved	Etablerad svensk form.	guide §7
 maria	name	Μαρία	3137	Maria	approved	Maria i Nya testamentet; Mirjam i Gamla testamentet.	guide §7
 noa	name	Νῶε	3575	Noa	approved	Etablerad svensk form.	guide §7
-isak	name	Ἰσαάκ	2464	Isak	approved	Etablerad svensk form.	guide §7
-jakob	name	Ἰακώβ	2384	Jakob	approved	Etablerad svensk form.	guide §7
+isak	name	Ἰσαάκ	2464	Isak	approved	Etablerad svensk form.	guide §7; Luk 13:28
+jakob	name	Ἰακώβ	2384	Jakob	approved	Etablerad svensk form.	guide §7; Luk 13:28
 sion	name	Σιών	4622	Sion	approved	Etablerad svensk form.	guide §7
 kristus	name	Χριστός	5547	Kristus	approved	Etablerad svensk form.	guide §7; Luk 9:20
 paulus	name	Παῦλος	3972	Paulus	approved	Etablerad svensk form.	guide §7
@@ -97,7 +97,7 @@ anomia	term	ἀνομία	458	laglöshet	approved	Återges laglöshet som term; 
 entole	term	ἐντολή	1785	bud	approved	Återges bud, inte uppmaning.	1 Joh 3:22-24
 parresia	term	παρρησία	3954	frimodighet	approved	Mod och tillförsikt inför Gud; återges frimodighet.	1 Joh 2:28; 3:21; 4:17; 5:14
 poneros	term	πονηρός	4190	ond / den onde	approved	Substantiverat ὁ πονηρός återges den onde.	1 Joh 3:12; 5:18–19
-adikia	term	ἀδικία	93	orättfärdighet	proposed	ἀδικία återges orättfärdighet i 1 Joh 5:17 för att skilja det från vardaglig orättvisa och knyta det till rättfärdighet.	1 Joh 5:17
+adikia	term	ἀδικία	93	orättfärdighet	proposed	ἀδικία återges orättfärdighet i 1 Joh 5:17 för att skilja det från vardaglig orättvisa och knyta det till rättfärdighet. I Luk 13:27 återges ἐργάται ἀδικίας idiomatiskt som ’alla ni som gör orätt’.	1 Joh 5:17; Luk 13:27
 diaspora	term	διασπορά	1290	Diaspora	approved	Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not.	guide §7; 1 Pet 1:1
 arete	term	ἀρετή	703	dygd / härliga gärningar	proposed	Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk.	1 Pet 2:9; 2 Pet 1:3,5
 episkopos	term	ἐπίσκοπος	1985	tillsyningsman	proposed	Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman.	1 Pet 2:25
@@ -116,7 +116,7 @@ legion	term	λεγιών	3003	legion	approved	Romersk militärenhet om cirka 6 
 judeen	name	Ἰουδαία	2449	Judeen	approved	Etablerad svensk form för Ἰουδαία. FSB hade 'det judiska området' i Mark 1:5.	guide §7; Mark 1:5
 gerasener	name	Γερασηνός	01086	gerasener	approved	Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν.	Mark 5:1; Matt 8:28; Luk 8:26
 dekapolis	name	Δεκάπολις	1179	Dekapolis	approved	Område med tio städer öster om Jordan och Galileiska sjön. Namnet behålls i texten och förklaras inte där.	Mark 5:20; Mark 7:31; Matt 4:25
-archisynagogos	term	ἀρχισυνάγωγος	752	synagogföreståndare	approved	Ledare för en synagoga. Återges 'synagogföreståndare'.	Mark 5:22,35,36,38
+archisynagogos	term	ἀρχισυνάγωγος	752	synagogföreståndare	approved	Ledare för en synagoga. Återges 'synagogföreståndare'.	Mark 5:22,35,36,38; Luk 13:14
 jairus	name	Ἰάϊρος	2383	Jairus	approved	Etablerad svensk form av grekiskans Ἰάϊρος.	Mark 5:22
 talita-koum	term	ταλιθὰ κοῦμ	5008	Talita koum	approved	Arameiska som Mark översätter: 'Flicka, jag säger dig: stå upp.' Translittereras 'Talita koum' och översätts i versen.	Mark 5:41
 sophroneo	term	σωφρονέω	4993	vid sina sinnen	approved	Återger σωφρονοῦντα 'vid sina sinnen', det vill säga återställd och klar i sinnet.	Mark 5:15; Luk 8:35
@@ -177,7 +177,7 @@ syros	name	Σύρος	4948	syrier	approved	Σύρος återges 'från Syrien' i 
 elisa	name	Ἐλισαῖος	1666	Elisa	approved	GT-profetens namn; etablerad svensk form.	Luk 4:27
 jesaja	name	Ἠσαΐας	2268	Jesaja	approved	Etablerad svensk form för Ἠσαΐας.	Luk 4:17
 diabolos	term	διάβολος	1228	djävulen	approved	Återges 'djävulen' i Luk 4.	Luk 4:2,3,5,6,13
-synagoge	term	συναγωγή	4864	synagoga	approved	Återges 'synagoga'.	Luk 4:15,16,20,28,31,33,44
+synagoge	term	συναγωγή	4864	synagoga	approved	Återges 'synagoga'.	Luk 4:15,16,20,28,31,33,44; 13:10
 aphesis	term	ἄφεσις	859	frihet	approved	ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'.	Luk 4:18
 basileia	term	βασιλεία	932	rike	approved	'Guds rike' enligt språkguiden.	Luk 4:43; Luk 9:2,11,27,60,62
 euangelizo	term	εὐαγγελίζω	2097	förkunna glädjebudskap	approved	εὐαγγελίζω återges 'förkunna glädjebudskap' i Luk 4:18 och 4:43.	Luk 4:18,43; Luk 9:6
