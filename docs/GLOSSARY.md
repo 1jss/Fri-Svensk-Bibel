@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 347.
+Antal poster: 348.
 
 ## Termer
 
@@ -101,6 +101,7 @@ Antal poster: 347.
 | hegemon | ἡγεμών | 2232 | landshövding (romersk ståthållare) | proposed | ἡγεμών återges ’landshövding’ om den romerske provinsguvernören (jfr Pilatus) i Luk 20:20, i linje med FSB och etablerat svenskt bruk. | Luk 20:20 |
 | hekatontarches | ἑκατοντάρχης | 1543 | officer | approved | Ἑκατοντάρχης återges officer i linje med Matt 8:5–13 och Luk 23:47. Titeln avser befälhavare över omkring hundra soldater. | Matt 8:5–13; Luk 7:2,6; 23:47 |
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
+| hellenistes | Ἑλληνιστής | 1675 | grekisktalande jude | proposed | Ἑλληνιστής avser grekisktalande judar, till skillnad från hebreisktalande judar. Återges ’grekisktalande jude’ i Apg 6:1. | Apg 6:1; Apg 9:29 |
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. ἱερόν återges 'tempel' (Luk 4:9; 21:5,37,38). | Luk 4:9; Luk 19:45,47; Luk 21:5,37,38; Luk 22:53 |
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
 | hupopiazo | ὑπωπιάζω | 5299 | slita ut | proposed | ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not. | Luk 18:5 |
