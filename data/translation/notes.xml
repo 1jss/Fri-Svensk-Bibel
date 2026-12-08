@@ -713,6 +713,14 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἄγγελος … νοσήματι (saknas i vissa handskrifter)</READING>
  </NOTE>
+ <NOTE id="n43-006-007-01" book="43" chapter="6" verse="7" type="coin" status="proposed" anchor="tvåhundra denarer">
+  <TEXT>En denar motsvarade ungefär en dagslön. Tvåhundra denarer var alltså omkring tvåhundra dagslöner.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n43-006-019-01" book="43" chapter="6" verse="19" type="measure" status="proposed" anchor="tjugofem eller trettio stadier">
+  <TEXT>En stadion var ett antikt längdmått på omkring 185 meter. Tjugofem till trettio stadier motsvarar alltså ungefär fem kilometer.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
