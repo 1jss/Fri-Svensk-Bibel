@@ -500,6 +500,34 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἔρημος</READING>
  </NOTE>
+ <NOTE id="n42-016-006-01" book="42" chapter="16" verse="6" type="measure" status="proposed" anchor="Hundra fat olja">
+  <TEXT>Ett bat (βάτος) var ett judiskt rymdmått för vätska, omkring 22 liter. Hundra bat motsvarar alltså omkring 2 200 liter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-016-007-01" book="42" chapter="16" verse="7" type="measure" status="proposed" anchor="Hundra kor vete">
+  <TEXT>Ett kor (κόρος) var ett judiskt rymdmått för torra varor, omkring 220 liter, alltså omkring tio gånger ett bat.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-016-008-01" book="42" chapter="16" verse="8" type="comment" status="proposed" anchor="i umgänget med sina egna">
+  <TEXT>Grundtextens εἰς τὴν γενεὰν τὴν ἑαυτῶν kan också förstås som ”mot sin egen generation” eller ”i sin egen tid”. Här återges det som ”i umgänget med sina egna”.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-016-012-01" book="42" chapter="16" verse="12" type="variant" status="proposed" anchor="det som är vårt">
+  <TEXT>Nestle 1904 har τὸ ἡμέτερον, ”det som är vårt”. Andra handskrifter har τὸ ὑμέτερον, ”det som är ert”.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>τὸ ἡμέτερον; andra handskrifter: τὸ ὑμέτερον</READING>
+ </NOTE>
+ <NOTE id="n42-016-016-01" book="42" chapter="16" verse="16" type="comment" status="proposed" anchor="alla tränger sig in i det">
+  <TEXT>Grundtextens βιάζεται kan förstås som att alla tränger sig in i riket, eller som att riket utsätts för våld. Här återges det som att alla tränger sig in.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-016-017-01" book="42" chapter="16" verse="17" type="culture" status="proposed" anchor="en enda liten hake">
+  <TEXT>En hake (κεραία) var ett litet streck eller en krok på en bokstav i den hebreiska skriften. Bilden betonar att lagen består i minsta detalj.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-016-022-01" book="42" chapter="16" verse="22" type="culture" status="proposed" anchor="Abrahams famn">
+  <TEXT>Att vila i Abrahams famn var en bild av den saliga gemenskapen med fäderna efter döden.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
