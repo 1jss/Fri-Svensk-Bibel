@@ -613,6 +613,50 @@
   <TEXT>Grundtextens ἐπισκοπή kan betyda 'besök' eller 'hemsökelse' och rymmer både Guds nådefulla tillsyn och hans dom. Här återges det som 'den tid då Gud såg till dig'.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n42-020-024-01" book="42" chapter="20" verse="24" type="coin" status="proposed" anchor="en denar">
+  <TEXT>En denar var ett romerskt silvermynt som vanligen motsvarade en dagslön för en arbetare.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-020-030-01" book="42" chapter="20" verse="30" type="comment" status="proposed" anchor="Och den andre">
+  <TEXT>I Nestle 1904 består vers 30 bara av orden ’och den andre’. Verbet är underförstått från sammanhanget och från vers 31.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-021-002-01" book="42" chapter="21" verse="2" type="coin" status="proposed" anchor="två kopparmynt">
+  <TEXT>Ett lepton var det minsta judiska kopparmyntet. Två lepta motsvarade en kvadrans, den minsta romerska myntvalören.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-021-019-01" book="42" chapter="21" verse="19" type="comment" status="proposed" anchor="själar">
+  <TEXT>Grundtextens ψυχή kan betyda både 'liv' och 'själ'. Här återges det som 'själar'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-021-024-01" book="42" chapter="21" verse="24" type="comment" status="proposed" anchor="hedningarnas tider">
+  <TEXT>Med 'hedningarnas tider' avses den period då Jerusalem är under främmande folks herravälde.</TEXT>
+ </NOTE>
+ <NOTE id="n42-022-020-01" book="42" chapter="22" verse="20" type="variant" status="proposed">
+  <TEXT>En del handskrifter har en kortare text som saknar orden om kalken och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>saknas i vissa handskrifter</READING>
+ </NOTE>
+ <NOTE id="n42-022-025-01" book="42" chapter="22" verse="25" type="culture" status="proposed" anchor="välgörare">
+  <TEXT>Välgörare (grekiska εὐεργέτης) var en hederstitel som kungar och härskare kunde få.</TEXT>
+ </NOTE>
+ <NOTE id="n42-022-043-01" book="42" chapter="22" verse="43" type="variant" status="proposed">
+  <TEXT>Verserna 43–44 är textkritiskt omstridda. De saknas i flera tidiga handskrifter men finns i Nestle 1904.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὤφθη … ἐπὶ τὴν γῆν (saknas i vissa handskrifter)</READING>
+ </NOTE>
+ <NOTE id="n42-023-034-01" book="42" chapter="23" verse="34" type="variant" status="proposed" anchor="Far, förlåt dem">
+  <TEXT>Bönen 'Far, förlåt dem' saknas i en del tidiga handskrifter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Πάτερ, ἄφες αὐτοῖς saknas</READING>
+ </NOTE>
+ <NOTE id="n42-023-043-01" book="42" chapter="23" verse="43" type="comment" status="proposed" anchor="idag">
+  <TEXT>Grundtexten kan också förstås så att 'idag' hör till inledningen: 'Jag säger dig idag: du ska vara med mig i paradiset.'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-023-044-01" book="42" chapter="23" verse="44" type="culture" status="proposed" anchor="sjätte timmen">
+  <TEXT>Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
