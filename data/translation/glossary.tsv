@@ -36,7 +36,7 @@ pneuma-hagion	divine-title	πνεῦμα ἅγιον	4151,40	den helige Ande	app
 pechys	measure	πῆχυς	4083	aln	approved	Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan.	guide §9; Matt 6:27
 talanton	coin	τάλαντον	5007	talent	approved	Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här.	guide §9; Matt 25:14–30
 denarion	coin	δηνάριον	1220	denar	approved	Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9.	guide §9; Matt 22:19; Luk 10:35
-drachme	coin	δραχμή	1406	drakma	proposed	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas.	guide §9
+drachme	coin	δραχμή	1406	drakma	approved	Grekiskt silvermynt. Återges 'drakma'; värdet förklaras i not.	guide §9; Luk 15:8–9
 stadion	measure	στάδιον	4712	stadion	approved	Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här.	guide §9; Matt 14:24
 milion	measure	μίλιον	3400	romersk mil	proposed	Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten.	Matt 5:41
 samt	style			och	approved	Använd och i stället för samt.	guide §4
@@ -252,3 +252,7 @@ fatne	term	φάτνη	5336	krubba	approved	φάτνη betyder krubba eller foder
 lithoboleo	term	λιθοβολέω	3036	stena	approved	λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar.	Luk 13:34
 teleioo	term	τελειόω	5048	fullborda / fullkomna	proposed	τελειόω kan betyda avsluta, fullborda eller fullkomna. I Luk 13:32 återges τελειοῦμαι ’är färdig’; se not om ambiguiteten.	Luk 13:32
 anaklino	term	ἀνακλίνω	347	sitta till bords	proposed	ἀνακλίνω avser att lägga sig till bords vid en måltid. Återges ’sitta till bords’.	Luk 13:29
+misthios	term	μίσθιος	3407	daglönare	approved	μίσθιος är en anställd daglönare och skiljs från δοῦλος (tjänare/slav). Återges 'daglönare'.	Luk 15:17, 19
+keration	term	κεράτιον	2769	johannesbröd	approved	κεράτιον är frukten från johannesbrödträdet (carob), som användes som djurfoder. Återges 'johannesbröd'.	Luk 15:16
+siteutos	term	σιτευτός	4618	gödkalv	approved	σιτευτός betyder gödd, om djur som utfodrats för slakt. I frasen ὁ μόσχος ὁ σιτευτός återges 'gödkalven'.	Luk 15:23, 27, 30
+moschos	term	μόσχος	3448	kalv	approved	μόσχος betyder kalv, särskilt om slaktkalv. Återges 'kalv' i 'gödkalven'.	Luk 15:23, 27, 30

@@ -500,6 +500,20 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἔρημος</READING>
  </NOTE>
+ <NOTE id="n42-015-008-01" book="42" chapter="15" verse="8" type="coin" status="proposed" anchor="tio drakmer">
+  <TEXT>En drakma var ett grekiskt silvermynt som ungefär motsvarade en dagslön. Tio drakmer var alltså omkring tio dagslöner.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-015-015-01" book="42" chapter="15" verse="15" type="culture" status="proposed" anchor="valla grisar">
+  <TEXT>Grisar var orena djur enligt den judiska lagen (3 Mos 11:7). Att valla grisar var därför djupt förnedrande för en judisk man.</TEXT>
+  <SOURCE>3 Mos 11:7</SOURCE>
+ </NOTE>
+ <NOTE id="n42-015-016-01" book="42" chapter="15" verse="16" type="culture" status="proposed" anchor="johannesbröd">
+  <TEXT>Johannesbröd är frukterna från johannesbrödträdet (carob). De användes som djurfoder och kunde ätas i nödfall.</TEXT>
+ </NOTE>
+ <NOTE id="n42-015-018-01" book="42" chapter="15" verse="18" type="culture" status="proposed" anchor="mot himlen">
+  <TEXT>Att synda 'mot himlen' är ett judiskt uttryck för att synda mot Gud.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
