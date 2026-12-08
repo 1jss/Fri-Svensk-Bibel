@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 352.
+Antal poster: 354.
 
 ## Termer
 
@@ -263,6 +263,7 @@ Antal poster: 352.
 | gerasener | Γερασηνός | 01086 | gerasener | approved | Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν. | Mark 5:1; Matt 8:28; Luk 8:26 |
 | golgata | Γολγοθᾶ | 1115 | Golgata | approved | Etablerad svensk form av Γολγοθᾶ; betyder Skalleplatsen och förklaras i texten. | Mark 15:22; Matt 27:33 |
 | haran | Χαρράν | 5488 | Haran | proposed | Etablerad svensk form för Χαρράν; FSB hade Karran. | guide §7; Apg 7:2,4 |
+| hermes | Ἑρμῆς | 2060 | Hermes | proposed | Grekisk gudanämnd följs i stället för den romerska motsvarigheten Merkurius. Nestle 1904 har Ἑρμῆν (Hermes) i Apg 14:12. | Apg 14:12 |
 | herodes | Ἡρῴδης | 2264 | Herodes | approved | Etablerad svensk form. | guide §7; Matt 14:1; Luk 9:7,9; Luk 13:31; Luk 23:7–12 |
 | herodias | Ἡρῳδιάς | 2266 | Herodias | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | iakobos | Ἰάκωβος | 2385 | Jakob | approved | Aposteln Jakob. Samma svenska form som patriarken Jakob (Ἰακώβ, strongs 2384). | Mark 5:37; Mark 1:19; Mark 3:17 |
@@ -340,6 +341,7 @@ Antal poster: 352.
 | tyrus | Τύρος | 5184 | Tyrus | approved | Etablerad svensk form. FSB har Tyrus i Matt 11:21–22 men Tyros i Matt 15:21 och Mark 7:24,31; enhetlig form är Tyrus. | guide §7; Matt 11:21–22; 15:21; Mark 7:24,31 |
 | zakarias | Ζαχαρίας | 2197 | Sakarias | approved | Etablerad svensk form. | guide §7; Luk 11:51 |
 | zakchaios | Ζακχαῖος | 2195 | Sackeus | approved | Etablerad svensk form för Ζακχαῖος, tulltjänstemannen i Jeriko. | Luk 19:2,5,8 |
+| zeus | Ζεύς | 2203 | Zeus | proposed | Grekisk gudanämnd följs i stället för den romerska motsvarigheten Jupiter. Nestle 1904 har Δία/Διός (Zeus) i Apg 14:12–13. | Apg 14:12,14:13 |
 
 ## Gudsbeteckningar
 
