@@ -593,6 +593,18 @@
  <NOTE id="n42-018-025-01" book="42" chapter="18" verse="25" type="comment" status="proposed" anchor="nålsöga">
   <TEXT>Bilden är medvetet överdriven. Med ’nålsöga’ menas bokstavligen synålens öga, inte en stadsport.</TEXT>
  </NOTE>
+ <NOTE id="n42-023-034-01" book="42" chapter="23" verse="34" type="variant" status="proposed" anchor="Far, förlåt dem">
+  <TEXT>Bönen 'Far, förlåt dem' saknas i en del tidiga handskrifter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Πάτερ, ἄφες αὐτοῖς saknas</READING>
+ </NOTE>
+ <NOTE id="n42-023-043-01" book="42" chapter="23" verse="43" type="comment" status="proposed" anchor="idag">
+  <TEXT>Grundtexten kan också förstås så att 'idag' hör till inledningen: 'Jag säger dig idag: du ska vara med mig i paradiset.'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-023-044-01" book="42" chapter="23" verse="44" type="culture" status="proposed" anchor="sjätte timmen">
+  <TEXT>Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
