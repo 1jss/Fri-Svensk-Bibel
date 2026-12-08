@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 348.
+Antal poster: 352.
 
 ## Termer
 
@@ -262,6 +262,7 @@ Antal poster: 348.
 | gennesaret | Γεννησαρέτ | 1082 | Gennesaret | approved | Etablerad svensk form för platsen. | guide §7; Matt 14:34 |
 | gerasener | Γερασηνός | 01086 | gerasener | approved | Invånare i Gerasa. Ortnamnet behålls i formen 'gerasenernas land'. Nestle 1904 har Γερασηνῶν; en del handskrifter har Γαδαρηνῶν eller Γεργεσηνῶν. | Mark 5:1; Matt 8:28; Luk 8:26 |
 | golgata | Γολγοθᾶ | 1115 | Golgata | approved | Etablerad svensk form av Γολγοθᾶ; betyder Skalleplatsen och förklaras i texten. | Mark 15:22; Matt 27:33 |
+| haran | Χαρράν | 5488 | Haran | proposed | Etablerad svensk form för Χαρράν; FSB hade Karran. | guide §7; Apg 7:2,4 |
 | herodes | Ἡρῴδης | 2264 | Herodes | approved | Etablerad svensk form. | guide §7; Matt 14:1; Luk 9:7,9; Luk 13:31; Luk 23:7–12 |
 | herodias | Ἡρῳδιάς | 2266 | Herodias | approved | Etablerad svensk form. | guide §7; Matt 14:3 |
 | iakobos | Ἰάκωβος | 2385 | Jakob | approved | Aposteln Jakob. Samma svenska form som patriarken Jakob (Ἰακώβ, strongs 2384). | Mark 5:37; Mark 1:19; Mark 3:17 |
@@ -303,6 +304,7 @@ Antal poster: 348.
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
 | marta | Μάρθα | 3136 | Marta | approved | Etablerad svensk form för Μάρθα. | Luk 10:38,40,41 |
 | matteus | Μαθθαῖος | 3156 | Matteus | approved | Etablerad svensk form. | Luk 6:15 |
+| midjan | Μαδιάμ | 3099 | Midjan | proposed | Etablerad svensk form för Μαδιάμ; FSB hade Madiam. | guide §7; Apg 7:29 |
 | mose | Μωϋσῆς | 3475 | Mose | approved | Etablerad svensk form. | guide §7; Luk 9:30,33; Luk 16:29,31 |
 | naiman | Ναιμάν | 3497 | Naiman | approved | Etablerad svensk form för Ναιμάν. | Luk 4:27 |
 | nain | Ναΐν | 3484 | Nain | approved | Etablerad svensk form för staden Ναΐν. | Luk 7:11 |
@@ -321,10 +323,12 @@ Antal poster: 348.
 | samarit | Σαμαρίτης | 4541 | samaritan | approved | Σαμαρίτης återges samaritan. Adjektivet återges ’samaritisk’ (jfr Luk 9:52). | Luk 9:52; Luk 10:33; Luk 17:16 |
 | sarepta | Σάρεπτα | 4558 | Sarepta | approved | Etablerad svensk form för Σάρεπτα; orten låg i Sidons land. | Luk 4:26 |
 | satan | Σατανᾶς | 4567 | Satan | approved | Egennamn och tilltal. Behålls oförändrat i Mark 8:33. | Mark 8:33; Luk 13:16; Luk 22:3,31 |
+| saul | Σαῦλος | 4569 | Saul | proposed | Etablerad svensk form för Σαῦλος före omvändelsen; FSB hade Saulus. | guide §7; Apg 7:58 |
 | sebedaios | Ζεβεδαῖος | 2199 | Sebedeus | approved | Etablerad svensk form för Ζεβεδαῖος. | Luk 5:10 |
 | sera | Ζαρά | 2196 | Sera | approved | Etablerad svensk form för Ζαρά, skild från Sara (Σάρρα); FSB hade Sara i Matt 1:3. | guide §7; Matt 1:3 |
 | sidon | Σιδών | 4605 | Sidon | approved | Etablerad svensk form; används i Matt 11:21–22 och 15:21. | guide §7; Matt 11:21–22; 15:21 |
 | sidonios | Σιδώνιος | 4606 | Sidons | approved | Σιδωνία återges 'Sidons land' i Luk 4:26. | Luk 4:26 |
+| sikem | Συχέμ | 4966 | Sikem | proposed | Etablerad svensk form för Συχέμ; FSB hade Sike. | guide §7; Apg 7:16 |
 | siloam | Σιλωάμ | 4611 | Siloam | approved | Siloam avser området vid dammen Siloam i Jerusalem. Namnet behålls. | Luk 13:4 |
 | simon | Σίμων | 4613 | Simon | approved | Etablerad svensk form för Σίμων. Avser Simon Petrus i Luk 4:38 och 5:3–10, Simon Seloten i Luk 6:15 och fariséen som bjuder in Jesus i Luk 7:40. | Luk 4:38; Luk 5:3,5,8,10; Luk 6:14–15; Luk 7:40,43; Luk 22:31; Luk 23:26 |
 | sion | Σιών | 4622 | Sion | approved | Etablerad svensk form. | guide §7 |
