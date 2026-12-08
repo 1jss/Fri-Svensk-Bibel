@@ -315,6 +315,25 @@
   <TEXT>Grundtextens ord 'begynnande' kan syfta på åldern: Jesus var omkring trettio år. Det kan också syfta på att han började sitt arbete.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n42-006-001-01" book="42" chapter="6" verse="1" type="variant" status="proposed" anchor="en sabbat">
+  <TEXT>Några handskrifter har tillägget 'den andra första sabbaten' (δευτεροπρώτῳ), en svårtolkad tidsangivelse som saknas i Nestle 1904.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἐν σαββάτῳ δευτεροπρώτῳ</READING>
+ </NOTE>
+ <NOTE id="n42-006-001-02" book="42" chapter="6" verse="1" type="culture" status="proposed" anchor="plockade ax">
+  <TEXT>Enligt den judiska sabbatslagen räknades det som skörd att plocka ax och som tröskning att gnugga dem. Därför menade fariséerna att lärjungarna bröt mot sabbaten.</TEXT>
+  <SOURCE>Mishna, Shabbat 7:2</SOURCE>
+ </NOTE>
+ <NOTE id="n42-006-009-01" book="42" chapter="6" verse="9" type="comment" status="proposed" anchor="ett liv">
+  <TEXT>Grundtextens ψυχή kan betyda både 'liv' och 'själ'. Här återges det som 'ett liv'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-006-038-01" book="42" chapter="6" verse="38" type="culture" status="proposed" anchor="i ert knä">
+  <TEXT>Knät syftar på vecket i den vida klädnaden, som kunde användas som förvaringspåse. Bilden är hämtad från hur säd mäts upp och hälls i klädnadens veck.</TEXT>
+ </NOTE>
+ <NOTE id="n42-006-048-01" book="42" chapter="6" verse="48" type="culture" status="proposed" anchor="floden">
+  <TEXT>Floden syftar på en wadi, en uttorkad flodbädd som plötsligt kan fyllas av vatten vid kraftiga regn.</TEXT>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
