@@ -13,6 +13,7 @@ Antal poster: 191.
 
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| abyssos | ἄβυσσος | 12 | avgrund | approved | Återges ’avgrunden’ i Luk 8:31. Se noten om avgrunden som de onda andarnas tillhåll. | Luk 8:31 |
 | adelphoi | ἀδελφός | 80 | bröder / syskon | approved | Kontextstyrt: bröder när maskulint kollektivt tilltal avses, syskon när sammanhanget omfattar båda könen. Dokumentera valet. | guide §8 |
 | adikia | ἀδικία | 93 | orättfärdighet | proposed | ἀδικία återges orättfärdighet i 1 Joh 5:17 för att skilja det från vardaglig orättvisa och knyta det till rättfärdighet. | 1 Joh 5:17 |
 | agnaphos | ἄγναφος | 46 | okrympt | approved | ἄγναφος avser tyg som inte valkats eller krympt. Återges okrympt som fackterm; jfr Matt 9:16. | Mark 2:21; Matt 9:16 |
@@ -69,6 +70,7 @@ Antal poster: 191.
 | kophos | κωφός | 2974 | stum / döv | approved | Kontextstyrt: återges som stum när healingen leder till att personen talar, som i Matt 12:22 och 15:30–31. | guide §2; Matt 12:22; 15:30–31 |
 | korban | κορβᾶν | 2878 | korban | approved | Arameiskt/hebreiskt ord som betyder ’gåva’ och avser något som invigts åt Gud. Behålls i texten och förklaras där: ’det vill säga en gåva’. | Mark 7:11 |
 | krabattos | κράβαττος | 2895 | bädd | approved | κράβαττος återges bädd konsekvent i Mark 2:4,9,11,12. FSB växlade mellan ’säng’ och ’bädd’. | Mark 2:4,9,11,12 |
+| kraspedon | κράσπεδον | 2899 | frans | approved | Återges ’frans’ i Luk 8:44. Avser tofsen eller fransen i mantelns hörn. | Luk 8:44 |
 | kynarion | κυνάριον | 2952 | liten hund | approved | Diminutiv av κύων, ’hund’. Återges ’små hundar’ i Mark 7:27–28 för att behålla bilden av husets hundar. | Mark 7:27–28 |
 | latreuo | λατρεύω | 3000 | tjäna | approved | Återges 'tjäna' om gudstjänst i Luk 4:8. | Luk 4:8 |
 | legion | λεγιών | 3003 | legion | approved | Romersk militärenhet om cirka 6 000 soldater. Behålls som ’legion’ i texten. | Matt 26:53; Mark 5:9; Luk 8:30 |
@@ -171,6 +173,7 @@ Antal poster: 191.
 | jerusalem | Ἱεροσόλυμα | 2419 | Jerusalem | approved | Etablerad svensk form. | Luk 4:9 |
 | jesaja | Ἠσαΐας | 2268 | Jesaja | approved | Etablerad svensk form för Ἠσαΐας. | Luk 4:17 |
 | jesus | Ἰησοῦς | 2424 | Jesus | approved | Etablerad svensk form. | guide §7 |
+| johanna | Ἰωάννα | 2489 | Johanna | approved | Etablerad svensk form för Ἰωάννα. | Luk 8:3 |
 | johannes | Ἰωάννης | 2491 | Johannes | approved | Etablerad svensk form. | guide §7 |
 | josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7 |
 | joses | Ἰωσῆς | 2500 | Joses | approved | Ἰωσῆς återges Joses, till skillnad från Ἰωσήφ (Josef). Formen är etablerad i Mark 15:40 och 15:47. | Mark 6:3; Mark 15:40,47 |
@@ -179,9 +182,11 @@ Antal poster: 191.
 | kafarnaum | Καφαρναούμ | 2584 | Kapernaum | approved | Etablerad svensk form; används i Matt 4:13, 8:5 och 11:23. | guide §7; Matt 4:13; 8:5; 11:23 |
 | kaisarea-filippi | Καισάρεια τῆς Φιλίππου | 2542 | Cesarea Filippi | approved | Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln. | Mark 8:27 |
 | kristus | Χριστός | 5547 | Kristus | approved | Etablerad svensk form. | guide §7 |
+| kusas | Χουζᾶς | 5529 | Kusas | approved | Formen Kusas följer FSB och etablerat svenskt bruk för Χουζᾶς, Herodes förvaltare. | Luk 8:3 |
 | kyrene | Κυρηναῖος | 2956 | Kyrene | approved | Etablerad svensk form för person från Κυρήνη; FSB hade Cyrene. | guide §7; Matt 27:32 |
 | levi | Λευί | 3018 | Levi | approved | Etablerad svensk form för Λευί, tulltjänstemannen som Jesus kallar. | Luk 5:27,29 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
+| magdalena | Μαγδαληνή | 3094 | Magdalena | approved | Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena. | Luk 8:2 |
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
 | matteus | Μαθθαῖος | 3156 | Matteus | approved | Etablerad svensk form. | Luk 6:15 |
 | mose | Μωϋσῆς | 3475 | Mose | approved | Etablerad svensk form. | guide §7 |
@@ -203,6 +208,7 @@ Antal poster: 191.
 | simon | Σίμων | 4613 | Simon | approved | Etablerad svensk form; avser Simon Petrus i Luk 4:38. | Luk 4:38 |
 | sion | Σιών | 4622 | Sion | approved | Etablerad svensk form. | guide §7 |
 | sodom | Σόδομα | 4670 | Sodom | approved | Etablerad svensk form; används i Matt 10:15 och 11:23–24. | guide §7; Matt 10:15; 11:23–24 |
+| susanna | Σουσάννα | 4677 | Susanna | approved | Etablerad svensk form för Σουσάννα. | Luk 8:3 |
 | syrofoinikissa | Συροφοινίκισσα | 4949 | syrofeniciska | approved | Syrofeniciska, det vill säga från Syrien-Fenicien. Namnet behålls i texten. | Mark 7:26 |
 | syros | Σύρος | 4948 | syrier | approved | Σύρος återges 'från Syrien' i Luk 4:27. | Luk 4:27 |
 | tyrus | Τύρος | 5184 | Tyrus | approved | Etablerad svensk form. FSB har Tyrus i Matt 11:21–22 men Tyros i Matt 15:21 och Mark 7:24,31; enhetlig form är Tyrus. | guide §7; Matt 11:21–22; 15:21; Mark 7:24,31 |
