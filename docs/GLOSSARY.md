@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 354.
+Antal poster: 358.
 
 ## Termer
 
@@ -42,6 +42,7 @@ Antal poster: 354.
 | archon | ἄρχων | 758 | ledare | approved | Ἄρχων återges 'ledare' i Luk 23:13 och 23:35. Skiljs från βουλευτής, som återges 'rådsherre'. | Luk 23:13,35 |
 | arete | ἀρετή | 703 | dygd / härliga gärningar | proposed | Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk. | 1 Pet 2:9; 2 Pet 1:3,5 |
 | ariston | ἄριστον | 712 | lunch | approved | ἄριστον avser dagens måltid vid middagstid och skiljs från δεῖπνον, kvällens huvudmåltid. Återges 'lunch' i Luk 14:12. | Luk 14:12 |
+| asiatark | Ἀσιάρχης | 775 | asiatark | proposed | Titel för inflytelserika män i provinsen Asien. Behålls i texten och förklaras i not. | Apg 19:31 |
 | askos | ἀσκός | 779 | skinnpåse | approved | ἀσκός återges skinnpåse, inte flaska, för att behålla bilden av lädersäckar för vin. | Luk 5:37,38 |
 | azymos | ἄζυμος | 106 | osyrat bröd | approved | τὰ ἄζυμα återges det osyrade brödet och ἑορτὴ τῶν ἀζύμων det osyrade brödets högtid. | Luk 22:1,7 |
 | ballantion | βαλλάντιον | 905 | penningpung | approved | βαλλάντιον återges penningpung. πήρα återges ryggsäck. | Luk 22:35,36 |
@@ -238,7 +239,9 @@ Antal poster: 354.
 | alfeus | Ἁλφαῖος | 256 | Alfeus | approved | Etablerad svensk form; Jakob, Alfeus son. | Luk 6:15 |
 | andreas | Ἀνδρέας | 406 | Andreas | approved | Etablerad svensk form. | Luk 6:14 |
 | annas | Ἄννας | 452 | Annas | approved | Etablerad svensk form för Ἄννας. FSB hade felaktigt 'Hanna' i Apg 4:6. | Apg 4:6 |
+| apollos | Ἀπολλῶς | 625 | Apollos | proposed | Etablerad svensk form. FSB har även 'Apollo' i Apg 19:1; normaliseras till Apollos. | Apg 18:24; 19:1 |
 | arimatea | Ἀριμαθαία | 707 | Arimatea | approved | Etablerad svensk form av Ἀριμαθαία; används i Matt 27:57 och Mark 15:43. | Mark 15:43; Matt 27:57; Luk 23:51 |
+| artemis | Ἄρτεμις | 735 | Artemis | proposed | Grekisk gudanämnd följs i stället för den romerska motsvarigheten Diana, i linje med zeus och hermes. Nestle 1904 har Ἄρτεμις i Apg 19:24–35. | Apg 19:24,27,28,34,35 |
 | barabbas | Βαραββᾶς | 912 | Barabbas | approved | Etablerad svensk form för Βαραββᾶς. | Luk 23:18; Matt 27:16–17,20–21,26; Mark 15:7,11,15 |
 | barjona | Βαριωνᾶ | 920 | Barjona | approved | Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not. | Matt 16:17 |
 | bartolomeus | Βαρθολομαῖος | 918 | Bartolomeus | approved | Etablerad svensk form. | Luk 6:14 |
@@ -250,6 +253,7 @@ Antal poster: 354.
 | dalmanuta | Δαλμανουθά | 1148 | Dalmanuta | approved | Platsen är okänd och namnet är en hapax i NT. Formen följer Nestle 1904 och FSB. | Mark 8:10 |
 | david | Δαυείδ | 1138 | David | approved | Etablerad svensk form. | Luk 6:3–4 |
 | dekapolis | Δεκάπολις | 1179 | Dekapolis | approved | Område med tio städer öster om Jordan och Galileiska sjön. Namnet behålls i texten och förklaras inte där. | Mark 5:20; Mark 7:31; Matt 4:25 |
+| efesos | Ἔφεσος | 2181 | Efesos | proposed | Etablerad modern svensk form. FSB växlar mellan Efesus och Efesos; normaliseras till Efesos. | Apg 19 |
 | elaion-oros | ὄρος τῶν Ἐλαιῶν | 3735,1636 | Oljeberget | approved | Ὄρος τῶν Ἐλαιῶν återges 'Oljeberget'. | Luk 19:29,37; Luk 21:37; Luk 22:39 |
 | elia | Ἠλίας | 2243 | Elias | approved | Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia. | guide §7; Matt 11:14; Luk 9:8,19,30,33 |
 | elisa | Ἐλισαῖος | 1666 | Elisa | approved | GT-profetens namn; etablerad svensk form. | Luk 4:27 |
