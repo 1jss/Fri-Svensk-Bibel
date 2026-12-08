@@ -110,3 +110,10 @@ n42-008-030-01	42	8	30	culture	Legion	Legion var en romersk militärenhet på fl
 n42-008-031-01	42	8	31	culture	avgrunden	Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.			proposed
 n42-008-026-01	42	8	26	variant	gerasenernas	Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.	Nestle 1904	Γεργεσηνῶν / Γαδαρηνῶν	proposed
 n42-008-043-01	42	8	43	variant	blödningar	Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.	Nestle 1904	ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι	proposed
+n42-011-002-01	42	11	2	variant	Far	Nestle 1904 har den kortare formen av Herrens bön. Vissa senare handskrifter har ett tillägg om att Guds vilja ska ske, och en avslutande lovprisning förekommer i senare tradition.	Nestle 1904	γενηθήτω τὸ θέλημά σου ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς	proposed
+n42-011-003-01	42	11	3	comment	dagliga bröd	Det grekiska ordet ἐπιούσιος, som återges ’daglig’, är ovanligt och omdiskuterat. Det kan betyda ’för dagen nödvändig’ eller syfta på den kommande dagen.	Nestle 1904		proposed
+n42-011-031-01	42	11	31	culture	Söderlandet	Drottningen från Söderlandet är drottningen av Saba, som kom för att pröva Salomo med svåra frågor.	1 Kung 10:1–13		proposed
+n42-011-033-01	42	11	33	measure	skäppan	En skäppa (μόδιος) var ett antikt rymdmått på omkring 8,75 liter.	Nestle 1904		proposed
+n42-011-041-01	42	11	41	comment	det som finns inom er	Grundtextens τὰ ἐνόντα kan förstås som det som finns inuti kärlet eller som det man har. Här återges det som ’det som finns inom er’.	Nestle 1904		proposed
+n42-011-044-01	42	11	44	culture	gravar som ingen kan se	Omarkerade gravar gjorde den som gick över dem ceremoniellt oren enligt den judiska lagen. Bilden betonar att fariséerna sprider orenhet utan att någon märker det.	4 Mos 19:16		proposed
+n42-011-051-01	42	11	51	culture	Sakarias	Sakarias kan syfta på Sakarias, son till Jojada, som dödades på tempelgården enligt 2 Krön 24:20–22.	2 Krön 24:20–22		proposed

@@ -385,6 +385,35 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι</READING>
  </NOTE>
+ <NOTE id="n42-011-002-01" book="42" chapter="11" verse="2" type="variant" status="proposed" anchor="Far">
+  <TEXT>Nestle 1904 har den kortare formen av Herrens bön. Vissa senare handskrifter har ett tillägg om att Guds vilja ska ske, och en avslutande lovprisning förekommer i senare tradition.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>γενηθήτω τὸ θέλημά σου ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς</READING>
+ </NOTE>
+ <NOTE id="n42-011-003-01" book="42" chapter="11" verse="3" type="comment" status="proposed" anchor="dagliga bröd">
+  <TEXT>Det grekiska ordet ἐπιούσιος, som återges ’daglig’, är ovanligt och omdiskuterat. Det kan betyda ’för dagen nödvändig’ eller syfta på den kommande dagen.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-031-01" book="42" chapter="11" verse="31" type="culture" status="proposed" anchor="Söderlandet">
+  <TEXT>Drottningen från Söderlandet är drottningen av Saba, som kom för att pröva Salomo med svåra frågor.</TEXT>
+  <SOURCE>1 Kung 10:1–13</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-033-01" book="42" chapter="11" verse="33" type="measure" status="proposed" anchor="skäppan">
+  <TEXT>En skäppa (μόδιος) var ett antikt rymdmått på omkring 8,75 liter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-041-01" book="42" chapter="11" verse="41" type="comment" status="proposed" anchor="det som finns inom er">
+  <TEXT>Grundtextens τὰ ἐνόντα kan förstås som det som finns inuti kärlet eller som det man har. Här återges det som ’det som finns inom er’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-044-01" book="42" chapter="11" verse="44" type="culture" status="proposed" anchor="gravar som ingen kan se">
+  <TEXT>Omarkerade gravar gjorde den som gick över dem ceremoniellt oren enligt den judiska lagen. Bilden betonar att fariséerna sprider orenhet utan att någon märker det.</TEXT>
+  <SOURCE>4 Mos 19:16</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-051-01" book="42" chapter="11" verse="51" type="culture" status="proposed" anchor="Sakarias">
+  <TEXT>Sakarias kan syfta på Sakarias, son till Jojada, som dödades på tempelgården enligt 2 Krön 24:20–22.</TEXT>
+  <SOURCE>2 Krön 24:20–22</SOURCE>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
