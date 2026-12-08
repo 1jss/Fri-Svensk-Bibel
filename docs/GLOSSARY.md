@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 346.
+Antal poster: 347.
 
 ## Termer
 
@@ -236,6 +236,7 @@ Antal poster: 346.
 | abraham | Ἀβραάμ | 11 | Abraham | approved | Etablerad svensk form. | Luk 13:16,28; Luk 16:22,23,24,25,27,29,30; Luk 19:9 |
 | alfeus | Ἁλφαῖος | 256 | Alfeus | approved | Etablerad svensk form; Jakob, Alfeus son. | Luk 6:15 |
 | andreas | Ἀνδρέας | 406 | Andreas | approved | Etablerad svensk form. | Luk 6:14 |
+| annas | Ἄννας | 452 | Annas | approved | Etablerad svensk form för Ἄννας. FSB hade felaktigt 'Hanna' i Apg 4:6. | Apg 4:6 |
 | arimatea | Ἀριμαθαία | 707 | Arimatea | approved | Etablerad svensk form av Ἀριμαθαία; används i Matt 27:57 och Mark 15:43. | Mark 15:43; Matt 27:57; Luk 23:51 |
 | barabbas | Βαραββᾶς | 912 | Barabbas | approved | Etablerad svensk form för Βαραββᾶς. | Luk 23:18; Matt 27:16–17,20–21,26; Mark 15:7,11,15 |
 | barjona | Βαριωνᾶ | 920 | Barjona | approved | Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not. | Matt 16:17 |
