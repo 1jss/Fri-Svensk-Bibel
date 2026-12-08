@@ -82,7 +82,7 @@ tetrark	term	τετραάρχης	5076	tetrark	approved	Historisk titel för en
 koinoo	term	κοινόω	2840	göra oren	approved	κοινόω avser rituell orenhet och återges ’göra oren’ i Matt 15:11, 18 och 20.	Matt 15:11,18,20
 magadan	name	Μαγαδάν	3093	Magadan	approved	Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904.	guide §7; Matt 15:39
 barjona	name	Βαριωνᾶ	920	Barjona	approved	Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not.	Matt 16:17
-psyche	term	ψυχή	5590	liv / själ	approved	Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda.	Matt 16:25–26; Luk 9:24; Luk 17:33
+psyche	term	ψυχή	5590	liv / själ	approved	Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. I Luk 21:19 återges ψυχή som 'själar'; 'liv' är en möjlig alternativ läsning.	Matt 16:25–26; Luk 9:24; Luk 17:33; Luk 21:19
 hades	term	ᾅδης	86	dödsriket	approved	ᾅδης återges dödsriket, i linje med FSB.	Matt 16:18; Luk 16:23
 metoikesia	term	μετοικεσία	3350	deportation	approved	Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17.	Matt 1:11,Matt 1:12,Matt 1:17
 porneia	term	πορνεία	4202	sexuell omoral	proposed	Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32.	Matt 5:32
@@ -184,7 +184,7 @@ euangelizo	term	εὐαγγελίζω	2097	förkunna glädjebudskap	approved	ε�
 kerysso	term	κηρύσσω	2784	predika	approved	'predika' i berättelsen och 'utropa' i Jesaja-citatet (Luk 4:18–19).	Luk 4:18,19,44; Luk 9:2
 proskyneo	term	προσκυνέω	4352	tillbe	approved	Kärnterm enligt språkguiden; återges 'tillbe'.	guide §4.1; Luk 4:7,8
 latreuo	term	λατρεύω	3000	tjäna	approved	Återges 'tjäna' om gudstjänst i Luk 4:8.	Luk 4:8
-hieron	term	ἱερόν	2411	tempel	approved	ἱερόν återges 'tempel' i Luk 4:9.	Luk 4:9
+hieron	term	ἱερόν	2411	tempel	approved	ἱερόν återges 'tempel' (Luk 4:9; 21:5,37,38).	Luk 4:9; Luk 21:5; Luk 21:37; Luk 21:38
 akathartos	term	ἀκάθαρτος	169	oren	approved	Återges 'oren' om andar i Luk 4:33,36. πνεῦμα ἀκάθαρτον återges ’oren ande’ i Luk 8:29, medan δαιμόνιον återges ’ond ande’.	Luk 4:33,36; Luk 8:29; Luk 9:42
 ophrys	term	ὀφρῦς	3790	brant	approved	ὀφρῦς återges 'branten' i Luk 4:29.	Luk 4:29
 pyretos	term	πυρετός	4446	feber	approved	Återges 'feber'.	Luk 4:38,39
@@ -232,7 +232,7 @@ samarit	name	Σαμαρίτης	4541	samaritan	approved	Σαμαρίτης åter
 analempsis	term	ἀνάλημψις	354	upptagande	approved	ἀνάλημψις återges ’upptagande’ i Luk 9:51 och syftar på att Jesus skulle tas upp till himlen.	Luk 9:51
 exodos	term	ἔξοδος	1841	uttåg	approved	ἔξοδος återges ’uttåg’ i Luk 9:31 för att bevara anspelningen på Israels uttåg ur Egypten. Kan också förstås som bortgång.	Luk 9:31
 monogenes	term	μονογενής	3439	enda barn	approved	μονογενής återges ’enda barn’ i Luk 9:38. I andra sammanhang kan ’enfödd’ övervägas.	Luk 9:38
-didaskalos	term	διδάσκαλος	1320	lärare	approved	διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare.	Luk 9:38
+didaskalos	term	διδάσκαλος	1320	lärare	approved	διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare.	Luk 9:38; Luk 21:7
 marta	name	Μάρθα	3136	Marta	approved	Etablerad svensk form för Μάρθα.	Luk 10:38,40,41
 jeriko	name	Ἰεριχώ	2410	Jeriko	approved	Etablerad svensk form för Ἰεριχώ.	Luk 10:30
 levit	name	Λευίτης	3019	levit	approved	Återges levit, etablerad svensk form för Λευίτης.	Luk 10:32
@@ -241,7 +241,7 @@ jonas	name	Ἰωνᾶς	2495	Jonas	approved	Etablerad svensk form.	Luk 11:29–3
 ninevit	name	Νινευίτης	3536	ninevit	approved	Invånare i Nineve. Adjektivformen ninevitisk används i Luk 11:32.	Luk 11:30,32
 abel	name	Ἅβελ	6	Abel	approved	Etablerad svensk form.	Luk 11:51
 eleemosyne	term	ἐλεημοσύνη	1654	allmosa	approved	ἐλεημοσύνη återges allmosa.	Luk 11:41
-lepton	coin	λεπτόν	3016	skärva	approved	Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 används kopparmynt.	Mark 12:42; Luk 12:59
+lepton	coin	λεπτόν	3016	skärva / kopparmynt	approved	Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 och Luk 21:2 används kopparmynt i berättelsen om änkans gåva.	Mark 12:42; Luk 12:59; Luk 21:2
 oikonomos	term	οἰκονόμος	3623	förvaltare	approved	Οἰκονόμος återges förvaltare i Luk 12:42 och i Luk 16:1–8. Skiljs från ἐπίτροπος, som också återges förvaltare (Luk 8:3).	Luk 12:42; Luk 16:1,2,3,8
 galilaios	name	Γαλιλαῖος	1057	galilé	approved	Invånare i Galileen. Singular galilé, plural galiléer.	Luk 13:1,2
 abraham	name	Ἀβραάμ	11	Abraham	approved	Etablerad svensk form.	Luk 13:16,28; Luk 16:22,23,24,25,27,29,30
@@ -292,13 +292,16 @@ makrothumeo	term	μακροθυμέω	3114	dröja / ha tålamod	proposed	μακ�
 antidikos	term	ἀντίδικος	476	motpart	proposed	ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3).	Luk 18:3
 parabole	term	παραβολή	3850	liknelse	approved	παραβολή återges ’liknelse’, inte det vagare ’jämförelse’ (jfr Luk 18:9).	Luk 18:1; Luk 18:9
 ekdikeo	term	ἐκδικέω	1556	ge rätt	approved	I liknelsen om änkan återges ἐκδικέω ’ge rätt’ (skipa rätt), inte ’hämnas’. Rättvisa, inte hämnd, är avsikten.	Luk 18:3; Luk 18:5
-ekdikesis	term	ἐκδίκησις	1557	rätt (ge rätt)	approved	ἐκδίκησις återges ’rätt’ i förbindelsen ’ge rätt’ (Luk 18:7–8), i linje med ἐκδικέω.	Luk 18:7; Luk 18:8
+ekdikesis	term	ἐκδίκησις	1557	rätt (ge rätt) / hämnd	approved	ἐκδίκησις återges 'rätt' i förbindelsen 'ge rätt' (Luk 18:7–8), i linje med ἐκδικέω. I Luk 21:22 återges ἡμέραι ἐκδικήσεως som 'hämndens dagar'.	Luk 18:7; Luk 18:8; Luk 21:22
 dikaioo	term	δικαιόω	1344	rättfärdig (göra rättfärdig)	approved	δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom.	Luk 18:14
 tapeinoo	term	ταπεινόω	5013	förödmjuka	approved	ταπεινόω återges ’förödmjuka’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14).	Luk 18:14
 hupsoo	term	ὑψόω	5312	upphöja	approved	ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14).	Luk 18:14
 harpax	term	ἅρπαξ	727	rövare	proposed	ἅρπαξ återges ’rövare’ (girig, rovlysten) i fariséens uppräkning, i stället för det snävare ’tjuv’.	Luk 18:11
 pseudomartyreo	term	ψευδομαρτυρέω	5576	vittna falskt	approved	ψευδομαρτυρέω återges ’vittna falskt’ i budet, inte det allmänna ’ljuga’.	Luk 18:20
 pollaplasion	term	πολλαπλασίων	4179	mångdubbelt	proposed	πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30).	Luk 18:30
-anablepo	term	ἀναβλέπω	308	få synen igen	approved	ἀναβλέπω återges ’få synen igen’ i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder ’få din syn tillbaka’, inte allmänt ’se’.	Luk 18:41; Luk 18:42; Luk 18:43
+anablepo	term	ἀναβλέπω	308	få synen igen	approved	ἀναβλέπω återges 'få synen igen' i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder 'få din syn tillbaka', inte allmänt 'se'. I Luk 21:1 betyder ἀναβλέψας 'lyfta blicken' och återges 'tittade upp'.	Luk 18:41; Luk 18:42; Luk 18:43; Luk 21:1
 hupopiazo	term	ὑπωπιάζω	5299	slita ut	proposed	ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not.	Luk 18:5
 moichos	term	μοιχός	3432	äktenskapsbrytare	proposed	μοιχός (substantiv) återges ’äktenskapsbrytare’, i linje med verbet μοιχεύω ’begå äktenskapsbrott’.	Luk 18:11
+ethnos	term	ἔθνος	1484	folk / hedningar	approved	ἔθνος återges kontextstyrt: 'nationer' om folk som reser sig mot folk (Luk 21:10), 'folk' om folken i allmänhet (Luk 21:24,25) och 'hedningarna' i förbindelsen 'hedningarnas tider' (Luk 21:24).	Luk 21:10; Luk 21:24; Luk 21:25
+gazophylakion	term	γαζοφυλάκιον	1049	offerkista / offerkistorna	approved	γαζοφυλάκιον återges 'offerkistorna' i Luk 21:1 och Mark 12:41, i linje med FSB. Ordet kan avse tempelkassan eller kistorna där gåvor lades ner.	Mark 12:41; Luk 21:1
+anathema	term	ἀνάθημα	334	skänkta gåvor	proposed	ἀνάθημα betyder 'votivgåva, skänkt gåva' och återges 'skänkta gåvor' i Luk 21:5. Det avser föremål som skänkts till templet.	Luk 21:5

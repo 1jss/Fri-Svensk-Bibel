@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 303.
+Antal poster: 306.
 
 ## Termer
 
@@ -23,10 +23,11 @@ Antal poster: 303.
 | akathartos | ἀκάθαρτος | 169 | oren | approved | Återges 'oren' om andar i Luk 4:33,36. πνεῦμα ἀκάθαρτον återges ’oren ande’ i Luk 8:29, medan δαιμόνιον återges ’ond ande’. | Luk 4:33,36; Luk 8:29; Luk 9:42 |
 | alabastron | ἀλάβαστρον | 211 | alabasterflaska | approved | Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten. | Mark 14:3 |
 | allogenes | ἀλλογενής | 241 | främling | proposed | Ἀλλογενής betyder 'av annat folk, utlänning' och återges 'främling' i Luk 17:18. | Luk 17:18 |
-| anablepo | ἀναβλέπω | 308 | få synen igen | approved | ἀναβλέπω återges ’få synen igen’ i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder ’få din syn tillbaka’, inte allmänt ’se’. | Luk 18:41; Luk 18:42; Luk 18:43 |
+| anablepo | ἀναβλέπω | 308 | få synen igen | approved | ἀναβλέπω återges 'få synen igen' i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder 'få din syn tillbaka', inte allmänt 'se'. I Luk 21:1 betyder ἀναβλέψας 'lyfta blicken' och återges 'tittade upp'. | Luk 18:41; Luk 18:42; Luk 18:43; Luk 21:1 |
 | anaklino | ἀνακλίνω | 347 | sitta till bords | proposed | ἀνακλίνω avser att lägga sig till bords vid en måltid. Återges ’sitta till bords’. | Luk 13:29 |
 | analempsis | ἀνάλημψις | 354 | upptagande | approved | ἀνάλημψις återges ’upptagande’ i Luk 9:51 och syftar på att Jesus skulle tas upp till himlen. | Luk 9:51 |
 | anaperos | ἀνάπηρος | 376 | funktionsnedsatt | approved | ἀνάπηρος betyder lytt eller handikappad. Återges 'funktionsnedsatt' i Luk 14:13,21 för tydlighet och konsekvens. | Luk 14:13,21 |
+| anathema | ἀνάθημα | 334 | skänkta gåvor | proposed | ἀνάθημα betyder 'votivgåva, skänkt gåva' och återges 'skänkta gåvor' i Luk 21:5. Det avser föremål som skänkts till templet. | Luk 21:5 |
 | anomia | ἀνομία | 458 | laglöshet | approved | Återges laglöshet som term; verbalt kan det uttryckas bryta mot lagen. | 1 Joh 3:4 |
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
 | antidikos | ἀντίδικος | 476 | motpart | proposed | ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3). | Luk 18:3 |
@@ -54,7 +55,7 @@ Antal poster: 303.
 | diabolos | διάβολος | 1228 | djävulen | approved | Återges 'djävulen' i Luk 4. | Luk 4:2,3,5,6,13 |
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6 |
-| didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38 |
+| didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38; Luk 21:7 |
 | dikaioo | δικαιόω | 1344 | rättfärdig (göra rättfärdig) | approved | δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom. | Luk 18:14 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doche | δοχή | 1403 | fest | approved | δοχή avser ett gästabud eller en festmåltid. Återges 'fest' i Luk 14:13. | Luk 14:13 |
@@ -62,7 +63,7 @@ Antal poster: 303.
 | doulos | δοῦλος | 1401 | slav | approved | δοῦλος återges ’slav’ när slaveriet som institution står i fokus (Mark 10:44) och ’tjänare’ i hushållssammanhang (Matt 8:6,8,9; Luk 7:2,10). Skillnaden mot διάκονος behålls där den är relevant. | Mark 10:43–44; Matt 8:6–9; Luk 7:2,10; Luk 17:7–10 |
 | efemeria | ἐφημερία | 2183 | prästavdelning | approved | Teknisk term för prästernas tjänstgöringsordning. Återges som prästavdelning. | Luk 1:5,8 |
 | ekdikeo | ἐκδικέω | 1556 | ge rätt | approved | I liknelsen om änkan återges ἐκδικέω ’ge rätt’ (skipa rätt), inte ’hämnas’. Rättvisa, inte hämnd, är avsikten. | Luk 18:3; Luk 18:5 |
-| ekdikesis | ἐκδίκησις | 1557 | rätt (ge rätt) | approved | ἐκδίκησις återges ’rätt’ i förbindelsen ’ge rätt’ (Luk 18:7–8), i linje med ἐκδικέω. | Luk 18:7; Luk 18:8 |
+| ekdikesis | ἐκδίκησις | 1557 | rätt (ge rätt) / hämnd | approved | ἐκδίκησις återges 'rätt' i förbindelsen 'ge rätt' (Luk 18:7–8), i linje med ἐκδικέω. I Luk 21:22 återges ἡμέραι ἐκδικήσεως som 'hämndens dagar'. | Luk 18:7; Luk 18:8; Luk 21:22 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
 | eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27 |
 | eleemosyne | ἐλεημοσύνη | 1654 | allmosa | approved | ἐλεημοσύνη återges allmosa. | Luk 11:41 |
@@ -72,12 +73,14 @@ Antal poster: 303.
 | episkopos | ἐπίσκοπος | 1985 | tillsyningsman | proposed | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman. | 1 Pet 2:25 |
 | epistates | ἐπιστάτης | 1988 | Mästare | approved | Ἐπιστάτης återges Mästare som tilltal till Jesus i Luk 5:5 och skiljs från κύριος → Herre. | Luk 5:5; Luk 9:33,49; Luk 17:13 |
 | epitropos | ἐπίτροπος | 2012 | förvaltare | approved | Återges ’förvaltare’ i Luk 8:3 i stället för ’fogde’. Avser en förvaltare i Herodes hushåll. | Luk 8:3; Gal 4:2 |
+| ethnos | ἔθνος | 1484 | folk / hedningar | approved | ἔθνος återges kontextstyrt: 'nationer' om folk som reser sig mot folk (Luk 21:10), 'folk' om folken i allmänhet (Luk 21:24,25) och 'hedningarna' i förbindelsen 'hedningarnas tider' (Luk 21:24). | Luk 21:10; Luk 21:24; Luk 21:25 |
 | euangelion | εὐαγγέλιον | 2098 | evangelium | approved | Kärnterm enligt språkguiden. | guide §6 |
 | euangelizo | εὐαγγελίζω | 2097 | förkunna glädjebudskap | approved | εὐαγγελίζω återges 'förkunna glädjebudskap' i Luk 4:18 och 4:43. εὐαγγελίζω återges ”förkunna glädjebudskap” i Luk 4:18 och 4:43. I Luk 16:16 återges det med ”förkunnas” om evangeliet om Guds rike. | Luk 4:18,43; Luk 9:6; Luk 16:16 |
 | eunouchos | εὐνοῦχος | 2135 | eunuck | proposed | Behålls som konkret term i Matt 19:12 (tre gånger). FSB:s omskrivning ’oförmögna att gifta sig’ ersätts med eunuck. | Matt 19:12 |
 | exodos | ἔξοδος | 1841 | uttåg | approved | ἔξοδος återges ’uttåg’ i Luk 9:31 för att bevara anspelningen på Israels uttåg ur Egypten. Kan också förstås som bortgång. | Luk 9:31 |
 | exousia | ἐξουσία | 1849 | fullmakt | approved | ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget. | Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1 |
 | fatne | φάτνη | 5336 | krubba | approved | φάτνη betyder krubba eller foderbord, inte stall. Återges ’krubba’. | Luk 13:15 |
+| gazophylakion | γαζοφυλάκιον | 1049 | offerkista / offerkistorna | approved | γαζοφυλάκιον återges 'offerkistorna' i Luk 21:1 och Mark 12:41, i linje med FSB. Ordet kan avse tempelkassan eller kistorna där gåvor lades ner. | Mark 12:41; Luk 21:1 |
 | geenna | γέεννα | 1067 | Gehenna | approved | Gehenna behålls som egennamn och förklaras i not. Används som bild för förtappelsens plats. | Matt 5:22,29,30; 23:15,33; Mark 9:43,45,47 |
 | grammateus | γραμματεύς | 1122 | skriftlärd | approved | Vedertagen term för de skriftlärda. | Luk 6:7; Luk 9:22 |
 | hades | ᾅδης | 86 | dödsriket | approved | ᾅδης återges dödsriket, i linje med FSB. | Matt 16:18; Luk 16:23 |
@@ -87,7 +90,7 @@ Antal poster: 303.
 | harpax | ἅρπαξ | 727 | rövare | proposed | ἅρπαξ återges ’rövare’ (girig, rovlysten) i fariséens uppräkning, i stället för det snävare ’tjuv’. | Luk 18:11 |
 | hekatontarches | ἑκατοντάρχης | 1543 | officer | approved | Ἑκατοντάρχης återges officer i linje med Matt 8:5–13 och Luk 23:47. Titeln avser befälhavare över omkring hundra soldater. | Matt 8:5–13; Luk 7:2,6; 23:47 |
 | hellenis | Ἑλληνίς | 1674 | grekiska / hednisk kvinna | approved | Ἑλληνίς betyder ’grekisk kvinna’ och används i Mark 7:26 troligen i betydelsen ’hednisk kvinna’, eftersom kvinnan var syrofeniciska. | Mark 7:26 |
-| hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. | Luk 4:9 |
+| hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' (Luk 4:9; 21:5,37,38). | Luk 4:9; Luk 21:5; Luk 21:37; Luk 21:38 |
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
 | hupopiazo | ὑπωπιάζω | 5299 | slita ut | proposed | ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not. | Luk 18:5 |
 | hupsoo | ὑψόω | 5312 | upphöja | approved | ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
@@ -167,7 +170,7 @@ Antal poster: 303.
 | protoklisia | πρωτοκλισία | 4411 | främsta plats | approved | πρωτοκλισία avser den främsta platsen vid bordet, närmast värden. Återges 'främsta plats' i Luk 14:7–8. | Luk 14:7–8 |
 | pseudochristos | ψευδόχριστος | 5580 | falsk kristus | approved | Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'. | Mark 13:22 |
 | pseudomartyreo | ψευδομαρτυρέω | 5576 | vittna falskt | approved | ψευδομαρτυρέω återges ’vittna falskt’ i budet, inte det allmänna ’ljuga’. | Luk 18:20 |
-| psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. | Matt 16:25–26; Luk 9:24; Luk 17:33 |
+| psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. I Luk 21:19 återges ψυχή som 'själar'; 'liv' är en möjlig alternativ läsning. | Matt 16:25–26; Luk 9:24; Luk 17:33; Luk 21:19 |
 | pterygion | πτερύγιον | 4419 | avsats | approved | Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'. | Matt 4:5; Luk 4:9 |
 | pyretos | πυρετός | 4446 | feber | approved | Återges 'feber'. | Luk 4:38,39 |
 | rabbouni | ῥαββουνί | 4462 | Rabbuni | proposed | Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’. | Mark 10:51 |
@@ -330,7 +333,7 @@ Antal poster: 303.
 | didrachmon | δίδραχμον | 1323 | tempelskatt | proposed | δίδραχμον avser den årliga tempelskatten på två drakmer. Här återgiven som 'tempelskatten' för klarhet. | guide §9; Matt 17:24 |
 | drachme | δραχμή | 1406 | drakma | approved | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. Grekiskt silvermynt. Återges 'drakma'; värdet förklaras i not. | guide §9; Luk 15:8–9 |
 | kvadrans | κοδράντης | 2835 | kvadrans | approved | Används i Mark 12:42 för κοδράντης; två kopparmynt (lepta) motsvarar en kvadrans. | Matt 5:26 |
-| lepton | λεπτόν | 3016 | skärva | approved | Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 används kopparmynt. | Mark 12:42; Luk 12:59 |
+| lepton | λεπτόν | 3016 | skärva / kopparmynt | approved | Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 och Luk 21:2 används kopparmynt i berättelsen om änkans gåva. | Mark 12:42; Luk 12:59; Luk 21:2 |
 | stater | στατήρ | 4715 | statér | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. En statér var ett silvermynt som motsvarade fyra drakmer, alltså två didrakmer. | guide §9; Matt 17:27 |
 | talanton | τάλαντον | 5007 | talent | approved | Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här. | guide §9; Matt 25:14–30 |
 
