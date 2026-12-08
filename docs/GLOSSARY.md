@@ -83,6 +83,7 @@ Antal poster: 264.
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27 |
 | kenturion | κεντυρίων | 2760 | officer | proposed | En romersk befälhavare över omkring hundra soldater; återges officer i linje med Matt 27:54. | Mark 15:39,44,45 |
+| keration | κεράτιον | 2769 | johannesbröd | approved | κεράτιον är frukten från johannesbrödträdet (carob), som användes som djurfoder. Återges 'johannesbröd'. | Luk 15:16 |
 | kerysso | κηρύσσω | 2784 | predika | approved | 'predika' i berättelsen och 'utropa' i Jesaja-citatet (Luk 4:18–19). | Luk 4:18,19,44; Luk 9:2 |
 | koinonia | κοινωνία | 2842 | gemenskap | approved | Kärnterm i 1 Johannesbrevet; återges konsekvent med gemenskap. | 1 Joh 1:3,1 Joh 1:6,1 Joh 1:7 |
 | koinoo | κοινόω | 2840 | göra oren | approved | κοινόω avser rituell orenhet och återges ’göra oren’ i Matt 15:11, 18 och 20. | Matt 15:11,18,20 |
@@ -104,8 +105,10 @@ Antal poster: 264.
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:14,18,40,43,54 |
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11,Matt 1:12,Matt 1:17 |
+| misthios | μίσθιος | 3407 | daglönare | approved | μίσθιος är en anställd daglönare och skiljs från δοῦλος (tjänare/slav). Återges 'daglönare'. | Luk 15:17, 19 |
 | moicheuo | μοιχεύω | 3431 | begå äktenskapsbrott | proposed | μοιχεύω återges konsekvent ’begå äktenskapsbrott’ i Mark 10:11–12 och 10:19, i stället för det vagare ’otrohet’. | Mark 10:11–12,10:19 |
 | monogenes | μονογενής | 3439 | enda barn | approved | μονογενής återges ’enda barn’ i Luk 9:38. I andra sammanhang kan ’enfödd’ övervägas. | Luk 9:38 |
+| moschos | μόσχος | 3448 | kalv | approved | μόσχος betyder kalv, särskilt om slaktkalv. Återges 'kalv' i 'gödkalven'. | Luk 15:23, 27, 30 |
 | myron | μύρον | 3464 | smörjelse | approved | Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46. | Luk 7:37–38,46 |
 | myrra | σμυρνίζω | 4669 | myrra | approved | σμυρνίζω avser vin blandat med myrra; myrra behålls i texten och förklaras i not. | Mark 15:23 |
 | nardos | νάρδος | 3487 | nardusolja | approved | Dyrbar olja från nardusväxten. Behålls som nardusolja i texten enligt guide §9. | Mark 14:3 |
@@ -145,6 +148,7 @@ Antal poster: 264.
 | rabbouni | ῥαββουνί | 4462 | Rabbuni | proposed | Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’. | Mark 10:51 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
 | sabbat | σάββατον | 4521 | sabbat | approved | Behålls som vedertagen term för den judiska vilodagen. | Luk 6:1–9; 13:10,14,15,16 |
+| siteutos | σιτευτός | 4618 | gödkalv | approved | σιτευτός betyder gödd, om djur som utfodrats för slakt. I frasen ὁ μόσχος ὁ σιτευτός återges 'gödkalven'. | Luk 15:23, 27, 30 |
 | sophroneo | σωφρονέω | 4993 | vid sina sinnen | approved | Återger σωφρονοῦντα 'vid sina sinnen', det vill säga återställd och klar i sinnet. | Mark 5:15; Luk 8:35 |
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
 | soteria | σωτηρία | 4991 | frälsning | approved | Kärnterm enligt språkguiden. | guide §6 |
@@ -289,7 +293,7 @@ Antal poster: 264.
 | chalkos | χαλκός | 5475 | kopparmynt | approved | χαλκός avser koppar och därmed kopparmynt. Återges kopparmynt i Mark 6:8 för att inte sammanblandas med koppar som metall. | Mark 6:8 |
 | denarion | δηνάριον | 1220 | denar | approved | Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9. | guide §9; Matt 22:19; Luk 10:35 |
 | didrachmon | δίδραχμον | 1323 | tempelskatt | proposed | δίδραχμον avser den årliga tempelskatten på två drakmer. Här återgiven som 'tempelskatten' för klarhet. | guide §9; Matt 17:24 |
-| drachme | δραχμή | 1406 | drakma | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. | guide §9 |
+| drachme | δραχμή | 1406 | drakma | approved | Grekiskt silvermynt. Återges 'drakma'; värdet förklaras i not. | guide §9; Luk 15:8–9 |
 | kvadrans | κοδράντης | 2835 | kvadrans | approved | Används i Mark 12:42 för κοδράντης; två kopparmynt (lepta) motsvarar en kvadrans. | Matt 5:26 |
 | lepton | λεπτόν | 3016 | skärva | approved | Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 används kopparmynt. | Mark 12:42; Luk 12:59 |
 | stater | στατήρ | 4715 | statér | proposed | Behåll antika mynt i texten och förklara i fotnot eller ordlista. En statér var ett silvermynt som motsvarade fyra drakmer, alltså två didrakmer. | guide §9; Matt 17:27 |
