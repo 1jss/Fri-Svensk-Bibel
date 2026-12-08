@@ -385,6 +385,29 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι</READING>
  </NOTE>
+ <NOTE id="n42-012-006-01" book="42" chapter="12" verse="6" type="coin" status="proposed" anchor="två assarion">
+  <TEXT>Assarion var ett litet romerskt kopparmynt. Fem sparvar kostade två assarion.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-025-01" book="42" chapter="12" verse="25" type="measure" status="proposed" anchor="en aln">
+  <TEXT>En aln var ett antikt längdmått, ungefär 45 cm.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-025-02" book="42" chapter="12" verse="25" type="comment" status="proposed" anchor="förlänga sitt liv">
+  <TEXT>Grundtextens ἡλικία kan avse både livslängd och kroppslängd. Här återges det som liv.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-038-01" book="42" chapter="12" verse="38" type="culture" status="proposed" anchor="nattväkten">
+  <TEXT>Judisk tideräkning delade natten i väkter. Den andra väkten var ungefär klockan 21–24 och den tredje ungefär klockan 0–3.</TEXT>
+ </NOTE>
+ <NOTE id="n42-012-053-01" book="42" chapter="12" verse="53" type="comment" status="proposed" anchor="svärdotter">
+  <TEXT>Grundtextens νύμφη kan betyda både brud och svärdotter. Här avses svärdotter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-059-01" book="42" chapter="12" verse="59" type="coin" status="proposed" anchor="sista skärvan">
+  <TEXT>Ett lepton (skärva) var det minsta judiska kopparmyntet.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>

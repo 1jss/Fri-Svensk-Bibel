@@ -110,3 +110,9 @@ n42-008-030-01	42	8	30	culture	Legion	Legion var en romersk militärenhet på fl
 n42-008-031-01	42	8	31	culture	avgrunden	Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.			proposed
 n42-008-026-01	42	8	26	variant	gerasenernas	Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.	Nestle 1904	Γεργεσηνῶν / Γαδαρηνῶν	proposed
 n42-008-043-01	42	8	43	variant	blödningar	Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.	Nestle 1904	ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι	proposed
+n42-012-006-01	42	12	6	coin	två assarion	Assarion var ett litet romerskt kopparmynt. Fem sparvar kostade två assarion.	Nestle 1904		proposed
+n42-012-025-01	42	12	25	measure	en aln	En aln var ett antikt längdmått, ungefär 45 cm.	Nestle 1904		proposed
+n42-012-025-02	42	12	25	comment	förlänga sitt liv	Grundtextens ἡλικία kan avse både livslängd och kroppslängd. Här återges det som liv.	Nestle 1904		proposed
+n42-012-038-01	42	12	38	culture	nattväkten	Judisk tideräkning delade natten i väkter. Den andra väkten var ungefär klockan 21–24 och den tredje ungefär klockan 0–3.			proposed
+n42-012-053-01	42	12	53	comment	svärdotter	Grundtextens νύμφη kan betyda både brud och svärdotter. Här avses svärdotter.	Nestle 1904		proposed
+n42-012-059-01	42	12	59	coin	sista skärvan	Ett lepton (skärva) var det minsta judiska kopparmyntet.	Nestle 1904		proposed
