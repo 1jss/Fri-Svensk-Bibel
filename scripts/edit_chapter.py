@@ -321,15 +321,42 @@ def render_summary(data: dict) -> str:
     return "\n".join(lines)
 
 
+def _shorten(text: str, width: int = 110) -> str:
+    text = " ".join(text.split())
+    return text if len(text) <= width else text[: width - 1] + "…"
+
+
+def render_diff(data: dict, max_verses: int = 6) -> str:
+    """Return a short human-readable diff of the changed verses."""
+    changed = data["changed"]
+    if not changed:
+        return ""
+    lines = [f"Diff: {len(changed)} ändrade verser"]
+    for item in changed[:max_verses]:
+        lines.append(f"  {data['chapter']}:{item['verse']}")
+        lines.append(f"  - {_shorten(item['old'])}")
+        lines.append(f"  + {_shorten(item['new'])}")
+    if len(changed) > max_verses:
+        lines.append(f"  … {len(changed) - max_verses} fler verser")
+    return "\n".join(lines)
+
+
 def emit_success(data: dict, args: argparse.Namespace) -> None:
     if args.quiet:
         return
     if args.summary:
         print(render_summary(data))
+        diff = render_diff(data)
+        if diff:
+            print()
+            print(diff)
     elif args.format == "text":
         print(render_text(data))
     else:
         print_json(success("edit_chapter", data), pretty=args.pretty)
+        diff = render_diff(data)
+        if diff:
+            print(diff, file=sys.stderr)
 
 
 def summarize_validation(code: int, payload: dict | None) -> dict:

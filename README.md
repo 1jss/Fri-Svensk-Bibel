@@ -53,8 +53,6 @@ filerna.
   kommandon.
 - [`docs/TRANSLATION_GUIDE.md`](docs/TRANSLATION_GUIDE.md) – språkbruk och
   översättning.
-- [`docs/AGENT_PROMPT.md`](docs/AGENT_PROMPT.md) – prompt för översättande
-  agent.
 - [`docs/NOTES_POLICY.md`](docs/NOTES_POLICY.md) – noter, kommentarer och
   textvarianter.
 - [`docs/GLOSSARY.md`](docs/GLOSSARY.md) – genererad ordlista.

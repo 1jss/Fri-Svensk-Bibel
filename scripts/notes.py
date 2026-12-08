@@ -31,7 +31,9 @@ from biblelib import (
     NOTE_COLUMNS,
     NOTE_STATUSES,
     NOTE_TYPES,
+    NOTES_PATH,
     ROOT,
+    acquire_file_lock,
     chapter_verse_map,
     load_dataset,
     load_notes,
@@ -303,6 +305,9 @@ def main() -> int:
     add_output_options(embed_parser)
 
     args = parser.parse_args()
+
+    if args.command in ("add", "edit"):
+        _lock = acquire_file_lock(NOTES_PATH)  # held until process exit
 
     try:
         rows = load_notes()

@@ -273,7 +273,7 @@ Antal poster: 343.
 | jakob | Ἰακώβ | 2384 | Jakob | approved | Etablerad svensk form. | guide §7; Luk 13:28 |
 | jekonja | Ἰεχονίας | 2423 | Jekonja | approved | Etablerad svensk form; enhetlig i Matt 1:11–12 (FSB hade Jekonia/Jekonias). | guide §7; Matt 1:11–12 |
 | jeriko | Ἰεριχώ | 2410 | Jeriko | approved | Etablerad svensk form för Ἰεριχώ. | Luk 10:30; Luk 19:1 |
-| jerusalem | Ἱεροσόλυμα / Ἱερουσαλήμ | 2419,2414 | Jerusalem | approved | Etablerad svensk form. Nestle 1904 växlar mellan Ἱεροσόλυμα och Ἱερουσαλήμ. | Luk 4:9; Luk 5:17; Luk 6:17; Luk 9:31,51,53; 5:17; 6:17; 13:4,22,33,34,35; Luk 19:11,28; Luk 23:7,28 |
+| jerusalem | Ἱεροσόλυμα / Ἱερουσαλήμ | 2414,2419 | Jerusalem | approved | Etablerad svensk form. Nestle 1904 växlar mellan Ἱεροσόλυμα och Ἱερουσαλήμ. | Luk 4:9; Luk 5:17; Luk 6:17; Luk 9:31,51,53; Luk 13:4,22,33,34,35; Luk 19:11,28; Luk 23:7,28 |
 | jesaja | Ἠσαΐας | 2268 | Jesaja | approved | Etablerad svensk form för Ἠσαΐας. | Luk 4:17 |
 | jesus | Ἰησοῦς | 2424 | Jesus | approved | Etablerad svensk form. | guide §7 |
 | johanna | Ἰωάννα | 2489 | Johanna | approved | Etablerad svensk form för Ἰωάννα. | Luk 8:3 |

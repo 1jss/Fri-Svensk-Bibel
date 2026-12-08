@@ -13,9 +13,11 @@ from __future__ import annotations
 import csv
 import difflib
 import hashlib
+import io
 import json
 import os
 import re
+import tempfile
 import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
@@ -531,6 +533,48 @@ def _hash_rows(rows: Iterable[tuple[int, str]]) -> str:
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
+def acquire_file_lock(path: Path):
+    """Serialize read-modify-write on a canonical data file.
+
+    Returns an open handle that holds the lock until the process exits, or
+    ``None`` when file locking is unavailable on the platform.
+    """
+    try:
+        import fcntl
+    except ImportError:
+        return None
+    lock_directory = Path(tempfile.gettempdir()) / "fsb-locks"
+    lock_directory.mkdir(parents=True, exist_ok=True)
+    digest = hashlib.sha256(str(path.resolve()).encode("utf-8")).hexdigest()
+    handle = (lock_directory / f"{digest}.lock").open("a+")
+    try:
+        fcntl.flock(handle.fileno(), fcntl.LOCK_EX)
+    except OSError:
+        handle.close()
+        return None
+    return handle
+
+
+def atomic_write_text(path: Path, text: str) -> None:
+    """Write text to a unique temporary file and replace the target atomically."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary = tempfile.mkstemp(
+        dir=path.parent, prefix=f"{path.name}.", suffix=".tmp"
+    )
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8", newline="") as handle:
+            handle.write(text)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    except BaseException:
+        try:
+            os.unlink(temporary)
+        except OSError:
+            pass
+        raise
+
+
 def load_notes(path: Path = NOTES_PATH) -> list[dict[str, str]]:
     if not path.exists():
         return []
@@ -549,16 +593,14 @@ def load_notes(path: Path = NOTES_PATH) -> list[dict[str, str]]:
 
 
 def save_notes(rows: list[dict[str, str]], path: Path = NOTES_PATH) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_name(path.name + ".tmp")
-    with temporary.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(
-            handle, delimiter="\t", fieldnames=NOTE_COLUMNS, lineterminator="\n"
-        )
-        writer.writeheader()
-        for row in rows:
-            writer.writerow({column: row.get(column, "") for column in NOTE_COLUMNS})
-    os.replace(temporary, path)
+    buffer = io.StringIO()
+    writer = csv.DictWriter(
+        buffer, delimiter="\t", fieldnames=NOTE_COLUMNS, lineterminator="\n"
+    )
+    writer.writeheader()
+    for row in rows:
+        writer.writerow({column: row.get(column, "") for column in NOTE_COLUMNS})
+    atomic_write_text(path, buffer.getvalue())
 
 
 def notes_for_chapter(
@@ -641,13 +683,10 @@ def load_status(path: Path = STATUS_PATH) -> dict:
 
 
 def save_status(data: dict, path: Path = STATUS_PATH) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = path.with_name(path.name + ".tmp")
-    temporary.write_text(
+    atomic_write_text(
+        path,
         json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
     )
-    os.replace(temporary, path)
 
 
 def chapter_state(

@@ -116,27 +116,16 @@ Läs de ordlisteposter som förekommer i kapitlet:
 python3 scripts/glossary.py chapter "Lukas 2"
 ```
 
-Visa grekiska ord som saknar ordlistepost:
+Markeringen visar om den valda svenska formen finns i FSB-kapitlet. Följ valda
+termer. Sök en post i hela ordlistan med id, grekiska, svenska eller beslut:
 
 ```sh
-python3 scripts/glossary.py chapter "Lukas 2" --missing
+python3 scripts/glossary.py list --search "förvaltare"
 ```
 
-`--missing` visar som standard innehållsord. Saknade lemman delas upp i termer
-och egennamn. Standardvyn visar termerna och anger hur många namn som döljs.
-Visa namn med `--names` eller bara termer med `--terms`:
-
-```sh
-python3 scripts/glossary.py chapter "Lukas 3" --missing --names
-python3 scripts/glossary.py chapter "Lukas 3" --missing --terms
-```
-
-`--all-words` tar med alla ord och `--min-count` filtrerar på förekomst. Listan
-är en rå lemma-lista, inte en översättningsnyckel. Lägg bara till termer, namn,
-mått och mynt som behöver ett beslut.
-
-Följ valda termer. Lägg till eller ändra en term med `glossary.py add` /
-`glossary.py edit` när något behöver beslutas.
+Lägg bara till termer, namn, mått och mynt som behöver ett beslut, inte vanliga
+innehållsord. Lägg till eller ändra med `glossary.py add` / `glossary.py edit`;
+de uppdaterar `docs/GLOSSARY.md` automatiskt.
 
 ## 4. Ändra
 
@@ -218,7 +207,7 @@ Kontrollera också noter och ordlista:
 
 ```sh
 python3 scripts/notes.py validate
-python3 scripts/glossary.py chapter "Lukas 2" --missing
+python3 scripts/glossary.py chapter "Lukas 2"
 ```
 
 ## 6. Markera
@@ -265,6 +254,9 @@ python3 scripts/notes.py add "Luk 2:14" --type comment --text "..." \
   --source "Nestle 1904"
 python3 scripts/notes.py edit n42-002-014-01 --status approved
 ```
+
+`add` och `edit` uppdaterar `notes.xml` automatiskt. `export` behövs bara om
+TSV-filen har redigerats för hand. Nya noter är `proposed` tills de granskats.
 
 ## Kanoniska filer
 

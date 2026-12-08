@@ -11,38 +11,33 @@ a generated Markdown overview to ``docs/GLOSSARY.md``.
 Examples:
     python3 scripts/glossary.py validate
     python3 scripts/glossary.py list --category term --pretty
+    python3 scripts/glossary.py list --search "förvaltare"
     python3 scripts/glossary.py show charis
     python3 scripts/glossary.py chapter "Rom 3"
-    python3 scripts/glossary.py chapter "Lukas 2" --missing --format text
-    python3 scripts/glossary.py chapter "Lukas 2" --missing --all-words --format text
-    python3 scripts/glossary.py chapter "Lukas 2" --missing --min-count 3 --format text
-    python3 scripts/glossary.py chapter "Lukas 3" --missing --terms --format text
-    python3 scripts/glossary.py chapter "Lukas 3" --missing --names --format text
     python3 scripts/glossary.py export
 
-``chapter --missing`` is a raw lemma inventory, not a to-do list. Function
-words are filtered out by default; add entries only for terms, names,
-measures and coins that need a decision. Missing lemmas are also split into
-terms (content words) and names (proper names), because genealogies and other
-name-heavy chapters otherwise drown the terms that actually need a decision.
-The default view shows the terms and hides the names behind ``--names``.
-Use ``--all-words`` for the complete inventory and ``--min-count`` to hide
-rare words.
+``chapter`` shows the entries that occur in a chapter and marks whether the
+chosen Swedish form is found in the FSB text. ``list --search`` finds an entry
+by id, Greek form, Swedish form or decision. The glossary is a decision log,
+not a complete word list; add entries only for terms, names, measures and coins
+that need a decision.
 """
 
 from __future__ import annotations
 
 import argparse
 import csv
+import io
 import re
 import sys
-import textwrap
 import unicodedata
 from pathlib import Path
 
 from biblelib import (
     GLOSSARY_PATH,
     ROOT,
+    acquire_file_lock,
+    atomic_write_text,
     chapter_verse_map,
     load_dataset,
     load_morph_chapter,
@@ -94,15 +89,14 @@ def load_glossary(path: Path = GLOSSARY_PATH) -> list[dict[str, str]]:
 
 
 def save_glossary(rows: list[dict[str, str]], path: Path = GLOSSARY_PATH) -> None:
-    temporary = path.with_name(path.name + ".tmp")
-    with temporary.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(
-            handle, delimiter="\t", fieldnames=GLOSSARY_COLUMNS, lineterminator="\n"
-        )
-        writer.writeheader()
-        for row in rows:
-            writer.writerow({column: row.get(column, "") for column in GLOSSARY_COLUMNS})
-    temporary.replace(path)
+    buffer = io.StringIO()
+    writer = csv.DictWriter(
+        buffer, delimiter="\t", fieldnames=GLOSSARY_COLUMNS, lineterminator="\n"
+    )
+    writer.writeheader()
+    for row in rows:
+        writer.writerow({column: row.get(column, "") for column in GLOSSARY_COLUMNS})
+    atomic_write_text(path, buffer.getvalue())
 
 
 def validate_rows(rows: list[dict[str, str]]) -> tuple[list[str], list[str]]:
@@ -173,31 +167,6 @@ def format_table(rows: list[dict[str, str]]) -> str:
     return "\n".join(lines)
 
 
-# Robinson-style morphology tags that mainly carry grammatical function rather
-# than lexical content. The part before the first "-" is the base tag, so
-# e.g. "T-NSM", "P-1DP" and "ADV-I" are covered.
-FUNCTION_WORD_TAGS = frozenset(
-    {
-        "CONJ",
-        "PREP",
-        "PRT",
-        "COND",
-        "INJ",
-        "ADV",
-        "T",
-        "P",
-        "D",
-        "R",
-        "X",
-        "F",
-        "C",
-        "I",
-        "Q",
-        "K",
-        "S",
-    }
-)
-
 # Swedish definite/article endings used by the simple form heuristic. Longest
 # endings first so that e.g. "sonen" is reduced to "son" before "sonen" -> "sone".
 SWEDISH_FORM_ENDINGS = ("erna", "arna", "orna", "en", "et", "na", "n", "t")
@@ -208,29 +177,6 @@ def normalize_greek(value: str) -> str:
     value = "".join(char for char in value if not unicodedata.combining(char))
     value = re.sub(r"[^\w]+", " ", value, flags=re.UNICODE)
     return re.sub(r"\s+", " ", value).strip()
-
-
-def is_function_word(function: str) -> bool:
-    """Return True for morphology tags that are function words."""
-    return function.split("-", 1)[0].upper() in FUNCTION_WORD_TAGS
-
-
-def is_proper_name(lemma: str, functions: dict[str, int]) -> bool:
-    """Return True for a proper name, using two simple morphology signals.
-
-    Nestle 1904 lemmas are written in lower case except for proper names, so
-    a leading capital letter is a reliable and easy-to-explain hint. The
-    Robinson tag ``N-PRI`` marks indeclinable proper nouns and catches any
-    name whose lemma happens not to be capitalised. Both signals are
-    deliberately shallow: this classification is only a reading aid, not a
-    substitute for a translator's judgement.
-    """
-    if lemma[:1].isupper():
-        return True
-    return any(
-        function.upper().startswith("N-") and "PRI" in function.upper()
-        for function in functions
-    )
 
 
 def _whole_word_in_text(word: str, text: str) -> bool:
@@ -271,142 +217,12 @@ def strongs_numbers(value: str) -> set[str]:
     }
 
 
-def glossary_coverage(rows: list[dict[str, str]]) -> tuple[set[str], set[str]]:
-    """Return the Strong numbers and lemmas covered by active glossary entries."""
-    covered_strongs: set[str] = set()
-    covered_lemmas: set[str] = set()
-    for row in rows:
-        if row["status"] == "deprecated":
-            continue
-        numbers = strongs_numbers(row["strongs"])
-        if numbers:
-            covered_strongs.update(numbers)
-        elif row["greek"].strip():
-            covered_lemmas.update(
-                token for token in normalize_greek(row["greek"]).split() if token
-            )
-    return covered_strongs, covered_lemmas
-
-
-def build_missing_words(
-    morph: dict[int, list[tuple[str, str, str, str]]],
-    rows: list[dict[str, str]],
-    limit: int | None = None,
-    content_only: bool = True,
-    min_count: int = 1,
-    group: str | None = None,
-) -> tuple[list[dict], dict[str, list[dict]], dict]:
-    """Return chapter words that no active glossary entry covers, with stats.
-
-    ``content_only`` drops lemmas that occur only as function words (articles,
-    pronouns, conjunctions, prepositions and similar). ``min_count`` hides
-    lemmas that occur fewer than that many times in the chapter.
-
-    Missing lemmas are split into ``terms`` (content words that are not proper
-    names) and ``names`` (proper names). ``group`` may be ``"terms"`` or
-    ``"names"`` to return only that group in the first list; the second return
-    value always contains both complete groups. ``limit`` applies to the
-    selected list, so it behaves as before when no group is selected.
-    """
-    covered_strongs, covered_lemmas = glossary_coverage(rows)
-
-    aggregates: dict[tuple[str, str], dict] = {}
-    for words in morph.values():
-        for _form, function, lemma, strongs in words:
-            numbers = strongs_numbers(strongs)
-            normalized = normalize_greek(lemma)
-            covered = bool(numbers & covered_strongs) or (
-                bool(normalized) and normalized in covered_lemmas
-            )
-            if covered:
-                continue
-
-            strongs_key = ",".join(sorted(numbers))
-            key = (normalized, strongs_key)
-            item = aggregates.get(key)
-            if item is None:
-                item = {
-                    "lemma": lemma,
-                    "strongs": strongs_key,
-                    "count": 0,
-                    "content_count": 0,
-                    "functions": {},
-                }
-                aggregates[key] = item
-            item["count"] += 1
-            if not is_function_word(function):
-                item["content_count"] += 1
-            item["functions"][function] = item["functions"].get(function, 0) + 1
-
-    candidates: list[dict] = []
-    excluded_function_words = 0
-    excluded_function_word_tokens = 0
-    excluded_by_min_count = 0
-    for item in aggregates.values():
-        functions = item["functions"]
-        function = (
-            sorted(functions.items(), key=lambda pair: (-pair[1], pair[0]))[0][0]
-            if functions
-            else ""
-        )
-        if content_only and item["content_count"] == 0:
-            excluded_function_words += 1
-            excluded_function_word_tokens += item["count"]
-            continue
-        if item["count"] < min_count:
-            excluded_by_min_count += 1
-            continue
-        candidates.append(
-            {
-                "lemma": item["lemma"],
-                "strongs": item["strongs"],
-                "count": item["count"],
-                "function": function,
-                "group": (
-                    "names"
-                    if is_proper_name(item["lemma"], functions)
-                    else "terms"
-                ),
-            }
-        )
-
-    candidates.sort(key=lambda item: (-item["count"], normalize_greek(item["lemma"])))
-    groups = {
-        "terms": [item for item in candidates if item["group"] == "terms"],
-        "names": [item for item in candidates if item["group"] == "names"],
-    }
-    selected = groups.get(group, candidates) if group else candidates
-    before_limit = len(selected)
-    missing = selected[:limit] if limit is not None else list(selected)
-
-    stats = {
-        "missing_total": len(aggregates),
-        "missing_before_limit": before_limit,
-        "missing_count": len(missing),
-        "content_only": content_only,
-        "min_count": min_count,
-        "excluded_function_words": excluded_function_words,
-        "excluded_function_word_tokens": excluded_function_word_tokens,
-        "excluded_by_min_count": excluded_by_min_count,
-        "filtered_count": excluded_function_words + excluded_by_min_count,
-        "terms_count": len(groups["terms"]),
-        "names_count": len(groups["names"]),
-        "limit": limit,
-    }
-    return missing, groups, stats
-
-
 def build_chapter_data(
     dataset,
     rows,
     book,
     chapter: int,
     show_all: bool,
-    include_missing: bool = False,
-    limit: int | None = None,
-    content_only: bool = True,
-    min_count: int = 1,
-    group: str | None = None,
 ) -> dict:
     fsb_map = chapter_verse_map(book, chapter)
     fsb_text = " ".join(text for text in fsb_map.values()).lower()
@@ -479,60 +295,7 @@ def build_chapter_data(
         "count": len(entries),
         "entries": entries,
     }
-    if include_missing:
-        missing, missing_groups, stats = build_missing_words(
-            morph,
-            rows,
-            limit=limit,
-            content_only=content_only,
-            min_count=min_count,
-            group=group,
-        )
-        data["missing"] = missing
-        data.update(stats)
-        data["missing_groups"] = missing_groups
-        data["summary"] = {
-            "terms": stats["terms_count"],
-            "names": stats["names_count"],
-            "total": stats["terms_count"] + stats["names_count"],
-            "shown": len(missing),
-            "selected": group or "all",
-        }
-        if group:
-            data["group"] = group
     return data
-
-
-def _render_missing_terms(items: list[dict]) -> list[str]:
-    lemma_width = max(len("Lemma"), *(len(item["lemma"]) for item in items))
-    strongs_labels = [item["strongs"] or "–" for item in items]
-    strongs_width = max(len("Strong"), *(len(label) for label in strongs_labels))
-    lines = [
-        f"  {'Lemma':<{lemma_width}}  {'Strong':<{strongs_width}}  "
-        f"{'Antal':>5}  Morfologi"
-    ]
-    for item, strongs_label in zip(items, strongs_labels):
-        lines.append(
-            f"  {item['lemma']:<{lemma_width}}  {strongs_label:<{strongs_width}}  "
-            f"{item['count']:>5}  {item.get('function', '')}"
-        )
-    return lines
-
-
-def _render_missing_names(items: list[dict]) -> list[str]:
-    tokens = [
-        f"{item['lemma']} ({item['strongs'] or '–'}, {item['count']})"
-        for item in items
-    ]
-    wrapped = textwrap.fill(
-        ", ".join(tokens),
-        width=78,
-        initial_indent="  ",
-        subsequent_indent="  ",
-        break_long_words=False,
-        break_on_hyphens=False,
-    )
-    return ["  Namn (lemma, Strong, antal):", *wrapped.splitlines()]
 
 
 def render_chapter_text(data: dict) -> str:
@@ -560,93 +323,6 @@ def render_chapter_text(data: dict) -> str:
     if not data["entries"]:
         lines.append("  Inga ordlisteposter matchar kapitlet.")
 
-    if "missing" in data:
-        missing = data["missing"]
-        groups = data.get("missing_groups", {})
-        summary = data.get("summary", {})
-        selected = data.get("group")
-        term_total = summary.get("terms", len(groups.get("terms", [])))
-        name_total = summary.get("names", len(groups.get("names", [])))
-        total = summary.get("total", term_total + name_total)
-        shown_terms = [item for item in missing if item.get("group") != "names"]
-        shown_names = [item for item in missing if item.get("group") == "names"]
-
-        lines.append("")
-        if selected == "terms":
-            lines.append("Saknade ordlisteposter – termer:")
-        elif selected == "names":
-            lines.append("Saknade ordlisteposter – namn:")
-        else:
-            lines.append("Saknade ordlisteposter:")
-        if data.get("content_only", True):
-            lines.append(
-                "  Funktionsord är bortfiltrerade; lägg bara till poster för "
-                "termer, namn, mått och mynt som behöver ett beslut."
-            )
-        else:
-            lines.append(
-                "  Alla ord visas (--all-words), inklusive funktionsord. "
-                "Listan är en rå lemma-lista, inte en åtgärdslista."
-            )
-        if data.get("min_count", 1) > 1:
-            lines.append(
-                f"  Endast ord som förekommer minst {data['min_count']} gånger visas."
-            )
-
-        if selected is None:
-            counts_line = (
-                f"  {term_total} termer, {name_total} namn "
-                f"(totalt {total} lemman)."
-            )
-            if data.get("limit") is not None:
-                counts_line += (
-                    f" Visar {len(missing)} lemman (--limit {data['limit']})."
-                )
-            lines.append(counts_line)
-        else:
-            group_total = term_total if selected == "terms" else name_total
-            group_label = "termer" if selected == "terms" else "namn"
-            counts_line = f"  Visar {len(missing)} av {group_total} {group_label}."
-            if data.get("limit") is not None:
-                counts_line += f" (--limit {data['limit']})"
-            lines.append(counts_line)
-
-        filtered = []
-        if data.get("excluded_function_words"):
-            filtered.append(
-                f"{data['excluded_function_words']} funktionsord"
-            )
-        if data.get("excluded_by_min_count"):
-            filtered.append(
-                f"{data['excluded_by_min_count']} ord under --min-count"
-            )
-        if filtered:
-            lines.append("  Bortfiltrerat: " + " och ".join(filtered) + ".")
-
-        if selected != "names":
-            if shown_terms:
-                lines.extend(_render_missing_terms(shown_terms))
-            elif term_total == 0:
-                lines.append("  Inga termer saknar ordlistepost.")
-            else:
-                lines.append("  Inga termer visas med nuvarande --limit.")
-
-        if selected == "names":
-            if shown_names:
-                lines.extend(_render_missing_names(shown_names))
-            elif name_total == 0:
-                lines.append("  Inga namn saknar ordlistepost.")
-            else:
-                lines.append("  Inga namn visas med nuvarande --limit.")
-            if term_total:
-                lines.append(
-                    f"  {term_total} termer visas inte; använd --terms för att visa dem."
-                )
-        elif name_total:
-            verb = "visas inte" if selected == "terms" else "är dolda"
-            lines.append(
-                f"  {name_total} namn {verb}; använd --names för att visa dem."
-            )
     return "\n".join(lines)
 
 
@@ -712,7 +388,9 @@ def main() -> int:
     list_parser = subparsers.add_parser("list", help="lista poster")
     list_parser.add_argument("--category", choices=CATEGORIES)
     list_parser.add_argument("--status", choices=STATUSES)
-    list_parser.add_argument("--search", help="sök i id, grekiska, svenska och beslut")
+    list_parser.add_argument(
+        "--search", help="sök i id, kategori, grekiska, strongs, svenska, beslut och referenser"
+    )
     add_output_options(list_parser)
 
     show_parser = subparsers.add_parser("show", help="visa en post")
@@ -721,54 +399,12 @@ def main() -> int:
 
     chapter_parser = subparsers.add_parser(
         "chapter",
-        help=(
-            "visa poster som förekommer i ett kapitel; --missing delar upp "
-            "saknade lemman i termer och namn"
-        ),
+        help="visa ordlisteposter som förekommer i ett kapitel",
     )
     chapter_parser.add_argument("reference", help="t.ex. 'Rom 3'")
     chapter_parser.add_argument("chapter", nargs="?", type=int)
     chapter_parser.add_argument(
         "--all", action="store_true", help="visa även poster som inte matchar"
-    )
-    chapter_parser.add_argument(
-        "--missing",
-        action="store_true",
-        help=(
-            "visa grekiska ord i kapitlet som saknar ordlistepost "
-            "(termer visas som standard, egennamn döljs; funktionsord "
-            "filtreras bort)"
-        ),
-    )
-    missing_group = chapter_parser.add_mutually_exclusive_group()
-    missing_group.add_argument(
-        "--terms",
-        action="store_true",
-        help="med --missing: visa bara termer, inte egennamn",
-    )
-    missing_group.add_argument(
-        "--names",
-        action="store_true",
-        help="med --missing: visa bara egennamn",
-    )
-    chapter_parser.add_argument(
-        "--all-words",
-        action="store_true",
-        help="visa alla ord, även funktionsord (CONJ, PREP, artiklar, pronomen m.fl.)",
-    )
-    chapter_parser.add_argument(
-        "--min-count",
-        type=int,
-        default=1,
-        metavar="N",
-        help="visa bara ord som förekommer minst N gånger (standard: 1)",
-    )
-    chapter_parser.add_argument(
-        "--limit",
-        type=int,
-        default=None,
-        metavar="N",
-        help="begränsa antalet saknade poster (standard: ingen gräns)",
     )
     add_output_options(chapter_parser)
 
@@ -799,6 +435,9 @@ def main() -> int:
     add_output_options(export_parser)
 
     args = parser.parse_args()
+
+    if args.command in ("add", "edit"):
+        _lock = acquire_file_lock(GLOSSARY_PATH)  # held until process exit
 
     try:
         rows = load_glossary()
@@ -836,7 +475,9 @@ def main() -> int:
                 in " ".join(
                     (
                         row["id"],
+                        row["category"],
                         row["greek"],
+                        row["strongs"],
                         row["swedish"],
                         row["decision"],
                         row["references"],
@@ -880,32 +521,12 @@ def main() -> int:
                 f"{book.swedish_name} har inget kapitel {chapter}",
                 {"available_chapters": sorted(book.chapters)},
             )
-        if args.missing and args.limit is not None and args.limit < 0:
-            return emit_failure(
-                "glossary", "invalid_argument", "--limit får inte vara negativt"
-            )
-        if args.missing and args.min_count < 1:
-            return emit_failure(
-                "glossary", "invalid_argument", "--min-count måste vara minst 1"
-            )
-        if (args.terms or args.names) and not args.missing:
-            return emit_failure(
-                "glossary",
-                "invalid_argument",
-                "--terms och --names kräver --missing",
-            )
-        group = "terms" if args.terms else "names" if args.names else None
         data = build_chapter_data(
             dataset,
             rows,
             book,
             chapter,
             args.all,
-            include_missing=args.missing,
-            limit=args.limit,
-            content_only=not args.all_words,
-            min_count=args.min_count,
-            group=group,
         )
         if args.format == "text":
             print(render_chapter_text(data))
