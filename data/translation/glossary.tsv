@@ -37,7 +37,7 @@ pechys	measure	πῆχυς	4083	aln	approved	Antikt längdmått, cirka 45 cm. Be
 talanton	coin	τάλαντον	5007	talent	approved	Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här.	guide §9; Matt 25:14–30
 denarion	coin	δηνάριον	1220	denar	approved	Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9.	guide §9; Matt 22:19; Luk 10:35; Luk 20:24
 drachme	coin	δραχμή	1406	drakma	approved	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. Grekiskt silvermynt. Återges 'drakma'; värdet förklaras i not.	guide §9; Luk 15:8–9
-stadion	measure	στάδιον	4712	stadion	approved	Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här.	guide §9; Matt 14:24
+stadion	measure	στάδιον	4712	stadion	approved	Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Sextio stadier motsvarar ungefär elva kilometer (Luk 24:13). Måttet behålls i texten och förklaras här.	guide §9; Matt 14:24; Luk 24:13
 milion	measure	μίλιον	3400	romersk mil	proposed	Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten.	Matt 5:41
 samt	style			och	approved	Använd och i stället för samt.	guide §4
 soter	term	σωτήρ	4990	Frälsare	proposed	Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa.	guide §6; Luk 2:11
@@ -178,7 +178,7 @@ elisa	name	Ἐλισαῖος	1666	Elisa	approved	GT-profetens namn; etablerad s
 jesaja	name	Ἠσαΐας	2268	Jesaja	approved	Etablerad svensk form för Ἠσαΐας.	Luk 4:17
 diabolos	term	διάβολος	1228	djävulen	approved	Återges 'djävulen' i Luk 4.	Luk 4:2,3,5,6,13
 synagoge	term	συναγωγή	4864	synagoga	approved	Återges 'synagoga'.	Luk 4:15,16,20,28,31,33,44; 13:10
-aphesis	term	ἄφεσις	859	frihet	approved	ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'.	Luk 4:18
+aphesis	term	ἄφεσις	859	frihet	approved	ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet' och i Luk 24:47 'syndernas förlåtelse'.	Luk 4:18; Luk 24:47
 basileia	term	βασιλεία	932	rike	approved	'Guds rike' enligt språkguiden.	Luk 4:43; Luk 9:2,11,27,60,62; 13:18,20,28,29; Luk 16:16; Luk 17:20–21; Luk 19:11,12,15; Luk 22:16,18,29,30; Luk 23:42,51
 euangelizo	term	εὐαγγελίζω	2097	förkunna glädjebudskap	approved	εὐαγγελίζω återges 'förkunna glädjebudskap' i Luk 4:18 och 4:43. εὐαγγελίζω återges ”förkunna glädjebudskap” i Luk 4:18 och 4:43. I Luk 16:16 återges det med ”förkunnas” om evangeliet om Guds rike.	Luk 4:18,43; Luk 9:6; Luk 16:16
 kerysso	term	κηρύσσω	2784	predika	approved	'predika' i berättelsen och 'utropa' i Jesaja-citatet (Luk 4:18–19).	Luk 4:18,19,44; Luk 9:2
@@ -221,7 +221,7 @@ danistes	term	δανιστής	1157	långivare	approved	Δανιστής återge
 baptistes	term	βαπτιστής	910	Döparen	approved	Βαπτιστής återges Döparen som binamn till Johannes, med versal.	Luk 7:20,33; Luk 9:19
 nain	name	Ναΐν	3484	Nain	approved	Etablerad svensk form för staden Ναΐν.	Luk 7:11
 ioudaios	name	Ἰουδαῖος	2453	jude / judisk	approved	Ἰουδαῖος återges jude eller judisk beroende på sammanhang. Skiljs från Ἰουδαία, Judeen.	Luk 7:3; Luk 23:3,37,38,51
-magdalena	name	Μαγδαληνή	3094	Magdalena	approved	Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena.	Luk 8:2
+magdalena	name	Μαγδαληνή	3094	Magdalena	approved	Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena.	Luk 8:2; Luk 24:10
 johanna	name	Ἰωάννα	2489	Johanna	approved	Etablerad svensk form för Ἰωάννα.	Luk 8:3
 susanna	name	Σουσάννα	4677	Susanna	approved	Etablerad svensk form för Σουσάννα.	Luk 8:3
 kusas	name	Χουζᾶς	5529	Kusas	approved	Formen Kusas följer FSB och etablerat svenskt bruk för Χουζᾶς, Herodes förvaltare.	Luk 8:3
@@ -340,3 +340,5 @@ paradeisos	term	παράδεισος	3857	paradiset	approved	Παράδεισο�
 barabbas	name	Βαραββᾶς	912	Barabbas	approved	Etablerad svensk form för Βαραββᾶς.	Luk 23:18; Matt 27:16–17,20–21,26; Mark 15:7,11,15
 phoros	term	φόρος	5411	skatt	approved	Φόρος avser skatt eller tribut till kejsaren och återges 'skatt' i Luk 23:2.	Luk 23:2; Rom 13:6–7
 sindon	term	σινδών	4616	linneduk	approved	Σινδών avser en linneduk som användes vid begravning. Återges 'linneduk' i Luk 23:53.	Mark 15:46; Luk 23:53
+emmaus	name	Ἐμμαοῦς	1695	Emmaus	approved	Etablerad svensk form för Ἐμμαοῦς. Byn låg sextio stadier från Jerusalem (Luk 24:13).	Luk 24:13
+kleopas	name	Κλεοπᾶς	2810	Kleopas	approved	Etablerad svensk form för Κλεοπᾶς. En av de två lärjungarna på vägen till Emmaus (Luk 24:18).	Luk 24:18

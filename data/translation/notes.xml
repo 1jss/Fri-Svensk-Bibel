@@ -657,6 +657,38 @@
  <NOTE id="n42-023-044-01" book="42" chapter="23" verse="44" type="culture" status="proposed" anchor="sjätte timmen">
   <TEXT>Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.</TEXT>
  </NOTE>
+ <NOTE id="n42-024-012-01" book="42" chapter="24" verse="12" type="variant" status="proposed">
+  <TEXT>Vers 12 är textkritiskt omstridd. Den saknas i flera tidiga handskrifter men finns i Nestle 1904.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Ὁ δὲ Πέτρος … τὸ γεγονός (saknas i vissa handskrifter)</READING>
+ </NOTE>
+ <NOTE id="n42-024-013-01" book="42" chapter="24" verse="13" type="measure" status="proposed" anchor="sextio stadier">
+  <TEXT>En stadion var ett antikt längdmått på omkring 185 meter. Sextio stadier motsvarar alltså ungefär elva kilometer.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-024-036-01" book="42" chapter="24" verse="36" type="variant" status="proposed" anchor="Frid med er">
+  <TEXT>Hälsningen 'Frid med er' står inom dubbla klammer i Nestle 1904 och saknas i vissa handskrifter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>καὶ λέγει αὐτοῖς Εἰρήνη ὑμῖν (saknas i vissa handskrifter)</READING>
+ </NOTE>
+ <NOTE id="n42-024-042-01" book="42" chapter="24" verse="42" type="variant" status="proposed" anchor="stekt fisk">
+  <TEXT>Nestle 1904 har bara 'ett stycke stekt fisk'. Vissa handskrifter tillägger 'och lite honungskaka'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>καὶ ἀπὸ μελισσίου κηρίου</READING>
+ </NOTE>
+ <NOTE id="n42-024-044-01" book="42" chapter="24" verse="44" type="culture" status="proposed" anchor="Mose lag, hos profeterna och i psalmerna">
+  <TEXT>Mose lag, profeterna och psalmerna syftar på de tre huvuddelarna av den hebreiska Bibeln.</TEXT>
+ </NOTE>
+ <NOTE id="n42-024-051-01" book="42" chapter="24" verse="51" type="variant" status="proposed" anchor="togs upp till himlen">
+  <TEXT>Orden om att han togs upp till himlen står inom dubbla klammer i Nestle 1904 och saknas i vissa handskrifter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>καὶ ἀνεφέρετο εἰς τὸν οὐρανόν (saknas i vissa handskrifter)</READING>
+ </NOTE>
+ <NOTE id="n42-024-052-01" book="42" chapter="24" verse="52" type="variant" status="proposed" anchor="tillbad de honom">
+  <TEXT>Orden om att de tillbad honom står inom dubbla klammer i Nestle 1904 och saknas i vissa handskrifter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>προσκυνήσαντες αὐτόν (saknas i vissa handskrifter)</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
