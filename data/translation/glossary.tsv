@@ -6,9 +6,9 @@ metanoia	term	μετάνοια	3341	omvändelse	approved	Kärnterm enligt språ
 katallage	term	καταλλαγή	2643	försoning	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
 hamartia	term	ἁμαρτία	266	synd	approved	Kärnterm enligt språkguiden.	guide §6
 soteria	term	σωτηρία	4991	frälsning	approved	Kärnterm enligt språkguiden.	guide §6
-sozo	term	σῴζω	4982	frälsa	approved	Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48).	guide §6; Luk 9:24
+sozo	term	σῴζω	4982	frälsa	approved	Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48).	guide §6; Luk 9:24; Luk 13:23
 hagios	term	ἅγιος	40	helig	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:26
-prophetes	term	προφήτης	4396	profet	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:8,19
+prophetes	term	προφήτης	4396	profet	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:8,19; Luk 13:28,33,34
 apostolos	term	ἀπόστολος	652	apostel	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:10
 mathetes	term	μαθητής	3101	lärjunge	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:14,18,40,43,54
 ekklesia	term	ἐκκλησία	1577	församling	approved	Kärnterm enligt språkguiden.	guide §6
@@ -52,7 +52,7 @@ rahab	name	Ῥαχάβ	4477	Rahab	approved	Etablerad svensk form; FSB hade Rakab
 sera	name	Ζαρά	2196	Sera	approved	Etablerad svensk form för Ζαρά, skild från Sara (Σάρρα); FSB hade Sara i Matt 1:3.	guide §7; Matt 1:3
 immanuel	name	Ἐμμανουήλ	1694	Immanuel	approved	Etablerad svensk form; FSB hade Emmanuel i Matt 1:23.	guide §7; Matt 1:23
 jekonja	name	Ἰεχονίας	2423	Jekonja	approved	Etablerad svensk form; enhetlig i Matt 1:11–12 (FSB hade Jekonia/Jekonias).	guide §7; Matt 1:11–12
-daimonion	term	δαιμόνιον	1140	ond ande	approved	Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36.	Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36; Luk 9:1,42,49
+daimonion	term	δαιμόνιον	1140	ond ande	approved	Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36.	Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36; Luk 9:1,42,49; 13:32
 pterygion	term	πτερύγιον	4419	avsats	approved	Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'.	Matt 4:5; Luk 4:9
 praus	term	πραΰς	4239	ödmjuk	proposed	Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare.	Matt 5:5
 makarios	term	μακάριος	3107	lycklig	proposed	Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska.	Matt 5:3–11
@@ -72,9 +72,9 @@ sidon	name	Σιδών	4605	Sidon	approved	Etablerad svensk form; används i Matt
 sodom	name	Σόδομα	4670	Sodom	approved	Etablerad svensk form; används i Matt 10:15 och 11:23–24.	guide §7; Matt 10:15; 11:23–24
 elia	name	Ἠλίας	2243	Elias	approved	Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia.	guide §7; Matt 11:14; Luk 9:8,19,30,33
 tapeinos	term	ταπεινός	5011	anspråkslös	proposed	ταπεινός återges anspråkslös i Matt 11:29 för att skilja det från πραΰς, som enligt ordlistan återges ödmjuk.	Matt 11:29
-kophos	term	κωφός	2974	stum / döv	approved	Kontextstyrt: återges som stum när healingen leder till att personen talar, som i Matt 12:22 och 15:30–31.	guide §2; Matt 12:22; 15:30–31
-beelsebul	name	Βεελζεβούλ	954	Beelsebul	approved	Etablerad svensk form för grekiskans Βεελζεβούλ.	guide §7; Matt 12:24
-herodes	name	Ἡρῴδης	2264	Herodes	approved	Etablerad svensk form.	guide §7; Matt 14:1; Luk 9:7,9
+kophos	term	κωφός	2974	stum / döv	approved	Kontextstyrt: återges som stum när healingen leder till att personen talar, som i Matt 12:22 och 15:30–31.	guide §2; Matt 12:22; 15:30–31; Luk 11:14
+beelsebul	name	Βεελζεβούλ	954	Beelsebul	approved	Etablerad svensk form för grekiskans Βεελζεβούλ.	guide §7; Matt 12:24; Luk 11:15–19
+herodes	name	Ἡρῴδης	2264	Herodes	approved	Etablerad svensk form.	guide §7; Matt 14:1; Luk 9:7,9; Luk 13:31
 herodias	name	Ἡρῳδιάς	2266	Herodias	approved	Etablerad svensk form.	guide §7; Matt 14:3
 filippus	name	Φίλιππος	5376	Filippus	approved	Etablerad svensk form.	guide §7; Matt 14:3
 gennesaret	name	Γεννησαρέτ	1082	Gennesaret	approved	Etablerad svensk form för platsen.	guide §7; Matt 14:34
@@ -138,8 +138,8 @@ joses	name	Ἰωσῆς	2500	Joses	approved	Ἰωσῆς återges Joses, till sk
 manniskosonen	term	υἱὸς τοῦ ἀνθρώπου	5207,444	Människosonen	approved	Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning.	guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58
 dalmanuta	name	Δαλμανουθά	1148	Dalmanuta	approved	Platsen är okänd och namnet är en hapax i NT. Formen följer Nestle 1904 och FSB.	Mark 8:10
 kaisarea-filippi	name	Καισάρεια τῆς Φιλίππου	2542	Cesarea Filippi	approved	Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln.	Mark 8:27
-satan	name	Σατανᾶς	4567	Satan	approved	Egennamn och tilltal. Behålls oförändrat i Mark 8:33.	Mark 8:33
-farise	name	Φαρισαῖος	5330	farisé	approved	Gruppbeteckning; singular farisé, plural fariséerna.	Mark 8:11,8:15
+satan	name	Σατανᾶς	4567	Satan	approved	Egennamn och tilltal. Behålls oförändrat i Mark 8:33.	Mark 8:33; Luk 13:16
+farise	name	Φαρισαῖος	5330	farisé	approved	Gruppbeteckning; singular farisé, plural fariséerna.	Mark 8:11,8:15; Luk 11:37–53; Luk 13:31
 exousia	term	ἐξουσία	1849	fullmakt	approved	ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget.	Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1
 eklektos	term	ἐκλεκτός	1588	utvald	approved	Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning.	Mark 13:20,13:22,13:27
 pseudochristos	term	ψευδόχριστος	5580	falsk kristus	approved	Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'.	Mark 13:22
@@ -167,7 +167,7 @@ iordanes	name	Ἰορδάνης	2446	Jordan	approved	Etablerad svensk form för 
 galilea	name	Γαλιλαία	1056	Galileen	approved	Etablerad svensk bestämd form Galileen för Γαλιλαία.	Luk 4:14,31; Luk 5:17; Luk 8:26
 israel	name	Ἰσραήλ	2474	Israel	approved	Etablerad svensk form.	Luk 4:25,27; Luk 7:9
 simon	name	Σίμων	4613	Simon	approved	Etablerad svensk form för Σίμων. Avser Simon Petrus i Luk 4:38 och 5:3–10, Simon Seloten i Luk 6:15 och fariséen som bjuder in Jesus i Luk 7:40.	Luk 4:38; Luk 5:3,5,8,10; Luk 6:14–15; Luk 7:40,43
-jerusalem	name	Ἱεροσόλυμα / Ἱερουσαλήμ	2419	Jerusalem	approved	Etablerad svensk form. Nestle 1904 växlar mellan Ἱεροσόλυμα och Ἱερουσαλήμ.	Luk 4:9; Luk 5:17; Luk 6:17; Luk 9:31,51,53
+jerusalem	name	Ἱεροσόλυμα / Ἱερουσαλήμ	2419,2414	Jerusalem	approved	Etablerad svensk form. Nestle 1904 växlar mellan Ἱεροσόλυμα och Ἱερουσαλήμ.	Luk 4:9; Luk 5:17; Luk 6:17; Luk 9:31,51,53; 5:17; 6:17; 13:4,22,33,34,35
 nasaret	name	Ναζαρά	3478	Nasaret	approved	Etablerad svensk form för Ναζαρά.	Luk 4:16
 nasarenos	name	Ναζαρηνός	3479	från Nasaret	approved	Ναζαρηνός återges 'från Nasaret' i Luk 4:34; skilt från Ναζωραῖος (nasaré).	Luk 4:34
 naiman	name	Ναιμάν	3497	Naiman	approved	Etablerad svensk form för Ναιμάν.	Luk 4:27
@@ -179,7 +179,7 @@ jesaja	name	Ἠσαΐας	2268	Jesaja	approved	Etablerad svensk form för Ἠσ
 diabolos	term	διάβολος	1228	djävulen	approved	Återges 'djävulen' i Luk 4.	Luk 4:2,3,5,6,13
 synagoge	term	συναγωγή	4864	synagoga	approved	Återges 'synagoga'.	Luk 4:15,16,20,28,31,33,44; 13:10
 aphesis	term	ἄφεσις	859	frihet	approved	ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det 'frihet'.	Luk 4:18
-basileia	term	βασιλεία	932	rike	approved	'Guds rike' enligt språkguiden.	Luk 4:43; Luk 9:2,11,27,60,62
+basileia	term	βασιλεία	932	rike	approved	'Guds rike' enligt språkguiden.	Luk 4:43; Luk 9:2,11,27,60,62; 13:18,20,28,29
 euangelizo	term	εὐαγγελίζω	2097	förkunna glädjebudskap	approved	εὐαγγελίζω återges 'förkunna glädjebudskap' i Luk 4:18 och 4:43.	Luk 4:18,43; Luk 9:6
 kerysso	term	κηρύσσω	2784	predika	approved	'predika' i berättelsen och 'utropa' i Jesaja-citatet (Luk 4:18–19).	Luk 4:18,19,44; Luk 9:2
 proskyneo	term	προσκυνέω	4352	tillbe	approved	Kärnterm enligt språkguiden; återges 'tillbe'.	guide §4.1; Luk 4:7,8
@@ -200,9 +200,9 @@ epistates	term	ἐπιστάτης	1988	Mästare	approved	Ἐπιστάτης å
 nymphios	term	νυμφίος	3566	brudgum	approved	νυμφίος återges brudgum.	Luk 5:34,35
 nymphon	term	υἱοὶ τοῦ νυμφῶνος	3567,5207	bröllopsgäster	approved	Idiomet υἱοὶ τοῦ νυμφῶνος, ordagrant ’brudkammarens söner’, återges bröllopsgäster.	Luk 5:34
 paralyo	term	παραλύω	3886	förlamad	approved	Participet παραλελυμένος återges förlamad, i linje med παραλυτικός → förlamad.	Luk 5:18,24
-sabbat	term	σάββατον	4521	sabbat	approved	Behålls som vedertagen term för den judiska vilodagen.	Luk 6:1–9
+sabbat	term	σάββατον	4521	sabbat	approved	Behålls som vedertagen term för den judiska vilodagen.	Luk 6:1–9; 13:10,14,15,16
 grammateus	term	γραμματεύς	1122	skriftlärd	approved	Vedertagen term för de skriftlärda.	Luk 6:7; Luk 9:22
-hamartolos	term	ἁμαρτωλός	268	syndare	approved	Återges syndare, i linje med kärntermen synd.	Luk 6:32–34
+hamartolos	term	ἁμαρτωλός	268	syndare	approved	Återges syndare, i linje med kärntermen synd.	Luk 6:32–34; 13:2
 hypsistos	term	ὕψιστος	5310	den Högste	approved	Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner.	Luk 6:35
 oiktirmon	term	οἰκτίρμων	3629	barmhärtig	proposed	Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam.	Luk 6:36
 zelotes	term	ζηλωτής	2207	Seloten	approved	Bynamn för Simon; återges Seloten enligt etablerat svenskt bruk.	Luk 6:15
@@ -228,8 +228,27 @@ kusas	name	Χουζᾶς	5529	Kusas	approved	Formen Kusas följer FSB och etable
 epitropos	term	ἐπίτροπος	2012	förvaltare	approved	Återges ’förvaltare’ i Luk 8:3 i stället för ’fogde’. Avser en förvaltare i Herodes hushåll.	Luk 8:3; Gal 4:2
 abyssos	term	ἄβυσσος	12	avgrund	approved	Återges ’avgrunden’ i Luk 8:31. Se noten om avgrunden som de onda andarnas tillhåll.	Luk 8:31
 kraspedon	term	κράσπεδον	2899	frans	approved	Återges ’frans’ i Luk 8:44. Avser tofsen eller fransen i mantelns hörn.	Luk 8:44
-samarit	name	Σαμαρίτης	4541	samarit	approved	Etablerad svensk form för Σαμαρίτης. Adjektivet återges ’samaritisk’ (jfr Luk 9:52).	Luk 9:52
+samarit	name	Σαμαρίτης	4541	samaritan	approved	Σαμαρίτης återges samaritan. Adjektivet återges ’samaritisk’ (jfr Luk 9:52).	Luk 9:52; Luk 10:33
 analempsis	term	ἀνάλημψις	354	upptagande	approved	ἀνάλημψις återges ’upptagande’ i Luk 9:51 och syftar på att Jesus skulle tas upp till himlen.	Luk 9:51
 exodos	term	ἔξοδος	1841	uttåg	approved	ἔξοδος återges ’uttåg’ i Luk 9:31 för att bevara anspelningen på Israels uttåg ur Egypten. Kan också förstås som bortgång.	Luk 9:31
 monogenes	term	μονογενής	3439	enda barn	approved	μονογενής återges ’enda barn’ i Luk 9:38. I andra sammanhang kan ’enfödd’ övervägas.	Luk 9:38
 didaskalos	term	διδάσκαλος	1320	lärare	approved	διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare.	Luk 9:38
+marta	name	Μάρθα	3136	Marta	approved	Etablerad svensk form för Μάρθα.	Luk 10:38,40,41
+jeriko	name	Ἰεριχώ	2410	Jeriko	approved	Etablerad svensk form för Ἰεριχώ.	Luk 10:30
+levit	name	Λευίτης	3019	levit	approved	Återges levit, etablerad svensk form för Λευίτης.	Luk 10:32
+nomikos	term	νομικός	3544	lagklok	approved	νομικός återges lagklok, i linje med FSB, och skiljs från nomodidaskalos (laglärare). νομικός återges laglärd, skilt från νομοδιδάσκαλος som återges laglärare.	Luk 10:25; Luk 11:45–52
+jonas	name	Ἰωνᾶς	2495	Jonas	approved	Etablerad svensk form.	Luk 11:29–32
+ninevit	name	Νινευίτης	3536	ninevit	approved	Invånare i Nineve. Adjektivformen ninevitisk används i Luk 11:32.	Luk 11:30, 32
+abel	name	Ἅβελ	6	Abel	approved	Etablerad svensk form.	Luk 11:51
+eleemosyne	term	ἐλεημοσύνη	1654	allmosa	approved	ἐλεημοσύνη återges allmosa.	Luk 11:41
+lepton	coin	λεπτόν	3016	skärva	approved	Λεπτόν var det minsta judiska kopparmyntet. I Luk 12:59 återges det som skärva; i Mark 12:42 används kopparmynt.	Mark 12:42; Luk 12:59
+oikonomos	term	οἰκονόμος	3623	förvaltare	approved	Οἰκονόμος återges förvaltare i Luk 12:42. Skiljs från ἐπίτροπος, som också återges förvaltare (Luk 8:3).	Luk 12:42
+galilaios	name	Γαλιλαῖος	1057	galilé	approved	Invånare i Galileen. Singular galilé, plural galiléer.	Luk 13:1,2
+abraham	name	Ἀβραάμ	11	Abraham	approved	Etablerad svensk form.	Luk 13:16,28
+pilatus	name	Πιλᾶτος	4091	Pilatus	approved	Etablerad svensk form.	Luk 13:1
+siloam	name	Σιλωάμ	4611	Siloam	approved	Siloam avser området vid dammen Siloam i Jerusalem. Namnet behålls.	Luk 13:4
+saton	measure	σάτον	4568	skäppa	approved	σάτον är ett antikt rymdmått, omkring 7–8 liter. Tre σάτα återges ’tre skäppor’ enligt svensk tradition; se not.	Luk 13:21
+fatne	term	φάτνη	5336	krubba	approved	φάτνη betyder krubba eller foderbord, inte stall. Återges ’krubba’.	Luk 13:15
+lithoboleo	term	λιθοβολέω	3036	stena	approved	λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar.	Luk 13:34
+teleioo	term	τελειόω	5048	fullborda / fullkomna	proposed	τελειόω kan betyda avsluta, fullborda eller fullkomna. I Luk 13:32 återges τελειοῦμαι ’är färdig’; se not om ambiguiteten.	Luk 13:32
+anaklino	term	ἀνακλίνω	347	sitta till bords	proposed	ἀνακλίνω avser att lägga sig till bords vid en måltid. Återges ’sitta till bords’.	Luk 13:29

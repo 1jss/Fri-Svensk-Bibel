@@ -405,6 +405,101 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ὡς καὶ Ἠλίας ἐποίησεν … οὐκ οἴδατε οἷου πνεύματός ἐστε</READING>
  </NOTE>
+ <NOTE id="n42-010-001-01" book="42" chapter="10" verse="1" type="variant" status="proposed">
+  <TEXT>Nestle 1904 har sjuttio, medan flera handskrifter har sjuttiotvå.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἑβδομήκοντα (70); vissa handskrifter: ἑβδομήκοντα δύο (72)</READING>
+ </NOTE>
+ <NOTE id="n42-010-006-01" book="42" chapter="10" verse="6" type="comment" status="proposed" anchor="en fridens son">
+  <TEXT>Uttrycket ’en fridens son’ är en semitisk omskrivning för en människa som hör till friden eller är öppen för den.</TEXT>
+ </NOTE>
+ <NOTE id="n42-010-013-01" book="42" chapter="10" verse="13" type="culture" status="proposed" anchor="säck och aska">
+  <TEXT>Att sitta i säcktyg och aska var ett tecken på sorg och omvändelse.</TEXT>
+ </NOTE>
+ <NOTE id="n42-010-033-01" book="42" chapter="10" verse="33" type="culture" status="proposed" anchor="samaritan">
+  <TEXT>Samaritanerna hade ett eget tempel på berget Gerisim och levde i spänt förhållande till judarna. Att en samaritan hjälper en jude gör liknelsen särskilt provocerande.</TEXT>
+ </NOTE>
+ <NOTE id="n42-010-035-01" book="42" chapter="10" verse="35" type="coin" status="proposed" anchor="två denarer">
+  <TEXT>En denar motsvarade vanligen en dagslön för en arbetare, så två denarer var ungefär två dagarslöner.</TEXT>
+  <SOURCE>Nestle 1904; jfr Matt 20:2</SOURCE>
+ </NOTE>
+ <NOTE id="n42-010-042-01" book="42" chapter="10" verse="42" type="variant" status="proposed" anchor="få saker som behövs, eller bara en">
+  <TEXT>Nestle 1904 har ’få saker som behövs, eller bara en’, medan många handskrifter bara har ’en’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὀλίγων δέ ἐστιν χρεία ἢ ἑνός; vissa handskrifter: ἑνὸς δέ ἐστιν χρεία</READING>
+ </NOTE>
+ <NOTE id="n42-011-002-01" book="42" chapter="11" verse="2" type="variant" status="proposed" anchor="Far">
+  <TEXT>Nestle 1904 har den kortare formen av Herrens bön. Vissa senare handskrifter har ett tillägg om att Guds vilja ska ske, och en avslutande lovprisning förekommer i senare tradition.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>γενηθήτω τὸ θέλημά σου ὡς ἐν οὐρανῷ καὶ ἐπὶ γῆς</READING>
+ </NOTE>
+ <NOTE id="n42-011-003-01" book="42" chapter="11" verse="3" type="comment" status="proposed" anchor="dagliga bröd">
+  <TEXT>Det grekiska ordet ἐπιούσιος, som återges ’daglig’, är ovanligt och omdiskuterat. Det kan betyda ’för dagen nödvändig’ eller syfta på den kommande dagen.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-031-01" book="42" chapter="11" verse="31" type="culture" status="proposed" anchor="Söderlandet">
+  <TEXT>Drottningen från Söderlandet är drottningen av Saba, som kom för att pröva Salomo med svåra frågor.</TEXT>
+  <SOURCE>1 Kung 10:1–13</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-033-01" book="42" chapter="11" verse="33" type="measure" status="proposed" anchor="skäppan">
+  <TEXT>En skäppa (μόδιος) var ett antikt rymdmått på omkring 8,75 liter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-041-01" book="42" chapter="11" verse="41" type="comment" status="proposed" anchor="det som finns inom er">
+  <TEXT>Grundtextens τὰ ἐνόντα kan förstås som det som finns inuti kärlet eller som det man har. Här återges det som ’det som finns inom er’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-044-01" book="42" chapter="11" verse="44" type="culture" status="proposed" anchor="gravar som ingen kan se">
+  <TEXT>Omarkerade gravar gjorde den som gick över dem ceremoniellt oren enligt den judiska lagen. Bilden betonar att fariséerna sprider orenhet utan att någon märker det.</TEXT>
+  <SOURCE>4 Mos 19:16</SOURCE>
+ </NOTE>
+ <NOTE id="n42-011-051-01" book="42" chapter="11" verse="51" type="culture" status="proposed" anchor="Sakarias">
+  <TEXT>Sakarias kan syfta på Sakarias, son till Jojada, som dödades på tempelgården enligt 2 Krön 24:20–22.</TEXT>
+  <SOURCE>2 Krön 24:20–22</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-006-01" book="42" chapter="12" verse="6" type="coin" status="proposed" anchor="två assarion">
+  <TEXT>Assarion var ett litet romerskt kopparmynt. Fem sparvar kostade två assarion.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-025-01" book="42" chapter="12" verse="25" type="measure" status="proposed" anchor="en aln">
+  <TEXT>En aln var ett antikt längdmått, ungefär 45 cm.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-025-02" book="42" chapter="12" verse="25" type="comment" status="proposed" anchor="förlänga sitt liv">
+  <TEXT>Grundtextens ἡλικία kan avse både livslängd och kroppslängd. Här återges det som liv.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-038-01" book="42" chapter="12" verse="38" type="culture" status="proposed" anchor="nattväkten">
+  <TEXT>Judisk tideräkning delade natten i väkter. Den andra väkten var ungefär klockan 21–24 och den tredje ungefär klockan 0–3.</TEXT>
+ </NOTE>
+ <NOTE id="n42-012-053-01" book="42" chapter="12" verse="53" type="comment" status="proposed" anchor="svärdotter">
+  <TEXT>Grundtextens νύμφη kan betyda både brud och svärdotter. Här avses svärdotter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-012-059-01" book="42" chapter="12" verse="59" type="coin" status="proposed" anchor="sista skärvan">
+  <TEXT>Ett lepton (skärva) var det minsta judiska kopparmyntet.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-013-011-01" book="42" chapter="13" verse="11" type="comment" status="proposed" anchor="sjukdomsande">
+  <TEXT>Grundtexten talar om ’en sjukdomsande’, det vill säga en ande som orsakade hennes svaghet. Samma sak kan återges som att hon led av en sjukdom.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-013-016-01" book="42" chapter="13" verse="16" type="culture" status="proposed" anchor="en dotter till Abraham">
+  <TEXT>Att kallas ’Abrahams dotter’ innebär att hon hör till Guds folk, Israels barn.</TEXT>
+ </NOTE>
+ <NOTE id="n42-013-021-01" book="42" chapter="13" verse="21" type="measure" status="proposed" anchor="tre skäppor">
+  <TEXT>Tre skäppor (σάτα τρία) var ett antikt rymdmått, sammanlagt omkring 22 liter mjöl.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-013-032-01" book="42" chapter="13" verse="32" type="comment" status="proposed" anchor="är jag färdig">
+  <TEXT>Grundtextens τελειοῦμαι kan betyda ’avslutas’ eller ’fullbordas’ och kan också förstås som ’fullkomnas’. Här återges det som ’är färdig’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n42-013-035-01" book="42" chapter="13" verse="35" type="variant" status="proposed" anchor="ert hus lämnas åt er">
+  <TEXT>Vissa handskrifter tillägger ’övergivet’ (ἔρημος) efter ’ert hus’.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἔρημος</READING>
+ </NOTE>
  <NOTE id="n57-001-011-01" book="57" chapter="1" verse="11" type="wordplay" status="proposed" anchor="nytta">
   <TEXT>Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
