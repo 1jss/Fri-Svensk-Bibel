@@ -35,7 +35,7 @@ ordet	divine-title	λόγος	3056	Ordet	approved	Titel med versal när den syf
 pneuma-hagion	divine-title	πνεῦμα ἅγιον	4151,40	den helige Ande	approved	Enhetlig form enligt språkguiden.	guide §7
 pechys	measure	πῆχυς	4083	aln	approved	Antikt längdmått, cirka 45 cm. Behålls i texten och förklaras i ordlistan.	guide §9; Matt 6:27
 talanton	coin	τάλαντον	5007	talent	approved	Talent (τάλαντον) var en stor silvervikt, omkring 6 000 denarer eller ungefär 20 årslöner för en vanlig arbetare. Myntet behålls i texten och förklaras här.	guide §9; Matt 25:14–30
-denarion	coin	δηνάριον	1220	denar	approved	Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9.	guide §9; Matt 22:19; Luk 10:35
+denarion	coin	δηνάριον	1220	denar	approved	Denar är projektets form för δηνάριον, ett romerskt silvermynt som vanligen motsvarade en dagslön. Myntet behålls i texten enligt guide §9.	guide §9; Matt 22:19; Luk 10:35; Luk 20:24
 drachme	coin	δραχμή	1406	drakma	approved	Behåll antika mynt i texten och förklara i fotnot eller ordlista. Svensk form behöver bekräftas. Grekiskt silvermynt. Återges 'drakma'; värdet förklaras i not.	guide §9; Luk 15:8–9
 stadion	measure	στάδιον	4712	stadion	approved	Antikt längdmått, omkring 185 meter. I Matt 14:24 används pluralformen 'stadier'. Måttet behålls i texten och förklaras här.	guide §9; Matt 14:24
 milion	measure	μίλιον	3400	romersk mil	proposed	Romersk mil (μίλιον) återges som ’romersk mil’ för att undvika sammanblandning med svensk mil. Måttet behålls i texten.	Matt 5:41
@@ -140,7 +140,7 @@ dalmanuta	name	Δαλμανουθά	1148	Dalmanuta	approved	Platsen är okänd o
 kaisarea-filippi	name	Καισάρεια τῆς Φιλίππου	2542	Cesarea Filippi	approved	Etablerad svensk form; FSB har Cesarea Filippi. Filippus i namnet avser tetrarken, inte aposteln.	Mark 8:27
 satan	name	Σατανᾶς	4567	Satan	approved	Egennamn och tilltal. Behålls oförändrat i Mark 8:33.	Mark 8:33; Luk 13:16
 farise	name	Φαρισαῖος	5330	farisé	approved	Gruppbeteckning; singular farisé, plural fariséerna.	Mark 8:11,8:15; Luk 11:37–53; Luk 13:31; Luk 16:14; Luk 17:20
-exousia	term	ἐξουσία	1849	fullmakt	approved	ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget.	Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1
+exousia	term	ἐξουσία	1849	fullmakt	approved	ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget.	Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1; Luk 20:2,8
 eklektos	term	ἐκλεκτός	1588	utvald	approved	Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning.	Mark 13:20,13:22,13:27
 pseudochristos	term	ψευδόχριστος	5580	falsk kristus	approved	Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'.	Mark 13:22
 odin	term	ὠδίν	5604	födslovåndor	approved	Bild för den begynnande nöden. Plural 'födslovåndorna' behålls.	Mark 13:8
@@ -302,3 +302,7 @@ pollaplasion	term	πολλαπλασίων	4179	mångdubbelt	proposed	πολλα
 anablepo	term	ἀναβλέπω	308	få synen igen	approved	ἀναβλέπω återges ’få synen igen’ i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder ’få din syn tillbaka’, inte allmänt ’se’.	Luk 18:41; Luk 18:42; Luk 18:43
 hupopiazo	term	ὑπωπιάζω	5299	slita ut	proposed	ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not.	Luk 18:5
 moichos	term	μοιχός	3432	äktenskapsbrytare	proposed	μοιχός (substantiv) återges ’äktenskapsbrytare’, i linje med verbet μοιχεύω ’begå äktenskapsbrott’.	Luk 18:11
+georgos	term	γεωργός	1092	vingårdsman	approved	γεωργός återges ’vingårdsman’ i liknelsen om vingården (Luk 20:9–16), i stället för det mer allmänna ’odlare’.	Luk 20:9,10,14,16
+saddoukaios	name	Σαδδουκαῖος	4523	sadducé	approved	Σαδδουκαῖος återges ’sadducé’, gruppen som ’sadducéer’. Etablerad svensk form.	Luk 20:27; Matt 22:23
+hegemon	term	ἡγεμών	2232	landshövding (romersk ståthållare)	proposed	ἡγεμών återges ’landshövding’ om den romerske provinsguvernören (jfr Pilatus) i Luk 20:20, i linje med FSB och etablerat svenskt bruk.	Luk 20:20
+kaisar	name	Καῖσαρ	2541	kejsare	approved	Καῖσαρ återges ’kejsaren’ som härskartitel, i linje med FSB och etablerat svenskt bruk.	Luk 20:22,24,25; Matt 22:17,21
