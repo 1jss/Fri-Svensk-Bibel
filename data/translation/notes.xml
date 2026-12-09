@@ -865,6 +865,18 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>λόγον γὰρ συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον ποιήσει ὁ θεὸς ἐπὶ τῆς γῆς</READING>
  </NOTE>
+ <NOTE id="n45-015-007-01" book="45" chapter="15" verse="7" type="variant" status="proposed" anchor="oss">
+  <TEXT>Nestle 1904 läser ἡμᾶς, 'oss'. De flesta handskrifter, bland dem Sinaiticus och Vaticanus, har ὑμᾶς, 'er'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὑμᾶς</READING>
+ </NOTE>
+ <NOTE id="n45-015-019-01" book="45" chapter="15" verse="19" type="culture" status="proposed" anchor="Illyrien">
+  <TEXT>Illyrien var ett romerskt område vid Adriatiska havet, nordväst om Makedonien.</TEXT>
+ </NOTE>
+ <NOTE id="n45-015-028-01" book="45" chapter="15" verse="28" type="comment" status="proposed" anchor="förseglat denna frukt">
+  <TEXT>Med 'frukt' menas den insamlade gåvan. Att försegla den betyder att överlämna den på ett säkert och bestyrkt sätt.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
  <NOTE id="n48-003-015-01" book="48" chapter="3" verse="15" type="comment" status="proposed" anchor="testamente">
   <TEXT>Samma grekiska ord (διαθήκη) kan betyda både "förbund" och "testamente". Här återges det som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
