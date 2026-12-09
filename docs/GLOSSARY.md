@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 372.
+Antal poster: 377.
 
 ## Termer
 
@@ -31,8 +31,10 @@ Antal poster: 372.
 | anomia | ἀνομία | 458 | laglöshet | approved | Återges laglöshet som term; verbalt kan det uttryckas bryta mot lagen. | 1 Joh 3:4 |
 | antichristos | ἀντίχριστος | 500 | antikrist / Antikrist | proposed | Beteckningen återges antikrist i 1 Joh 2:18 och som titeln Antikrist i 2:22. Versal används när ordet står som titel för motståndaren. | 1 Joh 2:18,22; 4:3; 2 Joh 1:7 |
 | antidikos | ἀντίδικος | 476 | motpart | proposed | ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3). | Luk 18:3 |
+| aparche | ἀπαρχή | 536 | förstling | approved | Återges 'förstling' om Kristus som den förste i uppståndelsen. | 1 Kor 15:20, 23 |
 | apartismos | ἀπαρτισμός | 535 | fullbordan | approved | ἀπαρτισμός betyder fullbordande eller slutförande. I Luk 14:28 återges εἰς ἀπαρτισμόν 'att fullborda det'. | Luk 14:28 |
 | aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det ’frihet’ och i Luk 24:47 ’syndernas förlåtelse’. | Luk 4:18; Luk 24:47 |
+| aphtharsia | ἀφθαρσία | 861 | oförgänglighet | approved | Återges 'oförgänglighet' i kontrast till φθορά. | 1 Kor 15:42, 50, 53–54 |
 | apolytrosis | ἀπολύτρωσις | 629 | återlösning | approved | Ἀπολύτρωσις återges 'återlösning' i 1 Kor 1:30. FSB:s 'befrielse' ersätts för att bevara den teologiska termen. | 1 Kor 1:30 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10; Luk 17:5; Luk 22:14 |
@@ -78,6 +80,7 @@ Antal poster: 372.
 | ekdikesis | ἐκδίκησις | 1557 | rätt (ge rätt) | approved | ἐκδίκησις återges ’rätt’ i förbindelsen ’ge rätt’ (Luk 18:7–8), i linje med ἐκδικέω. ἐκδίκησις återges 'rätt' i förbindelsen 'ge rätt' (Luk 18:7–8), i linje med ἐκδικέω. I Luk 21:22 återges ἡμέραι ἐκδικήσεως som 'hämndens dagar'. | Luk 18:7,8; Luk 21:22 |
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
 | eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27; Luk 23:35 |
+| ektroma | ἔκτρωμα | 1626 | ofullgånget foster | approved | Återges 'ofullgånget foster' om Paulus. | 1 Kor 15:8 |
 | eleemosyne | ἐλεημοσύνη | 1654 | allmosa | approved | ἐλεημοσύνη återges allmosa. | Luk 11:41 |
 | eloi-sabaktani | Ἐλωῒ Ἐλωῒ λαμὰ σαβαχθανεί | 1682,2982,4518 | Eloi, Eloi, lema sabaktani | approved | Arameiska som Mark översätter: 'Min Gud, min Gud, varför har du övergett mig?' Translittereras 'Eloi, Eloi, lema sabaktani' och översätts i versen. | Mark 15:34 |
 | entole | ἐντολή | 1785 | bud | approved | Återges bud, inte uppmaning. | 1 Joh 3:22-24; Luk 23:56 |
@@ -121,6 +124,7 @@ Antal poster: 372.
 | katalyma | κατάλυμα | 2646 | gästrum | approved | κατάλυμα återges gästrum, i linje med Mark 14:14. | Luk 22:11 |
 | katapetasma | καταπέτασμα | 2665 | förhänget | approved | Καταπέτασμα avser förhänget framför det allra heligaste i templet. Återges 'förhänget' för att undvika det ålderdomliga 'förlåten'. | Mark 15:38; Luk 23:45 |
 | katharizo | καθαρίζω | 2511 | rena | approved | I Luk 4:27 återges 'blev renad' om spetälska. | Luk 4:27; Luk 17:14,17 |
+| kentron | κέντρον | 2759 | gadd | approved | Återges 'gadd' om dödens sting. | 1 Kor 15:55–56 |
 | kenturion | κεντυρίων | 2760 | officer | proposed | En romersk befälhavare över omkring hundra soldater; återges officer i linje med Matt 27:54. | Mark 15:39,44,45 |
 | keraia | κεραία | 2762 | hake | proposed | κεραία betyder ”horn” och avser en liten krok eller ett streck på en bokstav i den hebreiska skriften. I Luk 16:17 återges det ”hake”. | Luk 16:17 |
 | keration | κεράτιον | 2769 | johannesbröd | approved | κεράτιον är frukten från johannesbrödträdet (carob), som användes som djurfoder. Återges 'johannesbröd'. | Luk 15:16 |
@@ -184,6 +188,7 @@ Antal poster: 372.
 | philargyros | φιλάργυρος | 5366 | penningkär | proposed | φιλάργυρος återges ”penningkär” i Luk 16:14. | Luk 16:14 |
 | phoros | φόρος | 5411 | skatt | approved | Φόρος avser skatt eller tribut till kejsaren och återges 'skatt' i Luk 23:2. | Luk 23:2; Rom 13:6–7 |
 | phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. I Ef 2:14 ingår φραγμός i μεσότοιχον τοῦ φραγμοῦ, som återges 'den mur som skilde oss'. | Luk 14:23; Ef 2:14 |
+| phthora | φθορά | 5356 | förgänglighet | approved | Återges 'förgänglighet' i kontrast till ἀφθαρσία. | 1 Kor 15:42, 50 |
 | pistos | πιστός | 4103 | trogen / troende | approved | πιστός återges ”trogen” i Luk 16:10–12. πιστεύω i 16:11 återges ”anförtro”. Som beteckning på personer som tror återges πιστός ”troende” (1 Tim 6:2). | Luk 16:10,11,12; Luk 19:17; 1 Tim 6:2 |
 | pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
 | polos | πῶλος | 4454 | åsneföl | approved | Πῶλος återges 'åsneföl' i Luk 19:30–35. Ordet betyder ungt djur, föl, och avser här en ungåsna. | Luk 19:30,33,35 |
