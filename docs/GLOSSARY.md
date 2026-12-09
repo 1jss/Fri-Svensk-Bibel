@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 365.
+Antal poster: 366.
 
 ## Termer
 
@@ -162,6 +162,7 @@ Antal poster: 365.
 | oiktirmon | οἰκτίρμων | 3629 | barmhärtig | proposed | Återges barmhärtig i Luk 6:36 i stället för FSB:s god och omtänksam. | Luk 6:36 |
 | ophrys | ὀφρῦς | 3790 | brant | approved | ὀφρῦς återges 'branten' i Luk 4:29. | Luk 4:29 |
 | oxos | ὄξος | 3690 | surt vin | approved | Ὄξος avser surt vin eller ättika, den dryck som soldaterna gav Jesus. Återges 'surt vin' i linje med Mark 15:36. | Mark 15:36; Luk 23:36; Joh 19:29–30 |
+| paidagogos | παιδαγωγός | 3807 | förmyndare | proposed | παιδαγωγός återges förmyndare, i linje med Gal 3:24–25. Termen avser en vårdare som övervakade ett barn och skiljs från διδάσκαλος → lärare. | 1 Kor 4:15; Gal 3:24–25 |
 | paliggenesia | παλιγγενεσία | 3824 | pånyttfödelse | proposed | παλιγγενεσία återges pånyttfödelse i Matt 19:28. Termen avser förnyelsen av allt; FSB:s ’världen blir ny’ är en omskrivning. | Matt 19:28 |
 | parabole | παραβολή | 3850 | liknelse | approved | παραβολή återges ’liknelse’, inte det vagare ’jämförelse’ (jfr Luk 18:9). | Luk 18:1,9; Luk 19:11 |
 | paradeisos | παράδεισος | 3857 | paradiset | approved | Παράδεισος återges 'paradiset' om den saliga platsen efter döden i Luk 23:43. | Luk 23:43 |
