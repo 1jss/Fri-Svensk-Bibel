@@ -190,7 +190,7 @@ Antal poster: 358.
 | prophetes | προφήτης | 4396 | profet | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:8,19; Luk 13:28,33,34; Luk 16:16,17,29,31 |
 | proselytos | προσήλυτος | 4339 | proselyt | proposed | προσήλυτος återges proselyt, det vill säga en person som övergått till judendomen. FSB hade ’anhängare’ i Matt 23:15, vilket är för vagt. | Matt 23:15 |
 | proskyneo | προσκυνέω | 4352 | tillbe | approved | Kärnterm enligt språkguiden; återges 'tillbe'. | guide §4.1; Luk 4:7,8 |
-| prothesis | πρόθεσις | 4286 | skådebröd | approved | ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet. | Mark 2:26 |
+| prothesis | πρόθεσις | 4286 | skådebröd / avsikt | approved | ἄρτοι τῆς προθέσεως återges skådebröd, den vedertagna svenska termen för bröden som låg framför Herren i templet. I 2 Tim 1:9 betyder πρόθεσις 'avsikt' och återges 'avsikt'. | Mark 2:26; 2 Tim 1:9 |
 | protoklisia | πρωτοκλισία | 4411 | främsta plats | approved | πρωτοκλισία avser den främsta platsen vid bordet, närmast värden. Återges 'främsta plats' i Luk 14:7–8. | Luk 14:7–8 |
 | pseudochristos | ψευδόχριστος | 5580 | falsk kristus | approved | Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'. | Mark 13:22 |
 | pseudomartyreo | ψευδομαρτυρέω | 5576 | vittna falskt | approved | ψευδομαρτυρέω återges ’vittna falskt’ i budet, inte det allmänna ’ljuga’. | Luk 18:20 |
