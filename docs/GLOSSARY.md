@@ -60,7 +60,7 @@ Antal poster: 364.
 | danistes | δανιστής | 1157 | långivare | approved | Δανιστής återges långivare i liknelsen i Luk 7:41. | Luk 7:41 |
 | deipnon | δεῖπνον | 1173 | middag / festmåltid | approved | δεῖπνον avser kvällens huvudmåltid. Återges 'middag' i Luk 14:12,17,24 och 'festmiddag' i 14:16. | Luk 14:12,16–17,24 |
 | diabolos | διάβολος | 1228 | djävulen | approved | Återges 'djävulen' i Luk 4. | Luk 4:2,3,5,6,13 |
-| diakonos | διάκονος | 1249 | diakon | approved | Διάκονος återges 'diakon' som kyrkligt ämbete, bland annat i 1 Tim 3:8,12. Skiljs från δοῦλος, som återges 'slav' eller 'tjänare'. | 1 Tim 3:8,12; Rom 16:1; Fil 1:1 |
+| diakonos | διάκονος | 1249 | diakon | approved | Διάκονος återges 'diakon' som kyrkligt ämbete, bland annat i 1 Tim 3:8,12. Skiljs från δοῦλος, som återges 'slav' eller 'tjänare'. I Rom 13:4 återges διάκονος 'Guds tjänare' i allmän betydelse, inte som kyrkligt ämbete. | 1 Tim 3:8,12; Rom 16:1; Fil 1:1; Rom 13:4 |
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras. | guide §6; Luk 22:20; Gal 3:15–17 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38; Luk 19:39; Luk 21:7; Luk 22:11 |
@@ -90,7 +90,7 @@ Antal poster: 364.
 | eugenes | εὐγενής | 2104 | av förnäm börd | approved | Εὐγενής betyder 'välboren, av förnäm börd' och återges så i Luk 19:12. | Luk 19:12 |
 | eunouchos | εὐνοῦχος | 2135 | eunuck | proposed | Behålls som konkret term i Matt 19:12 (tre gånger). FSB:s omskrivning ’oförmögna att gifta sig’ ersätts med eunuck. | Matt 19:12 |
 | exodos | ἔξοδος | 1841 | uttåg | approved | ἔξοδος återges ’uttåg’ i Luk 9:31 för att bevara anspelningen på Israels uttåg ur Egypten. Kan också förstås som bortgång. | Luk 9:31 |
-| exousia | ἐξουσία | 1849 | fullmakt | approved | ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget. I Ef 2:2 återges ἐξουσία 'välde' i uttrycket 'luftens välde'. | Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1; Luk 19:17; Luk 20:2,8; Luk 22:53; Luk 23:7; Ef 2:2 |
+| exousia | ἐξουσία | 1849 | fullmakt / myndighet | approved | ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget. I Ef 2:2 återges ἐξουσία 'välde' i uttrycket 'luftens välde'. I Rom 13:1–3 återges ἐξουσία 'myndighet' om den statliga makten. | Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1; Luk 19:17; Luk 20:2,8; Luk 22:53; Luk 23:7; Ef 2:2; Rom 13:1–3 |
 | fatne | φάτνη | 5336 | krubba | approved | φάτνη betyder krubba eller foderbord, inte stall. Återges ’krubba’. | Luk 13:15 |
 | gazophylakion | γαζοφυλάκιον | 1049 | offerkista / offerkistorna | approved | γαζοφυλάκιον återges 'offerkistorna' i Luk 21:1 och Mark 12:41, i linje med FSB. Ordet kan avse tempelkassan eller kistorna där gåvor lades ner. | Mark 12:41; Luk 21:1 |
 | geenna | γέεννα | 1067 | Gehenna | approved | Gehenna behålls som egennamn och förklaras i not. Används som bild för förtappelsens plats. | Matt 5:22,29,30; 23:15,33; Mark 9:43,45,47 |
@@ -198,7 +198,7 @@ Antal poster: 364.
 | protoklisia | πρωτοκλισία | 4411 | främsta plats | approved | πρωτοκλισία avser den främsta platsen vid bordet, närmast värden. Återges 'främsta plats' i Luk 14:7–8. | Luk 14:7–8 |
 | pseudochristos | ψευδόχριστος | 5580 | falsk kristus | approved | Plural återges 'falska kristusar'. Ingen omskrivning till 'människor som påstår sig vara Kristus'. | Mark 13:22 |
 | pseudomartyreo | ψευδομαρτυρέω | 5576 | vittna falskt | approved | ψευδομαρτυρέω återges ’vittna falskt’ i budet, inte det allmänna ’ljuga’. | Luk 18:20 |
-| psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. I Luk 21:19 återges ψυχή som 'själar'; 'liv' är en möjlig alternativ läsning. | Matt 16:25–26; Luk 9:24; Luk 17:33; Luk 21:19 |
+| psyche | ψυχή | 5590 | liv / själ | approved | Kontextstyrt: liv i Matt 16:25 och själ i Matt 16:26. Grundordet kan betyda båda. I Luk 21:19 återges ψυχή som 'själar'; 'liv' är en möjlig alternativ läsning. I Rom 13:1 återges πᾶσα ψυχή 'alla människor'. | Matt 16:25–26; Luk 9:24; Luk 17:33; Luk 21:19; Rom 13:1 |
 | psychikos | ψυχικός | 5591 | själisk | approved | Återges 'själisk' i kontrast till andlig; avser det naturliga mänskliga livet utan Guds Ande. | Jak 3:15 |
 | pterygion | πτερύγιον | 4419 | avsats | approved | Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'. | Matt 4:5; Luk 4:9 |
 | pyretos | πυρετός | 4446 | feber | approved | Återges 'feber'. | Luk 4:38,39 |

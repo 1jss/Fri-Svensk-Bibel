@@ -865,6 +865,11 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>λόγον γὰρ συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον ποιήσει ὁ θεὸς ἐπὶ τῆς γῆς</READING>
  </NOTE>
+ <NOTE id="n45-013-009-01" book="45" chapter="13" verse="9" type="variant" status="proposed" anchor="Du ska inte begära">
+  <TEXT>Nestle 1904 har fyra bud: äktenskapsbrott, mord, stöld och begär. Andra handskrifter har också med 'Du ska inte vittna falskt' efter 'Du ska inte begära'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>Οὐ ψευδομαρτυρήσεις</READING>
+ </NOTE>
  <NOTE id="n48-003-015-01" book="48" chapter="3" verse="15" type="comment" status="proposed" anchor="testamente">
   <TEXT>Samma grekiska ord (διαθήκη) kan betyda både "förbund" och "testamente". Här återges det som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
