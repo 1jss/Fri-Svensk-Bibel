@@ -961,8 +961,11 @@
       "status": "self_checked"
     },
     "52:1": {
-      "date": "2026-12-06",
-      "status": "in_progress"
+      "date": "2026-12-09",
+      "fsb_sha256": "5b88beda84da5251dcb8492c7033ac86d42f434277ad3519ac84c5718bba950f",
+      "greek_sha256": "daf41d714fc8806e6c721aeb0c43b2e20364e788d55be240295c609616bf8d08",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
     },
     "57:1": {
       "date": "2026-12-06",
