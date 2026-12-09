@@ -132,7 +132,7 @@ Antal poster: 358.
 | lestes | λῃστής | 3027 | rövare | approved | λῃστής återges rövare, i linje med Matt 27:38 och 27:44. | Mark 15:27; Matt 27:38,44; Luk 19:46; Luk 22:52 |
 | lithoboleo | λιθοβολέω | 3036 | stena | approved | λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar. | Luk 13:34 |
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
-| makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. | Matt 5:3–11; Luk 23:29 |
+| makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig. | Matt 5:3–11; Luk 23:29; 1 Tim 1:11 |
 | makrothumeo | μακροθυμέω | 3114 | dröja / ha tålamod | proposed | μακροθυμέω kan betyda ’ha tålamod’ men också ’dröja’. I Luk 18:7 återges det som ’låta vänta länge’ eftersom liknelsens poäng är Guds dröjsmål; alternativet dokumenteras i not. | Luk 18:7 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. I Luk 16:9,11 används bestämd form ”den orättfärdige Mammon”; i 16:13 står ”Gud och Mammon”. | Matt 6:24; Luk 16:9,11,13 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58; Luk 17:22,24,26,30; Luk 19:10; Luk 22:22,48,69 |
