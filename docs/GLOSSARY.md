@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 358.
+Antal poster: 359.
 
 ## Termer
 
@@ -60,6 +60,7 @@ Antal poster: 358.
 | danistes | δανιστής | 1157 | långivare | approved | Δανιστής återges långivare i liknelsen i Luk 7:41. | Luk 7:41 |
 | deipnon | δεῖπνον | 1173 | middag / festmåltid | approved | δεῖπνον avser kvällens huvudmåltid. Återges 'middag' i Luk 14:12,17,24 och 'festmiddag' i 14:16. | Luk 14:12,16–17,24 |
 | diabolos | διάβολος | 1228 | djävulen | approved | Återges 'djävulen' i Luk 4. | Luk 4:2,3,5,6,13 |
+| diakonos | διάκονος | 1249 | diakon | approved | Διάκονος återges 'diakon' som kyrkligt ämbete, bland annat i 1 Tim 3:8,12. Skiljs från δοῦλος, som återges 'slav' eller 'tjänare'. | 1 Tim 3:8,12; Rom 16:1; Fil 1:1 |
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras. | guide §6; Luk 22:20; Gal 3:15–17 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38; Luk 19:39; Luk 21:7; Luk 22:11 |
@@ -77,8 +78,8 @@ Antal poster: 358.
 | eloi-sabaktani | Ἐλωῒ Ἐλωῒ λαμὰ σαβαχθανεί | 1682,2982,4518 | Eloi, Eloi, lema sabaktani | approved | Arameiska som Mark översätter: 'Min Gud, min Gud, varför har du övergett mig?' Translittereras 'Eloi, Eloi, lema sabaktani' och översätts i versen. | Mark 15:34 |
 | entole | ἐντολή | 1785 | bud | approved | Återges bud, inte uppmaning. | 1 Joh 3:22-24; Luk 23:56 |
 | epiousios | ἐπιούσιος | 1967 | daglig | approved | Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’. | Matt 6:11; Luk 11:3 |
-| episkope | ἐπισκοπή | 1984 | tillsyn / hemsökelse | approved | Ἐπισκοπή kan betyda 'besök, tillsyn' och rymmer både Guds nådefulla omsorg och hans dom. I Luk 19:44 återges 'den tid då Gud såg till dig'; se not. | Luk 19:44 |
-| episkopos | ἐπίσκοπος | 1985 | tillsyningsman | proposed | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman; används också om församlingens tillsyningsman. | 1 Pet 2:25 |
+| episkope | ἐπισκοπή | 1984 | tillsyn / hemsökelse | approved | Ἐπισκοπή kan betyda 'besök, tillsyn' och rymmer både Guds nådefulla omsorg och hans dom. I Luk 19:44 återges 'den tid då Gud såg till dig'; se not. I 1 Tim 3:1 om tillsynsämbetet. | Luk 19:44; 1 Tim 3:1 |
+| episkopos | ἐπίσκοπος | 1985 | tillsyningsman | approved | Term för ἐπίσκοπος. I 1 Pet 2:25 om Kristus som själarnas herde och tillsyningsman. Används också om församlingens tillsyningsman, bland annat i 1 Tim 3:1–2. | 1 Pet 2:25; 1 Tim 3:1–2; Apg 20:28; Fil 1:1 |
 | epistates | ἐπιστάτης | 1988 | Mästare | approved | Ἐπιστάτης återges Mästare som tilltal till Jesus i Luk 5:5 och skiljs från κύριος → Herre. | Luk 5:5; Luk 9:33,49; Luk 17:13 |
 | epitropos | ἐπίτροπος | 2012 | förvaltare | approved | Återges ’förvaltare’ i Luk 8:3 i stället för ’fogde’. Avser en förvaltare i Herodes hushåll. | Luk 8:3; Gal 4:2 |
 | ethnos | ἔθνος | 1484 | folk / hedningar | approved | ἔθνος återges kontextstyrt: 'nationer' om folk som reser sig mot folk (Luk 21:10), 'folk' om folken i allmänhet (Luk 21:24,25) och 'hedningarna' i förbindelsen 'hedningarnas tider' (Luk 21:24). | Luk 21:10,24,25 |
