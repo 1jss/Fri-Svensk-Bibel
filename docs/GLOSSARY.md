@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 365.
+Antal poster: 369.
 
 ## Termer
 
@@ -33,6 +33,7 @@ Antal poster: 365.
 | antidikos | ἀντίδικος | 476 | motpart | proposed | ἀντίδικος återges ’motpart’ (rättslig motståndare) i änkans talan (Luk 18:3). | Luk 18:3 |
 | apartismos | ἀπαρτισμός | 535 | fullbordan | approved | ἀπαρτισμός betyder fullbordande eller slutförande. I Luk 14:28 återges εἰς ἀπαρτισμόν 'att fullborda det'. | Luk 14:28 |
 | aphesis | ἄφεσις | 859 | frihet | approved | ἄφεσις betyder frigivning eller förlåtelse; i Luk 4:18 återges det ’frihet’ och i Luk 24:47 ’syndernas förlåtelse’. | Luk 4:18; Luk 24:47 |
+| apolytrosis | ἀπολύτρωσις | 629 | återlösning | approved | Ἀπολύτρωσις återges 'återlösning' i 1 Kor 1:30. FSB:s 'befrielse' ersätts för att bevara den teologiska termen. | 1 Kor 1:30 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
 | apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10; Luk 17:5; Luk 22:14 |
 | apotasso | ἀποτάσσω | 657 | ge upp / avstå från | approved | ἀποτάσσεται πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν betyder att ta farväl av eller avstå från allt man äger. Återges 'ger upp' i Luk 14:33. | Luk 14:33 |
@@ -52,6 +53,7 @@ Antal poster: 365.
 | biazomai | βιάζω | 971 | tränga sig in | proposed | βιάζω i Luk 16:16 återges ”tränger sig in”. Grundtexten kan också förstås som att riket utsätts för våld; se not. | Luk 16:16 |
 | bouleutes | βουλευτής | 1010 | rådsherre | approved | Βουλευτής avser medlem av rådet och återges 'rådsherre'. Skiljs från ἄρχων, 'ledare'. | Mark 15:43; Luk 23:50 |
 | charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. | guide §6; Luk 17:9 |
+| charisma | χάρισμα | 5486 | nådegåva | approved | Χάρισμα återges 'nådegåva' i 1 Kor 1:7, i linje med χάρις → nåd. Termen behålls där sammanhanget avser en andlig gåva. | 1 Kor 1:7 |
 | cholos | χωλός | 5560 | halt | approved | χωλός återges 'halt' i Luk 14:13,21. FSB växlade mellan halta och lama; här används halt genomgående. | Luk 14:13,21 |
 | chreopheiletes | χρεοφειλέτης | 5533 | gäldenär | approved | Χρεοφειλέτης återges gäldenär i liknelsen i Luk 7:41 och i Luk 16:5. | Luk 7:41; Luk 16:5 |
 | chrisma | χρῖσμα | 5545 | smörjelse | proposed | χρῖσμα återges smörjelse i 1 Joh 2:20 och 2:27. Bilden av smörjelsen behålls; ordet avser den andliga smörjelsen, inte en yttre ceremoni. | 1 Joh 2:20,27 |
@@ -97,6 +99,7 @@ Antal poster: 365.
 | georgos | γεωργός | 1092 | vingårdsman | approved | γεωργός återges ’vingårdsman’ i liknelsen om vingården (Luk 20:9–16), i stället för det mer allmänna ’odlare’. | Luk 20:9,10,14,16 |
 | grammateus | γραμματεύς | 1122 | skriftlärd | approved | Vedertagen term för de skriftlärda. | Luk 6:7; Luk 9:22; Luk 19:47; Luk 22:2,66; Luk 23:10 |
 | hades | ᾅδης | 86 | dödsriket | approved | ᾅδης återges dödsriket, i linje med FSB. | Matt 16:18; Luk 16:23 |
+| hagiasmos | ἁγιασμός | 38 | helgelse | approved | Ἁγιασμός återges 'helgelse' i 1 Kor 1:30, i linje med ἅγιος → helig. | 1 Kor 1:30 |
 | hagios | ἅγιος | 40 | helig | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:26 |
 | hamartia | ἁμαρτία | 266 | synd | approved | Kärnterm enligt språkguiden. | guide §6 |
 | hamartolos | ἁμαρτωλός | 268 | syndare | approved | Återges syndare, i linje med kärntermen synd. | Luk 6:32–34; 13:2; Luk 19:7 |
@@ -208,7 +211,7 @@ Antal poster: 365.
 | sindon | σινδών | 4616 | linneduk | approved | Σινδών avser en linneduk som användes vid begravning. Återges 'linneduk' i Luk 23:53. | Mark 15:46; Luk 23:53 |
 | siteutos | σιτευτός | 4618 | gödkalv | approved | σιτευτός betyder gödd, om djur som utfodrats för slakt. I frasen ὁ μόσχος ὁ σιτευτός återges 'gödkalven'. | Luk 15:23,27,30 |
 | skandalizo | σκανδαλίζω | 4624 | förleda | approved | Σκανδαλίζω återges 'förleda' i Luk 17:2, det vill säga leda någon till fall. 'Förföra' undviks eftersom det lätt får en sexuell innebörd. | Luk 17:2 |
-| skandalon | σκάνδαλον | 4625 | förförelse | proposed | Σκάνδαλον återges 'förförelse' i Luk 17:1. Grundbetydelsen är snubbelsten eller det som leder till fall. | Luk 17:1 |
+| skandalon | σκάνδαλον | 4625 | stötesten / förförelse | approved | Σκάνδαλον återges 'stötesten' när bilden är snubbelstenen, som i 1 Kor 1:23 och Rom 16:17, och 'förförelse' i Luk 17:1 där det avser det som leder till fall. | Luk 17:1; Rom 16:17; 1 Kor 1:23 |
 | skene | σκηνή | 4633 | hydda | proposed | σκηνή betyder ”tält” eller ”hydda”. I Luk 16:9 återges ”eviga hyddor” om den saliga tillvaron. | Luk 16:9 |
 | sophroneo | σωφρονέω | 4993 | vid sina sinnen | approved | Återger σωφρονοῦντα 'vid sina sinnen', det vill säga återställd och klar i sinnet. | Mark 5:15; Luk 8:35 |
 | soter | σωτήρ | 4990 | Frälsare | proposed | Titel för Jesus. Återges Frälsare i linje med σωτηρία → frälsning och σῴζω → frälsa. | guide §6; Luk 2:11 |
@@ -344,6 +347,7 @@ Antal poster: 365.
 | simon | Σίμων | 4613 | Simon | approved | Etablerad svensk form för Σίμων. Avser Simon Petrus i Luk 4:38 och 5:3–10, Simon Seloten i Luk 6:15 och fariséen som bjuder in Jesus i Luk 7:40. | Luk 4:38; Luk 5:3,5,8,10; Luk 6:14–15; Luk 7:40,43; Luk 22:31; Luk 23:26 |
 | sion | Σιών | 4622 | Sion | approved | Etablerad svensk form. | guide §7 |
 | sodom | Σόδομα | 4670 | Sodom | approved | Etablerad svensk form; används i Matt 10:15 och 11:23–24. | guide §7; Matt 10:15; 11:23–24; Luk 17:29 |
+| stefanas | Στεφανᾶς | 4734 | Stefanas | approved | Etablerad svensk form för Στεφανᾶς. FSB har felaktigt 'Stefan' i 1 Kor 1:16; formen normaliseras till Stefanas. | 1 Kor 1:16; 1 Kor 16:15,17 |
 | susanna | Σουσάννα | 4677 | Susanna | approved | Etablerad svensk form för Σουσάννα. | Luk 8:3 |
 | syrofoinikissa | Συροφοινίκισσα | 4949 | syrofeniciska | approved | Syrofeniciska, det vill säga från Syrien-Fenicien. Namnet behålls i texten. | Mark 7:26 |
 | syros | Σύρος | 4948 | syrier | approved | Σύρος återges 'från Syrien' i Luk 4:27. | Luk 4:27 |

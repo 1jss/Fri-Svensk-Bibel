@@ -283,7 +283,7 @@ lot	name	Λώτ	3091	Lot	approved	Etablerad svensk form för Λώτ. Genitiv skr
 samaria	name	Σαμάρεια	4540	Samarien	approved	Etablerad svensk bestämd form för regionen Σαμάρεια; skiljs från Σαμαρίτης → samaritan.	Luk 17:11
 sykaminos	term	συκάμινος	4807	mullbärsträd	approved	Συκάμινος återges 'mullbärsträd' (svart mullbärsfikon) i Luk 17:6. Det sammansatta 'mullbärsfikonträd' undviks.	Luk 17:6
 skandalizo	term	σκανδαλίζω	4624	förleda	approved	Σκανδαλίζω återges 'förleda' i Luk 17:2, det vill säga leda någon till fall. 'Förföra' undviks eftersom det lätt får en sexuell innebörd.	Luk 17:2
-skandalon	term	σκάνδαλον	4625	förförelse	proposed	Σκάνδαλον återges 'förförelse' i Luk 17:1. Grundbetydelsen är snubbelsten eller det som leder till fall.	Luk 17:1
+skandalon	term	σκάνδαλον	4625	stötesten / förförelse	approved	Σκάνδαλον återges 'stötesten' när bilden är snubbelstenen, som i 1 Kor 1:23 och Rom 16:17, och 'förförelse' i Luk 17:1 där det avser det som leder till fall.	Luk 17:1; Rom 16:17; 1 Kor 1:23
 aetos	term	ἀετός	105	rovfågel / örn	proposed	Ἀετός betyder 'örn' men används i bilden om rovfåglar kring ett kadaver. I Luk 17:37 återges pluralis 'rovfåglar'; 'örnar' är en möjlig mer ordagrann läsning.	Luk 17:37
 achreios	term	ἀχρεῖος	888	oduglig	proposed	Ἀχρεῖος betyder 'värdelös, oduglig' och återges 'oduglig' i Luk 17:10, inte det förmildrande 'bara'.	Luk 17:10
 parateresis	term	παρατήρησις	3907	iakttagelse	proposed	Παρατήρησις betyder 'iakttagelse' och återges i Luk 17:20 som 'på ett sätt som kan iakttas'. Möjlig tolkning är också 'med yttre tecken'.	Luk 17:20
@@ -364,3 +364,7 @@ hilasterion	term	ἱλαστήριον	2435	försoningsoffer	proposed	ἱλασ�
 dikaiosis	term	δικαίωσις	1347	rättfärdiggörelse	proposed	δικαίωσις återges rättfärdiggörelse i Rom 4:25, i linje med δικαιόω (rättfärdig, göra rättfärdig) och δικαιοσύνη (rättfärdighet). Termen betecknar Guds frikännande dom, inte en moralisk förbättring.	Rom 4:25; Rom 5:18
 huiothesia	term	υἱοθεσία	5206	barnaskap	approved	Återges 'barnaskap' (Rom 8:15, 8:23; 9:4). FSB:s 'barnslighet' och 'känsla av barnslighet' är missvisande; termen betyder adoption som barn/son. 'Sonskap' undviks för konsekvens med FSB och 1917.	guide §6; Rom 8:15, 8:23; Rom 9:4
 junia	name	Ἰουνία	2458	Junia	approved	Grekiskan i Nestle 1904 har Ἰουνίαν, femininformen Junia. Namnet återges Junia, inte det maskulina Junias som vissa utgåvor och översättningar använder.	Rom 16:7
+charisma	term	χάρισμα	5486	nådegåva	approved	Χάρισμα återges 'nådegåva' i 1 Kor 1:7, i linje med χάρις → nåd. Termen behålls där sammanhanget avser en andlig gåva.	1 Kor 1:7
+apolytrosis	term	ἀπολύτρωσις	629	återlösning	approved	Ἀπολύτρωσις återges 'återlösning' i 1 Kor 1:30. FSB:s 'befrielse' ersätts för att bevara den teologiska termen.	1 Kor 1:30
+hagiasmos	term	ἁγιασμός	38	helgelse	approved	Ἁγιασμός återges 'helgelse' i 1 Kor 1:30, i linje med ἅγιος → helig.	1 Kor 1:30
+stefanas	name	Στεφανᾶς	4734	Stefanas	approved	Etablerad svensk form för Στεφανᾶς. FSB har felaktigt 'Stefan' i 1 Kor 1:16; formen normaliseras till Stefanas.	1 Kor 1:16; 1 Kor 16:15,17
