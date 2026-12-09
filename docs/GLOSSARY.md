@@ -39,7 +39,7 @@ Antal poster: 358.
 | archiereus | ἀρχιερεύς | 749 | överstepräst | approved | Projektets form för ἀρχιερεύς, både singular och plural. | Luk 22:2,4,50,52,54,66 |
 | archisynagogos | ἀρχισυνάγωγος | 752 | synagogföreståndare | approved | Ledare för en synagoga. Återges 'synagogföreståndare'. | Mark 5:22,35,36,38; Luk 13:14 |
 | architelones | ἀρχιτελώνης | 754 | chef för tulltjänstemännen | approved | Ἀρχιτελώνης återges 'chef för tulltjänstemännen' i Luk 19:2. Jämför τελώνης → tulltjänsteman. | Luk 19:2; jfr Luk 5:27 |
-| archon | ἄρχων | 758 | ledare | approved | Ἄρχων återges 'ledare' i Luk 23:13 och 23:35. Skiljs från βουλευτής, som återges 'rådsherre'. | Luk 23:13,35 |
+| archon | ἄρχων | 758 | ledare | approved | Ἄρχων återges 'ledare' i Luk 23:13 och 23:35. Skiljs från βουλευτής, som återges 'rådsherre'. I Ef 2:2 återges ἄρχων 'härskare' om den kosmiska härskaren över luftens välde. | Luk 23:13,35; Ef 2:2 |
 | arete | ἀρετή | 703 | dygd / härliga gärningar | proposed | Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk. | 1 Pet 2:9; 2 Pet 1:3,5 |
 | ariston | ἄριστον | 712 | lunch | approved | ἄριστον avser dagens måltid vid middagstid och skiljs från δεῖπνον, kvällens huvudmåltid. Återges 'lunch' i Luk 14:12. | Luk 14:12 |
 | asiatark | Ἀσιάρχης | 775 | asiatark | proposed | Titel för inflytelserika män i provinsen Asien. Behålls i texten och förklaras i not. | Apg 19:31 |
@@ -88,7 +88,7 @@ Antal poster: 358.
 | eugenes | εὐγενής | 2104 | av förnäm börd | approved | Εὐγενής betyder 'välboren, av förnäm börd' och återges så i Luk 19:12. | Luk 19:12 |
 | eunouchos | εὐνοῦχος | 2135 | eunuck | proposed | Behålls som konkret term i Matt 19:12 (tre gånger). FSB:s omskrivning ’oförmögna att gifta sig’ ersätts med eunuck. | Matt 19:12 |
 | exodos | ἔξοδος | 1841 | uttåg | approved | ἔξοδος återges ’uttåg’ i Luk 9:31 för att bevara anspelningen på Israels uttåg ur Egypten. Kan också förstås som bortgång. | Luk 9:31 |
-| exousia | ἐξουσία | 1849 | fullmakt | approved | ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget. | Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1; Luk 19:17; Luk 20:2,8; Luk 22:53; Luk 23:7 |
+| exousia | ἐξουσία | 1849 | fullmakt | approved | ἐξουσία återges fullmakt i Mark 11:28–33. I Luk 4:6 återges det 'makt' och i 4:32,36 'auktoritet' efter sammanhanget. I Ef 2:2 återges ἐξουσία 'välde' i uttrycket 'luftens välde'. | Mark 11:28,29,33; Luk 4:6,32,36; Luk 9:1; Luk 19:17; Luk 20:2,8; Luk 22:53; Luk 23:7; Ef 2:2 |
 | fatne | φάτνη | 5336 | krubba | approved | φάτνη betyder krubba eller foderbord, inte stall. Återges ’krubba’. | Luk 13:15 |
 | gazophylakion | γαζοφυλάκιον | 1049 | offerkista / offerkistorna | approved | γαζοφυλάκιον återges 'offerkistorna' i Luk 21:1 och Mark 12:41, i linje med FSB. Ordet kan avse tempelkassan eller kistorna där gåvor lades ner. | Mark 12:41; Luk 21:1 |
 | geenna | γέεννα | 1067 | Gehenna | approved | Gehenna behålls som egennamn och förklaras i not. Används som bild för förtappelsens plats. | Matt 5:22,29,30; 23:15,33; Mark 9:43,45,47 |
@@ -173,7 +173,7 @@ Antal poster: 358.
 | pascha | πάσχα | 3957 | påsk | approved | πάσχα återges påsk som högtidsnamn (22:1), påskmåltid när måltiden avses (22:8,11,13,15) och påsklamm när lammet avses (22:7). | Luk 22:1,7,8,11,13,15 |
 | philargyros | φιλάργυρος | 5366 | penningkär | proposed | φιλάργυρος återges ”penningkär” i Luk 16:14. | Luk 16:14 |
 | phoros | φόρος | 5411 | skatt | approved | Φόρος avser skatt eller tribut till kejsaren och återges 'skatt' i Luk 23:2. | Luk 23:2; Rom 13:6–7 |
-| phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. | Luk 14:23 |
+| phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. I Ef 2:14 ingår φραγμός i μεσότοιχον τοῦ φραγμοῦ, som återges 'den mur som skilde oss'. | Luk 14:23; Ef 2:14 |
 | pistos | πιστός | 4103 | trogen | approved | πιστός återges ”trogen” i Luk 16:10–12. πιστεύω i 16:11 återges ”anförtro”. | Luk 16:10,11,12; Luk 19:17 |
 | pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
 | polos | πῶλος | 4454 | åsneföl | approved | Πῶλος återges 'åsneföl' i Luk 19:30–35. Ordet betyder ungt djur, föl, och avser här en ungåsna. | Luk 19:30,33,35 |
