@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 364.
+Antal poster: 365.
 
 ## Termer
 
@@ -232,6 +232,7 @@ Antal poster: 364.
 | tetrark | τετραάρχης | 5076 | tetrark | approved | Historisk titel för en fjärdedelsfurste. Återges tetrark. | Matt 14:1; Luk 9:7 |
 | thlipsis | θλῖψις | 2347 | nöd | approved | Återges 'nöd' i Mark 13:19 och 13:24. Termen hålls samlad i stället för att växla med 'lidande'. | Mark 13:19,13:24 |
 | trapeza | τράπεζα | 5132 | bank | approved | Τράπεζα betyder egentligen 'bord' och används om bank- eller växlerbord. I Luk 19:23 återges det 'bank'. | Luk 19:23 |
+| uiothesia | υἱοθεσία | 5206 | sonskap | proposed | Υἱοθεσία återges 'sonskap' i Rom 9:4. Termen betyder antagande som son och avser här Israels särställning som Guds folk. | Rom 9:4 |
 | zelotes | ζηλωτής | 2207 | Seloten | approved | Bynamn för Simon; återges Seloten enligt etablerat svenskt bruk. | Luk 6:15 |
 
 ## Namn
