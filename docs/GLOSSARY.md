@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 363.
+Antal poster: 364.
 
 ## Termer
 
@@ -108,6 +108,7 @@ Antal poster: 363.
 | hieron | ἱερόν | 2411 | tempel | approved | ἱερόν återges 'tempel' i Luk 4:9. ἱερόν återges 'tempel' (Luk 4:9; 21:5,37,38). | Luk 4:9; Luk 19:45,47; Luk 21:5,37,38; Luk 22:53 |
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
 | hilasterion | ἱλαστήριον | 2435 | försoningsoffer | proposed | ἱλαστήριον återges ’försoningsoffer’ i Rom 3:25. Ordet kan också syfta på nådastolen i templet, vilket förklaras i en not. | Rom 3:25 |
+| huiothesia | υἱοθεσία | 5206 | barnaskap | approved | Återges 'barnaskap' (Rom 8:15, 8:23). FSB:s 'barnslighet' och 'känsla av barnslighet' är missvisande; termen betyder adoption som barn/son. | guide §6; Rom 8:15, 8:23 |
 | hupopiazo | ὑπωπιάζω | 5299 | slita ut | proposed | ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not. | Luk 18:5 |
 | hupsoo | ὑψόω | 5312 | upphöja | approved | ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | hydropsikos | ὑδρωπικός | 5203 | ödem | approved | ὑδρωπικός betyder 'som har ödem' (vattusot). Återges 'ödem' i Luk 14:2; den äldre termen vattusot används inte i texten. | Luk 14:2 |
