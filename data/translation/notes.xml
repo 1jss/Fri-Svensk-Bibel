@@ -933,6 +933,11 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>Χριστόν</READING>
  </NOTE>
+ <NOTE id="n46-013-003-01" book="46" chapter="13" verse="3" type="variant" status="proposed" anchor="brännas">
+  <TEXT>Nestle 1904 har 'brännas'. En del handskrifter har 'berömma mig'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>καυχήσωμαι</READING>
+ </NOTE>
  <NOTE id="n48-003-015-01" book="48" chapter="3" verse="15" type="comment" status="proposed" anchor="testamente">
   <TEXT>Samma grekiska ord (διαθήκη) kan betyda både "förbund" och "testamente". Här återges det som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
