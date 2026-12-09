@@ -132,7 +132,7 @@ Antal poster: 358.
 | lestes | λῃστής | 3027 | rövare | approved | λῃστής återges rövare, i linje med Matt 27:38 och 27:44. | Mark 15:27; Matt 27:38,44; Luk 19:46; Luk 22:52 |
 | lithoboleo | λιθοβολέω | 3036 | stena | approved | λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar. | Luk 13:34 |
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
-| makarios | μακάριος | 3107 | lycklig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig. | Matt 5:3–11; Luk 23:29; 1 Tim 1:11 |
+| makarios | μακάριος | 3107 | lycklig / salig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig. | Matt 5:3–11; Luk 23:29; 1 Tim 1:11; 1 Tim 6:15 |
 | makrothumeo | μακροθυμέω | 3114 | dröja / ha tålamod | proposed | μακροθυμέω kan betyda ’ha tålamod’ men också ’dröja’. I Luk 18:7 återges det som ’låta vänta länge’ eftersom liknelsens poäng är Guds dröjsmål; alternativet dokumenteras i not. | Luk 18:7 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. I Luk 16:9,11 används bestämd form ”den orättfärdige Mammon”; i 16:13 står ”Gud och Mammon”. | Matt 6:24; Luk 16:9,11,13 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58; Luk 17:22,24,26,30; Luk 19:10; Luk 22:22,48,69 |
@@ -174,7 +174,7 @@ Antal poster: 358.
 | philargyros | φιλάργυρος | 5366 | penningkär | proposed | φιλάργυρος återges ”penningkär” i Luk 16:14. | Luk 16:14 |
 | phoros | φόρος | 5411 | skatt | approved | Φόρος avser skatt eller tribut till kejsaren och återges 'skatt' i Luk 23:2. | Luk 23:2; Rom 13:6–7 |
 | phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. I Ef 2:14 ingår φραγμός i μεσότοιχον τοῦ φραγμοῦ, som återges 'den mur som skilde oss'. | Luk 14:23; Ef 2:14 |
-| pistos | πιστός | 4103 | trogen | approved | πιστός återges ”trogen” i Luk 16:10–12. πιστεύω i 16:11 återges ”anförtro”. | Luk 16:10,11,12; Luk 19:17 |
+| pistos | πιστός | 4103 | trogen / troende | approved | πιστός återges ”trogen” i Luk 16:10–12. πιστεύω i 16:11 återges ”anförtro”. Som beteckning på personer som tror återges πιστός ”troende” (1 Tim 6:2). | Luk 16:10,11,12; Luk 19:17; 1 Tim 6:2 |
 | pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
 | polos | πῶλος | 4454 | åsneföl | approved | Πῶλος återges 'åsneföl' i Luk 19:30–35. Ordet betyder ungt djur, föl, och avser här en ungåsna. | Luk 19:30,33,35 |
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19; Luk 19:22 |
