@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 361.
+Antal poster: 362.
 
 ## Termer
 
@@ -65,6 +65,7 @@ Antal poster: 361.
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras. | guide §6; Luk 22:20; Gal 3:15–17 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38; Luk 19:39; Luk 21:7; Luk 22:11 |
 | dikaioo | δικαιόω | 1344 | rättfärdig (göra rättfärdig) | approved | δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom. | Luk 18:14 |
+| dikaiosis | δικαίωσις | 1347 | rättfärdiggörelse | proposed | δικαίωσις återges rättfärdiggörelse i Rom 4:25, i linje med δικαιόω (rättfärdig, göra rättfärdig) och δικαιοσύνη (rättfärdighet). Termen betecknar Guds frikännande dom, inte en moralisk förbättring. | Rom 4:25; Rom 5:18 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doche | δοχή | 1403 | fest | approved | δοχή avser ett gästabud eller en festmåltid. Återges 'fest' i Luk 14:13. | Luk 14:13 |
 | doule | δούλη | 1399 | tjänarinna | approved | Kvinnlig motsvarighet till doulos. Återges som tjänarinna, inte tjänare. | Luk 1:38,48 |
