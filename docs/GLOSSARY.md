@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 370.
+Antal poster: 372.
 
 ## Termer
 
@@ -43,6 +43,7 @@ Antal poster: 370.
 | archon | ἄρχων | 758 | ledare | approved | Ἄρχων återges 'ledare' i Luk 23:13 och 23:35. Skiljs från βουλευτής, som återges 'rådsherre'. I Ef 2:2 återges ἄρχων 'härskare' om den kosmiska härskaren över luftens välde. | Luk 23:13,35; Ef 2:2 |
 | arete | ἀρετή | 703 | dygd / härliga gärningar | proposed | Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk. | 1 Pet 2:9; 2 Pet 1:3,5 |
 | ariston | ἄριστον | 712 | lunch | approved | ἄριστον avser dagens måltid vid middagstid och skiljs från δεῖπνον, kvällens huvudmåltid. Återges 'lunch' i Luk 14:12. | Luk 14:12 |
+| arsenokoites | ἀρσενοκοίτης | 733 | män som har sex med män | proposed | Återges 'män som har sex med män' i 1 Kor 6:9 och 1 Tim 1:10. | 1 Kor 6:9; 1 Tim 1:10 |
 | asiatark | Ἀσιάρχης | 775 | asiatark | proposed | Titel för inflytelserika män i provinsen Asien. Behålls i texten och förklaras i not. | Apg 19:31 |
 | askos | ἀσκός | 779 | skinnpåse | approved | ἀσκός återges skinnpåse, inte flaska, för att behålla bilden av lädersäckar för vin. | Luk 5:37,38 |
 | azymos | ἄζυμος | 106 | osyrat bröd | approved | τὰ ἄζυμα återges det osyrade brödet och ἑορτὴ τῶν ἀζύμων det osyrade brödets högtid. | Luk 22:1,7 |
@@ -141,6 +142,7 @@ Antal poster: 370.
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
 | makarios | μακάριος | 3107 | lycklig / salig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig. | Matt 5:3–11; Luk 23:29; 1 Tim 1:11; 1 Tim 6:15 |
 | makrothumeo | μακροθυμέω | 3114 | dröja / ha tålamod | proposed | μακροθυμέω kan betyda ’ha tålamod’ men också ’dröja’. I Luk 18:7 återges det som ’låta vänta länge’ eftersom liknelsens poäng är Guds dröjsmål; alternativet dokumenteras i not. | Luk 18:7 |
+| malakos | μαλακός | 3120 | de som låter sig brukas som kvinnor | proposed | I listor över sexuella synder avser ordet den passive parten i sexuellt umgänge mellan män. Återges i 1 Kor 6:9 med 'de som låter sig brukas som kvinnor'. | 1 Kor 6:9 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. I Luk 16:9,11 används bestämd form ”den orättfärdige Mammon”; i 16:13 står ”Gud och Mammon”. | Matt 6:24; Luk 16:9,11,13 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58; Luk 17:22,24,26,30; Luk 19:10; Luk 22:22,48,69 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:14,18,40,43,54; Luk 16:1; Luk 17:1,22; Luk 19:29,37,39; Luk 22:11,39,45 |
