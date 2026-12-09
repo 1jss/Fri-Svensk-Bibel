@@ -865,6 +865,15 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>λόγον γὰρ συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον ποιήσει ὁ θεὸς ἐπὶ τῆς γῆς</READING>
  </NOTE>
+ <NOTE id="n45-011-006-01" book="45" chapter="11" verse="6" type="variant" status="proposed" anchor="av gärningar">
+  <TEXT>Nestle 1904 har den korta formen. Andra handskrifter tillägger: 'Men om det är av gärningar, är det inte längre nåd, för då är gärningen inte längre gärning.'</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>εἰ δὲ ἐξ ἔργων, οὐκέτι ἐστὶν χάρις, ἐπεὶ τὸ ἔργον οὐκέτι ἐστὶν ἔργον</READING>
+ </NOTE>
+ <NOTE id="n45-011-016-01" book="45" chapter="11" verse="16" type="culture" status="proposed" anchor="det första av degen">
+  <TEXT>Bilden kommer från offerlagen: en första portion av degen gavs åt Gud och helgade därmed hela degen (4 Mos 15:20–21).</TEXT>
+  <SOURCE>4 Mos 15:20–21</SOURCE>
+ </NOTE>
  <NOTE id="n48-003-015-01" book="48" chapter="3" verse="15" type="comment" status="proposed" anchor="testamente">
   <TEXT>Samma grekiska ord (διαθήκη) kan betyda både "förbund" och "testamente". Här återges det som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
