@@ -112,7 +112,7 @@ Antal poster: 370.
 | hilasmos | ἱλασμός | 2434 | försoning | proposed | ἱλασμός återges försoning i 1 Joh 2:2 och 4:10. Grundordet betonar soning och avvärjande av vrede; samma svenska term används som för καταλλαγή. | 1 Joh 2:2; 4:10 |
 | hilasterion | ἱλαστήριον | 2435 | försoningsoffer | proposed | ἱλαστήριον återges ’försoningsoffer’ i Rom 3:25. Ordet kan också syfta på nådastolen i templet, vilket förklaras i en not. | Rom 3:25 |
 | huiothesia | υἱοθεσία | 5206 | barnaskap | approved | Återges 'barnaskap' (Rom 8:15, 8:23; 9:4). FSB:s 'barnslighet' och 'känsla av barnslighet' är missvisande; termen betyder adoption som barn/son. 'Sonskap' undviks för konsekvens med FSB och 1917. | guide §6; Rom 8:15, 8:23; Rom 9:4 |
-| hupopiazo | ὑπωπιάζω | 5299 | slita ut | proposed | ὑπωπιάζω betyder ordagrant ’slå under ögat’ och bildligt ’slita ut’. I Luk 18:5 återges den bildliga betydelsen; ordleken dokumenteras i not. | Luk 18:5 |
+| hupopiazo | ὑπωπιάζω | 5299 | slita ut / tukta | proposed | ὑπωπιάζω betyder ordagrant 'slå under ögat' och bildligt 'slita ut' eller 'tukta'. I Luk 18:5 återges den bildliga betydelsen 'slita ut'; i 1 Kor 9:27 återges den 'tukta' om kroppens disciplinering. Ordleken i Luk 18:5 dokumenteras i not. | Luk 18:5; 1 Kor 9:27 |
 | hupsoo | ὑψόω | 5312 | upphöja | approved | ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | hydropsikos | ὑδρωπικός | 5203 | ödem | approved | ὑδρωπικός betyder 'som har ödem' (vattusot). Återges 'ödem' i Luk 14:2; den äldre termen vattusot används inte i texten. | Luk 14:2 |
 | hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35; Luk 19:38 |
