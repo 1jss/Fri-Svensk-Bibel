@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 377.
+Antal poster: 380.
 
 ## Termer
 
@@ -149,6 +149,7 @@ Antal poster: 377.
 | malakos | μαλακός | 3120 | de som låter sig brukas som kvinnor | proposed | I listor över sexuella synder avser ordet den passive parten i sexuellt umgänge mellan män. Återges i 1 Kor 6:9 med 'de som låter sig brukas som kvinnor'. | 1 Kor 6:9 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. I Luk 16:9,11 används bestämd form ”den orättfärdige Mammon”; i 16:13 står ”Gud och Mammon”. | Matt 6:24; Luk 16:9,11,13 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58; Luk 17:22,24,26,30; Luk 19:10; Luk 22:22,48,69 |
+| maranata | μαρὰν ἀθά | 3134 | Maranata | approved | Arameisk bön som betyder 'Vår Herre, kom!'. Återges Maranata och förklaras i texten. FSB hade den felaktiga formen 'Marana, ta!'. | 1 Kor 16:22 |
 | mathetes | μαθητής | 3101 | lärjunge | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:14,18,40,43,54; Luk 16:1; Luk 17:1,22; Luk 19:29,37,39; Luk 22:11,39,45 |
 | metanoia | μετάνοια | 3341 | omvändelse | approved | Kärnterm enligt språkguiden. | guide §6 |
 | metoikesia | μετοικεσία | 3350 | deportation | approved | Tvångsförflyttning. I Matt 1 om deportationen till Babylon, konsekvent i 1:11, 1:12 och 1:17. | Matt 1:11,Matt 1:12,Matt 1:17 |
@@ -252,6 +253,7 @@ Antal poster: 377.
 | abel | Ἅβελ | 6 | Abel | approved | Etablerad svensk form. | Luk 11:51 |
 | abiathar | Ἀβιαθάρ | 8 | Abjatar | approved | Etablerad svensk form för Ἀβιαθάρ. Grundtexten har Abjatar även om 1 Sam 21:1–6 anger Ahimelek som överstepräst. | Mark 2:26 |
 | abraham | Ἀβραάμ | 11 | Abraham | approved | Etablerad svensk form. | Luk 13:16,28; Luk 16:22,23,24,25,27,29,30; Luk 19:9 |
+| akvila | Ἀκύλας | 207 | Akvila | approved | Etablerad svensk form för Ἀκύλας; samma form som i Apg 18. FSB har Akvila. | 1 Kor 16:19; Apg 18:2,18,26 |
 | alfeus | Ἁλφαῖος | 256 | Alfeus | approved | Etablerad svensk form; Jakob, Alfeus son. | Luk 6:15 |
 | andreas | Ἀνδρέας | 406 | Andreas | approved | Etablerad svensk form. | Luk 6:14 |
 | annas | Ἄννας | 452 | Annas | approved | Etablerad svensk form för Ἄννας. FSB hade felaktigt 'Hanna' i Apg 4:6. | Apg 4:6 |
@@ -338,6 +340,7 @@ Antal poster: 377.
 | paulus | Παῦλος | 3972 | Paulus | approved | Etablerad svensk form. | guide §7 |
 | petrus | Πέτρος | 4074 | Petrus | approved | Etablerad svensk form. | guide §7; Luk 22:8,54,55,56,57,58,59,60,61 |
 | pilatus | Πιλᾶτος | 4091 | Pilatus | approved | Etablerad svensk form. | Luk 13:1; Luk 23:1–4,6,11–16,20,24,25,52 |
+| priska | Πρίσκα | 4251 | Priska | approved | Nestle 1904 har Πρίσκα i 1 Kor 16:19 (strongs 4251); formen Priska behålls i stället för Priscilla. FSB har Priska. | 1 Kor 16:19; Rom 16:3; 2 Tim 4:19 |
 | rahab | Ῥαχάβ | 4477 | Rahab | approved | Etablerad svensk form; FSB hade Rakab i Matt 1:5. | guide §7; Matt 1:5 |
 | saddoukaios | Σαδδουκαῖος | 4523 | sadducé | approved | Σαδδουκαῖος återges ’sadducé’, gruppen som ’sadducéer’. Etablerad svensk form. | Luk 20:27; Matt 22:23 |
 | salomo | Σολομών | 4672 | Salomo | approved | Etablerad svensk form. | Matt 6:29; Luk 11:31 |
