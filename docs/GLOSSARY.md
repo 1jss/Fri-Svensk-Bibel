@@ -253,7 +253,7 @@ Antal poster: 358.
 | dalmanuta | Δαλμανουθά | 1148 | Dalmanuta | approved | Platsen är okänd och namnet är en hapax i NT. Formen följer Nestle 1904 och FSB. | Mark 8:10 |
 | david | Δαυείδ | 1138 | David | approved | Etablerad svensk form. | Luk 6:3–4 |
 | dekapolis | Δεκάπολις | 1179 | Dekapolis | approved | Område med tio städer öster om Jordan och Galileiska sjön. Namnet behålls i texten och förklaras inte där. | Mark 5:20; Mark 7:31; Matt 4:25 |
-| efesos | Ἔφεσος | 2181 | Efesos | proposed | Etablerad modern svensk form. FSB växlar mellan Efesus och Efesos; normaliseras till Efesos. | Apg 19 |
+| efesos | Ἔφεσος | 2181 | Efesos | approved | Etablerad modern svensk form. FSB växlar mellan Efesus och Efesos; normaliseras till Efesos. | Apg 19 |
 | elaion-oros | ὄρος τῶν Ἐλαιῶν | 3735,1636 | Oljeberget | approved | Ὄρος τῶν Ἐλαιῶν återges 'Oljeberget'. | Luk 19:29,37; Luk 21:37; Luk 22:39 |
 | elia | Ἠλίας | 2243 | Elias | approved | Etablerad svensk nytestamentlig form av Ἠλίας; GT-profetens namn återges Elia. | guide §7; Matt 11:14; Luk 9:8,19,30,33 |
 | elisa | Ἐλισαῖος | 1666 | Elisa | approved | GT-profetens namn; etablerad svensk form. | Luk 4:27 |
