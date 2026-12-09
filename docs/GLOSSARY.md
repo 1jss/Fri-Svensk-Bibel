@@ -61,7 +61,7 @@ Antal poster: 358.
 | deipnon | δεῖπνον | 1173 | middag / festmåltid | approved | δεῖπνον avser kvällens huvudmåltid. Återges 'middag' i Luk 14:12,17,24 och 'festmiddag' i 14:16. | Luk 14:12,16–17,24 |
 | diabolos | διάβολος | 1228 | djävulen | approved | Återges 'djävulen' i Luk 4. | Luk 4:2,3,5,6,13 |
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
-| diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. | guide §6; Luk 22:20 |
+| diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras. | guide §6; Luk 22:20; Gal 3:15–17 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38; Luk 19:39; Luk 21:7; Luk 22:11 |
 | dikaioo | δικαιόω | 1344 | rättfärdig (göra rättfärdig) | approved | δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom. | Luk 18:14 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
