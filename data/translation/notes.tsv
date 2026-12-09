@@ -233,3 +233,6 @@ n59-004-005-01	59	4	5	comment	Den Ande som han har låtit bo i oss	Grekiskan är
 n45-001-014-01	45	1	14	culture	barbarer	Barbarer var grekernas benämning på folk som inte talade grekiska.			proposed
 n45-003-025-01	45	3	25	comment	försoningsoffer	”Försoningsoffer” återger grekiskans ἱλαστήριον, som också kan syfta på nådastolen i templet.	Nestle 1904		proposed
 n45-005-001-01	45	5	1	variant	låt oss ha	Nestle 1904 läser ἔχωμεν, 'låt oss ha'. Andra handskrifter har ἔχομεν, 'vi har'.	Nestle 1904	ἔχομεν	proposed
+n45-008-002-01	45	8	2	variant	dig	Nestle 1904 läser σε, 'dig'. Andra handskrifter har με, 'mig'.	Nestle 1904	με	proposed
+n45-008-003-01	45	8	3	comment	för syndens skull	Grekiskans καὶ περὶ ἁμαρτίας kan också förstås som 'som ett offer för synd'.	Nestle 1904		proposed
+n45-008-028-01	45	8	28	variant	allt samverkar	Nestle 1904 läser πάντα συνεργεῖ, 'allt samverkar'. Andra handskrifter har ὁ θεὸς πάντα συνεργεῖ, 'Gud samverkar allt'.	Nestle 1904	ὁ θεὸς πάντα συνεργεῖ	proposed

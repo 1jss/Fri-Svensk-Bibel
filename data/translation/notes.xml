@@ -833,6 +833,20 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>ἔχομεν</READING>
  </NOTE>
+ <NOTE id="n45-008-002-01" book="45" chapter="8" verse="2" type="variant" status="proposed" anchor="dig">
+  <TEXT>Nestle 1904 läser σε, 'dig'. Andra handskrifter har με, 'mig'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>με</READING>
+ </NOTE>
+ <NOTE id="n45-008-003-01" book="45" chapter="8" verse="3" type="comment" status="proposed" anchor="för syndens skull">
+  <TEXT>Grekiskans καὶ περὶ ἁμαρτίας kan också förstås som 'som ett offer för synd'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n45-008-028-01" book="45" chapter="8" verse="28" type="variant" status="proposed" anchor="allt samverkar">
+  <TEXT>Nestle 1904 läser πάντα συνεργεῖ, 'allt samverkar'. Andra handskrifter har ὁ θεὸς πάντα συνεργεῖ, 'Gud samverkar allt'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ὁ θεὸς πάντα συνεργεῖ</READING>
+ </NOTE>
  <NOTE id="n48-003-015-01" book="48" chapter="3" verse="15" type="comment" status="proposed" anchor="testamente">
   <TEXT>Samma grekiska ord (διαθήκη) kan betyda både "förbund" och "testamente". Här återges det som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
