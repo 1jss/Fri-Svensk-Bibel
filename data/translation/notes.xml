@@ -865,6 +865,20 @@
   <SOURCE>Nestle 1904</SOURCE>
   <READING>λόγον γὰρ συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον ποιήσει ὁ θεὸς ἐπὶ τῆς γῆς</READING>
  </NOTE>
+ <NOTE id="n45-014-009-01" book="45" chapter="14" verse="9" type="variant" status="proposed" anchor="fick liv igen">
+  <TEXT>Nestle 1904 läser καὶ ἔζησεν, 'och fick liv'. Andra handskrifter har καὶ ἀνέστη, 'och uppstod'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>καὶ ἀνέστη</READING>
+ </NOTE>
+ <NOTE id="n45-014-020-01" book="45" chapter="14" verse="20" type="comment" status="proposed" anchor="blir ett hinder">
+  <TEXT>Grundtextens uttryck, ordagrant 'den som äter genom ett hinder', är kort och svårtolkat. Det kan avse den som äter trots att det blir en stötesten för andra.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n45-014-021-01" book="45" chapter="14" verse="21" type="variant" status="proposed" anchor="snubbla">
+  <TEXT>Nestle 1904 avslutar meningen med 'snubblar'. Andra handskrifter tillägger 'eller blir stött eller svag'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+  <READING>ἢ σκανδαλίζεται ἢ ἀσθενεῖ</READING>
+ </NOTE>
  <NOTE id="n48-003-015-01" book="48" chapter="3" verse="15" type="comment" status="proposed" anchor="testamente">
   <TEXT>Samma grekiska ord (διαθήκη) kan betyda både "förbund" och "testamente". Här återges det som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
