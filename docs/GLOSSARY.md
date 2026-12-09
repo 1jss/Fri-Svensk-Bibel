@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 359.
+Antal poster: 360.
 
 ## Termer
 
@@ -346,6 +346,7 @@ Antal poster: 359.
 | tyrus | Τύρος | 5184 | Tyrus | approved | Etablerad svensk form. FSB har Tyrus i Matt 11:21–22 men Tyros i Matt 15:21 och Mark 7:24,31; enhetlig form är Tyrus. | guide §7; Matt 11:21–22; 15:21; Mark 7:24,31 |
 | zakarias | Ζαχαρίας | 2197 | Sakarias | approved | Etablerad svensk form. | guide §7; Luk 11:51 |
 | zakchaios | Ζακχαῖος | 2195 | Sackeus | approved | Etablerad svensk form för Ζακχαῖος, tulltjänstemannen i Jeriko. | Luk 19:2,5,8 |
+| zenas | Ζηνᾶς | 2211 | Zenas | proposed | Egennamn. FSB återgav Ζηνᾶν felaktigt som 'Senare'. Etablerad svensk form är Zenas. | Titus 3:13 |
 | zeus | Ζεύς | 2203 | Zeus | proposed | Grekisk gudanämnd följs i stället för den romerska motsvarigheten Jupiter. Nestle 1904 har Δία/Διός (Zeus) i Apg 14:12–13. | Apg 14:12,14:13 |
 
 ## Gudsbeteckningar
