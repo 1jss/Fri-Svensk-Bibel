@@ -37,7 +37,7 @@ Antal poster: 382.
 | aphtharsia | ἀφθαρσία | 861 | oförgänglighet | approved | Återges 'oförgänglighet' i kontrast till φθορά. | 1 Kor 15:42, 50, 53–54 |
 | apolytrosis | ἀπολύτρωσις | 629 | återlösning | approved | Ἀπολύτρωσις återges 'återlösning' i 1 Kor 1:30. FSB:s 'befrielse' ersätts för att bevara den teologiska termen. | 1 Kor 1:30 |
 | apostasion | ἀποστάσιον | 647 | skilsmässobrev | proposed | βιβλίον ἀποστασίου återges ’skilsmässobrev’ i Matt 5:32 och 19:7. Den konkreta bilden med ett brev behålls i stället för omskrivningen ’skilsmässa’. | Matt 5:32; Matt 19:7 |
-| apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. | guide §6; Luk 9:10; Luk 17:5; Luk 22:14 |
+| apostolos | ἀπόστολος | 652 | apostel | approved | Kärnterm enligt språkguiden. I 2 Kor 8:23 används ἀπόστολοι ἐκκλησιῶν om församlingarnas utsända, inte om apostlar i teknisk mening, och återges därför 'sändebud'. | guide §6; Luk 9:10; Luk 17:5; Luk 22:14; 2 Kor 8:23 |
 | apotasso | ἀποτάσσω | 657 | ge upp / avstå från | approved | ἀποτάσσεται πᾶσιν τοῖς ἑαυτοῦ ὑπάρχουσιν betyder att ta farväl av eller avstå från allt man äger. Återges 'ger upp' i Luk 14:33. | Luk 14:33 |
 | archiereus | ἀρχιερεύς | 749 | överstepräst | approved | Projektets form för ἀρχιερεύς, både singular och plural. | Luk 22:2,4,50,52,54,66 |
 | archisynagogos | ἀρχισυνάγωγος | 752 | synagogföreståndare | approved | Ledare för en synagoga. Återges 'synagogföreståndare'. | Mark 5:22,35,36,38; Luk 13:14 |
@@ -56,7 +56,7 @@ Antal poster: 382.
 | bdelugma | βδέλυγμα | 946 | förödelsens styggelse | approved | Fast återgivning av βδέλυγμα τῆς ἐρημώσεως, en anspelning på Dan 9:27; 11:31; 12:11. Frasen behålls oförändrad. I Luk 16:15 används βδέλυγμα fristående och återges ’styggelse’. | Mark 13:14; Dan 9:27; Luk 16:15 |
 | biazomai | βιάζω | 971 | tränga sig in | proposed | βιάζω i Luk 16:16 återges ”tränger sig in”. Grundtexten kan också förstås som att riket utsätts för våld; se not. | Luk 16:16 |
 | bouleutes | βουλευτής | 1010 | rådsherre | approved | Βουλευτής avser medlem av rådet och återges 'rådsherre'. Skiljs från ἄρχων, 'ledare'. | Mark 15:43; Luk 23:50 |
-| charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. | guide §6; Luk 17:9 |
+| charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. I 2 Kor 8:6,7,19, där χάρις syftar på insamlingen, återges 'nådegåva'. | guide §6; Luk 17:9; 2 Kor 8:6,7,19 |
 | charisma | χάρισμα | 5486 | nådegåva | approved | Χάρισμα återges 'nådegåva' i 1 Kor 1:7, i linje med χάρις → nåd. Termen behålls där sammanhanget avser en andlig gåva. | 1 Kor 1:7 |
 | cholos | χωλός | 5560 | halt | approved | χωλός återges 'halt' i Luk 14:13,21. FSB växlade mellan halta och lama; här används halt genomgående. | Luk 14:13,21 |
 | chreopheiletes | χρεοφειλέτης | 5533 | gäldenär | approved | Χρεοφειλέτης återges gäldenär i liknelsen i Luk 7:41 och i Luk 16:5. | Luk 7:41; Luk 16:5 |

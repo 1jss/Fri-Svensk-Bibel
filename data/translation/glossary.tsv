@@ -1,5 +1,5 @@
 id	category	greek	strongs	swedish	status	decision	references
-charis	term	χάρις	5485	nåd	approved	Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'.	guide §6; Luk 17:9
+charis	term	χάρις	5485	nåd	approved	Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. I 2 Kor 8:6,7,19, där χάρις syftar på insamlingen, återges 'nådegåva'.	guide §6; Luk 17:9; 2 Kor 8:6,7,19
 dikaiosyne	term	δικαιοσύνη	1343	rättfärdighet	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
 diatheke	term	διαθήκη	1242	förbund	approved	"Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som ""testamente"" för att bevara bilden av ett stadfäst testamente som inte kan ändras."	guide §6; Luk 22:20; Gal 3:15–17
 metanoia	term	μετάνοια	3341	omvändelse	approved	Kärnterm enligt språkguiden.	guide §6
@@ -9,7 +9,7 @@ soteria	term	σωτηρία	4991	frälsning	approved	Kärnterm enligt språkgui
 sozo	term	σῴζω	4982	frälsa	approved	Verbformen av frälsning; perfektparticip kan återges frälst. I konkreta räddnings- eller botandesammanhang kan σῴζω återges rädda eller bota (t.ex. Luk 7:50; 8:48).	guide §6; Luk 9:24; Luk 13:23; Luk 17:19; Luk 19:10; Luk 23:35,37,39
 hagios	term	ἅγιος	40	helig	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:26
 prophetes	term	προφήτης	4396	profet	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:8,19; Luk 13:28,33,34; Luk 16:16,17,29,31
-apostolos	term	ἀπόστολος	652	apostel	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:10; Luk 17:5; Luk 22:14
+apostolos	term	ἀπόστολος	652	apostel	approved	Kärnterm enligt språkguiden. I 2 Kor 8:23 används ἀπόστολοι ἐκκλησιῶν om församlingarnas utsända, inte om apostlar i teknisk mening, och återges därför 'sändebud'.	guide §6; Luk 9:10; Luk 17:5; Luk 22:14; 2 Kor 8:23
 mathetes	term	μαθητής	3101	lärjunge	approved	Kärnterm enligt språkguiden.	guide §6; Luk 9:14,18,40,43,54; Luk 16:1; Luk 17:1,22; Luk 19:29,37,39; Luk 22:11,39,45
 ekklesia	term	ἐκκλησία	1577	församling	approved	Kärnterm enligt språkguiden.	guide §6
 euangelion	term	εὐαγγέλιον	2098	evangelium	approved	Kärnterm enligt språkguiden.	guide §6
