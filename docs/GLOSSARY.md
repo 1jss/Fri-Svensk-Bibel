@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 380.
+Antal poster: 381.
 
 ## Termer
 
@@ -45,6 +45,7 @@ Antal poster: 380.
 | archon | ἄρχων | 758 | ledare | approved | Ἄρχων återges 'ledare' i Luk 23:13 och 23:35. Skiljs från βουλευτής, som återges 'rådsherre'. I Ef 2:2 återges ἄρχων 'härskare' om den kosmiska härskaren över luftens välde. | Luk 23:13,35; Ef 2:2 |
 | arete | ἀρετή | 703 | dygd / härliga gärningar | proposed | Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk. | 1 Pet 2:9; 2 Pet 1:3,5 |
 | ariston | ἄριστον | 712 | lunch | approved | ἄριστον avser dagens måltid vid middagstid och skiljs från δεῖπνον, kvällens huvudmåltid. Återges 'lunch' i Luk 14:12. | Luk 14:12 |
+| arrabon | ἀρραβών | 728 | säkerhet | approved | ἀρραβών betyder handpenning eller pant som garanterar det utlovade. Återges 'säkerhet' i Ef 1:14 och 2 Kor 5:5 för konsekvens. | Ef 1:14; 2 Kor 5:5 |
 | arsenokoites | ἀρσενοκοίτης | 733 | män som har sex med män | proposed | Återges 'män som har sex med män' i 1 Kor 6:9 och 1 Tim 1:10. | 1 Kor 6:9; 1 Tim 1:10 |
 | asiatark | Ἀσιάρχης | 775 | asiatark | proposed | Titel för inflytelserika män i provinsen Asien. Behålls i texten och förklaras i not. | Apg 19:31 |
 | askos | ἀσκός | 779 | skinnpåse | approved | ἀσκός återges skinnpåse, inte flaska, för att behålla bilden av lädersäckar för vin. | Luk 5:37,38 |
