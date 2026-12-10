@@ -82,7 +82,7 @@ Antal poster: 384.
 | ekklesia | ἐκκλησία | 1577 | församling | approved | Kärnterm enligt språkguiden. | guide §6 |
 | eklektos | ἐκλεκτός | 1588 | utvald | approved | Substantiverat 'de utvalda' om Guds utvalda. Behålls som term och ersätts inte med omskrivning. | Mark 13:20,13:22,13:27; Luk 23:35 |
 | ektroma | ἔκτρωμα | 1626 | ofullgånget foster | approved | Återges 'ofullgånget foster' om Paulus. | 1 Kor 15:8 |
-| eleemosyne | ἐλεημοσύνη | 1654 | allmosa | approved | ἐλεημοσύνη återges allmosa. | Luk 11:41 |
+| eleemosyne | ἐλεημοσύνη | 1654 | gåva | approved | Ἐλεημοσύνη återges gåva; det ålderdomliga allmosa används inte. I Luk 12:33 återges ἐλεημοσύνην ποιήσατε idiomatiskt 'ge gåvor åt de fattiga'. | Matt 6:2–4; Luk 11:41; 12:33; Apg 3:2–3,10; 9:36; 10:2,4,31; 24:17 |
 | eloi-sabaktani | Ἐλωῒ Ἐλωῒ λαμὰ σαβαχθανεί | 1682,2982,4518 | Eloi, Eloi, lema sabaktani | approved | Arameiska som Mark översätter: 'Min Gud, min Gud, varför har du övergett mig?' Translittereras 'Eloi, Eloi, lema sabaktani' och översätts i versen. | Mark 15:34 |
 | entole | ἐντολή | 1785 | bud | approved | Återges bud, inte uppmaning. | 1 Joh 3:22-24; Luk 23:56 |
 | epiousios | ἐπιούσιος | 1967 | daglig | approved | Omdiskuterat hapax som återges ’daglig’ i Matt 6:11; kan också förstås som ’nödvändig’ eller ’för morgondagen’. | Matt 6:11; Luk 11:3 |
@@ -198,7 +198,7 @@ Antal poster: 384.
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19; Luk 19:22 |
 | porneia | πορνεία | 4202 | sexuell omoral | proposed | Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32. | Matt 5:32 |
 | porphyra | πορφύρα | 4209 | purpurfärgad mantel | approved | Purpurfärgat plagg; återges purpurfärgad mantel i Mark 15:17 och 15:20. I Luk 16:19 återges πορφύρα som ”purpur” (färg och material). | Mark 15:17,20; Luk 16:19 |
-| poterion | ποτήριον | 4221 | kalk | approved | ποτήριον återges kalk i nattvards- och lidandesammanhang. Bilden av kalken behålls i texten. | Luk 22:17,20,42 |
+| poterion | ποτήριον | 4221 | bägare | approved | ποτήριον återges bägare i nattvards- och lidandesammanhang. Bilden av bägaren behålls i texten. | Matt 20:22–23; 26:27,39; Mark 10:38–39; 14:23,36; Luk 22:17,20,42; 1 Kor 10:16,21; 11:25–28 |
 | pragmateuomai | πραγματεύομαι | 4231 | göra affärer | approved | Πραγματεύομαι betyder 'driva handel, göra affärer' och återges så i Luk 19:13. I v. 15 används διαπραγματεύομαι om att vinna genom handel. | Luk 19:13,15 |
 | praitorion | πραιτώριον | 4232 | pretoriet | approved | Den romerske ståthållarens högkvarter; återges pretoriet. | Mark 15:16; Matt 27:27 |
 | praus | πραΰς | 4239 | ödmjuk | proposed | Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare. | Matt 5:5 |
