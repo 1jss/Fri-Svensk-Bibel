@@ -1042,4 +1042,12 @@
   <TEXT>Grundtextens κυρία kan vara ett egennamn (Kyria) eller en titel, ’fru’ eller ’dam’.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
+ <NOTE id="n66-006-006-01" book="66" chapter="6" verse="6" type="measure" status="proposed" anchor="Ett mått vete">
+  <TEXT>Ett mått (χοῖνιξ) var ett antikt rymdmått på omkring 1,1 liter. Tre mått korn var alltså omkring 3,3 liter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n66-006-006-02" book="66" chapter="6" verse="6" type="coin" status="proposed" anchor="en denar">
+  <TEXT>En denar var ett romerskt silvermynt som vanligen motsvarade en dagslön för en arbetare.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
 </NOTES>
