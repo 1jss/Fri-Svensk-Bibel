@@ -1466,7 +1466,7 @@
     },
     "58:7": {
       "date": "2026-12-10",
-      "fsb_sha256": "d588a9534586aa57cf61b48f79520bb12d055f26a0a46e7552d153c04e189bfe",
+      "fsb_sha256": "b9b479b8deb2238d436813d3dcf775497b4da5e04b271919f343bd65bf2922e0",
       "greek_sha256": "fd1d5ac00a89f818aa4ace80a6e77b32d74dfa2d5761a3aae35754f683e958a8",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
