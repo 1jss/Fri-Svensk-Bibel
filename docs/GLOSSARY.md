@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 381.
+Antal poster: 382.
 
 ## Termer
 
@@ -265,6 +265,7 @@ Antal poster: 381.
 | barjona | Βαριωνᾶ | 920 | Barjona | approved | Arameiskt patronymikon som betyder ’Jonas son’. Translittereras i texten och förklaras i not. | Matt 16:17 |
 | bartolomeus | Βαρθολομαῖος | 918 | Bartolomeus | approved | Etablerad svensk form. | Luk 6:14 |
 | beelsebul | Βεελζεβούλ | 954 | Beelsebul | approved | Etablerad svensk form för grekiskans Βεελζεβούλ. | guide §7; Matt 12:24; Luk 11:15–19 |
+| beliar | Βελιάρ | 955 | Beliar | approved | Nestle 1904 har Βελιάρ. Formen Beliar behålls som translitterering av den grekiska formen i stället för Belial. FSB har Beliar. | 2 Kor 6:15 |
 | bethania | Βηθανία | 963 | Betania | approved | Etablerad svensk form för Βηθανία. | Luk 19:29 |
 | bethphage | Βηθφαγή | 967 | Betfage | approved | Etablerad svensk form för Βηθφαγή, by nära Betania på Oljeberget. | Luk 19:29 |
 | bethsaida | Βηθσαϊδά | 966 | Betsaida | approved | Etablerad svensk form; FSB har Betsaida i Matt 11:21. | guide §7; Matt 11:21; Luk 9:10 |
