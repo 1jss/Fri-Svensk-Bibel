@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 391.
+Antal poster: 392.
 
 ## Termer
 
@@ -144,6 +144,7 @@ Antal poster: 391.
 | lepra | λέπρα | 3014 | spetälska | approved | λέπρα återges spetälska. Beteckningen omfattar olika hudsjukdomar och ska inte jämställas enbart med Hansens sjukdom. | Luk 5:12,13 |
 | lepros | λεπρός | 3015 | spetälsk | approved | Återges 'spetälska' i Luk 4:27. | Luk 4:27; Luk 17:12 |
 | lestes | λῃστής | 3027 | rövare | approved | λῃστής återges rövare, i linje med Matt 27:38 och 27:44. | Mark 15:27; Matt 27:38,44; Luk 19:46; Luk 22:52 |
+| limne-tou-pyros | λίμνη τοῦ πυρός | 3041 | eldsjön | approved | λίμνη τοῦ πυρός återges ’eldsjön’. FSB:s växlande ’den brinnande sjön’ normaliseras till eldsjön. När grundtexten också har θεῖον återges svavlet, t.ex. ’sjön av eld och svavel’ i Upp 20:10. | Upp 19:20; 20:10,14–15; 21:8 |
 | lithoboleo | λιθοβολέω | 3036 | stena | approved | λιθοβολέω återges ’stena’, det vill säga döda genom att kasta stenar. | Luk 13:34 |
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
 | makarios | μακάριος | 3107 | lycklig / salig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig. | Matt 5:3–11; Luk 23:29; 1 Tim 1:11; 1 Tim 6:15 |
