@@ -296,6 +296,7 @@ Antal poster: 385.
 | iordanes | Ἰορδάνης | 2446 | Jordan | approved | Etablerad svensk form för Ἰορδάνης. | Luk 4:1 |
 | ioudaios | Ἰουδαῖος | 2453 | jude / judisk | approved | Ἰουδαῖος återges jude eller judisk beroende på sammanhang. Skiljs från Ἰουδαία, Judeen. | Luk 7:3; Luk 23:3,37,38,51 |
 | isak | Ἰσαάκ | 2464 | Isak | approved | Etablerad svensk form. | guide §7; Luk 13:28 |
+| isebel | Ἰεζάβελ | 2403 | Isebel | approved | Namnet återges Isebel enligt etablerad svensk form (1 Kung 16:31). FSB:s 'Jesabel' i Upp 2:20 normaliseras. | 1 Kung 16:31; Upp 2:20 |
 | iskariot | Ἰσκαριώθ | 2469 | Iskariot | approved | Translittereras som tillnamn; Judas Iskariot. | Luk 6:16; Luk 22:3 |
 | israel | Ἰσραήλ | 2474 | Israel | approved | Etablerad svensk form. | Luk 4:25,27; Luk 7:9; Luk 22:30 |
 | jairus | Ἰάϊρος | 2383 | Jairus | approved | Etablerad svensk form av grekiskans Ἰάϊρος. | Mark 5:22 |
