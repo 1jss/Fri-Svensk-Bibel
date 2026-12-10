@@ -310,6 +310,7 @@ Antal poster: 385.
 | jonas | Ἰωνᾶς | 2495 | Jonas | approved | Etablerad svensk form. | Luk 11:29–32 |
 | josef | Ἰωσήφ | 2501 | Josef | approved | Etablerad svensk form. | guide §7; Luk 23:50 |
 | joses | Ἰωσῆς | 2500 | Joses | approved | Ἰωσῆς återges Joses, till skillnad från Ἰωσήφ (Josef). Formen är etablerad i Mark 15:40 och 15:47. | Mark 6:3; Mark 15:40,47 |
+| juda | Ἰούδα | 2448 | Juda | proposed | Stammen Juda återges Juda, inte Judas. Formen Judas används om personen Judas. | Upp 5:5 |
 | judas | Ἰούδας | 2455 | Judas | approved | Etablerad svensk form; används om Judas, Jakobs son, och Judas Iskariot. | Luk 6:16; Luk 22:3,47,48 |
 | judeen | Ἰουδαία | 2449 | Judeen | approved | Etablerad svensk form för Ἰουδαία. FSB hade 'det judiska området' i Mark 1:5. | guide §7; Mark 1:5; Luk 23:5,51 |
 | junia | Ἰουνία | 2458 | Junia | approved | Grekiskan i Nestle 1904 har Ἰουνίαν, femininformen Junia. Namnet återges Junia, inte det maskulina Junias som vissa utgåvor och översättningar använder. | Rom 16:7 |
