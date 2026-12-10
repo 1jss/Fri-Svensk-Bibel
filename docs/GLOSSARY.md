@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 388.
+Antal poster: 390.
 
 ## Termer
 
@@ -337,6 +337,7 @@ Antal poster: 388.
 | matteus | Μαθθαῖος | 3156 | Matteus | approved | Etablerad svensk form. | Luk 6:15 |
 | midjan | Μαδιάμ | 3099 | Midjan | proposed | Etablerad svensk form för Μαδιάμ; FSB hade Madiam. | guide §7; Apg 7:29 |
 | mose | Μωϋσῆς | 3475 | Mose | approved | Etablerad svensk form. | guide §7; Luk 9:30,33; Luk 16:29,31 |
+| naftali | Νεφθαλείμ | 3508 | Naftali | approved | Etablerad svensk form för Νεφθαλείμ. FSB har även Neftalim i Matt 4:13,15 och Upp 7:6; formen normaliseras till Naftali. | Matt 4:13,15; Upp 7:6 |
 | naiman | Ναιμάν | 3497 | Naiman | approved | Etablerad svensk form för Ναιμάν. | Luk 4:27 |
 | nain | Ναΐν | 3484 | Nain | approved | Etablerad svensk form för staden Ναΐν. | Luk 7:11 |
 | nasarenos | Ναζαρηνός | 3479 | från Nasaret | approved | Ναζαρηνός återges 'från Nasaret' i Luk 4:34; skilt från Ναζωραῖος (nasaré). | Luk 4:34 |
@@ -358,6 +359,7 @@ Antal poster: 388.
 | satan | Σατανᾶς | 4567 | Satan | approved | Egennamn och tilltal. Behålls oförändrat i Mark 8:33. | Mark 8:33; Luk 13:16; Luk 22:3,31 |
 | saul | Σαῦλος | 4569 | Saul | proposed | Etablerad svensk form för Σαῦλος före omvändelsen; FSB hade Saulus. | guide §7; Apg 7:58 |
 | sebedaios | Ζεβεδαῖος | 2199 | Sebedeus | approved | Etablerad svensk form för Ζεβεδαῖος. | Luk 5:10 |
+| sebulon | Ζαβουλών | 2194 | Sebulon | approved | Etablerad svensk form för Ζαβουλών. FSB har även Sabulon i Matt 4:13,15 och Upp 7:8; formen normaliseras till Sebulon. | Matt 4:13,15; Upp 7:8 |
 | sera | Ζαρά | 2196 | Sera | approved | Etablerad svensk form för Ζαρά, skild från Sara (Σάρρα); FSB hade Sara i Matt 1:3. | guide §7; Matt 1:3 |
 | sidon | Σιδών | 4605 | Sidon | approved | Etablerad svensk form; används i Matt 11:21–22 och 15:21. | guide §7; Matt 11:21–22; 15:21 |
 | sidonios | Σιδώνιος | 4606 | Sidons | approved | Σιδωνία återges 'Sidons land' i Luk 4:26. | Luk 4:26 |
