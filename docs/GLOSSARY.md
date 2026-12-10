@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 391.
+Antal poster: 392.
 
 ## Termer
 
@@ -188,6 +188,7 @@ Antal poster: 391.
 | parresia | παρρησία | 3954 | frimodighet | approved | Mod och tillförsikt inför Gud; återges frimodighet. | 1 Joh 2:28; 3:21; 4:17; 5:14 |
 | parthenos | παρθένος | 3933 | jungfru | approved | Återges jungfru i Luk 1:27. Grundordet kan också betyda ung kvinna, men sammanhanget anger jungfrulighet. | Luk 1:27 |
 | pascha | πάσχα | 3957 | påsk | approved | πάσχα återges påsk som högtidsnamn (22:1), påskmåltid när måltiden avses (22:8,11,13,15) och påsklamm när lammet avses (22:7). | Luk 22:1,7,8,11,13,15 |
+| phiale | φιάλη | 5357 | skål | approved | φιάλη återges skål, inte bägare. ποτήριον återges bägare (jfr 17:4; 18:6). | Upp 15:7; 16:1–4,8,10,12,17; 21:9 |
 | philargyros | φιλάργυρος | 5366 | penningkär | proposed | φιλάργυρος återges ”penningkär” i Luk 16:14. | Luk 16:14 |
 | phoros | φόρος | 5411 | skatt | approved | Φόρος avser skatt eller tribut till kejsaren och återges 'skatt' i Luk 23:2. | Luk 23:2; Rom 13:6–7 |
 | phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. I Ef 2:14 ingår φραγμός i μεσότοιχον τοῦ φραγμοῦ, som återges 'den mur som skilde oss'. | Luk 14:23; Ef 2:14 |
