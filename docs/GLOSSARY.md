@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 385.
+Antal poster: 388.
 
 ## Termer
 
@@ -219,6 +219,7 @@ Antal poster: 385.
 | rabbouni | ῥαββουνί | 4462 | Rabbuni | proposed | Arameisk tilltalsform som betyder ’min mästare’ eller ’min lärare’. Translittereras i Mark 10:51 och förklaras i not, i stället för att ersättas av ’Herre’. | Mark 10:51 |
 | raka | ῥακά | 4469 | dumbom | proposed | Ῥακά är ett arameiskt skällsord som återges ’dumbom’. Det skiljs från μωρέ, ’dåre’, i Matt 5:22. | Matt 5:22 |
 | sabbat | σάββατον | 4521 | sabbat | approved | Behålls som vedertagen term för den judiska vilodagen. | Luk 6:1–9; 13:10,14,15,16; Luk 23:54,56 |
+| salpigx | σάλπιγξ | 4536 | basun | approved | Σάλπιγξ återges basun i Uppenbarelseboken, i linje med Upp 1:10 och 4:1. Verbet σαλπίζω återges stöta i basun, och σάλπιγξ i bilden om ljudstötar kan återges basunstöt. | Upp 1:10; 4:1; 8:2,6,7,8,10,12,13 |
 | sindon | σινδών | 4616 | linneduk | approved | Σινδών avser en linneduk som användes vid begravning. Återges 'linneduk' i Luk 23:53. | Mark 15:46; Luk 23:53 |
 | siteutos | σιτευτός | 4618 | gödkalv | approved | σιτευτός betyder gödd, om djur som utfodrats för slakt. I frasen ὁ μόσχος ὁ σιτευτός återges 'gödkalven'. | Luk 15:23,27,30 |
 | skandalizo | σκανδαλίζω | 4624 | förleda | approved | Σκανδαλίζω återges 'förleda' i Luk 17:2, det vill säga leda någon till fall. 'Förföra' undviks eftersom det lätt får en sexuell innebörd. | Luk 17:2 |
