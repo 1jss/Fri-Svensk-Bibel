@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 392.
+Antal poster: 393.
 
 ## Termer
 
@@ -197,6 +197,7 @@ Antal poster: 392.
 | pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
 | polos | πῶλος | 4454 | åsneföl | approved | Πῶλος återges 'åsneföl' i Luk 19:30–35. Ordet betyder ungt djur, föl, och avser här en ungåsna. | Luk 19:30,33,35 |
 | poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19; Luk 19:22 |
+| porne | πόρνη | 4204 | sköka | approved | ἡ πόρνη återges ’skökan’ i Uppenbarelseboken (17:1,5,15,16; 19:2). Grundordet betyder sköka/prostituerad; πορνεία återges ’otukt’ i samma bildkrets. | Upp 17:1,5,15,16; 19:2 |
 | porneia | πορνεία | 4202 | sexuell omoral | proposed | Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32. | Matt 5:32 |
 | porphyra | πορφύρα | 4209 | purpurfärgad mantel | approved | Purpurfärgat plagg; återges purpurfärgad mantel i Mark 15:17 och 15:20. I Luk 16:19 återges πορφύρα som ”purpur” (färg och material). | Mark 15:17,20; Luk 16:19 |
 | poterion | ποτήριον | 4221 | bägare | approved | ποτήριον återges bägare i nattvards- och lidandesammanhang. Bilden av bägaren behålls i texten. | Matt 20:22–23; 26:27,39; Mark 10:38–39; 14:23,36; Luk 22:17,20,42; 1 Kor 10:16,21; 11:25–28 |
