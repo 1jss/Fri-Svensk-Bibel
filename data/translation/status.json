@@ -1635,14 +1635,14 @@
     },
     "66:17": {
       "date": "2026-12-10",
-      "fsb_sha256": "547be32e8559205e7c835b52a9c4ae73e6b8b9c21acb1c5290b557226eab1b54",
+      "fsb_sha256": "81e19b385dcb105e2ceb3951c527dfca610c8bedd2b92ebc098490fbe6bc19ed",
       "greek_sha256": "21827531cbd41980a6353ad9492a7b02e45a8a5144d9c6cfc7a86aa888e8c60f",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "66:19": {
       "date": "2026-12-10",
-      "fsb_sha256": "0f09215c07f55fdf2ade055f843f5f2e359b8529342840730200fbf260bfc5dc",
+      "fsb_sha256": "6900cf52fe49bdf7435da279fb83b43f9c6beffe2d26fd983872fd2bccd5d6ae",
       "greek_sha256": "56c48b203c0e8c7466fca0eb2b8b19dc74d0ec5df01c7367636b6a81d386ca6e",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
