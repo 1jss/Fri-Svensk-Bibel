@@ -1438,7 +1438,7 @@
     },
     "58:10": {
       "date": "2026-12-10",
-      "fsb_sha256": "36b7fb676f2ee7643d6aecf2c388d9d83ce56335760558f2a115567ade8f2106",
+      "fsb_sha256": "e85d420b2b1bcd4da13d26e54e5f4d85a87864d840a0131ce9afe6226548f954",
       "greek_sha256": "276af1c966a9aeb7e3d85e0151e4eace58f7f45a5bb86ec86b870aa286649d06",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
