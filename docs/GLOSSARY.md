@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 383.
+Antal poster: 384.
 
 ## Termer
 
@@ -120,6 +120,7 @@ Antal poster: 383.
 | hupopiazo | ὑπωπιάζω | 5299 | slita ut / tukta | proposed | ὑπωπιάζω betyder ordagrant 'slå under ögat' och bildligt 'slita ut' eller 'tukta'. I Luk 18:5 återges den bildliga betydelsen 'slita ut'; i 1 Kor 9:27 återges den 'tukta' om kroppens disciplinering. Ordleken i Luk 18:5 dokumenteras i not. | Luk 18:5; 1 Kor 9:27 |
 | hupsoo | ὑψόω | 5312 | upphöja | approved | ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | hydropsikos | ὑδρωπικός | 5203 | ödem | approved | ὑδρωπικός betyder 'som har ödem' (vattusot). Återges 'ödem' i Luk 14:2; den äldre termen vattusot används inte i texten. | Luk 14:2 |
+| hyperlian-apostoloi | ὑπερλίαν ἀπόστολοι |  | överapostlar | proposed | Ironisk beteckning på Paulus motståndare. ὑπερλίαν är en förstärkning ('övermåttan', 'i högsta grad') och återges med det medvetet överdrivna 'överapostlar' inom citattecken, så att ironin framgår utan att någon tolkning läggs till. Används konsekvent i 2 Kor 11:5 och 12:11. | 2 Kor 11:5; 2 Kor 12:11 |
 | hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35; Luk 19:38 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | katalyma | κατάλυμα | 2646 | gästrum | approved | κατάλυμα återges gästrum, i linje med Mark 14:14. | Luk 22:11 |
