@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 384.
+Antal poster: 385.
 
 ## Termer
 
@@ -342,6 +342,7 @@ Antal poster: 384.
 | ninevit | Νινευίτης | 3536 | ninevit | approved | Invånare i Nineve. Adjektivformen ninevitisk används i Luk 11:32. | Luk 11:30,32 |
 | noa | Νῶε | 3575 | Noa | approved | Etablerad svensk form. | guide §7 |
 | paulus | Παῦλος | 3972 | Paulus | approved | Etablerad svensk form. | guide §7 |
+| pergamon | Πέργαμον | 4010 | Pergamon | approved | Namnformen normaliseras till Pergamon i Upp 1:11, samma form som i Upp 2:12, i stället för FSB:s Pergamus. | Upp 1:11; Upp 2:12 |
 | petrus | Πέτρος | 4074 | Petrus | approved | Etablerad svensk form. | guide §7; Luk 22:8,54,55,56,57,58,59,60,61 |
 | pilatus | Πιλᾶτος | 4091 | Pilatus | approved | Etablerad svensk form. | Luk 13:1; Luk 23:1–4,6,11–16,20,24,25,52 |
 | priska | Πρίσκα | 4251 | Priska | approved | Nestle 1904 har Πρίσκα i 1 Kor 16:19 (strongs 4251); formen Priska behålls i stället för Priscilla. FSB har Priska. | 1 Kor 16:19; Rom 16:3; 2 Tim 4:19 |
