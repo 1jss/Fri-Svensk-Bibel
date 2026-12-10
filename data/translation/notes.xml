@@ -1061,4 +1061,12 @@
  <NOTE id="n66-018-013-01" book="66" chapter="18" verse="13" type="culture" status="proposed" anchor="amomum">
   <TEXT>Amomum är en väldoftande krydda som importerades från Asien.</TEXT>
  </NOTE>
+ <NOTE id="n66-021-016-01" book="66" chapter="21" verse="16" type="measure" status="proposed" anchor="tolv tusen stadier">
+  <TEXT>Ett stadion (στάδιον) var ett antikt längdmått på omkring 185 meter. Tolv tusen stadier motsvarar ungefär 220 mil.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
+ <NOTE id="n66-021-017-01" book="66" chapter="21" verse="17" type="measure" status="proposed" anchor="etthundrafyrtiofyra alnar">
+  <TEXT>En aln (πῆχυς) var ett antikt längdmått på omkring 45 centimeter. Etthundrafyrtiofyra alnar motsvarar ungefär 65 meter.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
+ </NOTE>
 </NOTES>
