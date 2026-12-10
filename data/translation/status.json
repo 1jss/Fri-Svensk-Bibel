@@ -1464,6 +1464,13 @@
       "notes_sha256": "6a8c33747b90625c7fc6248e17054fd27168edd72573c4b7c9b29130a39420ae",
       "status": "self_checked"
     },
+    "58:8": {
+      "date": "2026-12-10",
+      "fsb_sha256": "c59c7362fb601777b492e82021522185bd7aed424de60e65da9cdeb3a6d80271",
+      "greek_sha256": "740ff3d474c4e1b6e309bfa88a2b8a2216721768d666f9df2e053bcad60d8ba9",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "59:1": {
       "date": "2026-12-10",
       "fsb_sha256": "c419a55396724920c3d04379644c635639907892bf80c6aeef76581e02c36d20",
