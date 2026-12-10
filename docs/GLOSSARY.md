@@ -163,7 +163,7 @@ Antal poster: 384.
 | myron | μύρον | 3464 | smörjelse | approved | Μύρον återges smörjelse, en väldoftande olja. Skiljs från ἔλαιον, olja, i Luk 7:46. | Luk 7:37–38,46; Luk 23:56 |
 | myrra | σμυρνίζω | 4669 | myrra | approved | σμυρνίζω avser vin blandat med myrra; myrra behålls i texten och förklaras i not. | Mark 15:23 |
 | nardos | νάρδος | 3487 | nardusolja | approved | Dyrbar olja från nardusväxten. Behålls som nardusolja i texten enligt guide §9. | Mark 14:3 |
-| nomikos | νομικός | 3544 | lagklok | approved | νομικός återges lagklok, i linje med FSB, och skiljs från nomodidaskalos (laglärare). νομικός återges laglärd, skilt från νομοδιδάσκαλος som återges laglärare. | Luk 10:25; Luk 11:45–52 |
+| nomikos | νομικός | 3544 | lagklok | approved | νομικός återges lagklok, i linje med FSB, och skiljs från νομοδιδάσκαλος som återges laglärare. Laglärd används inte för νομικός. | Luk 10:25; Luk 11:45–52 |
 | nomodidaskalos | νομοδιδάσκαλος | 3547 | laglärare | approved | νομοδιδάσκαλος återges laglärare, i linje med FSB. | Luk 5:17 |
 | nymphios | νυμφίος | 3566 | brudgum | approved | νυμφίος återges brudgum. | Luk 5:34,35 |
 | nymphon | υἱοὶ τοῦ νυμφῶνος | 3567,5207 | bröllopsgäster | approved | Idiomet υἱοὶ τοῦ νυμφῶνος, ordagrant ’brudkammarens söner’, återges bröllopsgäster. | Luk 5:34 |
