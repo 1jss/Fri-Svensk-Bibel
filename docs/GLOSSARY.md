@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 385.
+Antal poster: 388.
 
 ## Termer
 
@@ -393,6 +393,7 @@ Antal poster: 385.
 | ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | batos | βάτος | 943 | fat | approved | βάτος (bat) var ett judiskt rymdmått för vätska, omkring 22 liter. I Luk 16:6 återges det ”fat”. | Luk 16:6 |
+| choinix | χοῖνιξ | 5518 | mått | proposed | χοῖνιξ var ett antikt rymdmått på omkring 1,1 liter. I Upp 6:6 återges det ’mått’ och förklaras i not; tre mått korn motsvarar omkring 3,3 liter. | guide §9; Upp 6:6 |
 | koros | κόρος | 2884 | kor | approved | κόρος (kor) var ett judiskt rymdmått för torra varor, omkring 220 liter, alltså omkring tio gånger ett bat. I Luk 16:7 återges det ”kor”. | Luk 16:7 |
 | litra | λίτρα | 3046 | skålpund | proposed | λίτρα var ett romerskt viktmått omkring 327 gram. I Joh 19:39 återges det skålpund; hundra skålpund motsvarar omkring 33 kilo. | guide §9; Joh 19:39 |
 | metretes | μετρητής | 3355 | metretes | approved | μετρητής är ett antikt grekiskt rymdmått, omkring 39 liter. Måttet behålls i texten och förklaras här. I Joh 2:6 rymde varje kruka två eller tre metretes. | guide §9; Joh 2:6 |
