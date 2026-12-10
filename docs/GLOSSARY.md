@@ -7,7 +7,7 @@ filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export
 ```
 
-Antal poster: 381.
+Antal poster: 382.
 
 ## Termer
 
@@ -326,6 +326,7 @@ Antal poster: 381.
 | lot | Λώτ | 3091 | Lot | approved | Etablerad svensk form för Λώτ. Genitiv skrivs 'Lots' (Luk 17:28,29,32). | Luk 17:28,29,32 |
 | magadan | Μαγαδάν | 3093 | Magadan | approved | Nestle 1904 har Μαγαδάν. En del handskrifter har Μαγδαλά (Magdala); formen Magadan följer Nestle 1904. | guide §7; Matt 15:39 |
 | magdalena | Μαγδαληνή | 3094 | Magdalena | approved | Etablerad svensk form för Μαγδαληνή. Maria från Magdalena kallas Magdalena. | Luk 8:2; Luk 24:10 |
+| makedon | Μακεδών | 3110 | makedonier | approved | Μακεδών återges makedonier om folket och Makedonien om landet, enligt modern svensk stavning. FSB växlar mellan macedonier och makedonisk. | 2 Kor 9:2,4 |
 | maria | Μαρία | 3137 | Maria | approved | Maria i Nya testamentet; Mirjam i Gamla testamentet. | guide §7 |
 | marta | Μάρθα | 3136 | Marta | approved | Etablerad svensk form för Μάρθα. | Luk 10:38,40,41 |
 | matteus | Μαθθαῖος | 3156 | Matteus | approved | Etablerad svensk form. | Luk 6:15 |
