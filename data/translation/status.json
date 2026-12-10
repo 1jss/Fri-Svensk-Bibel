@@ -1576,6 +1576,13 @@
       "note": "Modernisering av besudla/smäda enligt ordlistan.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
+    },
+    "66:5": {
+      "date": "2026-12-10",
+      "fsb_sha256": "a0c1289d9ed0e73636e2d5d03ef5ea3efa3fc58c4484c73b4d6ecf9b9ea19648",
+      "greek_sha256": "83d3a1d0deeb17e300f8d629b84ef1123ba3b60fa8d102cd15549e9b105f3b14",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
     }
   },
   "scope": "NT",
