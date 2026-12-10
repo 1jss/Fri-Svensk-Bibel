@@ -1670,7 +1670,7 @@
     },
     "66:21": {
       "date": "2026-12-10",
-      "fsb_sha256": "a059a5dbe8eaf55e42125816095377701ff9a6893a17ddb9af8f40d6919560d9",
+      "fsb_sha256": "9e048394eaec3ac75bf894f8d734e05a14d914ef78f4208ae4b5f610f94a7758",
       "greek_sha256": "a004fd47a208eca156e2d846b3cb7c76ee189c3025b0cee943bd2ea5c86e75c7",
       "notes_sha256": "74f58ed3dc6f2eaa9ca126b2e62f5d936c26a492e484713289e1b20c5517975c",
       "status": "self_checked"
