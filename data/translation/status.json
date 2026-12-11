@@ -1938,6 +1938,13 @@
       "hebrew_sha256": "4142fe9e0f150890afb65a7cad9bd95fa4093929519781b285d1973061577576",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
+    },
+    "34:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "f933a0a76dae4fa3e8b61fe3726f0e89c729e39286b623af4ace1395144377f0",
+      "hebrew_sha256": "512399f1d859dfcef960fe5755748559addad3dd6d58eb9ff941941543c5c25b",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
