@@ -32,6 +32,14 @@
   <TEXT>Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.</TEXT>
   <SOURCE>UXLC; jfr Esra 2:66</SOURCE>
  </NOTE>
+ <NOTE id="n28-003-002-01" book="28" chapter="3" verse="2" type="measure" status="proposed" anchor="en homer korn och en letek korn">
+  <TEXT>En homer (חֹמֶר) var ett rymdmått för torra varor, omkring 220 liter. En letek (לֵתֶךְ) var ett halvt homer, alltså omkring 110 liter.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n28-003-003-01" book="28" chapter="3" verse="3" type="comment" status="proposed" anchor="jag ska också vara så mot dig">
+  <TEXT>Den hebreiska satsen är elliptisk och kan också förstås som ett löfte: ’jag ska också vara för dig’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n30-001-015-01" book="30" chapter="1" verse="15" type="comment" status="proposed" anchor="Deras kung">
   <TEXT>Hebreiskans מַלְכָּם kan läsas både som ’deras kung’ och som namnet på guden Milkom. Sammanhanget med ammoniterna gör båda läsningarna möjliga; texten följer den första.</TEXT>
   <SOURCE>UXLC; BDB</SOURCE>
