@@ -154,6 +154,9 @@ percentil och skillnaden mot baslinjens kapitel:
 python3 scripts/wordstats.py chapter "Matt 5" --format text
 ```
 
+Som standard visas högst 40 ord. Använd `--limit 0` för att visa alla ord i
+listan och `--all-words` för att även ta med vanliga funktionsord.
+
 Kör samma vy med `--changes-only` efter ändringarna. Då syns vilka ord som
 faktiskt försvann och tillkom i kapitlet:
 
@@ -211,11 +214,16 @@ python3 scripts/glossary.py chapter "Gen 1"
 Matchingen sker i ordningen: Strongs (båda testamentena), därefter NT-lemma
 eller GT-hebreisk form, därefter svensk form som fallback när Strongs inte kan
 kontrolleras. GT-fallbacken tillåter ett vanligt hebreiskt prefix
-(ו, ב, ל, מ, ה, כ, ש) och kräver minst tre tecken i stammen. Textvyns parentes
-anger matchningsväg: `(strongs)`, `(lemma)`, `(hebreisk form)` eller
-`(svensk form)`. ✓/– avser om den valda svenska formen finns i FSB-kapitlet.
-Chapter-vyn är en heuristik; kontrollera betydelsen manuellt och använd
-`--all` för att se alla poster.
+(ו, ב, ל, מ, ה, כ, ש) och kräver minst tre tecken i stammen. Hebreiska
+jämförelseformer rensas från niqqud, te'amim och osynliga formattecken.
+Fältet för hebreisk form kan innehålla flera former åtskilda av ` / `, till
+exempel singular och plural. Svensk-form-matchningen normaliserar interna
+bindestreck, så `Bet-Lehem` och `Betlehem` räknas som samma form, på samma sätt
+som i `wordstats.py`.
+Textvyns parentes anger matchningsväg: `(strongs)`, `(lemma)`,
+`(hebreisk form)` eller `(svensk form)`. ✓/– avser om den valda svenska formen
+finns i FSB-kapitlet. Chapter-vyn är en heuristik; kontrollera betydelsen
+manuellt och använd `--all` för att se alla poster.
 
 Följ valda termer. Sök i en eller båda ordlistorna med id, källform, svenska
 eller beslut:

@@ -55,6 +55,9 @@ Följande 22 kapitel behövde ändras för att följa SFB15.
 
 ### Versflyttar
 
+- **Rut 1:** tioårsuppgiften står i UXLC 1:4 men hör till FSB 1:5 enligt
+  SFB15. Versnycklarna är desamma, så jämförelsen ovan fångar inte den här
+  typen av innehållsförskjutning inom ett kapitel.
 - **1 Sam 3–4:** 3:22 är borttagen och meningen ingår nu i början av 4:1.
 - **2 Kung 21:** 21:25 är delad i 21:25 och 21:26.
 - **Esra 7:** 7:28 och 7:29 är sammanslagna till 7:28.

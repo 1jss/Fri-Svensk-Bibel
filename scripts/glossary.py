@@ -256,6 +256,26 @@ def format_table(
 # Swedish definite/article endings used by the simple form heuristic. Longest
 # endings first so that e.g. "sonen" is reduced to "son" before "sonen" -> "sone".
 SWEDISH_FORM_ENDINGS = ("erna", "arna", "orna", "en", "et", "na", "n", "t")
+# The same internal-hyphen rule as wordstats.py. FSB alternates between
+# "Betlehem" and "Bet-Lehem", and the glossary should treat them as one form.
+SWEDISH_INTERNAL_HYPHEN_RE = re.compile(
+    r"(?<=[a-zåäöáéíóúü])-(?=[a-zåäöáéíóúü])"
+)
+# Common endings a Swedish chapter word may add to a glossary form. Matching
+# whole words with these endings avoids false hits such as "Rut" in "brutit".
+SWEDISH_WORD_SUFFIXES = (
+    "erna",
+    "arna",
+    "orna",
+    "s",
+    "n",
+    "en",
+    "et",
+    "na",
+    "ar",
+    "er",
+    "or",
+)
 
 
 def normalize_greek(value: str) -> str:
@@ -269,9 +289,16 @@ def normalize_hebrew(value: str) -> str:
     """Strip niqqud and te'amim and return an unpointed search form.
 
     Final letter forms are kept distinct because they are distinct letters in
-    the source text. Maqqef and punctuation become word boundaries.
+    the source text. Maqqef and punctuation become word boundaries. Zero-width
+    joiners and combining grapheme joiners are formatting characters in UXLC,
+    not part of the word, so they are removed before tokenisation.
     """
     value = unicodedata.normalize("NFD", value).replace("\u05be", " ")
+    value = (
+        value.replace("\u034f", "")
+        .replace("\u200c", "")
+        .replace("\u200d", "")
+    )
     value = "".join(
         char for char in value if not (0x0591 <= ord(char) <= 0x05C7)
     )
@@ -279,23 +306,39 @@ def normalize_hebrew(value: str) -> str:
     return re.sub(r"\s+", " ", value).strip()
 
 
+def normalize_swedish(value: str) -> str:
+    """Lower-case Swedish text and remove internal hyphens.
+
+    This mirrors the tokenizer rule in ``wordstats.py`` so that the glossary
+    treats ``Bet-Lehem`` and ``Betlehem`` as the same form.
+    """
+    return SWEDISH_INTERNAL_HYPHEN_RE.sub("", value.lower())
+
+
 def _whole_word_in_text(word: str, text: str) -> bool:
     return bool(re.search(rf"(?<!\w){re.escape(word)}(?!\w)", text))
 
 
 def swedish_form_match(form: str, text: str) -> str:
-    """Check a Swedish glossary form against lower-cased chapter text.
+    """Check a Swedish glossary form against chapter text.
 
-    Returns ``"exact"`` for a direct (case-insensitive) occurrence, ``"stem"``
-    when a regular definite ending can be stripped and the stem occurs as a
-    whole word, and ``"none"`` otherwise. This is a deliberately simple
-    heuristic, not a full Swedish inflector.
+    Both the form and the text are normalised to lower case with internal
+    hyphens removed. Returns ``"exact"`` for a whole-word occurrence,
+    ``"stem"`` when the chapter word adds a common ending or a regular
+    definite ending can be stripped from the glossary form, and ``"none"``
+    otherwise. This is a deliberately simple heuristic, not a full Swedish
+    inflector.
     """
-    form = form.strip().lower()
+    form = normalize_swedish(form.strip())
+    text = normalize_swedish(text)
     if not form:
         return "none"
-    if form in text:
+    if _whole_word_in_text(form, text):
         return "exact"
+    if len(form) >= 2:
+        for suffix in SWEDISH_WORD_SUFFIXES:
+            if _whole_word_in_text(form + suffix, text):
+                return "stem"
 
     stems = {form}
     for ending in SWEDISH_FORM_ENDINGS:
@@ -392,7 +435,7 @@ def build_chapter_data(
 ) -> dict:
     config = scope_config(scope)
     fsb_map = chapter_verse_map(book, chapter)
-    fsb_text = " ".join(text for text in fsb_map.values()).lower()
+    fsb_text = normalize_swedish(" ".join(text for text in fsb_map.values()))
 
     chapter_strongs: set[str] = set()
     chapter_lemmas: set[str] = set()
@@ -522,8 +565,8 @@ def render_chapter_text(data: dict) -> str:
     config = scope_config(scope)
     lines = [f"{data['book']['swedish_name']} {data['chapter']} – {config.label}"]
     lines.append(
-        "  ✓ = vald svensk form finns i FSB-kapitlet (exakt eller enkel "
-        "böjningsmatchning), – = ingen träff."
+        "  ✓ = vald svensk form finns i FSB-kapitlet (direkt eller enkel "
+        "böjningsmatchning; interna bindestreck ignoreras), – = ingen träff."
     )
     lines.append(
         "  Parentesen anger hur posten matchades: strongs, lemma eller hebreisk "

@@ -14,7 +14,7 @@ Antal poster: 11.
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22 |
-| efratiter | אֶפְרָתִי |  | efratiter | approved | Demonym för invånare i Efrata/Betlehem; plural אֶפְרָתִים i Rut 1:2. | Rut 1:2 |
+| efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter | approved | Demonym för invånare i Efrata/Betlehem; plural אֶפְרָתִים i Rut 1:2. | Rut 1:2 |
 | elimelek | אֱלִימֶלֶךְ |  | Elimelek | approved | Etablerad svensk form. | Rut 1:2–3 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |

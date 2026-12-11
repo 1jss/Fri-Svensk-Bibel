@@ -1855,9 +1855,10 @@
     },
     "8:1": {
       "date": "2026-12-11",
-      "fsb_sha256": "35b7bacd1a81ce7294c582bd4cca8874e22fca112aa5839eb7fa726c16232207",
+      "fsb_sha256": "f485abc98d02ac5d632e71a724193be513121a97bc68ad826826638a52e198ba",
       "hebrew_sha256": "7207ceb79073da51e27d80d1837a04f0ba943f5bcb202e54cd56e59c673013b3",
-      "notes_sha256": "d19031b5e3d718d4fe73fd0de5305102ca8e29186da015843c3f1b3dbcca166d",
+      "note": "Ny genomgång mot UXLC: förtydligade 1:1, 1:6 och 1:9, bevarade bilden i 1:13 samt rättade noten (Noomi).",
+      "notes_sha256": "f95e9439bdcb5ef9ed46aca0877cbea44b84c4dad187066c7999d5a2151a607b",
       "status": "self_checked"
     }
   },
