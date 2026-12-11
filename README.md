@@ -60,6 +60,8 @@ filerna.
 - [`docs/GLOSSARY-OT.md`](docs/GLOSSARY-OT.md) – genererad ordlista för GT.
 - [`docs/TRANSLATION_GUIDE_OT.md`](docs/TRANSLATION_GUIDE_OT.md) – principer
   för GT-översättningen.
+- [`docs/VERSIFIERING.md`](docs/VERSIFIERING.md) – versifiering jämförd med
+  Svenska Folkbibeln (SFB15/SFB98) och åtgärder för att följa SFB15.
 - [`data/translation/README.md`](data/translation/README.md) – datafilerna.
 - [`data/greek/README.md`](data/greek/README.md) – källa och format för
   Nestle 1904.

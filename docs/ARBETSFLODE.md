@@ -54,6 +54,22 @@ saknade, dubblerade och otydliga mappningar. Se
 [`../data/hebrew/README.md`](../data/hebrew/README.md) för format och de
 särskilda versdelningarna.
 
+### Versifiering mot SFB15
+
+Den svenska versindelningen följer Svenska Folkbibeln 2015 (SFB15).
+[`VERSIFIERING.md`](VERSIFIERING.md) sammanfattar skillnaderna och de kapitel
+som behöver särskild kontroll. Jämförelsen görs från `breader`:
+
+```sh
+cd ../breader
+node scripts/compare_versification.js
+```
+
+Jämförelsen kontrollerar versnycklar, inte hur innehållet fördelas mellan
+verserna. När UXLC och SFB15 delar in samma innehåll på olika sätt ska den
+svenska texten följa SFB15. Exempel: tioårsuppgiften i Rut 1 hör till vers 5
+enligt SFB15, även om den står i UXLC:s vers 4.
+
 ### Läsa i webbläsare
 
 ```sh
