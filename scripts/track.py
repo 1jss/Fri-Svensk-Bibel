@@ -7,7 +7,8 @@ Human interface: ``--format text``.
 Status is stored per chapter in ``data/translation/status.json``.
 Self-checked chapters store SHA-256 hashes for FSB text, the original-language
 text and active notes. The source is Greek (Nestle 1904) for the New Testament
-and Hebrew (UXLC) for the Old Testament.
+and Hebrew (UXLC) for the Old Testament. Old Testament hashes use the canonical
+FSB/UXLC verse mapping, so they follow the FSB chapter's verse boundaries.
 
 Examples:
     python3 scripts/track.py
@@ -372,11 +373,20 @@ def build_show_data(dataset, status_data, notes_rows, book, chapter: int) -> dic
     )
     fsb_map = chapter_verse_map(book, chapter)
     old_testament = is_old_testament(book.number)
-    source_map = (
-        dataset.hebrew.get((book.number, chapter), {})
-        if old_testament
-        else dataset.greek.get((book.number, chapter), {})
-    )
+    if old_testament:
+        source_verse_count = len(
+            {
+                uxlc_key
+                for verse in fsb_map
+                for uxlc_key in dataset.hebrew_mapping.uxlc_verses_for_fsb(
+                    (book.number, chapter, verse)
+                )
+            }
+        )
+    else:
+        source_verse_count = len(
+            dataset.greek.get((book.number, chapter), {})
+        )
     fsb_hash, source_hash, notes_digest = chapter_hashes(
         dataset, book.number, chapter, notes_rows=notes_rows
     )
@@ -412,7 +422,7 @@ def build_show_data(dataset, status_data, notes_rows, book, chapter: int) -> dic
         },
         "counts": {
             "fsb_verses": len(fsb_map),
-            "source_verses": len(source_map),
+            "source_verses": source_verse_count,
             "empty_fsb_verses": sum(
                 1 for text in fsb_map.values() if not text.strip()
             ),

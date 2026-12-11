@@ -20,6 +20,7 @@ import re
 import tempfile
 import unicodedata
 import xml.etree.ElementTree as ET
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
@@ -32,6 +33,16 @@ BOOK_MAP_PATH = ROOT / "data" / "greek" / "osis_to_fsb.json"
 HEBREW_VERSES_PATH = ROOT / "data" / "hebrew" / "uxlc-verses.tsv"
 HEBREW_WORDS_PATH = ROOT / "data" / "hebrew" / "uxlc-words.tsv"
 HEBREW_BOOK_MAP_PATH = ROOT / "data" / "hebrew" / "osis_to_fsb.json"
+HEBREW_MAPPING_PATH = ROOT / "data" / "hebrew" / "uxlc_to_fsb.tsv"
+HEBREW_MAPPING_COLUMNS = (
+    "book",
+    "fsb_chapter",
+    "fsb_verse",
+    "uxlc_chapter",
+    "uxlc_verse",
+    "relation",
+    "note",
+)
 STATUS_PATH = Path(
     os.environ.get("FSB_STATUS_FILE", ROOT / "data" / "translation" / "status.json")
 )
@@ -104,8 +115,8 @@ COMMON_ALIASES: dict[int, tuple[str, ...]] = {
     8: ("rut", "rut bok"),
     9: ("1 sam", "1 samuel", "första samuelsboken"),
     10: ("2 sam", "2 samuel", "andra samuelsboken"),
-    11: ("1 kon", "1 konungaboken", "första konungaboken", "1 kings"),
-    12: ("2 kon", "2 konungaboken", "andra konungaboken", "2 kings"),
+    11: ("1 kon", "1 konungaboken", "första konungaboken", "1 kings", "1 kgs"),
+    12: ("2 kon", "2 konungaboken", "andra konungaboken", "2 kings", "2 kgs"),
     13: ("1 kron", "1 krön", "första krönikeboken", "1 chronicles"),
     14: ("2 kron", "2 krön", "andra krönikeboken", "2 chronicles"),
     15: ("esra", "esraboken"),
@@ -116,7 +127,7 @@ COMMON_ALIASES: dict[int, tuple[str, ...]] = {
     20: ("ordspr", "ordspråk", "ordspråksboken", "proverbs"),
     21: ("pred", "predikaren", "ecclesiastes"),
     22: ("högl", "höga visan", "song of songs"),
-    23: ("esa", "jesaja", "isaiah"),
+    23: ("esa", "jes", "jesaja", "isaiah", "isa"),
     24: ("jer", "jeremia", "jeremiaboken"),
     25: ("klag", "klagomål", "klagovisorna", "lamentations"),
     26: ("hes", "hesekiel", "ezekiel"),
@@ -178,6 +189,569 @@ class Dataset:
     hebrew: dict[tuple[int, int], dict[int, str]]
     osis_to_bnumber: dict[str, int]
     aliases: dict[str, int]
+    hebrew_mapping: HebrewVerseMapping
+    hebrew_mapping_status: dict[str, str]
+
+
+# A verse key is ``(FSB book number, chapter, verse)``. Both the FSB and UXLC
+# sides use the FSB book numbers 1–39, so the book number is shared.
+VerseKey = tuple[int, int, int]
+
+RELATION_ONE_TO_ONE = "one_to_one"
+RELATION_ONE_FSB_TO_MANY_UXLC = "one_fsb_to_many_uxlc"
+RELATION_MANY_FSB_TO_ONE_UXLC = "many_fsb_to_one_uxlc"
+RELATION_MANY_TO_MANY = "many_to_many"
+RELATION_FSB_ONLY = "fsb_only"
+RELATION_UXLC_ONLY = "uxlc_only"
+
+
+@dataclass(frozen=True)
+class VerseMappingRow:
+    """One FSB/UXLC verse pair in the canonical versification mapping."""
+
+    fsb: VerseKey | None
+    uxlc: VerseKey | None
+    relation: str
+    note: str = ""
+
+
+@dataclass(frozen=True)
+class _AlignmentGroup:
+    """Explicit pairs for a place where the verse counts genuinely differ."""
+
+    pairs: tuple[tuple[VerseKey, VerseKey | None], ...]
+    note: str = ""
+
+
+@dataclass
+class HebrewVerseMapping:
+    rows: tuple[VerseMappingRow, ...]
+    fsb_to_uxlc: dict[VerseKey, tuple[VerseKey, ...]]
+    uxlc_to_fsb: dict[VerseKey, tuple[VerseKey, ...]]
+
+    def uxlc_verses_for_fsb(self, key: VerseKey) -> tuple[VerseKey, ...]:
+        """Return the UXLC verses for one FSB verse, or an empty tuple."""
+        return self.fsb_to_uxlc.get(key, ())
+
+    def fsb_verses_for_uxlc(self, key: VerseKey) -> tuple[VerseKey, ...]:
+        """Return the FSB verses for one UXLC verse, or an empty tuple."""
+        return self.uxlc_to_fsb.get(key, ())
+
+    def hebrew_for_fsb_verse(self, dataset: "Dataset", key: VerseKey) -> str | None:
+        """Return the Hebrew text for one FSB verse.
+
+        ``None`` means that the verse is missing from the mapping. An empty
+        string means that the mapping explicitly has no UXLC source (for
+        example an empty FSB verse kept by the Swedish versification).
+        """
+        if key not in self.fsb_to_uxlc:
+            return None
+        texts: list[str] = []
+        for uxlc_key in self.fsb_to_uxlc[key]:
+            text = dataset.hebrew.get((uxlc_key[0], uxlc_key[1]), {}).get(
+                uxlc_key[2]
+            )
+            if text is None:
+                return None
+            texts.append(text)
+        return " ".join(text for text in texts if text).strip()
+
+    def hebrew_for_fsb_chapter(
+        self,
+        dataset: "Dataset",
+        book_number: int,
+        chapter: int,
+        fsb_verses: Iterable[int] | None = None,
+    ) -> dict[int, str | None]:
+        """Return Hebrew text keyed by FSB verse number for one FSB chapter."""
+        if fsb_verses is None:
+            fsb_verses = [
+                verse
+                for verse, _text in dataset.books[book_number].chapters.get(
+                    chapter, ()
+                )
+            ]
+        return {
+            verse: self.hebrew_for_fsb_verse(
+                dataset, (book_number, chapter, verse)
+            )
+            for verse in fsb_verses
+        }
+
+
+# These four books have verse boundaries that differ from UXLC even though the
+# Swedish numbering follows SFB15. Other differences are ordinary chapter
+# shifts and are handled by the ordered verse sequence in each book.
+HEBREW_VERSE_ALIGNMENT_GROUPS: dict[int, tuple[_AlignmentGroup, ...]] = {
+    4: (
+        _AlignmentGroup(
+            pairs=(
+                ((4, 26, 1), (4, 25, 19)),
+                ((4, 26, 1), (4, 26, 1)),
+            ),
+            note=(
+                "UXLC 4 Mos 25:19 (”efter hemsökelsen”) ingår i FSB 26:1."
+            ),
+        ),
+    ),
+    13: (
+        _AlignmentGroup(
+            pairs=(
+                ((13, 12, 4), (13, 12, 4)),
+                ((13, 12, 4), (13, 12, 5)),
+            ),
+            note="UXLC 1 Krön 12:5 ingår i FSB 12:4.",
+        ),
+    ),
+    16: (
+        _AlignmentGroup(
+            pairs=(((16, 7, 68), None),),
+            note=(
+                "FSB 7:68 saknar motsvarighet i UXLC och återges enligt "
+                "bredare handskriftstradition (jfr Esra 2:66)."
+            ),
+        ),
+        _AlignmentGroup(
+            pairs=(
+                ((16, 7, 73), (16, 7, 72)),
+                ((16, 8, 1), (16, 7, 72)),
+                ((16, 8, 1), (16, 8, 1)),
+            ),
+            note=(
+                "UXLC Neh 7:72 delas mellan FSB 7:73 och 8:1; FSB 8:1 "
+                "inleds med resten av 7:72."
+            ),
+        ),
+    ),
+    23: (
+        _AlignmentGroup(
+            pairs=(
+                ((23, 63, 19), (23, 63, 19)),
+                ((23, 64, 1), (23, 63, 19)),
+            ),
+            note="UXLC Jes 63:19 delas mellan FSB 63:19 och 64:1.",
+        ),
+    ),
+}
+
+
+def _relation_for(
+    fsb_key: VerseKey | None,
+    uxlc_key: VerseKey | None,
+    fsb_counts: Counter,
+    uxlc_counts: Counter,
+) -> str:
+    if fsb_key is None:
+        return RELATION_UXLC_ONLY
+    if uxlc_key is None:
+        return RELATION_FSB_ONLY
+    fsb_count = fsb_counts[fsb_key]
+    uxlc_count = uxlc_counts[uxlc_key]
+    if fsb_count > 1 and uxlc_count > 1:
+        return RELATION_MANY_TO_MANY
+    if uxlc_count > 1:
+        return RELATION_MANY_FSB_TO_ONE_UXLC
+    if fsb_count > 1:
+        return RELATION_ONE_FSB_TO_MANY_UXLC
+    return RELATION_ONE_TO_ONE
+
+
+def _build_mapping_indexes(
+    rows: Iterable[VerseMappingRow],
+) -> tuple[dict[VerseKey, tuple[VerseKey, ...]], dict[VerseKey, tuple[VerseKey, ...]]]:
+    fsb_to_uxlc: dict[VerseKey, list[VerseKey]] = {}
+    uxlc_to_fsb: dict[VerseKey, list[VerseKey]] = {}
+    for row in rows:
+        if row.fsb is not None:
+            fsb_to_uxlc.setdefault(row.fsb, [])
+            if row.uxlc is not None:
+                fsb_to_uxlc[row.fsb].append(row.uxlc)
+        if row.uxlc is not None:
+            uxlc_to_fsb.setdefault(row.uxlc, [])
+            if row.fsb is not None:
+                uxlc_to_fsb[row.uxlc].append(row.fsb)
+    return (
+        {
+            key: tuple(sorted(values))
+            for key, values in fsb_to_uxlc.items()
+        },
+        {
+            key: tuple(sorted(values))
+            for key, values in uxlc_to_fsb.items()
+        },
+    )
+
+
+def _align_book(
+    book_number: int,
+    fsb_keys: list[VerseKey],
+    uxlc_keys: list[VerseKey],
+    groups: tuple[_AlignmentGroup, ...],
+) -> list[tuple[VerseKey | None, VerseKey | None, str]]:
+    """Align one book by ordered verse sequence plus explicit local groups."""
+    fsb_positions = {key: index for index, key in enumerate(fsb_keys)}
+    uxlc_positions = {key: index for index, key in enumerate(uxlc_keys)}
+    rows: list[tuple[VerseKey | None, VerseKey | None, str]] = []
+    fsb_index = 0
+    uxlc_index = 0
+
+    for group in groups:
+        group_fsb = [fsb for fsb, _uxlc in group.pairs]
+        group_uxlc = [
+            uxlc for _fsb, uxlc in group.pairs if uxlc is not None
+        ]
+        missing_fsb = [key for key in group_fsb if key not in fsb_positions]
+        missing_uxlc = [key for key in group_uxlc if key not in uxlc_positions]
+        if missing_fsb or missing_uxlc:
+            missing = missing_fsb + missing_uxlc
+            raise ValueError(
+                f"mappningen kan inte byggas för bok {book_number}: "
+                f"saknar versnycklarna "
+                + ", ".join(f"{key[1]}:{key[2]}" for key in missing)
+            )
+
+        first_fsb = fsb_positions[min(group_fsb)]
+        last_fsb = fsb_positions[max(group_fsb)]
+        if first_fsb < fsb_index:
+            raise ValueError(
+                f"mappningen kan inte byggas för bok {book_number}: "
+                "verserna kommer i fel ordning"
+            )
+
+        if group_uxlc:
+            first_uxlc = uxlc_positions[min(group_uxlc)]
+            last_uxlc = uxlc_positions[max(group_uxlc)]
+            if first_uxlc < uxlc_index:
+                raise ValueError(
+                    f"mappningen kan inte byggas för bok {book_number}: "
+                    "de hebreiska verserna kommer i fel ordning"
+                )
+            prefix = first_fsb - fsb_index
+            if first_uxlc - uxlc_index != prefix:
+                raise ValueError(
+                    f"mappningen kan inte byggas för bok {book_number}: "
+                    "versräkningen kan inte justeras utan en explicit regel"
+                )
+            for offset in range(prefix):
+                rows.append(
+                    (fsb_keys[fsb_index + offset], uxlc_keys[uxlc_index + offset], "")
+                )
+            uxlc_index = last_uxlc + 1
+        else:
+            prefix = first_fsb - fsb_index
+            if uxlc_index + prefix > len(uxlc_keys):
+                raise ValueError(
+                    f"mappningen kan inte byggas för bok {book_number}: "
+                    "inte tillräckligt många hebreiska verser"
+                )
+            for offset in range(prefix):
+                rows.append(
+                    (fsb_keys[fsb_index + offset], uxlc_keys[uxlc_index + offset], "")
+                )
+            uxlc_index += prefix
+
+        for fsb_key, uxlc_key in group.pairs:
+            rows.append((fsb_key, uxlc_key, group.note))
+        fsb_index = last_fsb + 1
+
+    remaining_fsb = len(fsb_keys) - fsb_index
+    remaining_uxlc = len(uxlc_keys) - uxlc_index
+    if remaining_fsb != remaining_uxlc:
+        raise ValueError(
+            f"mappningen kan inte byggas för bok {book_number}: "
+            f"{remaining_fsb} svenska verser återstår men "
+            f"{remaining_uxlc} hebreiska"
+        )
+    for offset in range(remaining_fsb):
+        rows.append(
+            (fsb_keys[fsb_index + offset], uxlc_keys[uxlc_index + offset], "")
+        )
+    return rows
+
+
+def build_hebrew_verse_mapping_from_keys(
+    fsb_keys: dict[int, Iterable[VerseKey]],
+    uxlc_keys: dict[int, Iterable[VerseKey]],
+) -> HebrewVerseMapping:
+    """Build the canonical FSB/UXLC verse mapping from current verse keys."""
+    ordered_fsb = {
+        book: sorted(keys) for book, keys in fsb_keys.items()
+    }
+    ordered_uxlc = {
+        book: sorted(keys) for book, keys in uxlc_keys.items()
+    }
+    raw_rows: list[tuple[VerseKey | None, VerseKey | None, str]] = []
+    for book in sorted(set(ordered_fsb) | set(ordered_uxlc)):
+        book_fsb = ordered_fsb.get(book, [])
+        book_uxlc = ordered_uxlc.get(book, [])
+        for key in book_fsb:
+            if key[0] != book:
+                raise ValueError(f"fel boknummer i FSB-nyckeln {key}")
+        for key in book_uxlc:
+            if key[0] != book:
+                raise ValueError(f"fel boknummer i UXLC-nyckeln {key}")
+        raw_rows.extend(
+            _align_book(
+                book,
+                book_fsb,
+                book_uxlc,
+                HEBREW_VERSE_ALIGNMENT_GROUPS.get(book, ()),
+            )
+        )
+
+    fsb_counts = Counter(fsb for fsb, _uxlc, _note in raw_rows if fsb is not None)
+    uxlc_counts = Counter(
+        uxlc for _fsb, uxlc, _note in raw_rows if uxlc is not None
+    )
+    rows = [
+        VerseMappingRow(
+            fsb=fsb,
+            uxlc=uxlc,
+            relation=_relation_for(fsb, uxlc, fsb_counts, uxlc_counts),
+            note=note,
+        )
+        for fsb, uxlc, note in raw_rows
+    ]
+    rows.sort(
+        key=lambda row: (
+            (row.fsb or row.uxlc)[0],
+            (row.fsb or row.uxlc)[1],
+            (row.fsb or row.uxlc)[2],
+            1 if row.fsb is None else 0,
+            1 if row.uxlc is None else 0,
+            row.uxlc or (0, 0, 0),
+        )
+    )
+    fsb_to_uxlc, uxlc_to_fsb = _build_mapping_indexes(rows)
+    return HebrewVerseMapping(
+        rows=tuple(rows),
+        fsb_to_uxlc=fsb_to_uxlc,
+        uxlc_to_fsb=uxlc_to_fsb,
+    )
+
+
+def load_hebrew_mapping(path: Path = HEBREW_MAPPING_PATH) -> HebrewVerseMapping:
+    """Load and structurally validate the canonical verse mapping TSV."""
+    if not path.exists():
+        raise FileNotFoundError(f"versmappningen {path} finns inte")
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle, delimiter="\t")
+        if tuple(reader.fieldnames or ()) != HEBREW_MAPPING_COLUMNS:
+            raise ValueError(
+                f"versmappningen {path} har fel kolumner; "
+                f"förväntade {HEBREW_MAPPING_COLUMNS}"
+            )
+        rows: list[VerseMappingRow] = []
+        seen: set[tuple[VerseKey | None, VerseKey | None]] = set()
+        for line_number, row in enumerate(reader, start=2):
+            if not any((value or "").strip() for value in row.values()):
+                continue
+            try:
+                book = int(row["book"])
+            except (KeyError, TypeError, ValueError) as exc:
+                raise ValueError(
+                    f"{path}:{line_number}: ogiltigt boknummer"
+                ) from exc
+            if not OT_FIRST <= book <= OT_LAST:
+                raise ValueError(
+                    f"{path}:{line_number}: boknumret {book} är inte en GT-bok"
+                )
+
+            def optional_number(column: str) -> int | None:
+                value = (row.get(column) or "").strip()
+                return int(value) if value else None
+
+            try:
+                fsb_chapter = optional_number("fsb_chapter")
+                fsb_verse = optional_number("fsb_verse")
+                uxlc_chapter = optional_number("uxlc_chapter")
+                uxlc_verse = optional_number("uxlc_verse")
+            except ValueError as exc:
+                raise ValueError(
+                    f"{path}:{line_number}: kapitel och vers måste vara heltal"
+                ) from exc
+            if (fsb_chapter is None) != (fsb_verse is None):
+                raise ValueError(
+                    f"{path}:{line_number}: FSB-kapitel och FSB-vers "
+                    "måste anges tillsammans"
+                )
+            if (uxlc_chapter is None) != (uxlc_verse is None):
+                raise ValueError(
+                    f"{path}:{line_number}: UXLC-kapitel och UXLC-vers "
+                    "måste anges tillsammans"
+                )
+            if fsb_chapter is None and uxlc_chapter is None:
+                raise ValueError(
+                    f"{path}:{line_number}: raden saknar både FSB- och "
+                    "UXLC-nyckel"
+                )
+            fsb_key = (
+                (book, fsb_chapter, fsb_verse)
+                if fsb_chapter is not None and fsb_verse is not None
+                else None
+            )
+            uxlc_key = (
+                (book, uxlc_chapter, uxlc_verse)
+                if uxlc_chapter is not None and uxlc_verse is not None
+                else None
+            )
+            pair = (fsb_key, uxlc_key)
+            if pair in seen:
+                raise ValueError(
+                    f"{path}:{line_number}: dubbel mappning för "
+                    f"{fsb_key} -> {uxlc_key}"
+                )
+            seen.add(pair)
+            rows.append(
+                VerseMappingRow(
+                    fsb=fsb_key,
+                    uxlc=uxlc_key,
+                    relation=(row.get("relation") or "").strip(),
+                    note=(row.get("note") or "").strip(),
+                )
+            )
+    fsb_to_uxlc, uxlc_to_fsb = _build_mapping_indexes(rows)
+    return HebrewVerseMapping(
+        rows=tuple(rows),
+        fsb_to_uxlc=fsb_to_uxlc,
+        uxlc_to_fsb=uxlc_to_fsb,
+    )
+
+
+def save_hebrew_mapping(
+    mapping: HebrewVerseMapping, path: Path = HEBREW_MAPPING_PATH
+) -> None:
+    """Write the canonical verse mapping as a tab-separated file."""
+    buffer = io.StringIO()
+    writer = csv.DictWriter(
+        buffer,
+        delimiter="\t",
+        fieldnames=HEBREW_MAPPING_COLUMNS,
+        lineterminator="\n",
+    )
+    writer.writeheader()
+    for row in mapping.rows:
+        writer.writerow(
+            {
+                "book": (row.fsb or row.uxlc)[0],
+                "fsb_chapter": row.fsb[1] if row.fsb else "",
+                "fsb_verse": row.fsb[2] if row.fsb else "",
+                "uxlc_chapter": row.uxlc[1] if row.uxlc else "",
+                "uxlc_verse": row.uxlc[2] if row.uxlc else "",
+                "relation": row.relation,
+                "note": row.note,
+            }
+        )
+    atomic_write_text(path, buffer.getvalue())
+
+
+def validate_hebrew_mapping(
+    mapping: HebrewVerseMapping,
+    fsb_keys: Iterable[VerseKey],
+    uxlc_keys: Iterable[VerseKey],
+) -> dict:
+    """Compare a verse mapping with the current FSB and UXLC verse keys."""
+    fsb_set = set(fsb_keys)
+    uxlc_set = set(uxlc_keys)
+    mapping_fsb = set(mapping.fsb_to_uxlc)
+    mapping_uxlc = set(mapping.uxlc_to_fsb)
+
+    missing_fsb = sorted(fsb_set - mapping_fsb)
+    missing_uxlc = sorted(uxlc_set - mapping_uxlc)
+    extra_fsb = sorted(mapping_fsb - fsb_set)
+    extra_uxlc = sorted(mapping_uxlc - uxlc_set)
+
+    duplicates: list[tuple[VerseKey | None, VerseKey | None]] = []
+    seen: set[tuple[VerseKey | None, VerseKey | None]] = set()
+    for row in mapping.rows:
+        pair = (row.fsb, row.uxlc)
+        if pair in seen:
+            duplicates.append(pair)
+        seen.add(pair)
+
+    fsb_counts = Counter(
+        row.fsb for row in mapping.rows if row.fsb is not None
+    )
+    uxlc_counts = Counter(
+        row.uxlc for row in mapping.rows if row.uxlc is not None
+    )
+    relation_errors: list[dict] = []
+    ambiguous: list[dict] = []
+    for row in mapping.rows:
+        expected = _relation_for(
+            row.fsb, row.uxlc, fsb_counts, uxlc_counts
+        )
+        if row.relation != expected:
+            relation_errors.append(
+                {
+                    "fsb": row.fsb,
+                    "uxlc": row.uxlc,
+                    "declared": row.relation,
+                    "expected": expected,
+                }
+            )
+        is_multi = (
+            (row.fsb is not None and fsb_counts[row.fsb] > 1)
+            or (row.uxlc is not None and uxlc_counts[row.uxlc] > 1)
+        )
+        if is_multi and not row.note:
+            ambiguous.append({"fsb": row.fsb, "uxlc": row.uxlc})
+
+    errors: list[str] = []
+    if missing_fsb:
+        errors.append(
+            f"{len(missing_fsb)} FSB-verser saknas i mappningen"
+        )
+    if missing_uxlc:
+        errors.append(
+            f"{len(missing_uxlc)} UXLC-verser saknas i mappningen"
+        )
+    if extra_fsb:
+        errors.append(
+            f"{len(extra_fsb)} FSB-nycklar i mappningen finns inte i FSB"
+        )
+    if extra_uxlc:
+        errors.append(
+            f"{len(extra_uxlc)} UXLC-nycklar i mappningen finns inte i UXLC"
+        )
+    if duplicates:
+        errors.append(f"{len(duplicates)} dubblerade mappningsrader")
+    if relation_errors:
+        errors.append(f"{len(relation_errors)} rader har fel relation")
+
+    relations = Counter(row.relation for row in mapping.rows)
+    return {
+        "valid": not errors,
+        "counts": {
+            "rows": len(mapping.rows),
+            "fsb_verses": len(fsb_set),
+            "uxlc_verses": len(uxlc_set),
+            "mapped_fsb": len(mapping_fsb),
+            "mapped_uxlc": len(mapping_uxlc),
+            "fsb_only": relations[RELATION_FSB_ONLY],
+            "uxlc_only": relations[RELATION_UXLC_ONLY],
+            "one_to_one": relations[RELATION_ONE_TO_ONE],
+            "multi": (
+                len(mapping.rows)
+                - relations[RELATION_ONE_TO_ONE]
+                - relations[RELATION_FSB_ONLY]
+                - relations[RELATION_UXLC_ONLY]
+            ),
+        },
+        "missing_fsb": missing_fsb,
+        "missing_uxlc": missing_uxlc,
+        "extra_fsb": extra_fsb,
+        "extra_uxlc": extra_uxlc,
+        "duplicates": duplicates,
+        "relation_errors": relation_errors,
+        "ambiguous": ambiguous,
+        "errors": errors,
+        "warnings": (
+            [f"{len(ambiguous)} flerversmappningar saknar förklaring"]
+            if ambiguous
+            else []
+        ),
+    }
 
 
 def normalize_name(value: str) -> str:
@@ -240,6 +814,44 @@ def _load_hebrew() -> dict[tuple[int, int], dict[int, str]]:
     return _load_verses(HEBREW_VERSES_PATH)
 
 
+def _fsb_verse_keys(books: dict[int, Book]) -> dict[int, list[VerseKey]]:
+    keys: dict[int, list[VerseKey]] = {}
+    for book_number, book in books.items():
+        if not is_old_testament(book_number):
+            continue
+        for chapter, verses in book.chapters.items():
+            for verse, _text in verses:
+                keys.setdefault(book_number, []).append(
+                    (book_number, chapter, verse)
+                )
+    return {book: sorted(values) for book, values in keys.items()}
+
+
+def _hebrew_verse_keys(
+    hebrew: dict[tuple[int, int], dict[int, str]]
+) -> dict[int, list[VerseKey]]:
+    keys: dict[int, list[VerseKey]] = {}
+    for (book_number, chapter), verses in hebrew.items():
+        for verse in verses:
+            keys.setdefault(book_number, []).append(
+                (book_number, chapter, verse)
+            )
+    return {book: sorted(values) for book, values in keys.items()}
+
+
+def _mapping_covers_keys(
+    mapping: HebrewVerseMapping,
+    fsb_keys: dict[int, list[VerseKey]],
+    uxlc_keys: dict[int, list[VerseKey]],
+) -> bool:
+    fsb_set = {key for values in fsb_keys.values() for key in values}
+    uxlc_set = {key for values in uxlc_keys.values() for key in values}
+    return (
+        set(mapping.fsb_to_uxlc) == fsb_set
+        and set(mapping.uxlc_to_fsb) == uxlc_set
+    )
+
+
 def _build_aliases(
     books: dict[int, Book], osis_to_bnumber: dict[str, int]
 ) -> dict[str, int]:
@@ -260,6 +872,7 @@ def _build_aliases(
 
 def load_dataset() -> Dataset:
     books = _load_fsb()
+    hebrew = _load_hebrew()
     osis_to_bnumber = {
         name: int(number)
         for name, number in json.loads(BOOK_MAP_PATH.read_text(encoding="utf-8")).items()
@@ -273,12 +886,39 @@ def load_dataset() -> Dataset:
                 ).items()
             }
         )
+    fsb_keys = _fsb_verse_keys(books)
+    uxlc_keys = _hebrew_verse_keys(hebrew)
+    mapping_status = {"source": "file", "message": ""}
+    try:
+        hebrew_mapping = load_hebrew_mapping()
+    except (OSError, ValueError) as exc:
+        hebrew_mapping = None
+        mapping_status = {"source": "dynamic", "message": str(exc)}
+    if hebrew_mapping is None or not _mapping_covers_keys(
+        hebrew_mapping, fsb_keys, uxlc_keys
+    ):
+        try:
+            hebrew_mapping = build_hebrew_verse_mapping_from_keys(
+                fsb_keys, uxlc_keys
+            )
+        except ValueError as exc:
+            raise ValueError(f"kunde inte bygga versmappningen: {exc}") from exc
+        if mapping_status["source"] == "file":
+            mapping_status = {
+                "source": "dynamic",
+                "message": (
+                    "versmappningen data/hebrew/uxlc_to_fsb.tsv stämmer inte "
+                    "med FSB:s och UXLC:s aktuella versnycklar"
+                ),
+            }
     return Dataset(
         books=books,
         greek=_load_greek(),
-        hebrew=_load_hebrew(),
+        hebrew=hebrew,
         osis_to_bnumber=osis_to_bnumber,
         aliases=_build_aliases(books, osis_to_bnumber),
+        hebrew_mapping=hebrew_mapping,
+        hebrew_mapping_status=mapping_status,
     )
 
 
@@ -694,11 +1334,25 @@ def chapter_hashes(
     fsb_rows = book.chapters.get(chapter)
     if fsb_rows is None:
         raise KeyError(f"kapitlet {book_number}:{chapter} finns inte i FSB")
-    source_rows = (
-        dataset.hebrew.get((book_number, chapter), {})
-        if is_old_testament(book_number)
-        else dataset.greek.get((book_number, chapter), {})
-    )
+    if is_old_testament(book_number):
+        mapped = dataset.hebrew_mapping.hebrew_for_fsb_chapter(
+            dataset,
+            book_number,
+            chapter,
+            fsb_verses=[verse for verse, _text in fsb_rows],
+        )
+        missing = [verse for verse, text in mapped.items() if text is None]
+        if missing:
+            raise ValueError(
+                f"hebreisk text saknas för mappade verser i "
+                f"{book_number}:{chapter}: "
+                + ", ".join(str(verse) for verse in missing)
+            )
+        source_rows = {
+            verse: (text or "") for verse, text in mapped.items()
+        }
+    else:
+        source_rows = dataset.greek.get((book_number, chapter), {})
     if notes_rows is None:
         notes_rows = load_notes()
     return (
@@ -860,3 +1514,70 @@ def load_hebrew_words_chapter(
     for verse in words:
         words[verse].sort(key=lambda item: (item[0], item[1]))
     return words
+
+
+def load_hebrew_words_for_fsb_chapter(
+    dataset: Dataset, book_number: int, chapter: int
+) -> dict[int, list[tuple[int, str, str, str]]]:
+    """Load UXLC word-level data keyed by FSB verse number.
+
+    The FSB chapter may use another UXLC chapter, and a single FSB verse may
+    combine several UXLC verses. The returned word indices are the original
+    indices within each UXLC verse.
+    """
+    if not is_old_testament(book_number):
+        return {}
+    fsb_verses = [
+        verse
+        for verse, _text in dataset.books[book_number].chapters.get(chapter, ())
+    ]
+    uxlc_keys = {
+        uxlc_key
+        for verse in fsb_verses
+        for uxlc_key in dataset.hebrew_mapping.uxlc_verses_for_fsb(
+            (book_number, chapter, verse)
+        )
+    }
+    words_by_uxlc: dict[
+        VerseKey, list[tuple[int, str, str, str]]
+    ] = {}
+    if uxlc_keys:
+        with HEBREW_WORDS_PATH.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle, delimiter="\t")
+            for row in reader:
+                try:
+                    key = (
+                        int(row["fsb_bnumber"]),
+                        int(row["chapter"]),
+                        int(row["verse"]),
+                        int(row["word_index"]),
+                    )
+                except (KeyError, TypeError, ValueError):
+                    continue
+                uxlc_key = key[:3]
+                if uxlc_key not in uxlc_keys:
+                    continue
+                words_by_uxlc.setdefault(uxlc_key, []).append(
+                    (
+                        key[3],
+                        row.get("kind", "w"),
+                        row.get("text", ""),
+                        row.get("note", ""),
+                    )
+                )
+    for uxlc_key in words_by_uxlc:
+        words_by_uxlc[uxlc_key].sort(key=lambda item: (item[0], item[1]))
+
+    result: dict[int, list[tuple[int, str, str, str]]] = {}
+    for verse in fsb_verses:
+        merged: list[
+            tuple[VerseKey, tuple[int, str, str, str]]
+        ] = []
+        for uxlc_key in dataset.hebrew_mapping.uxlc_verses_for_fsb(
+            (book_number, chapter, verse)
+        ):
+            for item in words_by_uxlc.get(uxlc_key, []):
+                merged.append((uxlc_key, item))
+        merged.sort(key=lambda pair: (pair[0], pair[1][0], pair[1][1]))
+        result[verse] = [item for _key, item in merged]
+    return result

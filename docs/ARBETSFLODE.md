@@ -38,9 +38,21 @@ python3 scripts/chapter.py "Gen 1" --words
 `HB`-raderna visas automatiskt för GT. `--words` lägger till UXLC:s ordnivå
 med ketiv/qere och transkriptionsnoter. Källa, format och versnumrering finns
 i [`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
-numrering skiljer sig i några böcker; jämför med
-`python3 scripts/parse_hebrew.py --details`. En fullständig versmappning är
-fortfarande ett separat steg.
+numrering skiljer sig i några böcker. Den kanoniska mappningen
+`data/hebrew/uxlc_to_fsb.tsv` gör att `HB`-raderna och `--words` visar rätt
+hebreisk text för FSB:s versnummer även vid kapitel- och versförskjutning.
+
+Kontrollera mappningen efter ändringar i FSB:s GT-nycklar:
+
+```sh
+python3 scripts/parse_hebrew.py --validate-mapping
+python3 scripts/parse_hebrew.py --write-mapping
+```
+
+`--write-mapping` bygger om mappningen. `--validate-mapping` rapporterar
+saknade, dubblerade och otydliga mappningar. Se
+[`../data/hebrew/README.md`](../data/hebrew/README.md) för format och de
+särskilda versdelningarna.
 
 ### Läsa i webbläsare
 
@@ -225,11 +237,12 @@ python3 scripts/validate.py --json --baseline --chapter "Lukas 2"
 
 Exitkoden i baseline-läget styrs av nya fel, och av nya varningar endast med
 `--strict`. `--details` tar med fullständiga listor och citatdiagnostik.
-Kontrollera också noter och ordlista:
+Kontrollera också noter, ordlista och versmappning:
 
 ```sh
 python3 scripts/notes.py validate
 python3 scripts/glossary.py chapter "Lukas 2"
+python3 scripts/parse_hebrew.py --validate-mapping
 ```
 
 ## 6. Markera
@@ -248,7 +261,9 @@ python3 scripts/track.py set "Lukas 2" self_checked
 ```
 
 Utan `--scope` visar `status` hela bibeln. Självkontrollerade GT-kapitel
-hashas mot UXLC i stället för Nestle 1904.
+haschas mot UXLC i stället för Nestle 1904. Hashen använder den mappade
+hebreiska texten för FSB-kapitlet, inte UXLC:s råa kapitelnummer. Det gör att
+hasharna följer FSB:s versindelning även i böcker med kapitelförskjutning.
 
 Statusar:
 

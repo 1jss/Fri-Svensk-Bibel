@@ -43,7 +43,7 @@ from biblelib import (
     atomic_write_text,
     chapter_verse_map,
     load_dataset,
-    load_hebrew_words_chapter,
+    load_hebrew_words_for_fsb_chapter,
     load_morph_chapter,
     resolve_book,
     split_reference,
@@ -336,7 +336,7 @@ def phrase_in_tokens(phrase: str, tokens: list[str]) -> bool:
 def hebrew_chapter_tokens(
     dataset, book_number: int, chapter: int
 ) -> list[str]:
-    words = load_hebrew_words_chapter(dataset, book_number, chapter)
+    words = load_hebrew_words_for_fsb_chapter(dataset, book_number, chapter)
     tokens: list[str] = []
     for verse in sorted(words):
         for _word_index, _kind, text, _note in words[verse]:

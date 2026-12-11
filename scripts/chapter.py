@@ -3,7 +3,9 @@
 
 The New Testament uses Nestle 1904. The Old Testament uses the Unicode/XML
 Leningrad Codex (UXLC). Hebrew is included automatically for Old Testament
-chapters; ``--hebrew`` is kept for explicit requests. ``--morph`` shows Greek
+chapters; ``--hebrew`` is kept for explicit requests. The Hebrew text follows
+the canonical FSB/UXLC verse mapping in ``data/hebrew/uxlc_to_fsb.tsv``, so
+``HB`` lines use the FSB verse numbers. ``--morph`` shows Greek
 morphology for the New Testament, and ``--words`` shows UXLC word-level data
 for the Old Testament. Output format is ``text`` when stdout is a terminal and
 ``json`` when stdout is piped or redirected. Use ``--format text`` or
@@ -38,7 +40,7 @@ from biblelib import (
     chapter_verse_map,
     is_old_testament,
     load_dataset,
-    load_hebrew_words_chapter,
+    load_hebrew_words_for_fsb_chapter,
     load_morph_chapter,
     load_notes,
     load_status,
@@ -50,12 +52,6 @@ from biblelib import (
     split_reference,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
-
-
-HEBREW_VERSIFICATION_WARNINGS = {
-    29: "Joel: svensk 3 motsvarar hebreisk 4; hebreisk 3 motsvarar svensk 2:28–32.",
-    39: "Malaki: svensk 4 motsvarar hebreisk 3:19–24.",
-}
 
 
 def default_format() -> str:
@@ -234,8 +230,12 @@ def render_text(data: dict) -> str:
             lines.append(text_block("GR", item["greek"], width))
         elif item.get("hebrew") is None and source.get("language") != "hebrew":
             lines.append(text_block("GR", "– (saknas i Nestle 1904)", width))
-        if item.get("hebrew") is not None:
+        if item.get("hebrew"):
             lines.append(text_block("HB", item["hebrew"], width))
+        elif item.get("hebrew") == "":
+            lines.append(
+                text_block("HB", "– (ingen motsvarande hebreisk vers)", width)
+            )
         elif source.get("language") == "hebrew":
             lines.append(text_block("HB", "– (saknas i UXLC)", width))
         if item["fsb"] is None:
@@ -380,7 +380,16 @@ def main() -> int:
     include_hebrew = args.hebrew or old_testament
     fsb_map = chapter_verse_map(book, chapter)
     greek_map = dataset.greek.get((book.number, chapter), {})
-    hebrew_map = dataset.hebrew.get((book.number, chapter), {})
+    hebrew_map = (
+        dataset.hebrew_mapping.hebrew_for_fsb_chapter(
+            dataset,
+            book.number,
+            chapter,
+            fsb_verses=fsb_map.keys(),
+        )
+        if old_testament
+        else {}
+    )
     verse_numbers = sorted(set(fsb_map) | set(greek_map))
     if include_hebrew:
         verse_numbers = sorted(set(verse_numbers) | set(hebrew_map))
@@ -396,17 +405,24 @@ def main() -> int:
 
     warnings: list[str] = []
     if include_hebrew and old_testament:
-        if book.number in HEBREW_VERSIFICATION_WARNINGS:
-            warnings.append(HEBREW_VERSIFICATION_WARNINGS[book.number])
-        elif not hebrew_map:
+        mapping_status = dataset.hebrew_mapping_status
+        if mapping_status.get("source") == "dynamic":
+            message = mapping_status.get("message", "").strip().rstrip(".")
             warnings.append(
-                f"Hebreisk text saknas för {book.swedish_name} {chapter}; "
-                "kontrollera versnumreringen."
+                (message + ". " if message else "")
+                + "Verktyget använder en dynamiskt beräknad versmappning. "
+                "Uppdatera data/hebrew/uxlc_to_fsb.tsv med "
+                "python3 scripts/parse_hebrew.py --write-mapping."
             )
-        elif set(fsb_map) != set(hebrew_map):
+        missing = sorted(
+            verse for verse, text in hebrew_map.items() if text is None
+        )
+        if missing:
             warnings.append(
-                f"Hebreisk och svensk versnumrering skiljer sig i "
-                f"{book.swedish_name} {chapter}; HB-raderna kan avse andra verser."
+                f"Hebreisk text saknas för mappade verser i "
+                f"{book.swedish_name} {chapter}: "
+                + ", ".join(str(verse) for verse in missing)
+                + "."
             )
     try:
         notes_rows = load_notes()
@@ -424,7 +440,7 @@ def main() -> int:
 
     morph = load_morph_chapter(dataset, book.number, chapter) if args.morph else {}
     hebrew_words = (
-        load_hebrew_words_chapter(dataset, book.number, chapter)
+        load_hebrew_words_for_fsb_chapter(dataset, book.number, chapter)
         if args.words
         else {}
     )

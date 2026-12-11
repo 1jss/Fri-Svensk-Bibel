@@ -14,6 +14,10 @@ Usage::
     # Rebuild the verse-level file from the vendored word-level file:
     python3 scripts/parse_hebrew.py
 
+    # Build and validate the FSB/UXLC verse mapping:
+    python3 scripts/parse_hebrew.py --write-mapping
+    python3 scripts/parse_hebrew.py --validate-mapping
+
 The word-level file keeps the UXLC text, including ketiv and qere readings.
 The verse-level file uses the qere reading where one exists, otherwise the
 written form. Transcription notes (``<x>``) are stored in the ``note`` column
@@ -23,6 +27,7 @@ Output files:
 
     data/hebrew/uxlc-words.tsv    word-level, tab-delimited
     data/hebrew/uxlc-verses.tsv   verse-level, tab-delimited
+    data/hebrew/uxlc_to_fsb.tsv   FSB/UXLC verse mapping (--write-mapping)
 """
 
 from __future__ import annotations
@@ -37,6 +42,14 @@ import zipfile
 import xml.etree.ElementTree as ET
 from collections import OrderedDict
 from pathlib import Path
+
+from biblelib import (
+    HEBREW_MAPPING_PATH,
+    build_hebrew_verse_mapping_from_keys,
+    load_hebrew_mapping,
+    save_hebrew_mapping,
+    validate_hebrew_mapping,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 WORDS = ROOT / "data/hebrew/uxlc-words.tsv"
@@ -372,6 +385,106 @@ def parse_fsb_ot() -> dict[tuple[int, int, int], str]:
     return verses
 
 
+def fsb_verse_keys(
+    verses: dict[tuple[int, int, int], str],
+) -> dict[int, list[tuple[int, int, int]]]:
+    keys: dict[int, list[tuple[int, int, int]]] = {}
+    for book, chapter, verse in verses:
+        keys.setdefault(book, []).append((book, chapter, verse))
+    return {book: sorted(values) for book, values in keys.items()}
+
+
+def hebrew_verse_keys(
+    verse_rows: list[tuple[object, ...]],
+) -> dict[int, list[tuple[int, int, int]]]:
+    keys: dict[int, list[tuple[int, int, int]]] = {}
+    for row in verse_rows:
+        book = int(row[1])
+        chapter = int(row[2])
+        verse = int(row[3])
+        keys.setdefault(book, []).append((book, chapter, verse))
+    return {book: sorted(values) for book, values in keys.items()}
+
+
+def format_mapping_key(key: tuple[int, int, int] | None) -> str:
+    return "-" if key is None else f"{key[0]}:{key[1]}:{key[2]}"
+
+
+def format_mapping_report(report: dict, details: bool) -> list[str]:
+    counts = report["counts"]
+    lines = [
+        "Versmappning UXLC -> FSB",
+        f"  rader:              {counts['rows']}",
+        f"  FSB-verser:         {counts['fsb_verses']} "
+        f"({counts['mapped_fsb']} mappade)",
+        f"  UXLC-verser:        {counts['uxlc_verses']} "
+        f"({counts['mapped_uxlc']} mappade)",
+        f"  en-till-en:         {counts['one_to_one']}",
+        f"  flerversmappningar: {counts['multi']}",
+        f"  FSB utan UXLC:      {counts['fsb_only']}",
+        f"  UXLC utan FSB:      {counts['uxlc_only']}",
+    ]
+    limit = None if details else 20
+
+    def add_keys(label: str, keys: list, formatter=format_mapping_key) -> None:
+        if not keys:
+            return
+        lines.append("")
+        lines.append(label)
+        for key in keys[:limit]:
+            lines.append(f"  {formatter(key)}")
+        if limit is not None and len(keys) > limit:
+            lines.append(f"  ... och {len(keys) - limit} fler")
+
+    add_keys("FSB-verser som saknas i mappningen:", report["missing_fsb"])
+    add_keys("UXLC-verser som saknas i mappningen:", report["missing_uxlc"])
+    add_keys("FSB-nycklar i mappningen som inte finns i FSB:", report["extra_fsb"])
+    add_keys(
+        "UXLC-nycklar i mappningen som inte finns i UXLC:",
+        report["extra_uxlc"],
+    )
+    add_keys(
+        "Dubblerade mappningsrader:",
+        report["duplicates"],
+        formatter=lambda pair: (
+            f"{format_mapping_key(pair[0])} -> {format_mapping_key(pair[1])}"
+        ),
+    )
+    if report["relation_errors"]:
+        lines.append("")
+        lines.append("Rader med fel relation:")
+        for item in report["relation_errors"][:limit]:
+            lines.append(
+                f"  {format_mapping_key(item['fsb'])} -> "
+                f"{format_mapping_key(item['uxlc'])}: "
+                f"{item['declared']!r} (förväntade {item['expected']!r})"
+            )
+        if limit is not None and len(report["relation_errors"]) > limit:
+            lines.append(
+                f"  ... och {len(report['relation_errors']) - limit} fler"
+            )
+    if report["ambiguous"]:
+        lines.append("")
+        lines.append("Flerversmappningar utan förklaring:")
+        for item in report["ambiguous"][:limit]:
+            lines.append(
+                f"  {format_mapping_key(item['fsb'])} -> "
+                f"{format_mapping_key(item['uxlc'])}"
+            )
+        if limit is not None and len(report["ambiguous"]) > limit:
+            lines.append(f"  ... och {len(report['ambiguous']) - limit} fler")
+    lines.append("")
+    if report["valid"]:
+        lines.append("Mappningen är giltig.")
+    else:
+        lines.append("Mappningen är INTE giltig:")
+        for error in report["errors"]:
+            lines.append(f"  - {error}")
+    for warning in report["warnings"]:
+        lines.append(f"Varning: {warning}")
+    return lines
+
+
 def compare_with_fsb(
     verse_rows: list[tuple[object, ...]], details: bool
 ) -> list[str]:
@@ -397,7 +510,8 @@ def compare_with_fsb(
         "",
         "Skillnaderna beror delvis på olika versnumrering (t.ex. Joel,",
         "Malaki, Psaltaren och Daniel). Den hebreiska filen behåller",
-        "UXLC:s numrering; en versmappning mot FSB är ett separat steg.",
+        "UXLC:s numrering. Kontrollera den kanoniska versmappningen med",
+        "  python3 scripts/parse_hebrew.py --validate-mapping",
     ]
     limit = None if details else 30
     if missing_in_hebrew:
@@ -458,6 +572,25 @@ def main() -> int:
         action="store_true",
         help="print all FSB differences instead of the first 30",
     )
+    parser.add_argument(
+        "--mapping",
+        type=Path,
+        default=HEBREW_MAPPING_PATH,
+        help=(
+            "verse mapping file "
+            f"(default: {HEBREW_MAPPING_PATH.relative_to(ROOT)})"
+        ),
+    )
+    parser.add_argument(
+        "--write-mapping",
+        action="store_true",
+        help="build the FSB/UXLC verse mapping from current verse keys",
+    )
+    parser.add_argument(
+        "--validate-mapping",
+        action="store_true",
+        help="validate the verse mapping against FSB and UXLC verse keys",
+    )
     args = parser.parse_args()
 
     map_error = check_book_map()
@@ -515,12 +648,57 @@ def main() -> int:
     print(f"  verser:  {len(verse_rows)}")
     print(f"  ord:     {len(word_rows)}")
 
-    if not args.no_fsb_check:
+    mapping_exit_code = 0
+    mapping = None
+    if args.write_mapping or args.validate_mapping:
+        fsb_keys = fsb_verse_keys(parse_fsb_ot())
+        uxlc_keys = hebrew_verse_keys(verse_rows)
+        fsb_key_set = {key for values in fsb_keys.values() for key in values}
+        uxlc_key_set = {key for values in uxlc_keys.values() for key in values}
+        if args.write_mapping:
+            try:
+                mapping = build_hebrew_verse_mapping_from_keys(
+                    fsb_keys, uxlc_keys
+                )
+                save_hebrew_mapping(mapping, args.mapping)
+            except (OSError, ValueError) as exc:
+                print(
+                    f"Kunde inte skriva versmappningen: {exc}",
+                    file=sys.stderr,
+                )
+                return 1
+            print()
+            print(f"Skrev versmappningen {args.mapping}")
+            print(f"  rader: {len(mapping.rows)}")
+        if args.validate_mapping:
+            try:
+                if mapping is None:
+                    mapping = load_hebrew_mapping(args.mapping)
+                report = validate_hebrew_mapping(
+                    mapping, fsb_key_set, uxlc_key_set
+                )
+            except (OSError, ValueError) as exc:
+                print(
+                    f"Kunde inte läsa versmappningen: {exc}",
+                    file=sys.stderr,
+                )
+                return 1
+            print()
+            for line in format_mapping_report(report, details=args.details):
+                print(line)
+            if not report["valid"]:
+                mapping_exit_code = 1
+
+    if (
+        not args.no_fsb_check
+        and not args.write_mapping
+        and not args.validate_mapping
+    ):
         print()
         for line in compare_with_fsb(verse_rows, details=args.details):
             print(line)
 
-    return 0
+    return mapping_exit_code
 
 
 if __name__ == "__main__":
