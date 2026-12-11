@@ -49,16 +49,44 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "34:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "692773159b840c8d470ea9c0f71b94e27802a419b7cb975d7ed17e41da0e4c4f",
+      "hebrew_sha256": "f9bb7221a0956521520e318de38c579f6eeeefaacf03bf72eb47f161f8d9b36d",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "36:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "a8bec437a3e706ac8c433ceb84ade97f109344f751e04727241a751ccc2240df",
+      "hebrew_sha256": "299fba83a94b8c06a3a5f0341bbeb4a0beba391349a6b4fdece779a951e27c7c",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "36:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "db2c2c9f333bcfa0b047a29149e46f8ebd0e2db2f9ac8afb3a7325544a20deda",
+      "hebrew_sha256": "176b347f49905d49bc4177033861602c4ec9974e217a5b40cc2a689e6c255551",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "36:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "29830c7df633b40ef11aa991858f62d2920e0290484704fa0de2d631ea840d09",
+      "hebrew_sha256": "376b376a6020b9ec70cc601534ba53def5bf84197010536dea9ad9a94fed2403",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "37:1": {
       "date": "2026-12-11",
-      "fsb_sha256": "4c2092245c2deaf499d0d3f637043737d8d1753a4aae2e0b1eeab99aeefd58cd",
+      "fsb_sha256": "c26a871ee0b2a484e315564ce90974f623f5d2b2df7aad7426e51c0cceb4991c",
       "hebrew_sha256": "cb27fc4348746dffacf9ee21248066ceaf98b0826c2d313d88d22304611ff835",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "37:2": {
       "date": "2026-12-11",
-      "fsb_sha256": "708e9dc57aa2d93c04e11909d84514d9955568d27b38b5062fec2749d75688ee",
+      "fsb_sha256": "0a8bdf286386699abfa95d5311bd2786646fd135f66a7fd45e31b57906c85283",
       "hebrew_sha256": "e9af68b55aae1999afe9d611c4add0362af7ce4ff6b3c9d803d69c92699aa5ed",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -1944,34 +1972,6 @@
       "fsb_sha256": "5d1a5d499fbf8030135c99c17991309cec5a9136d6a0bf22740db6ede9f63ed6",
       "hebrew_sha256": "1be3eba5c36b7687221f83141dfc708b2f8cb848916a48119c0076fdbbc5f84c",
       "notes_sha256": "b0fe8cbe2ca9552d1234c438e78e5b2eeb5ad8dcab5284f9d8bed3d2e0099b8e",
-      "status": "self_checked"
-    },
-    "34:3": {
-      "date": "2026-12-11",
-      "fsb_sha256": "692773159b840c8d470ea9c0f71b94e27802a419b7cb975d7ed17e41da0e4c4f",
-      "hebrew_sha256": "f9bb7221a0956521520e318de38c579f6eeeefaacf03bf72eb47f161f8d9b36d",
-      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "status": "self_checked"
-    },
-    "36:1": {
-      "date": "2026-12-11",
-      "fsb_sha256": "a8bec437a3e706ac8c433ceb84ade97f109344f751e04727241a751ccc2240df",
-      "hebrew_sha256": "299fba83a94b8c06a3a5f0341bbeb4a0beba391349a6b4fdece779a951e27c7c",
-      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "status": "self_checked"
-    },
-    "36:2": {
-      "date": "2026-12-11",
-      "fsb_sha256": "db2c2c9f333bcfa0b047a29149e46f8ebd0e2db2f9ac8afb3a7325544a20deda",
-      "hebrew_sha256": "176b347f49905d49bc4177033861602c4ec9974e217a5b40cc2a689e6c255551",
-      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "status": "self_checked"
-    },
-    "36:3": {
-      "date": "2026-12-11",
-      "fsb_sha256": "29830c7df633b40ef11aa991858f62d2920e0290484704fa0de2d631ea840d09",
-      "hebrew_sha256": "376b376a6020b9ec70cc601534ba53def5bf84197010536dea9ad9a94fed2403",
-      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     }
   },
