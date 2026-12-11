@@ -42,6 +42,41 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "30:4": {
+      "date": "2026-12-11",
+      "fsb_sha256": "c73eda304e55e3ca76ae3d41c7ad26cc791b44109e97e5eb3b3a96addc7a59dd",
+      "hebrew_sha256": "e40a888a31021c387bcf2a19aef81788fb2bf86e81316f63b89fc452c79434f0",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "30:5": {
+      "date": "2026-12-11",
+      "fsb_sha256": "0aef3ab423c2238d8ee95d8d757c9c44aa695520d08bb6a49e19b3c24ecf30cc",
+      "hebrew_sha256": "f8a64fc526c782cc452895314839674b3aefb8d4ff6735e23dcde859fd231225",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "30:6": {
+      "date": "2026-12-11",
+      "fsb_sha256": "cd776e5a75fd252ec0cfe9de87e449d93b0b1affb85d7d1d42eda186483e5018",
+      "hebrew_sha256": "f1a9789df6ac5679955e06e7868591dc5f86d18a26df6d0a991a3c12c03329fb",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "30:7": {
+      "date": "2026-12-11",
+      "fsb_sha256": "cbf99350a97d1f33e3b8db40cbead93198e03a765e36d94f3289c63e34bacdff",
+      "hebrew_sha256": "ebf12166520b92f57ad5e4e6325e5731f065ade347e44f143846938d21f779f1",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "30:8": {
+      "date": "2026-12-11",
+      "fsb_sha256": "fd67c425271cd9c23f1513e041b9ea73c2017b3652ad8c1621f72873f454a442",
+      "hebrew_sha256": "d41d6617ceb8deb49fea81746677a353685a49ec6467657540d294f129e01713",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "31:1": {
       "date": "2026-12-11",
       "fsb_sha256": "a054eb9af52c44a87e2af9103bd8b9b2eb59be40853447b8a26ef88dbcbd5fb9",
