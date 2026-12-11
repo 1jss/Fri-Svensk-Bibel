@@ -55,7 +55,10 @@ from cli import JsonArgumentParser, add_output_options, emit_failure, print_json
 BASELINE_CONFIG_PATH = ROOT / "data" / "translation" / "baseline.json"
 BASELINE_OT_CONFIG_PATH = ROOT / "data" / "translation" / "baseline-ot.json"
 DEFAULT_BASELINE_PATH = "data/bibles/FSB.xml"
-WORD_RE = re.compile(r"[a-zåäöáéíóúü]+")
+# Letters plus internal hyphens. A trailing hyphen (as in ``mat- och
+# dryckoffer``) is not followed by a letter and is therefore not part of the
+# match, while ``Bet-Lehem`` is matched as a single word.
+WORD_RE = re.compile(r"[a-zåäöáéíóúü]+(?:-[a-zåäöáéíóúü]+)*")
 COVERAGE_PERCENTAGES = (10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 99, 99.9)
 FREQUENCY_PERCENTAGES = (10, 25, 50, 75, 90, 95, 99)
 FREQUENCY_BUCKETS = (
@@ -148,12 +151,24 @@ def format_percent(value: float) -> str:
 
 
 def tokenize(text: str) -> list[str]:
-    """Return lower-case Swedish words, following the archive tool's rule.
+    """Return lower-case Swedish words with internal hyphens normalised away.
 
     Tags are already removed by the XML parser. Punctuation is stripped and
     one-letter words are ignored, as in ``archive/legacy-analysis``.
+
+    Hyphens inside a word are removed so that ``Bet-Lehem`` and ``Betlehem``
+    count as the same word; the FSB alternates between the two spellings. A
+    hyphen at the end of a word (``mat- och dryckoffer``) is not followed by a
+    letter, so the token becomes ``mat`` exactly as before. A leading hyphen is
+    skipped because a token must start with a letter, which keeps empty or
+    punctuation-only tokens out of the result.
     """
-    return [word for word in WORD_RE.findall(text.lower()) if len(word) > 1]
+    words = []
+    for match in WORD_RE.findall(text.lower()):
+        word = match.replace("-", "") if "-" in match else match
+        if len(word) > 1:
+            words.append(word)
+    return words
 
 
 def parse_fsb_text(text: str, label: str, source: str) -> Corpus:
