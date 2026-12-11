@@ -321,6 +321,15 @@ def source_forms(value: str) -> list[str]:
     return [form.strip() for form in re.split(r"\s+/\s+|;", value) if form.strip()]
 
 
+# Common Hebrew proclitics (conjunction, prepositions, article and relative
+# marker). The search fallback adds at most one of these to a glossary form.
+HEBREW_PREFIXES = ("ו", "ב", "ל", "מ", "ה", "כ", "ש")
+# Do not let the prefix fallback match very short stems: only forms with at
+# least three letters are tried, so the remainder after a prefix is never a
+# one- or two-letter fragment.
+MIN_HEBREW_PREFIX_STEM = 3
+
+
 def phrase_in_tokens(phrase: str, tokens: list[str]) -> bool:
     parts = phrase.split()
     if not parts:
@@ -329,6 +338,30 @@ def phrase_in_tokens(phrase: str, tokens: list[str]) -> bool:
         return parts[0] in tokens
     for index in range(len(tokens) - len(parts) + 1):
         if tokens[index : index + len(parts)] == parts:
+            return True
+    return False
+
+
+def hebrew_form_in_tokens(form: str, tokens: list[str]) -> bool:
+    """Check a normalized Hebrew form, allowing one common prefix.
+
+    The exact form is tried first. If it does not occur, one common Hebrew
+    prefix is added to the first word of the form (so construct phrases such
+    as ``בית לחם`` also match ``מבית לחם``). Only a single prefix is allowed
+    and short stems are ignored, keeping the matching conservative.
+    """
+    if not form:
+        return False
+    if phrase_in_tokens(form, tokens):
+        return True
+
+    parts = form.split()
+    stem = parts[0]
+    if len(stem) < MIN_HEBREW_PREFIX_STEM:
+        return False
+    for prefix in HEBREW_PREFIXES:
+        variant = " ".join((prefix + stem, *parts[1:]))
+        if phrase_in_tokens(variant, tokens):
             return True
     return False
 
@@ -382,36 +415,40 @@ def build_chapter_data(
         if row["status"] == "deprecated":
             continue
         source_value = row[config.source_column]
-        if row["category"] == "style":
-            present = False
-            matched_by = None
-        elif row["strongs"].strip() and chapter_strongs:
-            wanted = strongs_numbers(row["strongs"])
-            present = bool(wanted) and wanted.issubset(chapter_strongs)
-            matched_by = "strongs"
-        elif source_value.strip():
-            if scope == "nt":
-                wanted_lemmas = [
-                    token for token in normalize_greek(source_value).split() if token
-                ]
-                present = bool(wanted_lemmas) and all(
-                    lemma in chapter_lemmas for lemma in wanted_lemmas
-                )
-                matched_by = "lemma"
-            else:
-                forms = [
-                    normalize_hebrew(form) for form in source_forms(source_value)
-                ]
-                present = any(
-                    phrase_in_tokens(form, chapter_tokens) for form in forms if form
-                )
-                matched_by = "hebrew-form"
-        else:
-            present = False
-            matched_by = None
+        is_style = row["category"] == "style"
 
-        if not present and not show_all:
-            continue
+        present = False
+        matched_by = None
+        if not is_style:
+            # Strong's is the primary match for both testaments.
+            if row["strongs"].strip() and chapter_strongs:
+                wanted = strongs_numbers(row["strongs"])
+                if wanted and wanted.issubset(chapter_strongs):
+                    present = True
+                    matched_by = "strongs"
+            if not present and source_value.strip():
+                if scope == "nt":
+                    wanted_lemmas = [
+                        token
+                        for token in normalize_greek(source_value).split()
+                        if token
+                    ]
+                    if wanted_lemmas and all(
+                        lemma in chapter_lemmas for lemma in wanted_lemmas
+                    ):
+                        present = True
+                        matched_by = "lemma"
+                else:
+                    forms = [
+                        normalize_hebrew(form) for form in source_forms(source_value)
+                    ]
+                    if any(
+                        hebrew_form_in_tokens(form, chapter_tokens)
+                        for form in forms
+                        if form
+                    ):
+                        present = True
+                        matched_by = "hebrew-form"
 
         forms = [form.strip().lower() for form in row["swedish"].split(" / ")]
         swedish_match = "none"
@@ -422,6 +459,25 @@ def build_chapter_data(
                 break
             if match == "stem":
                 swedish_match = "stem"
+        swedish_form_found = swedish_match != "none"
+
+        # Strong's is authoritative when it can be checked. Only fall back to
+        # the Swedish form when the source could not be checked that way,
+        # e.g. for GT entries without a Strong's number. Otherwise a common
+        # Swedish word elsewhere in the chapter could produce false hits.
+        strongs_checked = bool(row["strongs"].strip()) and bool(chapter_strongs)
+        swedish_fallback = (
+            not is_style
+            and not present
+            and not strongs_checked
+            and swedish_form_found
+        )
+        if swedish_fallback:
+            matched_by = "swedish-form"
+
+        if not present and not swedish_fallback and not show_all:
+            continue
+
         entry = {
             "id": row["id"],
             "category": row["category"],
@@ -431,7 +487,7 @@ def build_chapter_data(
             "status": row["status"],
             "present_in_source": present,
             "matched_by": matched_by,
-            "swedish_form_found": swedish_match != "none",
+            "swedish_form_found": swedish_form_found,
             "swedish_match": swedish_match,
         }
         entry[
@@ -453,6 +509,14 @@ def build_chapter_data(
     }
 
 
+MATCH_METHOD_LABELS = {
+    "strongs": "strongs",
+    "lemma": "lemma",
+    "hebrew-form": "hebreisk form",
+    "swedish-form": "svensk form",
+}
+
+
 def render_chapter_text(data: dict) -> str:
     scope = data["scope"]
     config = scope_config(scope)
@@ -462,17 +526,18 @@ def render_chapter_text(data: dict) -> str:
         "böjningsmatchning), – = ingen träff."
     )
     lines.append(
+        "  Parentesen anger hur posten matchades: strongs, lemma eller hebreisk "
+        "form mot grundtexten, eller svensk form när bara den svenska formen "
+        "finns i kapitlet."
+    )
+    lines.append(
         "  Matchningskontrollen är en heuristik; kontrollera betydelsen manuellt."
     )
     lines.append("")
     for entry in data["entries"]:
         marker = "✓" if entry["swedish_form_found"] else "–"
-        detail_parts = []
-        if entry["matched_by"]:
-            detail_parts.append(entry["matched_by"])
-        if entry.get("swedish_match") == "stem":
-            detail_parts.append("stam")
-        detail = f" ({', '.join(detail_parts)})" if detail_parts else ""
+        label = MATCH_METHOD_LABELS.get(entry["matched_by"], entry["matched_by"])
+        detail = f" ({label})" if label else ""
         lines.append(
             f"  {entry['id']:<20}  {entry[config.source_column]:<18}  "
             f"{entry['swedish']:<24}  {marker}{detail}"
