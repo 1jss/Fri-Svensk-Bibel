@@ -1860,6 +1860,14 @@
       "note": "Ny genomgång mot UXLC: förtydligade 1:1, 1:6 och 1:9, bevarade bilden i 1:13 samt rättade noten (Noomi).",
       "notes_sha256": "f95e9439bdcb5ef9ed46aca0877cbea44b84c4dad187066c7999d5a2151a607b",
       "status": "self_checked"
+    },
+    "8:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "e9e58e06b3528118e4e008bff44256b918da5b58138c19c3228cb5d7ae56d4d4",
+      "hebrew_sha256": "120a8176e0f3c455d8ad91df743fb8bd5ea96984a8a8860d0ab494053bdf306e",
+      "note": "Reviderad mot UXLC: tvättningen i 3:3, tröskplats i 3:6 och 3:14, lösköpare/lösa ut, tjänarinna samt Boas som subjekt i 3:15. Noter om måttet och ordleken vinge/mantel.",
+      "notes_sha256": "807942d0ba8a8bc9a26cd72afbafebaff064b1f4921fa3f960ec5534c448856a",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
