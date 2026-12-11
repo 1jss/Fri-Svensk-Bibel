@@ -1875,6 +1875,13 @@
       "note": "Reviderad mot UXLC: tvättningen i 3:3, tröskplats i 3:6 och 3:14, lösköpare/lösa ut, tjänarinna samt Boas som subjekt i 3:15. Noter om måttet och ordleken vinge/mantel.",
       "notes_sha256": "807942d0ba8a8bc9a26cd72afbafebaff064b1f4921fa3f960ec5534c448856a",
       "status": "self_checked"
+    },
+    "8:4": {
+      "date": "2026-12-11",
+      "fsb_sha256": "93e7f749a33c98c41c7f63eb7e0df6f80d9450a799115d2fd7371017546cb6a9",
+      "hebrew_sha256": "1be3eba5c36b7687221f83141dfc708b2f8cb848916a48119c0076fdbbc5f84c",
+      "notes_sha256": "b0fe8cbe2ca9552d1234c438e78e5b2eeb5ad8dcab5284f9d8bed3d2e0099b8e",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
