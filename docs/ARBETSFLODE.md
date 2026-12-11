@@ -35,10 +35,17 @@ python3 scripts/chapter.py "Ps 1"
 python3 scripts/chapter.py "Gen 1" --words
 ```
 
-`HB`-raderna visas automatiskt för GT. `--words` lägger till UXLC:s ordnivå
-med ketiv/qere, transkriptionsnoter och Strong-nummer. Samma flagga fungerar
-för NT och visar då grekisk morfologi med lemma och Strong-nummer. Källa,
-format och versnumrering finns i
+`HB`-raderna visas automatiskt för GT. `--words` (och `--morph`) lägger till
+UXLC:s ordnivå med ketiv/qere, transkriptionsnoter, Strong-nummer, källvers
+(`source` med `chapter` och `verse`) och `position`. `word_index` är
+originalindex inom UXLC-versen och börjar därför om vid varje källvers, medan
+`position` är 1-baserad och unik inom FSB-versen. `source` och `position` finns
+i JSON-utdata; textvyn visar i stället källrubriker när en FSB-vers bygger på
+flera UXLC-verser, som `-- UXLC 7:72 --` och `-- UXLC 8:1 --`. Vanliga
+en-till-en-verser får ingen extra rubrik. Exempel:
+`python3 scripts/chapter.py "Neh 8" --words --format text`. Samma flagga
+fungerar för NT och visar då grekisk morfologi med lemma och Strong-nummer.
+Källa, format och versnumrering finns i
 [`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
 numrering skiljer sig i några böcker. Den kanoniska mappningen
 `data/hebrew/uxlc_to_fsb.tsv` gör att `HB`-raderna och `--words` visar rätt
@@ -62,21 +69,33 @@ python3 scripts/parse_hebrew.py --validate-mapping
 python3 scripts/parse_hebrew.py --write-mapping
 ```
 
-`--write-mapping` bygger om mappningen. `--validate-mapping` rapporterar
-saknade, dubblerade och otydliga mappningar. Se
-[`../data/hebrew/README.md`](../data/hebrew/README.md) för format och de
-särskilda versdelningarna.
+`--validate-mapping` är read-only när det körs ensamt och skriver inte om
+versfilen. `--write-mapping` bygger om och skriver mappningen. Vanliga
+körningar av `parse_hebrew.py` skriver om `data/hebrew/uxlc-verses.tsv`
+atomiskt. `--validate-mapping` rapporterar saknade, dubblerade och otydliga
+mappningar. Se [`../data/hebrew/README.md`](../data/hebrew/README.md) för
+format och de särskilda versdelningarna.
 
 Nya testamentet läses mot Nestle 1904. Den kanoniska mappningen
 `data/greek/nestle_to_fsb.tsv` gör att `GR`-rader, morfologi och hashar följer
 FSB:s versnummer även när versgränserna skiljer sig, till exempel Joh 5:4 och
-Joh 7:53. Kontrollera mappningen efter ändringar i FSB:s NT-nycklar:
+Joh 7:53. `--words` och `--morph` visar Nestle-morfologi med lemma,
+Strong-nummer, källvers (`source` med `chapter` och `verse`) och `position`.
+`source` och `position` finns i JSON-utdata; textvyn visar källrubriker när en
+FSB-vers bygger på flera Nestle-verser, som `-- Nestle 7:53 --` och
+`-- Nestle 8:1 --`. Exempel:
+`python3 scripts/chapter.py "John 8" --words --format text`. Vanliga
+en-till-en-verser får ingen extra rubrik. Kontrollera mappningen efter
+ändringar i FSB:s NT-nycklar:
 
 ```sh
 python3 scripts/parse_greek.py --validate-mapping
 python3 scripts/parse_greek.py --write-mapping
 ```
 
+`--validate-mapping` är read-only när det körs ensamt och skriver inte om
+versfilen. `--write-mapping` skriver mappningen. Vanliga körningar av
+`parse_greek.py` skriver om `data/greek/nestle1904-verses.tsv` atomiskt.
 Se [`../data/greek/README.md`](../data/greek/README.md) för format och de
 särskilda versskillnaderna.
 
@@ -92,9 +111,11 @@ node scripts/compare_versification.js
 ```
 
 Jämförelsen kontrollerar versnycklar, inte hur innehållet fördelas mellan
-verserna. När UXLC och SFB15 delar in samma innehåll på olika sätt ska den
-svenska texten följa SFB15. Exempel: tioårsuppgiften i Rut 1 hör till vers 5
-enligt SFB15, även om den står i UXLC:s vers 4.
+verserna. SFB15 styr innehållsplaceringen. När UXLC och SFB15 delar in samma
+innehåll på olika sätt ska den svenska texten följa SFB15. Exempel:
+tioårsuppgiften i Rut 1 hör till vers 5 enligt SFB15, även om den står i
+UXLC:s vers 4. Se [`VERSIFIERING.md`](VERSIFIERING.md) för de särskilda
+versflyttarna.
 
 ### Läsa i webbläsare
 
@@ -119,6 +140,12 @@ den grekiska revisionen och anges i `data/translation/baseline.json`.
 GT-baslinjen är `FSB.xml` när GT-arbetet börjar och anges i
 `data/translation/baseline-ot.json`. Revisionerna läses från git, så ingen
 separat textkopia behöver underhållas. Verktyget ändrar aldrig bibeltexten.
+
+Tokenizer tar bort interna bindestreck, så `Bet-Lehem` och `Betlehem` räknas
+som samma ord. Avslutande bindestreck som i `mat- och drickoffer` påverkas
+inte; det blir `mat` + `och` + `drickoffer`. Både aktuell text och baslinje
+tokeniseras med samma regel, men siffrorna kan skilja sig från äldre
+rapporter. Verktyget är ett analysstöd och föreslår inga byten.
 
 Kör kapitelvyn innan du skriver utkastet. Den visar ovanliga ord, deras
 percentil och skillnaden mot baslinjens kapitel:
@@ -181,8 +208,17 @@ python3 scripts/glossary.py chapter "Lukas 2"
 python3 scripts/glossary.py chapter "Gen 1"
 ```
 
-Markeringen visar om den valda svenska formen finns i FSB-kapitlet. Följ valda
-termer. Sök i en eller båda ordlistorna med id, källform, svenska eller beslut:
+Matchingen sker i ordningen: Strongs (båda testamentena), därefter NT-lemma
+eller GT-hebreisk form, därefter svensk form som fallback när Strongs inte kan
+kontrolleras. GT-fallbacken tillåter ett vanligt hebreiskt prefix
+(ו, ב, ל, מ, ה, כ, ש) och kräver minst tre tecken i stammen. Textvyns parentes
+anger matchningsväg: `(strongs)`, `(lemma)`, `(hebreisk form)` eller
+`(svensk form)`. ✓/– avser om den valda svenska formen finns i FSB-kapitlet.
+Chapter-vyn är en heuristik; kontrollera betydelsen manuellt och använd
+`--all` för att se alla poster.
+
+Följ valda termer. Sök i en eller båda ordlistorna med id, källform, svenska
+eller beslut:
 
 ```sh
 python3 scripts/glossary.py list --scope nt --search "förvaltare"
@@ -370,3 +406,19 @@ TSV-filen har redigerats för hand. Nya noter är `proposed` tills de granskats.
 - Stilguiden i [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md) är riktlinjer som
   översättaren själv bedömer. Det finns ingen automatisk stilcheck.
   `wordstats.py` är ett analysstöd och föreslår inga byten.
+
+## Kända begränsningar
+
+- **GT-ordnivån är inte full morfologi.** UXLC-ordnivån har Strong-nummer men
+  ingen incheckad full morfologi eller lemma. `--words` är ordnivå, inte en
+  fullständig grammatisk analys; använd externa lexikon som stöd och låt
+  översättningsbesluten vila på UXLC.
+- **Ordlistematchningen är en heuristik.** Strongs kontrolleras först, men
+  svensk-form-fallbacken kan visa en post även när källformen inte kan
+  kontrolleras. Kontrollera betydelsen manuellt.
+- **Wordstats är ett analysstöd.** Bindestrecksnormaliseringen påverkar
+  räkningssiffror och kan skilja sig från äldre rapporter. Verktyget gör inga
+  automatiska ordbyten.
+- **Versifieringsjämförelsen kontrollerar nycklar, inte innehåll.** Den säger
+  inget om hur innehållet fördelas mellan verserna; SFB15 styr placeringen. Se
+  [`VERSIFIERING.md`](VERSIFIERING.md).

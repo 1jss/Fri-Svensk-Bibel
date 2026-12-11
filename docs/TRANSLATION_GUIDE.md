@@ -323,7 +323,9 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ## 12. Arbetsflöde
 
-1. Läs grundtextversen i sitt sammanhang.
+1. Läs grundtextversen i sitt sammanhang, gärna med
+   `python3 scripts/chapter.py "<BOK> <KAP>" --words` (eller `--morph`), som
+   visar lemma, Strong-nummer, källvers (`source`) och `position` för NT.
 2. Jämför med FSB som svensk referens.
 3. Kör `python3 scripts/wordstats.py chapter "<BOK> <KAP>" --format text` och
    notera ovanliga ord samt skillnaden mot baslinjen. Använd `--scope ot` för
