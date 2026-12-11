@@ -1863,14 +1863,14 @@
     },
     "8:2": {
       "date": "2026-12-11",
-      "fsb_sha256": "c99156c1f72b281af6e5f9eea368a8c96c98081a965a5ed841924f54332f730d",
+      "fsb_sha256": "1a2626a23399ab7758d225c2be4eda1548cfb617c8d83136842597ba61057059",
       "hebrew_sha256": "5882741dd254387398baa02061c6d99b70d7ecd44139aa532195b06d7d3879b1",
       "notes_sha256": "95553436bd58fa39556dcf8df7a4cf9ab278bc51632ef89de69e500e93c800c5",
       "status": "self_checked"
     },
     "8:3": {
       "date": "2026-12-11",
-      "fsb_sha256": "e9e58e06b3528118e4e008bff44256b918da5b58138c19c3228cb5d7ae56d4d4",
+      "fsb_sha256": "e8a2a4283d6e259058b1ed249e322d11ebf23089cc9d6f17204fad82e48e4d50",
       "hebrew_sha256": "120a8176e0f3c455d8ad91df743fb8bd5ea96984a8a8860d0ab494053bdf306e",
       "note": "Reviderad mot UXLC: tvättningen i 3:3, tröskplats i 3:6 och 3:14, lösköpare/lösa ut, tjänarinna samt Boas som subjekt i 3:15. Noter om måttet och ordleken vinge/mantel.",
       "notes_sha256": "807942d0ba8a8bc9a26cd72afbafebaff064b1f4921fa3f960ec5534c448856a",
@@ -1878,7 +1878,7 @@
     },
     "8:4": {
       "date": "2026-12-11",
-      "fsb_sha256": "93e7f749a33c98c41c7f63eb7e0df6f80d9450a799115d2fd7371017546cb6a9",
+      "fsb_sha256": "5d1a5d499fbf8030135c99c17991309cec5a9136d6a0bf22740db6ede9f63ed6",
       "hebrew_sha256": "1be3eba5c36b7687221f83141dfc708b2f8cb848916a48119c0076fdbbc5f84c",
       "notes_sha256": "b0fe8cbe2ca9552d1234c438e78e5b2eeb5ad8dcab5284f9d8bed3d2e0099b8e",
       "status": "self_checked"
