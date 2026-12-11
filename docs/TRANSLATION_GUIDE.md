@@ -76,7 +76,11 @@ eller teologiska begrepp.
 - **Relativsats i stället för participattribut.** Skriv hellre `vreden som
   kommer` än `den kommande vreden` när participformen känns stel eller
   ålderdomlig. Undvik tunga participattribut som härmar engelskans
-  presensparticip.
+  presensparticip. Undvik också predikativa presensparticip i samma stil:
+  skriv `ett barn som är lindat och ligger i en krubba`, inte `ett barn,
+  lindat och liggande i en krubba`. Regeln gäller verbala participformer,
+  inte lexikaliserade ord som `levande`, `troende`, `fortfarande`,
+  `medlidande` eller `Ande`.
 - Direkt tal får vara naturligt och levande, men inte slangartat.
 - Poesi får behålla rytm och bildspråk, men ska fortfarande vara begriplig.
 - Lättläst betyder inte barnsligt eller platt. Behåll värdighet och tyngd där
