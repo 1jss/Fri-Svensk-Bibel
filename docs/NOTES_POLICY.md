@@ -1,7 +1,11 @@
 # Noter, kommentarer och textvarianter
 
-Sparsamt. En not används bara när läsaren rimligen inte kan förstå texten utan
-den, eller när en `comment` behövs för att visa en alternativ läsart.
+Noter ska hjälpa läsaren, inte styra tolkningen. En not är motiverad när den
+tillför något som läsaren annars missar: en viktig textvariant, ett antikt mått
+eller mynt, en ordlek, en kulturell gest, en svår grundtext eller en alternativ
+läsart. Var återhållsam med rutinförklaringar och egna tolkningar, men tveka
+inte att förklara sådant som faktiskt behövs. Hellre en kort, saklig not än en
+läsare som stannar upp.
 
 ## När
 
@@ -11,11 +15,11 @@ den, eller när en `comment` behövs för att visa en alternativ läsart.
 - `wordplay`: ordlek som inte kan återges
 - `culture`: kulturell eller historisk upplysning som behövs
 - `omitted`: förklaring till tom vers eller utesluten text
-- `comment`: textkommentar för översättningsosäkerhet, alternativa läsarter
-  eller annan upplysning som läsaren bör se. Används sparsamt.
+- `comment`: textkommentar för översättningsosäkerhet, alternativa läsarter,
+  ordlekar eller annan upplysning som läsaren har nytta av.
 - `other`: undantag
 
-Inga rutinförklaringar och inga egna tolkningar i noten. En `comment` får
+Undvik rutinförklaringar och egna tolkningar i noten. En `comment` får
 redovisa alternativa läsarter utan att välja åt läsaren.
 
 ## Källa
@@ -39,8 +43,9 @@ Exempel på `culture`:
 
 - Motiverad: Luk 1:69, "ett frälsningens horn". Hornet är en främmande bild
   för styrka och makt och behöver förklaras för läsaren.
-- Överförklaring: en not som bara säger att en herde tar hand om får. Bilden
-  är begriplig i sammanhanget och tillför ingen nödvändig upplysning.
+- Mindre motiverad: en not som bara säger att en herde tar hand om får. Bilden
+  är begriplig i sammanhanget. En sådan not kan ändå vara rimlig i en utgåva
+  för läsare som inte känner Bibelns bildvärld.
 
 ## Fil
 

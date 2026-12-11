@@ -297,8 +297,8 @@ Utgå från grundtexten och kontexten.
 
 ## 10. Fotnoter
 
-Fotnoter ska vara sparsamma och användas för sådant som läsaren inte rimligen
-kan förstå utan hjälp:
+Fotnoter ska vara korta och sakliga och användas när de tillför något som
+läsaren annars missar:
 
 - viktiga textvarianter,
 - antika mått, mynt och tidsangivelser,
@@ -307,8 +307,9 @@ kan förstå utan hjälp:
 - översättningsosäkerhet eller alternativa läsarter som läsaren bör se
   (`comment`).
 
-Fotnoter ska inte användas för rutinförklaringar eller för att lägga in
-tolkningar som hör hemma i texten.
+En not får gärna förklara en svår bild eller ett antikt bruk när texten annars
+blir onödigt svår. Undvik rutinförklaringar och egna tolkningar som hör hemma i
+texten.
 
 Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 

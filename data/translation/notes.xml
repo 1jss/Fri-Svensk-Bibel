@@ -32,6 +32,83 @@
   <TEXT>Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.</TEXT>
   <SOURCE>UXLC; jfr Esra 2:66</SOURCE>
  </NOTE>
+ <NOTE id="n30-001-015-01" book="30" chapter="1" verse="15" type="comment" status="proposed" anchor="Deras kung">
+  <TEXT>Hebreiskans מַלְכָּם kan läsas både som ’deras kung’ och som namnet på guden Milkom. Sammanhanget med ammoniterna gör båda läsningarna möjliga; texten följer den första.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-004-003-01" book="30" chapter="4" verse="3" type="comment" status="proposed" anchor="Harmon">
+  <TEXT>Harmon är en okänd plats. Hebreiskan är svår och kan också förstås som ’palatset’ eller ’berget’. Texten följer den masoretiska läsningen.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-004-006-01" book="30" chapter="4" verse="6" type="comment" status="proposed" anchor="blanka tänder">
+  <TEXT>’Blanka tänder’ återger ett hebreiskt uttryck för hunger och brist på mat. Bilden står kvar i texten och förklaras här.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-005-005-01" book="30" chapter="5" verse="5" type="wordplay" status="proposed" anchor="Betel ska bli till intet">
+  <TEXT>Betel betyder ’Guds hus’, men här kontrasteras namnet mot אָוֶן, ’intet’ eller ’ondska’. Ordleken går inte att återge fullt ut på svenska.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-005-026-01" book="30" chapter="5" verse="26" type="culture" status="proposed" anchor="Sickut">
+  <TEXT>Sickut och Kiun var främmande gudomligheter som folket bar med sig. De hebreiska namnen är delvis osäkra och förekommer bara här.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-006-010-01" book="30" chapter="6" verse="10" type="comment" status="proposed" anchor="den som ska bränna honom">
+  <TEXT>Hebreiskans וּמְסָרְפוֹ, ’den som ska bränna honom’, är textuellt svår. Det kan syfta på släktingen som sköter begravningen eller på en särskild förbrännare. Texten följer den förra läsningen.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-006-013-01" book="30" chapter="6" verse="13" type="wordplay" status="proposed" anchor="ingenting">
+  <TEXT>Ordleken anspelar på ortnamnen Lo-Debar och Karnaim: ’ingenting’ (לֹא דָבָר) och ’hornen’ (קַרְנַיִם).</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-008-002-01" book="30" chapter="8" verse="2" type="wordplay" status="proposed" anchor="sommarens frukt">
+  <TEXT>Ordet för ’sommarens frukt’ (קַיִץ, qayits) låter nästan som ’ände’ (קֵץ, qets). Ordleken förklarar varför synen av fruktkorgen följs av budskapet att änden har kommit.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-008-003-01" book="30" chapter="8" verse="3" type="comment" status="proposed" anchor="templet">
+  <TEXT>Hebreiskans הֵיכָל kan betyda både ’tempel’ och ’palats’. Här återges det ’templet’ eftersom sammanhanget är helgedomen.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-008-005-01" book="30" chapter="8" verse="5" type="measure" status="proposed" anchor="efa-måttet">
+  <TEXT>Efa var ett judiskt rymdmått för torra varor, omkring 22 liter.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-008-005-02" book="30" chapter="8" verse="5" type="measure" status="proposed" anchor="sikeln">
+  <TEXT>Sikeln var ett judiskt viktmått, omkring 11,4 gram. Här avses vikten som användes vid vägning av silver.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-008-014-01" book="30" chapter="8" verse="14" type="comment" status="proposed" anchor="vägen till Beer-Seba">
+  <TEXT>Hebreiskan har den svårtydda formeln ’vägen till Beer-Seba lever’. Den kan förstås som en ed vid guden eller kulten i Beer-Seba. Texten behåller den bokstavliga formuleringen och därmed ambiguiteten.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n30-009-012-01" book="30" chapter="9" verse="12" type="variant" status="proposed" anchor="Edom">
+  <TEXT>Hebreiskan har ’Edom’. Septuaginta och Apostlagärningarna 15:17 har ’människorna’ (hebr. אָדָם, adam). Texten följer den masoretiska läsningen.</TEXT>
+  <SOURCE>UXLC; Nestle 1904; Apg 15:17</SOURCE>
+  <READING>אֱדוֹם (Edom); LXX/Apg 15:17: ἄνθρωποι</READING>
+ </NOTE>
+ <NOTE id="n33-001-010-01" book="33" chapter="1" verse="10" type="wordplay" status="proposed" anchor="Bet-Leafra">
+  <TEXT>Bet-Leafra betyder ’dusthuset’ och bildar en ordlek med עָפָר, ’stoft’, i samma vers. Ordleken går inte att återge fullt ut på svenska.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n33-001-014-01" book="33" chapter="1" verse="14" type="wordplay" status="proposed" anchor="Aksib">
+  <TEXT>Namnet Aksib låter som אַכְזָב, ’svek’ eller ’besvikelse’, vilket förstärker att husen ska svika Israels kungar.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n33-001-015-01" book="33" chapter="1" verse="15" type="wordplay" status="proposed" anchor="Maresas">
+  <TEXT>Namnet Maresa förknippas med יוֹרֵשׁ, ’erövrare’ eller ’arvtagare’, samma rot som ’erövraren’ i versen. Ordleken går inte att återge fullt ut på svenska.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n33-001-016-01" book="33" chapter="1" verse="16" type="comment" status="proposed" anchor="gamens">
+  <TEXT>Hebreiskans נֶשֶׁר kan avse griffonnarrgam eller örn. Här återges det ’gam’ för att bevara bilden av den skalliga fågeln.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n33-003-005-01" book="33" chapter="3" verse="5" type="comment" status="proposed" anchor="biter med tänderna">
+  <TEXT>Bilden ’biter med tänderna’ beskriver profeter som talar fred så länge de får mat, men utlyser krig mot dem som inte ger dem något. Den konkreta bilden står kvar i texten.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n33-003-007-01" book="33" chapter="3" verse="7" type="culture" status="proposed" anchor="täcka över sina läppar">
+  <TEXT>Att täcka över läpparna var ett tecken på skam och sorg i den antika främreorientiska kulturen.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n39-002-012-01" book="39" chapter="2" verse="12" type="comment" status="proposed" anchor="den som är vaken och den som svarar">
   <TEXT>Den hebreiska formuleringen är svårtydd. Den kan betyda ’var och en’ eller syfta på varje vittne och försvarare.</TEXT>
   <SOURCE>UXLC</SOURCE>

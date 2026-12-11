@@ -34,7 +34,7 @@ Följande NT-regler är särskilt lätta att tappa bort i GT:
 | Inkluderande språk | Ja | Följ grundtexten och kontexten, inte en svensk agenda |
 | Mått och mynt | Ja | Behåll `aln`, `talent` osv. och förklara i ordlista eller not |
 | Tomma versnummer | Nej | Följ SFB15; verser som SFB15 utelämnar tas bort |
-| Fotnoter sparsamt | Ja | Samma policy som NT, se [`NOTES_POLICY.md`](NOTES_POLICY.md) |
+| Fotnoter korta och sakliga | Ja | Samma policy som NT, se [`NOTES_POLICY.md`](NOTES_POLICY.md) |
 
 GT får alltså inte bli mer högtidligt, äldre eller mer "bibliskt" än NT bara
 för att grundtexten är hebreisk. Om en formulering inte skulle godkännas i NT
