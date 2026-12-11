@@ -36,11 +36,24 @@ python3 scripts/chapter.py "Gen 1" --words
 ```
 
 `HB`-raderna visas automatiskt för GT. `--words` lägger till UXLC:s ordnivå
-med ketiv/qere och transkriptionsnoter. Källa, format och versnumrering finns
-i [`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
+med ketiv/qere, transkriptionsnoter och Strong-nummer. Samma flagga fungerar
+för NT och visar då grekisk morfologi med lemma och Strong-nummer. Källa,
+format och versnumrering finns i
+[`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
 numrering skiljer sig i några böcker. Den kanoniska mappningen
 `data/hebrew/uxlc_to_fsb.tsv` gör att `HB`-raderna och `--words` visar rätt
 hebreisk text för FSB:s versnummer även vid kapitel- och versförskjutning.
+
+Strong-nummer finns på UXLC:s ordnivå i `data/hebrew/strongs.tsv`. Filen
+importeras från STEPBible TAHOT (CC BY 4.0) och kan användas som stöd vid
+ordlistearbete:
+
+```sh
+python3 scripts/import_strongs.py --tahot-dir data/extra/tahot --validate
+```
+
+Se [`../data/hebrew/README.md`](../data/hebrew/README.md) för nedladdning av
+TAHOT, filformat och licens.
 
 Kontrollera mappningen efter ändringar i FSB:s GT-nycklar:
 

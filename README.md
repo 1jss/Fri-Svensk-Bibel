@@ -7,7 +7,8 @@ användas, ändras och spridas utan attributionskrav.
 
 - `data/bibles/FSB.xml` – kanonisk FSB-text, 66 böcker och 31 153 verser.
 - `data/greek/` – Nestle 1904, ordnivå och versnivå.
-- `data/hebrew/` – UXLC (Leningradcodex), ordnivå och versnivå.
+- `data/hebrew/` – UXLC (Leningradcodex), ordnivå och versnivå, samt
+  Strong-nummer från STEPBible TAHOT.
 - `data/translation/` – status, ordlistor för NT och GT samt noter.
 - `archive/` – historik och äldre verktyg. Inte aktivt arbetsmaterial.
 
@@ -71,4 +72,7 @@ filerna.
 
 ## Licens
 
-Se [`LICENSE`](LICENSE). CC0 1.0 Universal.
+FSB-texten och projektets egna filer är CC0 1.0 Universal; se
+[`LICENSE`](LICENSE). Vissa importerade datafiler har egna licenser:
+Nestle 1904-morfologin är CC0, UXLC-texten är public domain och Strong-numren
+från STEPBible TAHOT är CC BY 4.0. Se respektive README/LICENSE under `data/`.

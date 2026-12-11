@@ -1,0 +1,30 @@
+Strong-nummer i GT (data/hebrew/strongs.tsv)
+============================================
+
+Strong-numren och den underliggande hebreiska ordtaggningen kommer från
+STEPBible TAHOT (Translators Amalgamated Hebrew OT).
+
+Källa:
+https://github.com/STEPBible/STEPBible-Data
+Mappen "Translators Amalgamated OT+NT", filerna TAHOT Gen-Deu, Jos-Est,
+Job-Sng och Isa-Mal.
+
+Utgivare: STEPBible.org, baserat på arbete vid Tyndale House, Cambridge.
+Licens: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Attribution som ska anges:
+"Hebrew word tagging from TAHOT by STEPBible.org, based on work at Tyndale
+House, Cambridge. Licensed under CC BY 4.0. Source:
+https://STEPBible.github.io/STEPBible-Data/"
+
+Ändringar:
+- TAHOT:s ord har matchats mot UXLC:s ordnivå i data/hebrew/uxlc-words.tsv.
+- Strong-numren har extraherats till enkla rotnummer i kolumnen "strongs".
+- Disambigerade TAHOT-taggar sparas i kolumnen "dstrong".
+- Genereras av scripts/import_strongs.py. Se STRONGS-REPORT.md för
+  matchningsrapport och kända avvikelser.
+
+TAHOT:s text bygger på Leningradcodexen via Westminster Leningrad Codex och
+OpenScriptures Hebrew Bible. UXLC-texten i data/hebrew/uxlc-words.tsv har en
+egen licens; se LICENSE i samma mapp.

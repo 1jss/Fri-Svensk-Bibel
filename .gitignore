@@ -10,3 +10,7 @@ __pycache__/
 # The official UXLC zip contains copyrighted non-text files. Download it
 # outside the repository or keep it ignored here.
 data/hebrew/*.zip
+
+# TAHOT source files are large and downloaded separately for the Strong's
+# import. See data/hebrew/README.md.
+data/extra/

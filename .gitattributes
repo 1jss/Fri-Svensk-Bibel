@@ -10,3 +10,5 @@ data/greek/nestle1904-morph.tsv -text -whitespace
 # SHA-256 checksums stay valid. The files are generated with LF.
 data/hebrew/uxlc-words.tsv -text -whitespace
 data/hebrew/uxlc-verses.tsv -text -whitespace
+# Generated Strong's data: preserve exact bytes and trailing tabs.
+data/hebrew/strongs.tsv -text -whitespace

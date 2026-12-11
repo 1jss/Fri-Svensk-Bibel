@@ -144,15 +144,18 @@ python3 scripts/track.py set "Gen 1" in_progress
 ```
 
 - `chapter.py` visar UXLC automatiskt för GT. `--words` visar ordnivå med
-  ketiv/qere.
+  ketiv/qere och Strong-nummer. Samma flagga visar grekisk morfologi för NT.
 - `glossary.py` väljer `glossary-ot.tsv` automatiskt för GT.
 - `wordstats.py` har `--scope ot`.
 - `track.py` hashar GT-kapitel mot UXLC i stället för Nestle 1904.
 
-Projektet har ännu ingen incheckad hebreisk morfologi eller lexikon. `--words`
-ger ordnivå men inte lemman eller Strong's-nummer. Vid behov används externa
-lexikon som stöd; översättningsbeslut ska ändå vila på UXLC och registreras i
-ordlistan.
+Projektet har Strong-nummer på ordnivå i `data/hebrew/strongs.tsv`, importerade
+från STEPBible TAHOT (CC BY 4.0). Filen är separat från UXLC-texten och har en
+rad per UXLC-ordposition. `--words` visar Strong-numren tillsammans med
+UXLC:s ordnivå, och `glossary.py` använder dem för att matcha GT-poster på
+samma sätt som NT. Någon incheckad hebreisk morfologi eller fullständigt
+lexikon finns ännu inte. Vid behov används externa lexikon som stöd;
+översättningsbeslut ska ändå vila på UXLC och registreras i ordlistan.
 
 ## 9. Kvalitetskrav
 

@@ -48,7 +48,10 @@ behov granskas juridiskt, särskilt om texten kombineras med skyddade editioner.
 | `uxlc-verses.tsv` | Versnivå, 39 böcker och 23 213 verser. Läses av `chapter.py --hebrew`. |
 | `uxlc_to_fsb.tsv` | Kanonisk versmappning mellan UXLC och FSB:s svenska GT-numrering. |
 | `osis_to_fsb.json` | OSIS-boknamn till FSB:s `bnumber` 1–39. |
-| `LICENSE` | Källans licens och attribution. |
+| `strongs.tsv` | Ordnivå med Strong-nummer från STEPBible TAHOT. |
+| `STRONGS-REPORT.md` | Genererad matchningsrapport för Strong-numren. |
+| `STRONGS-LICENSE` | TAHOT:s licens och attribution. |
+| `LICENSE` | UXLC-källans licens och attribution. |
 
 Kontrollsummor för de genererade filerna:
 
@@ -56,6 +59,7 @@ Kontrollsummor för de genererade filerna:
 899857832a0544b6241b0ac9fd1a5857ccec934a8aa4e79dddf2aff5a703d00a  uxlc-words.tsv
 09742e1c89891f53875747b0d45b7e83b6e162a350c92b53f351f18c2f8760b1  uxlc-verses.tsv
 423e879dd7aa0a81d7370c470adbde6ff4146723b6b390dc12d6fa387e364d7a  uxlc_to_fsb.tsv
+8c71bef0714aa5cccee02d4f597d5d3897ef4605a3e383d2eb4b56fb33352f59  strongs.tsv
 ```
 
 ## Format
@@ -81,6 +85,72 @@ osis_book  fsb_bnumber  chapter  verse  text
 Versraden använder qere där en sådan finns, annars ketiv, annars den skrivna
 formen. Ord som slutar med maqqef (`־`) fogas ihop med nästa ord utan
 mellanslag.
+
+## Strong-nummer
+
+`strongs.tsv` ger lexikala Strong-nummer på UXLC:s ordnivå. Filen är genererad
+och ska inte redigeras för hand. Den är separat från UXLC-texten eftersom
+taggningen har en annan licens: STEPBible TAHOT är **CC BY 4.0**, inte CC0.
+FSB:s svenska text är fortfarande CC0.
+
+Kolumner:
+
+```text
+osis_book  fsb_bnumber  chapter  verse  word_index  kind  strongs  dstrong  source
+```
+
+- `strongs`: enkla Strong-nummer utan `H`-prefix, t.ex. `7225`. Flera rötter
+  skrivs kommaseparerade, t.ex. `1984,3050`. Vid qere/ketiv kan fältet
+  innehålla alternativa rotnummer; `source` visar då vilken TAHOT-läsning som
+  använts. Tomt för grammatiska partiklar som saknar lexikalt Strong-nummer.
+- `dstrong`: TAHOT:s disambigerade taggar, t.ex. `H7225G`. Flera taggar skrivs
+  kommaseparerade i samma ordning som `strongs`.
+- `source`: `TAHOT:L`, `TAHOT:Q(K)`, `TAHOT:R` eller `TAHOT:L+L` när två
+  TAHOT-ord slagits ihop. `unmapped` betyder att ingen TAHOT-post användes.
+- `kind`: vald UXLC-läsning (`q` före `w` före `k`).
+
+Filen har en rad per UXLC-ordposition, även när Strong-numret är tomt. Det gör
+att den kan joinas direkt mot `uxlc-words.tsv` på
+`osis_book`, `chapter`, `verse` och `word_index`.
+
+`chapter.py --words` visar Strong-numren tillsammans med UXLC:s ordnivå, och
+`glossary.py` använder dem för att matcha GT-poster på samma sätt som NT.
+
+### Källor och licens
+
+TAHOT (Translators Amalgamated Hebrew OT) ges ut av STEPBible.org baserat på
+arbete vid Tyndale House, Cambridge, under CC BY 4.0. Attribution och
+ändringsnot finns i `STRONGS-LICENSE`.
+
+### Hämta TAHOT
+
+TAHOT-filerna är stora och checkas inte in. Ladda ner dem till exempelvis
+`data/extra/tahot/`:
+
+```sh
+mkdir -p data/extra/tahot
+base="https://raw.githubusercontent.com/STEPBible/STEPBible-Data/master/Translators%20Amalgamated%20OT%2BNT"
+for name in \
+  "TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt" \
+  "TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt" \
+  "TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt" \
+  "TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt"
+do
+  encoded=$(python3 -c 'import sys,urllib.parse; print(urllib.parse.quote(sys.argv[1]))' "$name")
+  curl -L --fail --show-error "$base/$encoded" -o "data/extra/tahot/$name"
+done
+```
+
+### Generera och validera
+
+```sh
+python3 scripts/import_strongs.py --tahot-dir data/extra/tahot
+python3 scripts/import_strongs.py --tahot-dir data/extra/tahot --validate
+```
+
+Skriptet skriver om `strongs.tsv` och `STRONGS-REPORT.md`. `--validate`
+avslutar med status 1 om någon rad är ogiltig. Rapporten listar bland annat
+delade och sammanslagna verser samt textavvikelser som bör granskas.
 
 ## Generera om
 

@@ -7,9 +7,10 @@ chapters; ``--hebrew`` is kept for explicit requests. The Hebrew text follows
 the canonical FSB/UXLC verse mapping in ``data/hebrew/uxlc_to_fsb.tsv``, so
 ``HB`` lines use the FSB verse numbers. The New Testament uses the canonical
 FSB/Nestle 1904 mapping in ``data/greek/nestle_to_fsb.tsv``, so ``GR`` lines
-and morphology use FSB verse numbers. ``--morph`` shows Greek morphology for
-the New Testament, and ``--words`` shows UXLC word-level data for the Old
-Testament. Output format is ``text`` when stdout is a terminal and ``json``
+and morphology use FSB verse numbers. ``--words`` and ``--morph`` show
+word-level data for both testaments: Greek morphology for the New Testament
+and UXLC words with Strong's numbers for the Old Testament. Output format is
+``text`` when stdout is a terminal and ``json``
 when stdout is piped or redirected. Use ``--format text`` or ``--format json``
 to force a format. JSON output is always valid, machine-readable JSON on
 stdout.
@@ -19,6 +20,7 @@ Examples:
     python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
     python3 scripts/chapter.py "Ps 1"
     python3 scripts/chapter.py "Gen 1" --words
+    python3 scripts/chapter.py "Matt 1" --words
     python3 scripts/chapter.py "Matt 1" --format text
     python3 scripts/chapter.py "Matt 1" --xml
     python3 scripts/chapter.py "Matt 1" --format json | python3 -m json.tool
@@ -42,7 +44,7 @@ from biblelib import (
     chapter_verse_map,
     is_old_testament,
     load_dataset,
-    load_hebrew_words_for_fsb_chapter,
+    load_hebrew_words_with_strongs_for_fsb_chapter,
     load_morph_for_fsb_chapter,
     load_notes,
     load_status,
@@ -117,7 +119,7 @@ def build_payload(
     greek_map: dict[int, str],
     hebrew_map: dict[int, str],
     morph: dict[int, list[tuple[str, str, str, str]]],
-    hebrew_words: dict[int, list[tuple[int, str, str, str]]],
+    hebrew_words: dict[int, list[tuple[int, str, str, str, str, str]]],
     include_morph: bool,
     include_hebrew: bool,
     include_words: bool,
@@ -176,8 +178,12 @@ def build_payload(
                     "kind": kind,
                     "text": text,
                     "note": note,
+                    "strongs": strongs,
+                    "dstrong": dstrong,
                 }
-                for word_index, kind, text, note in hebrew_words.get(verse, [])
+                for word_index, kind, text, note, strongs, dstrong in hebrew_words.get(
+                    verse, []
+                )
             ]
         verses.append(item)
 
@@ -266,10 +272,13 @@ def render_text(data: dict) -> str:
                 )
             )
         for word in item.get("hebrew_words", []):
-            detail = (
-                f"{word['word_index']:>3} {word['kind']}  {word['text']}"
-                + (f"  [{word['note']}]" if word["note"] else "")
-            )
+            detail = f"{word['word_index']:>3} {word['kind']}  {word['text']}"
+            if word.get("strongs"):
+                detail += f"  {word['strongs']}"
+            if word.get("dstrong"):
+                detail += f"  [{word['dstrong']}]"
+            if word["note"]:
+                detail += f"  [{word['note']}]"
             lines.append(
                 textwrap.fill(
                     detail,
@@ -311,12 +320,12 @@ def main() -> int:
     parser.add_argument(
         "--morph",
         action="store_true",
-        help="inkludera grekisk ord-för-ord-morfologi (NT)",
+        help="ord-för-ord-data: grekisk morfologi för NT, Strong-nummer för GT",
     )
     parser.add_argument(
         "--words",
         action="store_true",
-        help="inkludera UXLC:s ordnivå med ketiv/qere (GT)",
+        help="ordnivå med Strong-nummer för både NT och GT",
     )
     parser.add_argument(
         "--hebrew",
@@ -352,18 +361,6 @@ def main() -> int:
         )
 
     old_testament = is_old_testament(book.number)
-    if args.morph and old_testament:
-        return emit_failure(
-            "chapter",
-            "usage_error",
-            "GT har ingen grekisk morfologi; använd --words för UXLC:s ordnivå",
-        )
-    if args.words and not old_testament:
-        return emit_failure(
-            "chapter",
-            "usage_error",
-            "--words är bara tillgängligt för Gamla testamentet",
-        )
 
     if args.xml:
         if args.verses or args.morph or args.words or args.hebrew:
@@ -469,14 +466,18 @@ def main() -> int:
     except (OSError, ValueError) as exc:
         return emit_failure("chapter", "status_error", str(exc))
 
+    include_morph = not old_testament and (args.morph or args.words)
+    include_hebrew_words = old_testament and (args.words or args.morph)
     morph = (
         load_morph_for_fsb_chapter(dataset, book.number, chapter)
-        if args.morph
+        if include_morph
         else {}
     )
     hebrew_words = (
-        load_hebrew_words_for_fsb_chapter(dataset, book.number, chapter)
-        if args.words
+        load_hebrew_words_with_strongs_for_fsb_chapter(
+            dataset, book.number, chapter
+        )
+        if include_hebrew_words
         else {}
     )
     data = build_payload(
@@ -490,9 +491,9 @@ def main() -> int:
         hebrew_map,
         morph,
         hebrew_words,
-        args.morph,
+        include_morph,
         include_hebrew,
-        args.words,
+        include_hebrew_words,
         notes_rows,
         warnings,
     )

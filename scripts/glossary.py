@@ -43,7 +43,7 @@ from biblelib import (
     atomic_write_text,
     chapter_verse_map,
     load_dataset,
-    load_hebrew_words_for_fsb_chapter,
+    load_hebrew_words_with_strongs_for_fsb_chapter,
     load_morph_for_fsb_chapter,
     resolve_book,
     split_reference,
@@ -333,15 +333,27 @@ def phrase_in_tokens(phrase: str, tokens: list[str]) -> bool:
     return False
 
 
-def hebrew_chapter_tokens(
+def hebrew_chapter_data(
     dataset, book_number: int, chapter: int
-) -> list[str]:
-    words = load_hebrew_words_for_fsb_chapter(dataset, book_number, chapter)
+) -> tuple[list[str], set[str]]:
+    """Return Hebrew chapter tokens and the Strong's numbers present."""
+    words = load_hebrew_words_with_strongs_for_fsb_chapter(
+        dataset, book_number, chapter
+    )
     tokens: list[str] = []
+    strongs: set[str] = set()
     for verse in sorted(words):
-        for _word_index, _kind, text, _note in words[verse]:
+        for (
+            _word_index,
+            _kind,
+            text,
+            _note,
+            word_strongs,
+            _dstrong,
+        ) in words[verse]:
             tokens.extend(normalize_hebrew(text).split())
-    return tokens
+            strongs.update(strongs_numbers(word_strongs))
+    return tokens, strongs
 
 
 def build_chapter_data(
@@ -367,7 +379,9 @@ def build_chapter_data(
                 if lemma:
                     chapter_lemmas.add(normalize_greek(lemma))
     else:
-        chapter_tokens = hebrew_chapter_tokens(dataset, book.number, chapter)
+        chapter_tokens, chapter_strongs = hebrew_chapter_data(
+            dataset, book.number, chapter
+        )
 
     entries = []
     for row in rows:

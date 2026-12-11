@@ -9,6 +9,7 @@
     "check": "python3 scripts/validate.py --json && python3 scripts/notes.py validate && python3 scripts/glossary.py validate",
     "parse-greek": "python3 scripts/parse_greek.py --verify-source",
     "parse-hebrew": "python3 scripts/parse_hebrew.py",
+    "import-strongs": "python3 scripts/import_strongs.py",
     "chapter": "python3 scripts/chapter.py",
     "serve": "python3 scripts/serve.py",
     "build-html": "python3 scripts/serve.py --build-only",

@@ -32,6 +32,7 @@ GREEK_MORPH_PATH = ROOT / "data" / "greek" / "nestle1904-morph.tsv"
 BOOK_MAP_PATH = ROOT / "data" / "greek" / "osis_to_fsb.json"
 HEBREW_VERSES_PATH = ROOT / "data" / "hebrew" / "uxlc-verses.tsv"
 HEBREW_WORDS_PATH = ROOT / "data" / "hebrew" / "uxlc-words.tsv"
+HEBREW_STRONGS_PATH = ROOT / "data" / "hebrew" / "strongs.tsv"
 HEBREW_BOOK_MAP_PATH = ROOT / "data" / "hebrew" / "osis_to_fsb.json"
 HEBREW_MAPPING_PATH = ROOT / "data" / "hebrew" / "uxlc_to_fsb.tsv"
 HEBREW_MAPPING_COLUMNS = (
@@ -2111,4 +2112,97 @@ def load_hebrew_words_for_fsb_chapter(
                 merged.append((uxlc_key, item))
         merged.sort(key=lambda pair: (pair[0], pair[1][0], pair[1][1]))
         result[verse] = [item for _key, item in merged]
+    return result
+
+
+def load_hebrew_words_with_strongs_for_fsb_chapter(
+    dataset: Dataset, book_number: int, chapter: int
+) -> dict[int, list[tuple[int, str, str, str, str, str]]]:
+    """Load UXLC words with Strong's data keyed by FSB verse number.
+
+    Returns tuples of ``(word_index, kind, text, note, strongs, dstrong)``.
+    Strong's data is keyed by word position, so ketiv and qere share the same
+    numbers. The order matches ``load_hebrew_words_for_fsb_chapter``.
+    """
+    if not is_old_testament(book_number):
+        return {}
+    fsb_verses = [
+        verse
+        for verse, _text in dataset.books[book_number].chapters.get(chapter, ())
+    ]
+    uxlc_keys = {
+        uxlc_key
+        for verse in fsb_verses
+        for uxlc_key in dataset.hebrew_mapping.uxlc_verses_for_fsb(
+            (book_number, chapter, verse)
+        )
+    }
+    words_by_uxlc: dict[
+        VerseKey, list[tuple[int, str, str, str]]
+    ] = {}
+    strongs_by_position: dict[tuple[VerseKey, int], tuple[str, str]] = {}
+    if uxlc_keys:
+        with HEBREW_WORDS_PATH.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle, delimiter="\t")
+            for row in reader:
+                try:
+                    key = (
+                        int(row["fsb_bnumber"]),
+                        int(row["chapter"]),
+                        int(row["verse"]),
+                        int(row["word_index"]),
+                    )
+                except (KeyError, TypeError, ValueError):
+                    continue
+                uxlc_key = key[:3]
+                if uxlc_key not in uxlc_keys:
+                    continue
+                words_by_uxlc.setdefault(uxlc_key, []).append(
+                    (
+                        key[3],
+                        row.get("kind", "w"),
+                        row.get("text", ""),
+                        row.get("note", ""),
+                    )
+                )
+        with HEBREW_STRONGS_PATH.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle, delimiter="\t")
+            for row in reader:
+                try:
+                    key = (
+                        int(row["fsb_bnumber"]),
+                        int(row["chapter"]),
+                        int(row["verse"]),
+                        int(row["word_index"]),
+                    )
+                except (KeyError, TypeError, ValueError):
+                    continue
+                uxlc_key = key[:3]
+                if uxlc_key not in uxlc_keys:
+                    continue
+                strongs_by_position[(uxlc_key, key[3])] = (
+                    row.get("strongs", ""),
+                    row.get("dstrong", ""),
+                )
+    for uxlc_key in words_by_uxlc:
+        words_by_uxlc[uxlc_key].sort(key=lambda item: (item[0], item[1]))
+
+    result: dict[int, list[tuple[int, str, str, str, str, str]]] = {}
+    for verse in fsb_verses:
+        merged: list[
+            tuple[VerseKey, tuple[int, str, str, str]]
+        ] = []
+        for uxlc_key in dataset.hebrew_mapping.uxlc_verses_for_fsb(
+            (book_number, chapter, verse)
+        ):
+            for item in words_by_uxlc.get(uxlc_key, []):
+                merged.append((uxlc_key, item))
+        merged.sort(key=lambda pair: (pair[0], pair[1][0], pair[1][1]))
+        result[verse] = [
+            (
+                *item,
+                *strongs_by_position.get((uxlc_key, item[0]), ("", "")),
+            )
+            for uxlc_key, item in merged
+        ]
     return result
