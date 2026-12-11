@@ -1,5 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
 <NOTES>
+ <NOTE id="n08-001-013-01" book="8" chapter="1" verse="13" type="comment" status="proposed" anchor="mer bittert">
+  <TEXT>Grundtextens מִכֶּם kan också förstås som 'för er skull'. Här återges det som en jämförelse: Naomi beskriver sin sorg som större än deras.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n08-001-020-01" book="8" chapter="1" verse="20" type="wordplay" status="proposed" anchor="Mara">
+  <TEXT>Noomi förknippas med hebreiskans no'am, 'ljuvlighet', och Mara med mar, 'bitter'. Hon säger att den Allsmäktige har gjort tillvaron bitter för henne.</TEXT>
+  <SOURCE>BDB (Brown-Driver-Briggs)</SOURCE>
+ </NOTE>
  <NOTE id="n16-007-068-01" book="16" chapter="7" verse="68" type="comment" status="proposed">
   <TEXT>Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.</TEXT>
   <SOURCE>UXLC; jfr Esra 2:66</SOURCE>

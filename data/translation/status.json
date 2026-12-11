@@ -1852,6 +1852,13 @@
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
+    },
+    "8:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "35b7bacd1a81ce7294c582bd4cca8874e22fca112aa5839eb7fa726c16232207",
+      "hebrew_sha256": "7207ceb79073da51e27d80d1837a04f0ba943f5bcb202e54cd56e59c673013b3",
+      "notes_sha256": "d19031b5e3d718d4fe73fd0de5305102ca8e29186da015843c3f1b3dbcca166d",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
