@@ -45,6 +45,7 @@ from pathlib import Path
 
 from biblelib import (
     HEBREW_MAPPING_PATH,
+    atomic_write_tsv,
     build_hebrew_verse_mapping_from_keys,
     load_hebrew_mapping,
     save_hebrew_mapping,
@@ -360,14 +361,6 @@ def verse_rows_from_words(
     return verse_rows
 
 
-def write_tsv(path: Path, columns: tuple[str, ...], rows: list[tuple[object, ...]]) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    with path.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
-        writer.writerow(columns)
-        writer.writerows(rows)
-
-
 def parse_fsb_ot() -> dict[tuple[int, int, int], str]:
     root = ET.parse(FSB).getroot()
     verses: dict[tuple[int, int, int], str] = {}
@@ -602,6 +595,7 @@ def main() -> int:
         print("--verify-source kräver --source-zip", file=sys.stderr)
         return 1
 
+    verse_written = False
     if args.source_zip is not None:
         if not args.source_zip.exists():
             print(f"Saknar källfil: {args.source_zip}", file=sys.stderr)
@@ -623,8 +617,9 @@ def main() -> int:
         except (OSError, ValueError, zipfile.BadZipFile, ET.ParseError) as exc:
             print(f"Kunde inte läsa källfilen: {exc}", file=sys.stderr)
             return 1
-        write_tsv(args.output_words, WORD_COLUMNS, word_rows)
-        write_tsv(args.output_verses, VERSE_COLUMNS, verse_rows)
+        atomic_write_tsv(args.output_words, WORD_COLUMNS, word_rows)
+        atomic_write_tsv(args.output_verses, VERSE_COLUMNS, verse_rows)
+        verse_written = True
         source_label = str(args.source_zip)
     else:
         if not args.output_words.exists():
@@ -639,11 +634,14 @@ def main() -> int:
             print(f"Kunde inte läsa ordlistan: {exc}", file=sys.stderr)
             return 1
         verse_rows = verse_rows_from_words(word_rows)
-        write_tsv(args.output_verses, VERSE_COLUMNS, verse_rows)
         source_label = str(args.output_words)
+        if args.write_mapping or not args.validate_mapping:
+            atomic_write_tsv(args.output_verses, VERSE_COLUMNS, verse_rows)
+            verse_written = True
 
     print(f"Läste {source_label}")
-    print(f"Skrev {args.output_verses.relative_to(ROOT)}")
+    if verse_written:
+        print(f"Skrev {args.output_verses.relative_to(ROOT)}")
     print(f"  böcker:  {len({row[1] for row in verse_rows})}")
     print(f"  verser:  {len(verse_rows)}")
     print(f"  ord:     {len(word_rows)}")

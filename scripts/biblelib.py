@@ -1712,6 +1712,30 @@ def atomic_write_text(path: Path, text: str) -> None:
         raise
 
 
+def atomic_write_tsv(
+    path: Path, columns: Iterable[str], rows: Iterable[Iterable[object]]
+) -> None:
+    """Write TSV rows to a unique temporary file and replace the target atomically."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    descriptor, temporary = tempfile.mkstemp(
+        dir=path.parent, prefix=f"{path.name}.", suffix=".tmp"
+    )
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8", newline="") as handle:
+            writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
+            writer.writerow(columns)
+            writer.writerows(rows)
+            handle.flush()
+            os.fsync(handle.fileno())
+        os.replace(temporary, path)
+    except BaseException:
+        try:
+            os.unlink(temporary)
+        except OSError:
+            pass
+        raise
+
+
 def load_notes(path: Path = NOTES_PATH) -> list[dict[str, str]]:
     if not path.exists():
         return []

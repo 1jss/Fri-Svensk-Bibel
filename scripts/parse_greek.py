@@ -30,6 +30,7 @@ from pathlib import Path
 
 from biblelib import (
     GREEK_MAPPING_PATH,
+    atomic_write_tsv,
     build_greek_verse_mapping_from_keys,
     load_greek_mapping,
     save_greek_mapping,
@@ -187,14 +188,17 @@ def main() -> int:
         seen.add(key)
         rows.append((osis_book, bnumber, chapter, verse, normalize_verse(words)))
 
-    args.output.parent.mkdir(parents=True, exist_ok=True)
-    with args.output.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.writer(handle, delimiter="\t", lineterminator="\n")
-        writer.writerow(["osis_book", "fsb_bnumber", "chapter", "verse", "text"])
-        for row in rows:
-            writer.writerow(row)
+    verse_written = False
+    if args.write_mapping or not args.validate_mapping:
+        atomic_write_tsv(
+            args.output,
+            ["osis_book", "fsb_bnumber", "chapter", "verse", "text"],
+            rows,
+        )
+        verse_written = True
 
-    print(f"Wrote {args.output.relative_to(ROOT)}")
+    if verse_written:
+        print(f"Wrote {args.output.relative_to(ROOT)}")
     print(f"  books:  {len({row[0] for row in rows})}")
     print(f"  verses: {len(rows)}")
     print(f"  words:  {sum(len(words) for words in verses.values())}")
