@@ -1,5 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <NOTES>
+ <NOTE id="n16-007-068-01" book="16" chapter="7" verse="68" type="comment" status="proposed">
+  <TEXT>Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.</TEXT>
+  <SOURCE>UXLC; jfr Esra 2:66</SOURCE>
+ </NOTE>
  <NOTE id="n40-002-002-01" book="40" chapter="2" verse="2" type="comment" status="proposed" anchor="i öster">
   <TEXT>Grundtextens ἐν τῇ ἀνατολῇ kan också förstås som ’vid sin uppgång’, det vill säga när stjärnan steg upp.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
