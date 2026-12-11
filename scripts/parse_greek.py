@@ -5,6 +5,7 @@ Input:
     data/greek/nestle1904-morph.tsv   (word-level, tab-delimited)
 Output:
     data/greek/nestle1904-verses.tsv  (verse-level, tab-delimited)
+    data/greek/nestle_to_fsb.tsv      (FSB/Nestle verse mapping, --write-mapping)
 
 The input is the Nestle 1904 file from biblicalhumanities/Nestle1904,
 morph/Nestle1904.csv. It has one word per line and seven fields:
@@ -26,6 +27,14 @@ import sys
 import xml.etree.ElementTree as ET
 from collections import OrderedDict
 from pathlib import Path
+
+from biblelib import (
+    GREEK_MAPPING_PATH,
+    build_greek_verse_mapping_from_keys,
+    load_greek_mapping,
+    save_greek_mapping,
+    validate_greek_mapping,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "data/greek/nestle1904-morph.tsv"
@@ -120,6 +129,22 @@ def main() -> int:
         action="store_true",
         help="verify the SHA-256 checksum of the word-level source file",
     )
+    parser.add_argument(
+        "--mapping",
+        type=Path,
+        default=GREEK_MAPPING_PATH,
+        help="path to the FSB/Nestle verse mapping TSV",
+    )
+    parser.add_argument(
+        "--write-mapping",
+        action="store_true",
+        help="build the FSB/Nestle verse mapping from current verse keys",
+    )
+    parser.add_argument(
+        "--validate-mapping",
+        action="store_true",
+        help="validate the verse mapping against FSB and Nestle verse keys",
+    )
     args = parser.parse_args()
 
     if not SOURCE.exists():
@@ -180,36 +205,84 @@ def main() -> int:
         if len(errors) > 20:
             print(f"    ... and {len(errors) - 20} more", file=sys.stderr)
 
+    fsb_verses = parse_fsb_nt()
+    fsb_keys = set(fsb_verses)
+    greek_text = {(row[1], row[2], row[3]): row[4] for row in rows}
+    greek_keys = set(greek_text)
+    mapping_exit_code = 0
+
+    def keys_by_book(keys: set[tuple[int, int, int]]) -> dict[int, list[tuple[int, int, int]]]:
+        grouped: dict[int, list[tuple[int, int, int]]] = {}
+        for key in sorted(keys):
+            grouped.setdefault(key[0], []).append(key)
+        return grouped
+
+    mapping = None
+    if args.write_mapping or args.validate_mapping:
+        try:
+            if args.write_mapping:
+                mapping = build_greek_verse_mapping_from_keys(
+                    keys_by_book(fsb_keys), keys_by_book(greek_keys)
+                )
+                save_greek_mapping(mapping, args.mapping)
+            if args.validate_mapping:
+                if mapping is None:
+                    mapping = load_greek_mapping(args.mapping)
+                report = validate_greek_mapping(mapping, fsb_keys, greek_keys)
+        except (OSError, ValueError) as exc:
+            print(f"Kunde inte hantera versmappningen: {exc}", file=sys.stderr)
+            return 1
+        print()
+        if args.write_mapping:
+            print(f"Skrev versmappningen {args.mapping}")
+            print(f"  rader: {len(mapping.rows)}")
+        if args.validate_mapping:
+            counts = report["counts"]
+            print(f"FSB-verser: {counts['fsb_verses']}")
+            print(f"Grekiska verser: {counts['greek_verses']}")
+            print(f"En-till-en: {counts['one_to_one']}")
+            print(f"Flera-till-en: {counts['multi']}")
+            print(f"Endast FSB: {counts['fsb_only']}")
+            print(f"Endast grekiska: {counts['greek_only']}")
+            for error in report["errors"]:
+                print(f"  ! {error}", file=sys.stderr)
+            if not report["valid"]:
+                mapping_exit_code = 1
+
     if not args.no_fsb_check:
-        fsb_verses = parse_fsb_nt()
-        fsb_keys = set(fsb_verses)
-        greek_text = {(row[1], row[2], row[3]): row[4] for row in rows}
-        greek_keys = set(greek_text)
-        missing_in_greek = sorted(fsb_keys - greek_keys)
-        missing_in_fsb = sorted(greek_keys - fsb_keys)
+        if mapping is None:
+            try:
+                mapping = load_greek_mapping(args.mapping)
+            except (OSError, ValueError):
+                mapping = build_greek_verse_mapping_from_keys(
+                    keys_by_book(fsb_keys), keys_by_book(greek_keys)
+                )
+        unmapped_fsb = sorted(fsb_keys - set(mapping.fsb_to_greek))
+        unmapped_greek = sorted(greek_keys - set(mapping.greek_to_fsb))
         fsb_empty = {key for key, text in fsb_verses.items() if not text.strip()}
-        empty_with_greek = sorted(
-            key for key in fsb_empty if key in greek_text and greek_text[key].strip()
-        )
-        empty_without_greek = sorted(key for key in fsb_empty if key not in greek_text)
 
         print(f"\nFSB NT keys: {len(fsb_keys)}")
         print(f"Greek NT keys: {len(greek_keys)}")
         print(f"FSB empty NT verses: {len(fsb_empty)}")
-        print(f"  with Greek text: {len(empty_with_greek)}")
-        for key in empty_with_greek:
-            print(f"    {key}")
-        print(f"  absent in Greek: {len(empty_without_greek)}")
-        for key in empty_without_greek:
-            print(f"    {key}")
-        print(f"FSB keys missing in Greek: {len(missing_in_greek)}")
-        for key in missing_in_greek:
+        print(f"Unmapped FSB keys: {len(unmapped_fsb)}")
+        for key in unmapped_fsb:
             print(f"  {key}")
-        print(f"Greek keys missing in FSB: {len(missing_in_fsb)}")
-        for key in missing_in_fsb:
+        print(f"Unmapped Greek keys: {len(unmapped_greek)}")
+        for key in unmapped_greek:
             print(f"  {key}")
+        special = [
+            row
+            for row in mapping.rows
+            if row.relation not in ("one_to_one",)
+        ]
+        print(f"Special mappings: {len(special)}")
+        for row in special:
+            print(
+                f"  FSB {row.fsb or '–'} -> Greek {row.greek or '–'} "
+                f"({row.relation})"
+            )
 
-    return 1 if errors else 0
+    return 1 if errors or mapping_exit_code else 0
 
 
 if __name__ == "__main__":

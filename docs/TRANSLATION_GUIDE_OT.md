@@ -33,7 +33,7 @@ Följande NT-regler är särskilt lätta att tappa bort i GT:
 | Mening över versgräns | Ja | Fortsätter meningen i nästa vers börjar nästa vers med liten bokstav |
 | Inkluderande språk | Ja | Följ grundtexten och kontexten, inte en svensk agenda |
 | Mått och mynt | Ja | Behåll `aln`, `talent` osv. och förklara i ordlista eller not |
-| Tomma versnummer | Ja | Behåll dem enligt huvudguiden §9 tills projektet beslutar annat |
+| Tomma versnummer | Nej | Följ SFB15; verser som SFB15 utelämnar tas bort |
 | Fotnoter sparsamt | Ja | Samma policy som NT, se [`NOTES_POLICY.md`](NOTES_POLICY.md) |
 
 GT får alltså inte bli mer högtidligt, äldre eller mer "bibliskt" än NT bara
@@ -80,19 +80,19 @@ Genesis 31:47.
 
 - Den svenska FSB-numreringen är den som används i `FSB.xml` och i
   översättningsarbetet.
-- Projektets mål är att FSB:s versnummer följer Svenska Folkbibeln (SFB15).
-  SFB15 och SFB98 skiljer sig bara i Joh 7:53, som är NT, så för GT räcker
-  SFB15 som jämförelse. Arbetet med att justera FSB pågår.
-- En fullständig versmappning mellan UXLC och FSB byggs som ett separat steg.
-  Till dess ska kapitel med känd förskjutning kontrolleras manuellt mot
-  `python3 scripts/parse_hebrew.py --details`.
-- Den pågående Folkbibeljämförelsen är arbetsmaterial. Den anger var
-  versgränser och tomma verser skiljer sig, men den är inte en
-  översättningskälla.
+- FSB:s versnummer följer nu Svenska Folkbibeln 2015 (SFB15) i både GT och
+  NT. SFB15 och SFB98 skiljer sig bara i Joh 7:53, som är NT.
+- Den kanoniska mappningen mellan UXLC och FSB finns i
+  `data/hebrew/uxlc_to_fsb.tsv`. Kontrollera den med
+  `python3 scripts/parse_hebrew.py --validate-mapping` och bygg om den med
+  `--write-mapping` efter ändrade versnycklar.
+- Jämförelsen med SFB15 finns i [`VERSIFIERING.md`](VERSIFIERING.md). Den är
+  dokumentation, inte en översättningskälla.
 
-Kända områden som kräver särskild kontroll: Genesis 31/32, Exodus 7/8 och
-21/22, Leviticus 5/6, Numeri 12/13 och 16/17, 1 Samuelsboken 20/21, Joel
-2/3/4, Malaki 3/4, Daniel 5/6 och Psaltarens överskrifter.
+Kända områden med versförskjutning hanteras av mappningen: Genesis 31/32,
+Exodus 7/8 och 21/22, Leviticus 5/6, Numeri 12/13 och 16/17,
+1 Samuelsboken 20/21, Joel 2/3/4, Malaki 3/4, Daniel 5/6 och Psaltarens
+överskrifter.
 
 ## 5. Gudsnamnet och gudsbeteckningar
 

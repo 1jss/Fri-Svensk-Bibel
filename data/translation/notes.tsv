@@ -65,7 +65,7 @@ n41-014-041-01	41	14	41	comment	Sover ni fortfarande	Grundtextens καθεύδε
 n41-014-062-01	41	14	62	comment	Jag är	Grundtextens ἐγώ εἰμι kan återges både som ’Jag är’ och som ’Jag är det’.	Nestle 1904		proposed
 n41-015-023-01	41	15	23	culture	myrra	Myrra är en välluktande harts. Vin blandat med myrra kunde ges som smärtlindring.			proposed
 n41-015-025-01	41	15	25	culture	den tredje timmen	Den tredje timmen motsvarar ungefär klockan nio på morgonen.			proposed
-n41-015-028-01	41	15	28	omitted		Vers 28 saknas i Nestle 1904. Den finns i en del handskrifter och citerar Jes 53:12.	Nestle 1904		proposed
+n41-015-028-01	41	15	27	omitted		Den traditionella versen 28 saknas i Nestle 1904. Den finns i en del handskrifter och citerar Jes 53:12.	Nestle 1904		proposed
 n41-015-033-01	41	15	33	culture	den sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv och den nionde timmen ungefär klockan tre.			proposed
 n41-015-035-01	41	15	35	wordplay	Elias	De som hörde ropet uppfattade Eloi som ett rop på Elia, eftersom namnen lät lika.	Nestle 1904		proposed
 n41-015-039-01	41	15	39	comment	Guds Son	Grundtextens υἱὸς θεοῦ kan förstås som titeln 'Guds Son' eller som 'en son till Gud'.	Nestle 1904		proposed
@@ -176,10 +176,10 @@ n43-001-039-01	43	1	39	culture	tionde timmen	Den tionde timmen motsvarar ungefä
 n43-003-003-01	43	3	3	wordplay	på nytt	Grundtextens ἄνωθεν kan betyda både ”på nytt” och ”ovanifrån”.	Nestle 1904	ἄνωθεν	proposed
 n43-004-006-01	43	4	6	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv.			proposed
 n43-004-052-01	43	4	52	culture	sjunde timmen	Den sjunde timmen motsvarar ungefär klockan ett på eftermiddagen.			proposed
-n43-005-004-01	43	5	4	variant		Vers 4 är textkritiskt omstridd. Den saknas i flera tidiga handskrifter och står inom parentes i Nestle 1904.	Nestle 1904	ἄγγελος … νοσήματι (saknas i vissa handskrifter)	proposed
+n43-005-004-01	43	5	3	variant		"Nestle 1904 har här en textvariant: ""och de väntade på att vattnet skulle röra sig"" (5:3b) och en vers 4 om ängeln som rörde upp vattnet. Varianten är textkritiskt omstridd, står inom parentes i Nestle 1904 och saknas i FSB:s numrering."	Nestle 1904	ἄγγελος … νοσήματι (saknas i vissa handskrifter)	proposed
 n43-006-007-01	43	6	7	coin	tvåhundra denarer	En denar motsvarade ungefär en dagslön. Tvåhundra denarer var alltså omkring tvåhundra dagslöner.	Nestle 1904		proposed
 n43-006-019-01	43	6	19	measure	tjugofem eller trettio stadier	En stadion var ett antikt längdmått på omkring 185 meter. Tjugofem till trettio stadier motsvarar alltså ungefär fem kilometer.	Nestle 1904		proposed
-n43-007-053-01	43	7	53	variant		Vers 53 och 8:1–11 är textkritiskt omstridda. Avsnittet står inom parentes i Nestle 1904 och saknas i flera tidiga handskrifter.	Nestle 1904	Καὶ ἐπορεύθη … μηκέτι ἁμάρτανε (saknas i vissa handskrifter)	proposed
+n43-007-053-01	43	8	1	variant		Nestle 1904:s 7:53 och 8:1–11 är textkritiskt omstridda. Avsnittet står inom parentes i Nestle 1904 och saknas i flera tidiga handskrifter. I FSB ingår 7:53 i början av 8:1.	Nestle 1904	Καὶ ἐπορεύθη … μηκέτι ἁμάρτανε (saknas i vissa handskrifter)	proposed
 n43-009-024-01	43	9	24	culture	Ge Gud äran	Uttrycket ”Ge Gud äran” är en uppmaning att tala sanning och erkänna Guds verk.			proposed
 n43-017-015-01	43	17	15	comment	det onda	Grundtextens τοῦ πονηροῦ kan förstås antingen som ’det onda’ i allmänhet eller som ’den onde’, det vill säga Satan.	Nestle 1904		proposed
 n43-019-014-01	43	19	14	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv.			proposed
@@ -187,7 +187,7 @@ n43-021-015-01	43	21	15	comment	mer än de här	I verserna 15–17 växlar grund
 n44-002-015-01	44	2	15	culture	tredje timmen	Den tredje timmen motsvarar ungefär klockan nio på morgonen.			proposed
 n44-003-001-01	44	3	1	culture	den nionde timmen	Den nionde timmen motsvarar ungefär klockan tre på eftermiddagen.			proposed
 n44-007-038-01	44	7	38	comment	församlingen	Grekiskans ἐκκλησία avser här Israels folk som var samlat i öknen, inte en kristen församling.	Nestle 1904		proposed
-n44-008-037-01	44	8	37	omitted		Vers 37 saknas i Nestle 1904. Den finns i en del handskrifter och innehåller hovmannens bekännelse.	Nestle 1904		proposed
+n44-008-037-01	44	8	36	omitted		Den traditionella versen 37 saknas i Nestle 1904. Den finns i en del handskrifter och innehåller hovmannens bekännelse.	Nestle 1904		proposed
 n44-010-003-01	44	10	3	culture	nionde timmen	Den nionde timmen motsvarar ungefär klockan tre på eftermiddagen.			proposed
 n44-010-009-01	44	10	9	culture	sjätte timmen	Den sjätte timmen motsvarar ungefär klockan tolv.			proposed
 n44-010-030-01	44	10	30	culture	nionde timmen	Den nionde timmen motsvarar ungefär klockan tre på eftermiddagen.			proposed
@@ -202,7 +202,7 @@ n44-020-015-01	44	20	15	variant	Samos	Några handskrifter har ett tillägg om at
 n44-021-023-01	44	21	23	culture	avlagt ett löfte	Löftet var sannolikt ett nasirlöfte. Det avslutades med att håret rakades och offer frambars, och den som hade avlagt löftet skulle vara ren under en bestämd tid (4 Mos 6).			proposed
 n44-023-023-01	44	23	23	culture	tredje timmen på natten	Den tredje timmen på natten motsvarar ungefär klockan nio på kvällen.			proposed
 n44-023-035-01	44	23	35	culture	Herodes pretorium	Pretoriet var den romerske ståthållarens högkvarter. I Cesarea låg det i det palats som Herodes den store hade låtit bygga.			proposed
-n44-024-007-01	44	24	7	omitted		Vers 7 saknas i Nestle 1904. I en del handskrifter står det att översten Lysias kom och med våld tog Paulus ifrån dem.	Nestle 1904		proposed
+n44-024-007-01	44	24	6	omitted		Den traditionella versen 7 saknas i Nestle 1904. I en del handskrifter står det att översten Lysias kom och med våld tog Paulus ifrån dem.	Nestle 1904		proposed
 n44-026-014-01	44	26	14	culture	uddarna	Uddarna syftar på de spetsiga käppar som användes för att driva dragdjur. Att sparka mot dem är lönlöst och skadar den som sparkar.	Nestle 1904		proposed
 n44-027-009-01	44	27	9	culture	fastedagen	Fastedagen syftar på försoningsdagen, som firades i slutet av september eller början av oktober.			proposed
 n44-027-017-01	44	27	17	culture	Syrten	Syrten var namnet på farliga sandbankar utanför Nordafrikas kust.			proposed
@@ -251,7 +251,7 @@ n45-015-007-01	45	15	7	variant	oss	Nestle 1904 läser ἡμᾶς, 'oss'. De fles
 n45-015-019-01	45	15	19	culture	Illyrien	Illyrien var ett romerskt område vid Adriatiska havet, nordväst om Makedonien.			proposed
 n45-015-028-01	45	15	28	comment	förseglat denna frukt	Med 'frukt' menas den insamlade gåvan. Att försegla den betyder att överlämna den på ett säkert och bestyrkt sätt.	Nestle 1904		proposed
 n45-016-007-01	45	16	7	comment	Junia	Grundtexten har Ἰουνίαν, en feminin form av namnet. En del utgåvor och översättningar läser Ἰουνιᾶν (Junias), en maskulin form.	Nestle 1904		proposed
-n45-016-024-01	45	16	24	omitted		Vers 24 saknas i Nestle 1904. I en del handskrifter upprepas här välsignelsen från 16:20.	Nestle 1904		proposed
+n45-016-024-01	45	16	23	omitted		Den traditionella versen 24 saknas i Nestle 1904. I en del handskrifter upprepas här välsignelsen från 16:20.	Nestle 1904		proposed
 n45-016-002-01	45	16	2	culture	beskyddare	προστάτις betecknar en beskyddare eller gynnare, ofta en välbärgad person som stödde församlingen och enskilda med resurser och skydd.			proposed
 n46-002-013-01	46	2	13	comment	tolkar andliga ting för andliga människor	Grundtexten är tvetydig. 'Andliga' kan syfta på andliga människor eller på andliga ord och ting.	Nestle 1904		proposed
 n46-007-036-01	46	7	36	comment	sin jungfru	Grundtextens παρθένος kan här syfta antingen på en dotter som står under hans ansvar eller på en kvinna som han är trolovad med.	Nestle 1904		proposed

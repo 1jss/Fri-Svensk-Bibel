@@ -44,7 +44,7 @@ from biblelib import (
     chapter_verse_map,
     load_dataset,
     load_hebrew_words_for_fsb_chapter,
-    load_morph_chapter,
+    load_morph_for_fsb_chapter,
     resolve_book,
     split_reference,
     testament_scope,
@@ -360,7 +360,7 @@ def build_chapter_data(
     chapter_lemmas: set[str] = set()
     chapter_tokens: list[str] = []
     if scope == "nt":
-        morph = load_morph_chapter(dataset, book.number, chapter)
+        morph = load_morph_for_fsb_chapter(dataset, book.number, chapter)
         for words in morph.values():
             for _word, _function, lemma, strongs in words:
                 chapter_strongs.update(strongs_numbers(strongs))

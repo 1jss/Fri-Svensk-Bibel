@@ -5,12 +5,14 @@ The New Testament uses Nestle 1904. The Old Testament uses the Unicode/XML
 Leningrad Codex (UXLC). Hebrew is included automatically for Old Testament
 chapters; ``--hebrew`` is kept for explicit requests. The Hebrew text follows
 the canonical FSB/UXLC verse mapping in ``data/hebrew/uxlc_to_fsb.tsv``, so
-``HB`` lines use the FSB verse numbers. ``--morph`` shows Greek
-morphology for the New Testament, and ``--words`` shows UXLC word-level data
-for the Old Testament. Output format is ``text`` when stdout is a terminal and
-``json`` when stdout is piped or redirected. Use ``--format text`` or
-``--format json`` to force a format. JSON output is always valid,
-machine-readable JSON on stdout.
+``HB`` lines use the FSB verse numbers. The New Testament uses the canonical
+FSB/Nestle 1904 mapping in ``data/greek/nestle_to_fsb.tsv``, so ``GR`` lines
+and morphology use FSB verse numbers. ``--morph`` shows Greek morphology for
+the New Testament, and ``--words`` shows UXLC word-level data for the Old
+Testament. Output format is ``text`` when stdout is a terminal and ``json``
+when stdout is piped or redirected. Use ``--format text`` or ``--format json``
+to force a format. JSON output is always valid, machine-readable JSON on
+stdout.
 
 Examples:
     python3 scripts/chapter.py "Matt 1"
@@ -41,7 +43,7 @@ from biblelib import (
     is_old_testament,
     load_dataset,
     load_hebrew_words_for_fsb_chapter,
-    load_morph_chapter,
+    load_morph_for_fsb_chapter,
     load_notes,
     load_status,
     notes_for_chapter,
@@ -379,7 +381,16 @@ def main() -> int:
 
     include_hebrew = args.hebrew or old_testament
     fsb_map = chapter_verse_map(book, chapter)
-    greek_map = dataset.greek.get((book.number, chapter), {})
+    greek_map = (
+        {}
+        if old_testament
+        else dataset.greek_mapping.greek_for_fsb_chapter(
+            dataset,
+            book.number,
+            chapter,
+            fsb_verses=fsb_map.keys(),
+        )
+    )
     hebrew_map = (
         dataset.hebrew_mapping.hebrew_for_fsb_chapter(
             dataset,
@@ -424,6 +435,26 @@ def main() -> int:
                 + ", ".join(str(verse) for verse in missing)
                 + "."
             )
+    elif not old_testament:
+        mapping_status = dataset.greek_mapping_status
+        if mapping_status.get("source") == "dynamic":
+            message = mapping_status.get("message", "").strip().rstrip(".")
+            warnings.append(
+                (message + ". " if message else "")
+                + "Verktyget använder en dynamiskt beräknad versmappning. "
+                "Uppdatera data/greek/nestle_to_fsb.tsv med "
+                "python3 scripts/parse_greek.py --write-mapping."
+            )
+        missing = sorted(
+            verse for verse, text in greek_map.items() if text is None
+        )
+        if missing:
+            warnings.append(
+                f"Grekisk text saknas för mappade verser i "
+                f"{book.swedish_name} {chapter}: "
+                + ", ".join(str(verse) for verse in missing)
+                + "."
+            )
     try:
         notes_rows = load_notes()
     except ValueError as exc:
@@ -438,7 +469,11 @@ def main() -> int:
     except (OSError, ValueError) as exc:
         return emit_failure("chapter", "status_error", str(exc))
 
-    morph = load_morph_chapter(dataset, book.number, chapter) if args.morph else {}
+    morph = (
+        load_morph_for_fsb_chapter(dataset, book.number, chapter)
+        if args.morph
+        else {}
+    )
     hebrew_words = (
         load_hebrew_words_for_fsb_chapter(dataset, book.number, chapter)
         if args.words

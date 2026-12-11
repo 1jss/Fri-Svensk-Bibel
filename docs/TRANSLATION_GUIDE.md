@@ -287,8 +287,10 @@ Utgå från grundtexten och kontexten.
   not vilken västerländsk klocktid uttrycket motsvarar, t.ex. att tredje
   timmen motsvarar ungefär klockan nio. Räkna inte om tiden i versen, på samma
   sätt som mått och mynt behålls.
-- Behåll tomma versnummer.
-- Fyll inte ut tomma verser från andra handskrifter eller översättningar.
+- Följ SFB15:s versnummer. Verser som saknas i grundtexten och i SFB15
+  utelämnas i stället för att läggas till som tomma verser.
+- Fyll inte ut verser från andra handskrifter eller översättningar utan att
+  varianten dokumenteras i en not.
 - Viktiga textvarianter kan markeras i fotnot. Format och policy finns i
   [`NOTES_POLICY.md`](NOTES_POLICY.md).
 

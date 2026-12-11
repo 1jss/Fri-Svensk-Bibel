@@ -58,11 +58,53 @@ FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
 REF_PATH = ROOT / "data" / "bibles" / "1917.xml"
 BASELINE_SOURCE = f"HEAD:{FSB_PATH.relative_to(ROOT).as_posix()}"
 
-# FSB follows Nestle 1904's versification in Luke 17: the critical text has an
-# empty 17:36 and the "Where, Lord?" saying at 17:37. The 1917 reference keeps
-# the traditional 36-verse numbering, so 17:37 is intentionally FSB-only.
-KNOWN_FSB_ONLY_KEYS = {(42, 17, 37)}
-KNOWN_REF_ONLY_KEYS: set[tuple[int, int, int]] = set()
+# FSB follows SFB15. These differences from the 1917 reference are intentional.
+KNOWN_FSB_ONLY_KEYS: set[tuple[int, int, int]] = {
+    (12, 21, 26),
+    (19, 49, 21),
+    (25, 1, 22),
+    (42, 17, 37),
+}
+KNOWN_REF_ONLY_KEYS: set[tuple[int, int, int]] = {
+    (9, 3, 22),
+    (15, 7, 29),
+    (20, 8, 37),
+    (40, 17, 21),
+    (40, 18, 11),
+    (40, 23, 14),
+    (41, 7, 16),
+    (41, 9, 44),
+    (41, 9, 46),
+    (41, 11, 26),
+    (41, 15, 28),
+    (42, 17, 36),
+    (43, 5, 4),
+    (43, 7, 53),
+    (44, 8, 37),
+    (44, 15, 34),
+    (44, 24, 7),
+    (45, 16, 24),
+}
+# SFB15 utelämnar dessa versnummer. FSB följer samma numrering och har därför
+# avsiktliga luckor i versföljden.
+KNOWN_VERSE_GAPS: set[tuple[int, int, int]] = {
+    (40, 17, 21),
+    (40, 18, 11),
+    (40, 23, 14),
+    (41, 7, 16),
+    (41, 9, 44),
+    (41, 9, 46),
+    (41, 11, 26),
+    (41, 15, 28),
+    (42, 17, 36),
+    (42, 23, 17),
+    (43, 5, 4),
+    (44, 8, 37),
+    (44, 15, 34),
+    (44, 24, 7),
+    (44, 28, 29),
+    (45, 16, 24),
+}
 
 
 class Result:
@@ -153,10 +195,19 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
             book_chapters.append((chapter_number, verse_texts))
 
             if verse_numbers and verse_numbers != list(range(1, max(verse_numbers) + 1)):
-                missing = sorted(set(range(1, max(verse_numbers) + 1)) - set(verse_numbers))
-                result.warn(
-                    f"book {number} chapter {chapter_number} has verse gaps: {missing}"
+                missing = sorted(
+                    set(range(1, max(verse_numbers) + 1))
+                    - set(verse_numbers)
+                    - {
+                        verse
+                        for book, chapter, verse in KNOWN_VERSE_GAPS
+                        if book == number and chapter == chapter_number
+                    }
                 )
+                if missing:
+                    result.warn(
+                        f"book {number} chapter {chapter_number} has verse gaps: {missing}"
+                    )
             if verse_numbers != sorted(verse_numbers):
                 result.error(
                     f"book {number} chapter {chapter_number} has unsorted verse numbers"

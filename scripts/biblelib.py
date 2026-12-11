@@ -43,6 +43,16 @@ HEBREW_MAPPING_COLUMNS = (
     "relation",
     "note",
 )
+GREEK_MAPPING_PATH = ROOT / "data" / "greek" / "nestle_to_fsb.tsv"
+GREEK_MAPPING_COLUMNS = (
+    "book",
+    "fsb_chapter",
+    "fsb_verse",
+    "greek_chapter",
+    "greek_verse",
+    "relation",
+    "note",
+)
 STATUS_PATH = Path(
     os.environ.get("FSB_STATUS_FILE", ROOT / "data" / "translation" / "status.json")
 )
@@ -191,6 +201,8 @@ class Dataset:
     aliases: dict[str, int]
     hebrew_mapping: HebrewVerseMapping
     hebrew_mapping_status: dict[str, str]
+    greek_mapping: GreekVerseMapping
+    greek_mapping_status: dict[str, str]
 
 
 # A verse key is ``(FSB book number, chapter, verse)``. Both the FSB and UXLC
@@ -203,6 +215,9 @@ RELATION_MANY_FSB_TO_ONE_UXLC = "many_fsb_to_one_uxlc"
 RELATION_MANY_TO_MANY = "many_to_many"
 RELATION_FSB_ONLY = "fsb_only"
 RELATION_UXLC_ONLY = "uxlc_only"
+RELATION_ONE_FSB_TO_MANY_GREEK = "one_fsb_to_many_greek"
+RELATION_MANY_FSB_TO_ONE_GREEK = "many_fsb_to_one_greek"
+RELATION_GREEK_ONLY = "greek_only"
 
 
 @dataclass(frozen=True)
@@ -273,6 +288,71 @@ class HebrewVerseMapping:
             ]
         return {
             verse: self.hebrew_for_fsb_verse(
+                dataset, (book_number, chapter, verse)
+            )
+            for verse in fsb_verses
+        }
+
+
+@dataclass(frozen=True)
+class GreekMappingRow:
+    """One FSB/Nestle 1904 verse pair in the canonical versification mapping."""
+
+    fsb: VerseKey | None
+    greek: VerseKey | None
+    relation: str
+    note: str = ""
+
+
+@dataclass
+class GreekVerseMapping:
+    rows: tuple[GreekMappingRow, ...]
+    fsb_to_greek: dict[VerseKey, tuple[VerseKey, ...]]
+    greek_to_fsb: dict[VerseKey, tuple[VerseKey, ...]]
+
+    def greek_verses_for_fsb(self, key: VerseKey) -> tuple[VerseKey, ...]:
+        """Return the Nestle verses for one FSB verse, or an empty tuple."""
+        return self.fsb_to_greek.get(key, ())
+
+    def fsb_verses_for_greek(self, key: VerseKey) -> tuple[VerseKey, ...]:
+        """Return the FSB verses for one Nestle verse, or an empty tuple."""
+        return self.greek_to_fsb.get(key, ())
+
+    def greek_for_fsb_verse(self, dataset: "Dataset", key: VerseKey) -> str | None:
+        """Return the Greek text for one FSB verse.
+
+        ``None`` means that the verse is missing from the mapping. An empty
+        string means that the mapping explicitly has no Nestle source.
+        """
+        if key not in self.fsb_to_greek:
+            return None
+        texts: list[str] = []
+        for greek_key in self.fsb_to_greek[key]:
+            text = dataset.greek.get((greek_key[0], greek_key[1]), {}).get(
+                greek_key[2]
+            )
+            if text is None:
+                return None
+            texts.append(text)
+        return " ".join(text for text in texts if text).strip()
+
+    def greek_for_fsb_chapter(
+        self,
+        dataset: "Dataset",
+        book_number: int,
+        chapter: int,
+        fsb_verses: Iterable[int] | None = None,
+    ) -> dict[int, str | None]:
+        """Return Greek text keyed by FSB verse number for one FSB chapter."""
+        if fsb_verses is None:
+            fsb_verses = [
+                verse
+                for verse, _text in dataset.books[book_number].chapters.get(
+                    chapter, ()
+                )
+            ]
+        return {
+            verse: self.greek_for_fsb_verse(
                 dataset, (book_number, chapter, verse)
             )
             for verse in fsb_verses
@@ -754,6 +834,351 @@ def validate_hebrew_mapping(
     }
 
 
+GREEK_FSB_TO_GREEK_OVERRIDES: dict[VerseKey, tuple[VerseKey, ...]] = {
+    # Nestle 1904:s 7:53 ingår i början av FSB 8:1.
+    (43, 8, 1): ((43, 7, 53), (43, 8, 1)),
+}
+GREEK_MULTI_NOTES: dict[VerseKey, str] = {
+    (43, 7, 53): "Nestle 1904:s 7:53 ingår i början av FSB 8:1.",
+    (43, 8, 1): "FSB 8:1 motsvarar Nestle 1904:s 7:53 och 8:1.",
+}
+GREEK_ONLY_NOTES: dict[VerseKey, str] = {
+    (43, 5, 4): (
+        "Nestle 1904 har en vers 4 som saknas i FSB/SFB15; den behandlas "
+        "som textvariant i noten till 5:3."
+    ),
+    (41, 16, 99): "Nestle 1904:s specialblock 16:99 saknas i FSB.",
+}
+
+
+def _greek_relation_for(
+    fsb_key: VerseKey | None,
+    greek_key: VerseKey | None,
+    fsb_counts: Counter,
+    greek_counts: Counter,
+) -> str:
+    if fsb_key is None:
+        return RELATION_GREEK_ONLY
+    if greek_key is None:
+        return RELATION_FSB_ONLY
+    fsb_count = fsb_counts[fsb_key]
+    greek_count = greek_counts[greek_key]
+    if fsb_count > 1 and greek_count > 1:
+        return RELATION_MANY_TO_MANY
+    if greek_count > 1:
+        return RELATION_MANY_FSB_TO_ONE_GREEK
+    if fsb_count > 1:
+        return RELATION_ONE_FSB_TO_MANY_GREEK
+    return RELATION_ONE_TO_ONE
+
+
+def _build_greek_mapping_indexes(
+    rows: Iterable[GreekMappingRow],
+) -> tuple[dict[VerseKey, tuple[VerseKey, ...]], dict[VerseKey, tuple[VerseKey, ...]]]:
+    fsb_to_greek: dict[VerseKey, list[VerseKey]] = {}
+    greek_to_fsb: dict[VerseKey, list[VerseKey]] = {}
+    for row in rows:
+        if row.fsb is not None:
+            fsb_to_greek.setdefault(row.fsb, [])
+            if row.greek is not None:
+                fsb_to_greek[row.fsb].append(row.greek)
+        if row.greek is not None:
+            greek_to_fsb.setdefault(row.greek, [])
+            if row.fsb is not None:
+                greek_to_fsb[row.greek].append(row.fsb)
+    return (
+        {
+            key: tuple(sorted(values))
+            for key, values in fsb_to_greek.items()
+        },
+        {
+            key: tuple(sorted(values))
+            for key, values in greek_to_fsb.items()
+        },
+    )
+
+
+def build_greek_verse_mapping_from_keys(
+    fsb_keys: dict[int, Iterable[VerseKey]],
+    greek_keys: dict[int, Iterable[VerseKey]],
+) -> GreekVerseMapping:
+    """Build the canonical FSB/Nestle 1904 verse mapping from current keys."""
+    ordered_fsb = {
+        book: sorted(keys) for book, keys in fsb_keys.items()
+    }
+    ordered_greek = {
+        book: sorted(keys) for book, keys in greek_keys.items()
+    }
+    raw_rows: list[tuple[VerseKey | None, VerseKey | None, str]] = []
+    mapped_greek: set[VerseKey] = set()
+
+    for book in sorted(set(ordered_fsb) | set(ordered_greek)):
+        book_fsb = ordered_fsb.get(book, [])
+        book_greek = ordered_greek.get(book, [])
+        greek_set = set(book_greek)
+        for key in book_fsb:
+            if key[0] != book:
+                raise ValueError(f"fel boknummer i FSB-nyckeln {key}")
+            sources = GREEK_FSB_TO_GREEK_OVERRIDES.get(key)
+            if sources is None:
+                sources = (key,) if key in greek_set else ()
+            for source in sources:
+                if source not in greek_set:
+                    raise ValueError(
+                        f"mappningen kan inte byggas: {key} pekar på "
+                        f"grekisk vers {source} som saknas"
+                    )
+            if not sources:
+                raw_rows.append((key, None, ""))
+                continue
+            for source in sources:
+                raw_rows.append((key, source, GREEK_MULTI_NOTES.get(source, "")))
+                mapped_greek.add(source)
+        for key in book_greek:
+            if key[0] != book:
+                raise ValueError(f"fel boknummer i grekisk nyckel {key}")
+            if key not in mapped_greek:
+                raw_rows.append((None, key, GREEK_ONLY_NOTES.get(key, "")))
+
+    fsb_counts = Counter(
+        fsb for fsb, _greek, _note in raw_rows if fsb is not None
+    )
+    greek_counts = Counter(
+        greek for _fsb, greek, _note in raw_rows if greek is not None
+    )
+    rows = [
+        GreekMappingRow(
+            fsb=fsb,
+            greek=greek,
+            relation=_greek_relation_for(fsb, greek, fsb_counts, greek_counts),
+            note=note,
+        )
+        for fsb, greek, note in raw_rows
+    ]
+    rows.sort(
+        key=lambda row: (
+            (row.fsb or row.greek)[0],
+            (row.fsb or row.greek)[1],
+            (row.fsb or row.greek)[2],
+            1 if row.fsb is None else 0,
+            1 if row.greek is None else 0,
+            row.greek or (0, 0, 0),
+        )
+    )
+    fsb_to_greek, greek_to_fsb = _build_greek_mapping_indexes(rows)
+    return GreekVerseMapping(
+        rows=tuple(rows),
+        fsb_to_greek=fsb_to_greek,
+        greek_to_fsb=greek_to_fsb,
+    )
+
+
+def load_greek_mapping(path: Path = GREEK_MAPPING_PATH) -> GreekVerseMapping:
+    """Load and structurally validate the canonical Greek verse mapping TSV."""
+    if not path.exists():
+        raise FileNotFoundError(f"versmappningen {path} finns inte")
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle, delimiter="\t")
+        if tuple(reader.fieldnames or ()) != GREEK_MAPPING_COLUMNS:
+            raise ValueError(
+                f"{path}: fel kolumner, väntade {GREEK_MAPPING_COLUMNS}"
+            )
+        rows: list[GreekMappingRow] = []
+        seen: set[tuple[VerseKey | None, VerseKey | None]] = set()
+        for line_number, row in enumerate(reader, start=2):
+            try:
+                book = int(row["book"])
+            except (TypeError, ValueError) as exc:
+                raise ValueError(f"{path}:{line_number}: ogiltigt boknummer") from exc
+
+            def optional_number(column: str) -> int | None:
+                value = (row.get(column) or "").strip()
+                return int(value) if value else None
+
+            try:
+                fsb_chapter = optional_number("fsb_chapter")
+                fsb_verse = optional_number("fsb_verse")
+                greek_chapter = optional_number("greek_chapter")
+                greek_verse = optional_number("greek_verse")
+            except ValueError as exc:
+                raise ValueError(
+                    f"{path}:{line_number}: kapitel och vers måste vara heltal"
+                ) from exc
+            if (fsb_chapter is None) != (fsb_verse is None):
+                raise ValueError(
+                    f"{path}:{line_number}: FSB-kapitel och FSB-vers "
+                    "måste anges tillsammans"
+                )
+            if (greek_chapter is None) != (greek_verse is None):
+                raise ValueError(
+                    f"{path}:{line_number}: grekiskt kapitel och grekisk vers "
+                    "måste anges tillsammans"
+                )
+            if fsb_chapter is None and greek_chapter is None:
+                raise ValueError(
+                    f"{path}:{line_number}: raden saknar både FSB- och "
+                    "grekisk nyckel"
+                )
+            fsb_key = (
+                (book, fsb_chapter, fsb_verse)
+                if fsb_chapter is not None and fsb_verse is not None
+                else None
+            )
+            greek_key = (
+                (book, greek_chapter, greek_verse)
+                if greek_chapter is not None and greek_verse is not None
+                else None
+            )
+            pair = (fsb_key, greek_key)
+            if pair in seen:
+                raise ValueError(
+                    f"{path}:{line_number}: dubbel mappning för "
+                    f"{fsb_key} -> {greek_key}"
+                )
+            seen.add(pair)
+            rows.append(
+                GreekMappingRow(
+                    fsb=fsb_key,
+                    greek=greek_key,
+                    relation=(row.get("relation") or "").strip(),
+                    note=(row.get("note") or "").strip(),
+                )
+            )
+    fsb_to_greek, greek_to_fsb = _build_greek_mapping_indexes(rows)
+    return GreekVerseMapping(
+        rows=tuple(rows),
+        fsb_to_greek=fsb_to_greek,
+        greek_to_fsb=greek_to_fsb,
+    )
+
+
+def save_greek_mapping(
+    mapping: GreekVerseMapping, path: Path = GREEK_MAPPING_PATH
+) -> None:
+    """Write the canonical Greek verse mapping as a tab-separated file."""
+    buffer = io.StringIO()
+    writer = csv.DictWriter(
+        buffer,
+        delimiter="\t",
+        fieldnames=GREEK_MAPPING_COLUMNS,
+        lineterminator="\n",
+    )
+    writer.writeheader()
+    for row in mapping.rows:
+        writer.writerow(
+            {
+                "book": (row.fsb or row.greek)[0],
+                "fsb_chapter": row.fsb[1] if row.fsb else "",
+                "fsb_verse": row.fsb[2] if row.fsb else "",
+                "greek_chapter": row.greek[1] if row.greek else "",
+                "greek_verse": row.greek[2] if row.greek else "",
+                "relation": row.relation,
+                "note": row.note,
+            }
+        )
+    atomic_write_text(path, buffer.getvalue())
+
+
+def _greek_mapping_covers_keys(
+    mapping: GreekVerseMapping,
+    fsb_keys: dict[int, list[VerseKey]],
+    greek_keys: dict[int, list[VerseKey]],
+) -> bool:
+    fsb_set = {key for values in fsb_keys.values() for key in values}
+    greek_set = {key for values in greek_keys.values() for key in values}
+    return (
+        set(mapping.fsb_to_greek) == fsb_set
+        and set(mapping.greek_to_fsb) == greek_set
+    )
+
+
+def validate_greek_mapping(
+    mapping: GreekVerseMapping,
+    fsb_keys: Iterable[VerseKey],
+    greek_keys: Iterable[VerseKey],
+) -> dict:
+    """Compare the Greek verse mapping with current FSB and Nestle keys."""
+    fsb_set = set(fsb_keys)
+    greek_set = set(greek_keys)
+    mapping_fsb = set(mapping.fsb_to_greek)
+    mapping_greek = set(mapping.greek_to_fsb)
+    missing_fsb = sorted(fsb_set - mapping_fsb)
+    missing_greek = sorted(greek_set - mapping_greek)
+    extra_fsb = sorted(mapping_fsb - fsb_set)
+    extra_greek = sorted(mapping_greek - greek_set)
+
+    duplicates: list[tuple[VerseKey | None, VerseKey | None]] = []
+    seen: set[tuple[VerseKey | None, VerseKey | None]] = set()
+    for row in mapping.rows:
+        pair = (row.fsb, row.greek)
+        if pair in seen:
+            duplicates.append(pair)
+        seen.add(pair)
+
+    fsb_counts = Counter(
+        row.fsb for row in mapping.rows if row.fsb is not None
+    )
+    greek_counts = Counter(
+        row.greek for row in mapping.rows if row.greek is not None
+    )
+    relation_errors: list[dict] = []
+    for row in mapping.rows:
+        expected = _greek_relation_for(
+            row.fsb, row.greek, fsb_counts, greek_counts
+        )
+        if row.relation != expected:
+            relation_errors.append(
+                {
+                    "fsb": row.fsb,
+                    "greek": row.greek,
+                    "declared": row.relation,
+                    "expected": expected,
+                }
+            )
+
+    errors: list[str] = []
+    if missing_fsb:
+        errors.append(f"{len(missing_fsb)} FSB-verser saknas i mappningen")
+    if missing_greek:
+        errors.append(f"{len(missing_greek)} grekiska verser saknas i mappningen")
+    if extra_fsb:
+        errors.append(f"{len(extra_fsb)} FSB-nycklar finns inte i FSB")
+    if extra_greek:
+        errors.append(f"{len(extra_greek)} grekiska nycklar finns inte i Nestle")
+    if duplicates:
+        errors.append(f"{len(duplicates)} dubblerade mappningsrader")
+    if relation_errors:
+        errors.append(f"{len(relation_errors)} rader har fel relation")
+
+    relations = Counter(row.relation for row in mapping.rows)
+    return {
+        "valid": not errors,
+        "counts": {
+            "rows": len(mapping.rows),
+            "fsb_verses": len(fsb_set),
+            "greek_verses": len(greek_set),
+            "mapped_fsb": len(mapping_fsb),
+            "mapped_greek": len(mapping_greek),
+            "fsb_only": relations[RELATION_FSB_ONLY],
+            "greek_only": relations[RELATION_GREEK_ONLY],
+            "one_to_one": relations[RELATION_ONE_TO_ONE],
+            "multi": (
+                len(mapping.rows)
+                - relations[RELATION_ONE_TO_ONE]
+                - relations[RELATION_FSB_ONLY]
+                - relations[RELATION_GREEK_ONLY]
+            ),
+        },
+        "missing_fsb": missing_fsb,
+        "missing_greek": missing_greek,
+        "extra_fsb": extra_fsb,
+        "extra_greek": extra_greek,
+        "duplicates": duplicates,
+        "relation_errors": relation_errors,
+        "errors": errors,
+    }
+
+
 def normalize_name(value: str) -> str:
     """Normalize a book name for lookup (case, accents, punctuation)."""
     value = value.strip().lower()
@@ -839,6 +1264,31 @@ def _hebrew_verse_keys(
     return {book: sorted(values) for book, values in keys.items()}
 
 
+def _fsb_nt_verse_keys(books: dict[int, Book]) -> dict[int, list[VerseKey]]:
+    keys: dict[int, list[VerseKey]] = {}
+    for book_number, book in books.items():
+        if not is_new_testament(book_number):
+            continue
+        for chapter, verses in book.chapters.items():
+            for verse, _text in verses:
+                keys.setdefault(book_number, []).append(
+                    (book_number, chapter, verse)
+                )
+    return {book: sorted(values) for book, values in keys.items()}
+
+
+def _greek_verse_keys(
+    greek: dict[tuple[int, int], dict[int, str]]
+) -> dict[int, list[VerseKey]]:
+    keys: dict[int, list[VerseKey]] = {}
+    for (book_number, chapter), verses in greek.items():
+        for verse in verses:
+            keys.setdefault(book_number, []).append(
+                (book_number, chapter, verse)
+            )
+    return {book: sorted(values) for book, values in keys.items()}
+
+
 def _mapping_covers_keys(
     mapping: HebrewVerseMapping,
     fsb_keys: dict[int, list[VerseKey]],
@@ -872,6 +1322,7 @@ def _build_aliases(
 
 def load_dataset() -> Dataset:
     books = _load_fsb()
+    greek = _load_greek()
     hebrew = _load_hebrew()
     osis_to_bnumber = {
         name: int(number)
@@ -911,14 +1362,45 @@ def load_dataset() -> Dataset:
                     "med FSB:s och UXLC:s aktuella versnycklar"
                 ),
             }
+
+    fsb_nt_keys = _fsb_nt_verse_keys(books)
+    greek_keys = _greek_verse_keys(greek)
+    greek_mapping_status = {"source": "file", "message": ""}
+    try:
+        greek_mapping = load_greek_mapping()
+    except (OSError, ValueError) as exc:
+        greek_mapping = None
+        greek_mapping_status = {"source": "dynamic", "message": str(exc)}
+    if greek_mapping is None or not _greek_mapping_covers_keys(
+        greek_mapping, fsb_nt_keys, greek_keys
+    ):
+        try:
+            greek_mapping = build_greek_verse_mapping_from_keys(
+                fsb_nt_keys, greek_keys
+            )
+        except ValueError as exc:
+            raise ValueError(
+                f"kunde inte bygga den grekiska versmappningen: {exc}"
+            ) from exc
+        if greek_mapping_status["source"] == "file":
+            greek_mapping_status = {
+                "source": "dynamic",
+                "message": (
+                    "versmappningen data/greek/nestle_to_fsb.tsv stämmer inte "
+                    "med FSB:s och Nestle 1904:s aktuella versnycklar"
+                ),
+            }
+
     return Dataset(
         books=books,
-        greek=_load_greek(),
+        greek=greek,
         hebrew=hebrew,
         osis_to_bnumber=osis_to_bnumber,
         aliases=_build_aliases(books, osis_to_bnumber),
         hebrew_mapping=hebrew_mapping,
         hebrew_mapping_status=mapping_status,
+        greek_mapping=greek_mapping,
+        greek_mapping_status=greek_mapping_status,
     )
 
 
@@ -1328,7 +1810,8 @@ def chapter_hashes(
 
     The source text is Nestle 1904 for the New Testament and UXLC for the Old
     Testament. The middle value is therefore Greek for books 40–66 and Hebrew
-    for books 1–39.
+    for books 1–39. Source verses are mapped to FSB verse numbers so that
+    versification differences do not change the hash semantics.
     """
     book = dataset.books[book_number]
     fsb_rows = book.chapters.get(chapter)
@@ -1348,11 +1831,23 @@ def chapter_hashes(
                 f"{book_number}:{chapter}: "
                 + ", ".join(str(verse) for verse in missing)
             )
-        source_rows = {
-            verse: (text or "") for verse, text in mapped.items()
-        }
     else:
-        source_rows = dataset.greek.get((book_number, chapter), {})
+        mapped = dataset.greek_mapping.greek_for_fsb_chapter(
+            dataset,
+            book_number,
+            chapter,
+            fsb_verses=[verse for verse, _text in fsb_rows],
+        )
+        missing = [verse for verse, text in mapped.items() if text is None]
+        if missing:
+            raise ValueError(
+                f"grekisk text saknas för mappade verser i "
+                f"{book_number}:{chapter}: "
+                + ", ".join(str(verse) for verse in missing)
+            )
+    source_rows = {
+        verse: (text or "") for verse, text in mapped.items()
+    }
     if notes_rows is None:
         notes_rows = load_notes()
     return (
@@ -1465,6 +1960,42 @@ def load_morph_chapter(
                 continue
             morph.setdefault(verse, []).append((row[1], row[2], row[5], row[4]))
     return morph
+
+
+def load_morph_for_fsb_chapter(
+    dataset: Dataset, book_number: int, chapter: int
+) -> dict[int, list[tuple[str, str, str, str]]]:
+    """Load Nestle morphology keyed by FSB verse number.
+
+    One FSB verse may combine several Nestle verses, including verses from an
+    adjacent chapter (for example FSB Joh 8:1).
+    """
+    if not is_new_testament(book_number):
+        return {}
+    fsb_verses = [
+        verse
+        for verse, _text in dataset.books[book_number].chapters.get(chapter, ())
+    ]
+    greek_keys = {
+        greek_key
+        for verse in fsb_verses
+        for greek_key in dataset.greek_mapping.greek_verses_for_fsb(
+            (book_number, chapter, verse)
+        )
+    }
+    by_chapter = {
+        greek_chapter: load_morph_chapter(dataset, book_number, greek_chapter)
+        for greek_chapter in sorted({key[1] for key in greek_keys})
+    }
+    result: dict[int, list[tuple[str, str, str, str]]] = {}
+    for verse in fsb_verses:
+        merged: list[tuple[str, str, str, str]] = []
+        for greek_key in dataset.greek_mapping.greek_verses_for_fsb(
+            (book_number, chapter, verse)
+        ):
+            merged.extend(by_chapter.get(greek_key[1], {}).get(greek_key[2], []))
+        result[verse] = merged
+    return result
 
 
 def load_hebrew_words_chapter(

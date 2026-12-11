@@ -5,7 +5,7 @@ användas, ändras och spridas utan attributionskrav.
 
 ## Data
 
-- `data/bibles/FSB.xml` – kanonisk FSB-text, 66 böcker och 31 168 verser.
+- `data/bibles/FSB.xml` – kanonisk FSB-text, 66 böcker och 31 153 verser.
 - `data/greek/` – Nestle 1904, ordnivå och versnivå.
 - `data/hebrew/` – UXLC (Leningradcodex), ordnivå och versnivå.
 - `data/translation/` – status, ordlistor för NT och GT samt noter.

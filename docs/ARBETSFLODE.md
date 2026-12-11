@@ -54,11 +54,24 @@ saknade, dubblerade och otydliga mappningar. Se
 [`../data/hebrew/README.md`](../data/hebrew/README.md) för format och de
 särskilda versdelningarna.
 
+Nya testamentet läses mot Nestle 1904. Den kanoniska mappningen
+`data/greek/nestle_to_fsb.tsv` gör att `GR`-rader, morfologi och hashar följer
+FSB:s versnummer även när versgränserna skiljer sig, till exempel Joh 5:4 och
+Joh 7:53. Kontrollera mappningen efter ändringar i FSB:s NT-nycklar:
+
+```sh
+python3 scripts/parse_greek.py --validate-mapping
+python3 scripts/parse_greek.py --write-mapping
+```
+
+Se [`../data/greek/README.md`](../data/greek/README.md) för format och de
+särskilda versskillnaderna.
+
 ### Versifiering mot SFB15
 
-Den svenska versindelningen följer Svenska Folkbibeln 2015 (SFB15).
-[`VERSIFIERING.md`](VERSIFIERING.md) sammanfattar skillnaderna och de kapitel
-som behöver särskild kontroll. Jämförelsen görs från `breader`:
+Den svenska versindelningen följer Svenska Folkbibeln 2015 (SFB15) i både GT
+och NT. [`VERSIFIERING.md`](VERSIFIERING.md) sammanfattar jämförelsen och de
+särskilda versflyttarna. Jämförelsen görs från `breader`:
 
 ```sh
 cd ../breader
@@ -259,6 +272,7 @@ Kontrollera också noter, ordlista och versmappning:
 python3 scripts/notes.py validate
 python3 scripts/glossary.py chapter "Lukas 2"
 python3 scripts/parse_hebrew.py --validate-mapping
+python3 scripts/parse_greek.py --validate-mapping
 ```
 
 ## 6. Markera
