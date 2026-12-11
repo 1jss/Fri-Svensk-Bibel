@@ -1,5 +1,12 @@
 {
   "chapters": {
+    "29:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "06c4de3a86c4b11dfab7dd5b1a3d89e018fca5a0ca3648769c21da7208f91158",
+      "hebrew_sha256": "cb011ee1f2e2a8f66499090ae28dfa96305135be78fa21a2dac8f5fbd732f797",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "31:1": {
       "date": "2026-12-11",
       "fsb_sha256": "a054eb9af52c44a87e2af9103bd8b9b2eb59be40853447b8a26ef88dbcbd5fb9",
