@@ -19,7 +19,10 @@ versnumreringen skiljer sig. En post som behövs i båda testamentena läggs in
 i respektive fil.
 
 Arbetsflöde och kommandon finns i
-[`docs/ARBETSFLODE.md`](../../docs/ARBETSFLODE.md). Notformat och nottyper
-finns i [`docs/NOTES_POLICY.md`](../../docs/NOTES_POLICY.md). GT:s
+[`docs/ARBETSFLODE.md`](../../docs/ARBETSFLODE.md). Om en merge från en
+worktree stoppar på ordlistorna kör man `npm run resolve-glossary`; kommandot
+sammanfogar ordlistorna per `id` och regenererar Markdown-filerna. Notformat
+och nottyper finns i
+[`docs/NOTES_POLICY.md`](../../docs/NOTES_POLICY.md). GT:s
 översättningsprinciper finns i
 [`docs/TRANSLATION_GUIDE_OT.md`](../../docs/TRANSLATION_GUIDE_OT.md).

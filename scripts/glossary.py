@@ -11,8 +11,9 @@ The canonical glossaries are separated by testament:
 
 Each glossary is a decision log, not a complete word list. Add entries only
 for terms, names, measures and coins that need a decision. This script
-validates the files, searches them, shows which entries occur in a chapter and
-exports generated Markdown overviews.
+validates the files, searches them, shows which entries occur in a chapter,
+exports generated Markdown overviews and resolves glossary conflicts after a
+git merge.
 
 Examples:
     python3 scripts/glossary.py validate
@@ -22,6 +23,7 @@ Examples:
     python3 scripts/glossary.py chapter "Rom 3"
     python3 scripts/glossary.py chapter "Gen 1"
     python3 scripts/glossary.py export --scope all
+    python3 scripts/glossary.py resolve-merge
 """
 
 from __future__ import annotations
@@ -30,6 +32,7 @@ import argparse
 import csv
 import io
 import re
+import subprocess
 import sys
 import unicodedata
 from dataclasses import dataclass
@@ -49,7 +52,14 @@ from biblelib import (
     split_reference,
     testament_scope,
 )
-from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
+from cli import (
+    JsonArgumentParser,
+    add_output_options,
+    emit_failure,
+    failure,
+    print_json,
+    success,
+)
 
 NT_COLUMNS = (
     "id",
@@ -139,23 +149,28 @@ def selected_scopes(scope: str) -> list[str]:
     return [scope_config(scope).key]
 
 
+def parse_glossary_text(text: str, scope: str, source: str) -> list[dict[str, str]]:
+    config = scope_config(scope)
+    reader = csv.DictReader(io.StringIO(text), delimiter="\t")
+    if tuple(reader.fieldnames or ()) != config.columns:
+        raise ValueError(
+            f"ordlistan {source} har fel kolumner; förväntade {config.columns}"
+        )
+    rows: list[dict[str, str]] = []
+    for row in reader:
+        if not any((value or "").strip() for value in row.values()):
+            continue
+        rows.append({column: (row.get(column) or "") for column in config.columns})
+    return rows
+
+
 def load_glossary(scope: str, path: Path | None = None) -> list[dict[str, str]]:
     config = scope_config(scope)
     source = path or config.path
     if not source.exists():
         raise ValueError(f"ordlistan {source} finns inte")
-    with source.open(encoding="utf-8-sig", newline="") as handle:
-        reader = csv.DictReader(handle, delimiter="\t")
-        if tuple(reader.fieldnames or ()) != config.columns:
-            raise ValueError(
-                f"ordlistan {source} har fel kolumner; förväntade {config.columns}"
-            )
-        rows: list[dict[str, str]] = []
-        for row in reader:
-            if not any((value or "").strip() for value in row.values()):
-                continue
-            rows.append({column: (row.get(column) or "") for column in config.columns})
-    return rows
+    text = source.read_text(encoding="utf-8-sig")
+    return parse_glossary_text(text, scope, str(source))
 
 
 def save_glossary(rows: list[dict[str, str]], scope: str) -> None:
@@ -651,6 +666,365 @@ def save_and_export(
     return True, [], warnings
 
 
+@dataclass(frozen=True)
+class GlossaryMergeConflict:
+    scope: str
+    entry_id: str
+    kind: str
+    fields: tuple[str, ...]
+    base: dict[str, str] | None
+    ours: dict[str, str] | None
+    theirs: dict[str, str] | None
+
+
+def _row_signature(row: dict[str, str], columns: tuple[str, ...]) -> tuple[str, ...]:
+    """Compare rows as complete decisions, ignoring harmless outer whitespace."""
+    return tuple((row.get(column) or "").strip() for column in columns)
+
+
+def _index_rows(
+    rows: list[dict[str, str]], scope: str, label: str
+) -> dict[str, dict[str, str]]:
+    config = scope_config(scope)
+    indexed: dict[str, dict[str, str]] = {}
+    for row in rows:
+        entry_id = row["id"].strip()
+        if not entry_id:
+            raise ValueError(f"{label}: en ordlistepost saknar id")
+        if entry_id in indexed:
+            raise ValueError(f"{label}: dubbelt id {entry_id!r}")
+        indexed[entry_id] = {column: row[column] for column in config.columns}
+    return indexed
+
+
+def _conflict_fields(
+    scope: str,
+    *rows: dict[str, str] | None,
+) -> tuple[str, ...]:
+    config = scope_config(scope)
+    present = [row for row in rows if row is not None]
+    return tuple(
+        column
+        for column in config.columns
+        if len({(row.get(column) or "").strip() for row in present}) > 1
+    )
+
+
+def merge_glossary_rows(
+    base_rows: list[dict[str, str]],
+    ours_rows: list[dict[str, str]],
+    theirs_rows: list[dict[str, str]],
+    scope: str,
+) -> tuple[
+    list[dict[str, str]], list[GlossaryMergeConflict], dict[str, int]
+]:
+    """Three-way merge glossary rows by id.
+
+    Rows are atomic decisions. Non-overlapping changes are merged
+    automatically; two different changes to the same id are conflicts.
+    """
+    config = scope_config(scope)
+    base = _index_rows(base_rows, scope, "bas")
+    ours = _index_rows(ours_rows, scope, "vår version")
+    theirs = _index_rows(theirs_rows, scope, "deras version")
+    merged: list[dict[str, str]] = []
+    conflicts: list[GlossaryMergeConflict] = []
+    counts = {"added": 0, "updated": 0, "deleted": 0, "unchanged": 0}
+
+    def conflict(
+        entry_id: str,
+        kind: str,
+        base_row: dict[str, str] | None,
+        our_row: dict[str, str] | None,
+        their_row: dict[str, str] | None,
+    ) -> None:
+        conflicts.append(
+            GlossaryMergeConflict(
+                scope=scope,
+                entry_id=entry_id,
+                kind=kind,
+                fields=_conflict_fields(scope, base_row, our_row, their_row),
+                base=base_row,
+                ours=our_row,
+                theirs=their_row,
+            )
+        )
+
+    for entry_id, base_row in base.items():
+        our_row = ours.get(entry_id)
+        their_row = theirs.get(entry_id)
+        base_sig = _row_signature(base_row, config.columns)
+
+        if our_row is None and their_row is None:
+            counts["deleted"] += 1
+            continue
+        if our_row is None:
+            if _row_signature(their_row, config.columns) == base_sig:
+                counts["deleted"] += 1
+            else:
+                conflict(entry_id, "delete_modify", base_row, None, their_row)
+            continue
+        if their_row is None:
+            if _row_signature(our_row, config.columns) == base_sig:
+                counts["deleted"] += 1
+            else:
+                conflict(entry_id, "modify_delete", base_row, our_row, None)
+            continue
+
+        our_sig = _row_signature(our_row, config.columns)
+        their_sig = _row_signature(their_row, config.columns)
+        if our_sig == their_sig:
+            merged.append(our_row)
+            counts["unchanged" if our_sig == base_sig else "updated"] += 1
+            continue
+        if our_sig == base_sig:
+            merged.append(their_row)
+            counts["updated"] += 1
+            continue
+        if their_sig == base_sig:
+            merged.append(our_row)
+            counts["updated"] += 1
+            continue
+        conflict(entry_id, "modify_modify", base_row, our_row, their_row)
+
+    new_ids = (set(ours) | set(theirs)) - set(base)
+    for entry_id in sorted(new_ids):
+        our_row = ours.get(entry_id)
+        their_row = theirs.get(entry_id)
+        if our_row is not None and their_row is not None:
+            if _row_signature(our_row, config.columns) != _row_signature(
+                their_row, config.columns
+            ):
+                conflict(entry_id, "add_add", None, our_row, their_row)
+                continue
+            merged.append(our_row)
+        else:
+            merged.append(our_row or their_row)
+        counts["added"] += 1
+
+    return merged, conflicts, counts
+
+
+def _git(*args: str) -> str:
+    completed = subprocess.run(
+        ["git", "-C", str(ROOT), *args],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    if completed.returncode != 0:
+        message = completed.stderr.strip() or completed.stdout.strip()
+        raise RuntimeError(message or f"git {' '.join(args)} misslyckades")
+    return completed.stdout
+
+
+def _unmerged_glossary_stages(
+    paths: list[str],
+) -> dict[str, dict[int, str]]:
+    relative_paths = sorted(set(paths))
+    output = _git("ls-files", "-u", "-z", "--", *relative_paths)
+    stages: dict[str, dict[int, str]] = {}
+    for record in output.split("\0"):
+        if not record:
+            continue
+        metadata, path = record.split("\t", 1)
+        _mode, sha, stage_text = metadata.split()
+        stages.setdefault(path, {})[int(stage_text)] = sha
+    return stages
+
+
+def _remaining_conflicts() -> list[str]:
+    output = _git("diff", "--name-only", "--diff-filter=U", "-z", "--")
+    return [path for path in output.split("\0") if path]
+
+
+def _read_git_blob(sha: str | None, scope: str, label: str) -> list[dict[str, str]]:
+    if sha is None:
+        return []
+    return parse_glossary_text(_git("cat-file", "blob", sha), scope, label)
+
+
+def resolve_glossary_merge() -> dict:
+    """Resolve unmerged glossary and generated Markdown files from git.
+
+    Nothing is written unless every glossary file can be merged without a
+    decision conflict.
+    """
+    paths_by_scope = {
+        scope: str(scope_config(scope).path.relative_to(ROOT)) for scope in SCOPES
+    }
+    docs_by_scope = {
+        scope: str(scope_config(scope).export_path.relative_to(ROOT))
+        for scope in SCOPES
+    }
+    stages_by_path = _unmerged_glossary_stages(
+        [*paths_by_scope.values(), *docs_by_scope.values()]
+    )
+    if not stages_by_path:
+        return {
+            "resolved": [],
+            "conflicts": [],
+            "warnings": [],
+            "remaining_conflicts": _remaining_conflicts(),
+        }
+
+    pending: list[dict] = []
+    all_conflicts: list[GlossaryMergeConflict] = []
+    all_warnings: list[str] = []
+
+    for scope in SCOPES:
+        relative_path = paths_by_scope[scope]
+        docs_path = docs_by_scope[scope]
+        stages = stages_by_path.get(relative_path)
+        docs_unmerged = docs_path in stages_by_path
+        if not stages and not docs_unmerged:
+            continue
+
+        if stages:
+            base_rows = _read_git_blob(
+                stages.get(1), scope, f"{relative_path} (bas)"
+            )
+            ours_rows = _read_git_blob(
+                stages.get(2), scope, f"{relative_path} (vår)"
+            )
+            theirs_rows = _read_git_blob(
+                stages.get(3), scope, f"{relative_path} (deras)"
+            )
+            merged_rows, conflicts, counts = merge_glossary_rows(
+                base_rows, ours_rows, theirs_rows, scope
+            )
+            all_conflicts.extend(conflicts)
+            if conflicts:
+                continue
+            errors, warnings = validate_rows(merged_rows, scope)
+            if errors:
+                raise ValueError("; ".join(errors))
+            all_warnings.extend(warnings)
+            write_tsv = True
+            docs_only = False
+        else:
+            merged_rows = load_glossary(scope)
+            counts = {"added": 0, "updated": 0, "deleted": 0, "unchanged": 0}
+            write_tsv = False
+            docs_only = True
+
+        pending.append(
+            {
+                "scope": scope,
+                "path": relative_path,
+                "docs_path": docs_path,
+                "rows": merged_rows,
+                "summary": counts,
+                "write_tsv": write_tsv,
+                "docs_only": docs_only,
+            }
+        )
+
+    if all_conflicts:
+        return {
+            "resolved": [],
+            "conflicts": all_conflicts,
+            "warnings": all_warnings,
+            "remaining_conflicts": _remaining_conflicts(),
+        }
+
+    for item in pending:
+        scope = item["scope"]
+        if item["write_tsv"]:
+            save_glossary(item["rows"], scope)
+        export_markdown(item["rows"], scope_config(scope).export_path, scope)
+        paths_to_stage = [item["docs_path"]]
+        if item["write_tsv"]:
+            paths_to_stage.insert(0, item["path"])
+        _git("add", "--", *paths_to_stage)
+
+    return {
+        "resolved": [
+            {
+                "scope": item["scope"],
+                "path": item["path"],
+                "docs_path": item["docs_path"],
+                "count": len(item["rows"]),
+                "summary": item["summary"],
+                "docs_only": item["docs_only"],
+            }
+            for item in pending
+        ],
+        "conflicts": [],
+        "warnings": all_warnings,
+        "remaining_conflicts": _remaining_conflicts(),
+    }
+
+
+MERGE_CONFLICT_LABELS = {
+    "add_add": "båda sidor har lagt till samma id med olika innehåll",
+    "modify_modify": "båda sidor har ändrat posten olika",
+    "delete_modify": "ena sidan har tagit bort posten och andra har ändrat den",
+    "modify_delete": "ena sidan har ändrat posten och andra har tagit bort den",
+}
+
+
+def render_merge_conflicts(conflicts: list[GlossaryMergeConflict]) -> str:
+    lines = ["Kunde inte sammanfoga ordlistan automatiskt.", ""]
+    by_scope: dict[str, list[GlossaryMergeConflict]] = {}
+    for conflict in conflicts:
+        by_scope.setdefault(conflict.scope, []).append(conflict)
+    for scope in SCOPES:
+        scoped = by_scope.get(scope, [])
+        if not scoped:
+            continue
+        lines.append(f"{scope.upper()}: {len(scoped)} konflikt(er)")
+        for conflict in scoped:
+            label = MERGE_CONFLICT_LABELS.get(conflict.kind, conflict.kind)
+            lines.append(f"  {conflict.entry_id}: {label}")
+            if conflict.fields:
+                lines.append(f"    fält: {', '.join(conflict.fields)}")
+            for heading, row in (
+                ("bas", conflict.base),
+                ("vår", conflict.ours),
+                ("deras", conflict.theirs),
+            ):
+                if row is None:
+                    lines.append(f"    {heading}: <saknas>")
+                    continue
+                values = " | ".join(
+                    f"{field}={row.get(field, '')!r}" for field in conflict.fields
+                )
+                lines.append(f"    {heading}: {values}")
+        lines.append("")
+    lines.append("Inga filer skrevs. Lös konflikterna manuellt och kör kommandot igen.")
+    return "\n".join(lines)
+
+
+def render_merge_success(data: dict) -> str:
+    if not data["resolved"]:
+        return "Inga ordlistekonflikter hittades."
+    lines = ["Ordlistan är sammanfogad."]
+    for item in data["resolved"]:
+        summary = item["summary"]
+        if item["docs_only"]:
+            lines.append(
+                f"  {item['scope'].upper()}: uppdaterade {item['docs_path']} "
+                f"från gällande TSV."
+            )
+        else:
+            lines.append(
+                f"  {item['scope'].upper()}: {summary['added']} nya, "
+                f"{summary['updated']} ändrade, {summary['deleted']} borttagna, "
+                f"{summary['unchanged']} oförändrade ({item['path']})."
+            )
+            lines.append(f"  Uppdaterade {item['docs_path']}.")
+    for warning in data["warnings"]:
+        lines.append(f"Varning: {warning}")
+    if data["remaining_conflicts"]:
+        lines.append(
+            "Kör: git merge --continue när övriga konflikter är lösta."
+        )
+    else:
+        lines.append("Kör: git merge --continue")
+    return "\n".join(lines)
+
+
 def all_rows(scope: str) -> list[tuple[str, list[dict[str, str]]]]:
     return [(key, load_glossary(key)) for key in selected_scopes(scope)]
 
@@ -764,6 +1138,12 @@ def main() -> int:
     export_parser.add_argument("--output", type=Path)
     add_scope_argument(export_parser)
     add_output_options(export_parser)
+
+    resolve_parser = subparsers.add_parser(
+        "resolve-merge",
+        help="sammanfoga ordlistorna efter en git-mergekonflikt",
+    )
+    add_output_options(resolve_parser)
 
     args = parser.parse_args()
 
@@ -1047,6 +1427,31 @@ def main() -> int:
         if args.format == "text":
             print(f"Uppdaterade {args.id} ({key.upper()}).")
             print(f"Uppdaterade {data['markdown_output']} automatiskt.")
+        else:
+            print_json(success("glossary", data), pretty=args.pretty)
+        return 0
+
+    if args.command == "resolve-merge":
+        try:
+            data = resolve_glossary_merge()
+        except (OSError, RuntimeError, ValueError) as exc:
+            return emit_failure("glossary", "merge_error", str(exc))
+        if data["conflicts"]:
+            if args.format == "text":
+                print(render_merge_conflicts(data["conflicts"]))
+            else:
+                print_json(
+                    failure(
+                        "glossary",
+                        "merge_conflict",
+                        "ordlistan har konflikter som måste lösas manuellt",
+                        data,
+                    ),
+                    pretty=args.pretty,
+                )
+            return 1
+        if args.format == "text":
+            print(render_merge_success(data))
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0

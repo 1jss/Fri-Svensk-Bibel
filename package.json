@@ -19,6 +19,7 @@
     "track": "python3 scripts/track.py",
     "status": "python3 scripts/track.py",
     "glossary": "python3 scripts/glossary.py",
+    "resolve-glossary": "python3 scripts/glossary.py resolve-merge --format text",
     "wordstats": "python3 scripts/wordstats.py",
     "notes": "python3 scripts/notes.py"
   }

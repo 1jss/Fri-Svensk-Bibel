@@ -247,6 +247,26 @@ python3 scripts/glossary.py edit --scope nt charis --status approved
 `glossary.py validate` kontrollerar båda filerna. `glossary.py export
 --scope all` skriver `docs/GLOSSARY-NT.md` och `docs/GLOSSARY-OT.md`.
 
+### Sammanfoga ordlistor efter worktree-merge
+
+Alla arbetar i egna worktrees och mergar in i main med vanlig `git merge`. Om
+mergen stoppar på `glossary-nt.tsv`, `glossary-ot.tsv` eller de genererade
+Markdown-filerna finns ett standardkommando:
+
+```sh
+npm run resolve-glossary
+```
+
+Kommandot läser de tre konfliktversionerna från git-indexet och sammanfogar
+ordlistorna post för post med `id` som nyckel. Det skriver och stagear både
+TSV-filerna och de regenererade Markdown-filerna. Därefter fortsätter man med
+`git merge --continue`.
+
+Nya poster och ändringar som bara finns på ena sidan slås ihop automatiskt.
+Om båda sidor har ändrat samma `id` olika, eller om ena sidan har tagit bort en
+post som andra sidan har ändrat, skriver kommandot ingenting. Det listar då
+posterna och fälten som skiljer sig så att de kan lösas manuellt.
+
 ## 4. Ändra
 
 Skriv utkastet i `draft.json`:
