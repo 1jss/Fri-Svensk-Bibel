@@ -254,8 +254,8 @@
       "status": "self_checked"
     },
     "41:2": {
-      "date": "2026-12-10",
-      "fsb_sha256": "380ecab22358c967bd7b0b662cb70804e526b2d35b61c8346a69e24568c2920d",
+      "date": "2026-12-11",
+      "fsb_sha256": "1a1f4e735755a2e21c2dc973f3c827bcb60807823abc4a113650fee5d412c4f0",
       "greek_sha256": "7969e55970fd07dccf8bfe3cda147af0c316125c9b65c7d67fab7b46c5ec34f3",
       "notes_sha256": "3dc8d7b5796f854a52093dea013ca90225a64e96ab11d7a463fecb57f2050708",
       "status": "self_checked"
