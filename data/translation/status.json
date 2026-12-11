@@ -1867,6 +1867,14 @@
       "hebrew_sha256": "5882741dd254387398baa02061c6d99b70d7ecd44139aa532195b06d7d3879b1",
       "notes_sha256": "95553436bd58fa39556dcf8df7a4cf9ab278bc51632ef89de69e500e93c800c5",
       "status": "self_checked"
+    },
+    "8:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "e9e58e06b3528118e4e008bff44256b918da5b58138c19c3228cb5d7ae56d4d4",
+      "hebrew_sha256": "120a8176e0f3c455d8ad91df743fb8bd5ea96984a8a8860d0ab494053bdf306e",
+      "note": "Reviderad mot UXLC: tvättningen i 3:3, tröskplats i 3:6 och 3:14, lösköpare/lösa ut, tjänarinna samt Boas som subjekt i 3:15. Noter om måttet och ordleken vinge/mantel.",
+      "notes_sha256": "807942d0ba8a8bc9a26cd72afbafebaff064b1f4921fa3f960ec5534c448856a",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",

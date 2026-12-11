@@ -7,7 +7,13 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 11.
+Antal poster: 12.
+
+## Termer
+
+| ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
+|---|---|---|---|---|---|---|
+| goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 
 ## Namn
 
