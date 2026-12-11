@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 34.
+Antal poster: 36.
 
 ## Termer
 
@@ -26,6 +26,7 @@ Antal poster: 34.
 |---|---|---|---|---|---|---|
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22 |
+| darius | דָּרְיָוֶשׁ | 1867 | Darius | proposed | Persisk kung. Återges med etablerad modern svensk form 'Darius' i stället för den äldre formen 'Darejaves'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter | approved | Demonym för invånare i Efrata/Betlehem; plural אֶפְרָתִים i Rut 1:2. | Rut 1:2 |
@@ -56,4 +57,5 @@ Antal poster: 34.
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| sebaot | צְבָאוֹת | 6635 | Sebaot | proposed | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; guide §5, §7 |
