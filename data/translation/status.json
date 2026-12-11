@@ -1959,6 +1959,13 @@
       "hebrew_sha256": "299fba83a94b8c06a3a5f0341bbeb4a0beba391349a6b4fdece779a951e27c7c",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
+    },
+    "36:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "db2c2c9f333bcfa0b047a29149e46f8ebd0e2db2f9ac8afb3a7325544a20deda",
+      "hebrew_sha256": "176b347f49905d49bc4177033861602c4ec9974e217a5b40cc2a689e6c255551",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
