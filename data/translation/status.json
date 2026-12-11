@@ -1952,6 +1952,13 @@
       "hebrew_sha256": "f9bb7221a0956521520e318de38c579f6eeeefaacf03bf72eb47f161f8d9b36d",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
+    },
+    "36:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "a8bec437a3e706ac8c433ceb84ade97f109344f751e04727241a751ccc2240df",
+      "hebrew_sha256": "299fba83a94b8c06a3a5f0341bbeb4a0beba391349a6b4fdece779a951e27c7c",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
