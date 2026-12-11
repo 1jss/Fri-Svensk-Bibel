@@ -91,6 +91,13 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "35:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "fd2fa53af9d27b81c73391c5422096fb3ea21369f7d1e28c4b0d31079c8b3ee4",
+      "hebrew_sha256": "da205057c520b2b9b160de7cd5bf200a56f144cde5bbec6cf47e15af239fc4ca",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "36:1": {
       "date": "2026-12-11",
       "fsb_sha256": "a8bec437a3e706ac8c433ceb84ade97f109344f751e04727241a751ccc2240df",
@@ -123,6 +130,34 @@
       "date": "2026-12-11",
       "fsb_sha256": "0a8bdf286386699abfa95d5311bd2786646fd135f66a7fd45e31b57906c85283",
       "hebrew_sha256": "e9af68b55aae1999afe9d611c4add0362af7ce4ff6b3c9d803d69c92699aa5ed",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "39:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "013ede745126a00dd6f607bcebd22a0cf9114d24c9d76163dbfe90fa64510831",
+      "hebrew_sha256": "42a496aa3004aad40d0043e96f09ba53b00c57076ac3b6e1dea6b80db02c410b",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "39:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "d59282c5158f1daf53ed6f7ac8b891d39b1207f944ce602ca7c66c212af8274b",
+      "hebrew_sha256": "64b65677738c951d316c0079d7fe52d70b797b36651704dec4de4bbc92a065f4",
+      "notes_sha256": "309155f771d328f33f1f771e1e077f80ed541c0652ef52c897d575d296fd625b",
+      "status": "self_checked"
+    },
+    "39:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "d41fc94e1f2cf19e406a8a218f0885cab6ab21635e9895a32b00973888051135",
+      "hebrew_sha256": "2997125b39eb59602ea49a4def9fed182f6221116fd0336e507ad07b452d9356",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "39:4": {
+      "date": "2026-12-11",
+      "fsb_sha256": "163506803be9bec3c1c7531103264ea1aa04ae35037f0b6473fd737f15c9a633",
+      "hebrew_sha256": "6d9fd12915a222910dffa69dfeb82b6e4755e10851646890d99a977bb6ad622d",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
