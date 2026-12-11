@@ -1948,7 +1948,7 @@
     },
     "36:2": {
       "date": "2026-12-11",
-      "fsb_sha256": "6ebace6c18d691c076359375d921193cce7116d9c790982753b24e6f638e21e6",
+      "fsb_sha256": "db2c2c9f333bcfa0b047a29149e46f8ebd0e2db2f9ac8afb3a7325544a20deda",
       "hebrew_sha256": "176b347f49905d49bc4177033861602c4ec9974e217a5b40cc2a689e6c255551",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
