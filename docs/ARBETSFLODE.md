@@ -331,9 +331,10 @@ Första kommandot är en provkörning. `--apply` tar bort slutpunkten men behål
 verktyget listar dem separat. Verktyget validerar och rullar tillbaka om något
 går fel. Använd `--details` för att lista varje ändrad vers.
 
-Samma validering kontrollerar i Nya testamentet också alla andra verspar där
-föregående vers slutar med punkt men nästa börjar med gemen, oavsett
-inledningsord. Träffarna visas som varningar med versreferenser:
+Samma validering kontrollerar också alla andra verspar där föregående vers
+slutar med punkt men nästa börjar med gemen, oavsett inledningsord. Det gäller
+både GT och NT; GT kan ännu ha många träffar som inte är genomgångna. Träffarna
+visas som varningar med versreferenser:
 
 ```sh
 python3 scripts/validate.py --json --details

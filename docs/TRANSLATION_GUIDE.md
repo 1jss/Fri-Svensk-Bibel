@@ -122,8 +122,8 @@ eller ett antikt mått ska det stå kvar och förklaras i stället.
 Stilråden i denna guide är riktlinjer. Översättaren bedömer själv hur de
 tillämpas i varje vers. Det finns ingen automatisk stilcheck för dessa råd.
 Däremot kontrollerar valideringen mekaniska saker som XML, citatbalans och att
-en vers som börjar med litet `och` inte föregås av en punkt. I Nya testamentet
-varnar den också när någon vers börjar med annan gemen efter en punkt.
+en vers som börjar med litet `och` inte föregås av en punkt. Den varnar också
+när någon vers börjar med annan gemen efter en punkt.
 
 ## 4. Ordval, namn och interpunktion
 
