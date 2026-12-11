@@ -56,6 +56,41 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "33:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "eefa5480e48b9f88fdcab7f5b3284ad3b5327f1ba814f4085fc6ce31feded4fa",
+      "hebrew_sha256": "bae612f59ad4e1f8232a20033fad0ef4e93c1f5b6a546794b438183313494a16",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "33:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "691cd4ca834f4b4e69f1552b688ed2298d1c22339fc89c90f5c7a935330ea35a",
+      "hebrew_sha256": "6e94131395783db365b7ed9ecaa34ef771add1270bfb8a0207544909b0b5123c",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "33:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "727466ede9b36db7fa1b3fd8587d3d6a1813e483188a617a4e6c9fa7bea19212",
+      "hebrew_sha256": "dff30677fb1fcc708a57657253e6e864ce0e2c1cde3088620286ca699b42c2da",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "33:4": {
+      "date": "2026-12-11",
+      "fsb_sha256": "f7205c6fef06ecd5cf9f664bc479d0b6892350f2e305d9ed30136fdebd3a7c14",
+      "hebrew_sha256": "4e6d538ed5fec1d1e973b274bca25163483d98a2ba1956d806c4ea52ddb66124",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "33:5": {
+      "date": "2026-12-11",
+      "fsb_sha256": "e1f0ebaf4f113b08f43673ef05ab18f94f176016fda1efef53b64390320129ed",
+      "hebrew_sha256": "828956f40ac9a76a7a7eec570b1e3e2df49287b64e57a3060fa7778d26bd49b3",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "34:1": {
       "date": "2026-12-11",
       "fsb_sha256": "31793ece1c0f9c72259d41c5d6727ee30f9d5d263ccf01e9fb53a279470c6530",
