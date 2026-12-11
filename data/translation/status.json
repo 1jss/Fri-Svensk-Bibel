@@ -23,21 +23,21 @@
     },
     "30:1": {
       "date": "2026-12-11",
-      "fsb_sha256": "3037416055abd2258c4425b1dc6be5dd7a32e27fbd937b347ac2d968aa785f65",
+      "fsb_sha256": "e00c44d4765c25f6b2a6476dd4cb8a34578a91f84ed73ee6f6db8ed48ccec17b",
       "hebrew_sha256": "073092d6b5daf2759bfa7a8f8c92292c1dd1ed59b2e3b82c58a87a5fe2a5e452",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "30:2": {
       "date": "2026-12-11",
-      "fsb_sha256": "16259a066debaf1ee761b3638e2492576de7ac89be74a748f9724be48e4974e8",
+      "fsb_sha256": "65d14d6cadb3df1d3df4e425d38357370411afb99d9f0e7fc1a74748f93c0dca",
       "hebrew_sha256": "c9d7dee016d2e4ebb866a01e9af18092a22ff9c86a8195de2d56f0ee4515d627",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "30:3": {
       "date": "2026-12-11",
-      "fsb_sha256": "70da309b71bcf8303963a01cedc6b7ad96c3f0e7dce30c421af35166c12029cd",
+      "fsb_sha256": "e39044a86596b7de12b668cefb4233e7f1dd9ea1edd1538f35f8c57b7e4cc6bd",
       "hebrew_sha256": "b6804abb95ac97bbe36c452a7f9c83bee6d1712911ee4f46d421d0ffbb46bfd2",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -51,7 +51,7 @@
     },
     "30:5": {
       "date": "2026-12-11",
-      "fsb_sha256": "0aef3ab423c2238d8ee95d8d757c9c44aa695520d08bb6a49e19b3c24ecf30cc",
+      "fsb_sha256": "dc841792231ba594a8dd439041f1be8504b06107260d6e261e0071882ae3a6a6",
       "hebrew_sha256": "f8a64fc526c782cc452895314839674b3aefb8d4ff6735e23dcde859fd231225",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -163,7 +163,7 @@
     },
     "33:7": {
       "date": "2026-12-11",
-      "fsb_sha256": "171f0bfefb6746b22e7104a2c6b6e1673d9dda735c9c78cf61e452fe4d3d43d1",
+      "fsb_sha256": "549c13c3c2fdcbbd17c60f6e9f8f860ec8ae07d4b05c638331c68bfc14f1ac9b",
       "hebrew_sha256": "a4690b14b58e7ce9efa8f1038cc68aa5d70f00d16e99f71179a26dd86511f894",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
