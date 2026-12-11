@@ -1495,6 +1495,61 @@ def continuation_issues(
     return issues
 
 
+def first_letter(text: str) -> str | None:
+    """Return the first alphabetic character in ``text``, or ``None``."""
+    for char in text:
+        if char.isalpha():
+            return char
+    return None
+
+
+def lowercase_continuation_issues(
+    chapters: Iterable[tuple[int, dict[int, str]]],
+) -> list[dict]:
+    """Return verse pairs where a period is followed by a lowercase initial.
+
+    A verse that continues a sentence starts with a lowercase letter. If the
+    previous verse still ends with a period, the punctuation contradicts the
+    continuation. This is the general check; ``continuation_issues`` handles
+    the specific lowercase ``och`` case that ``fix_continuations.py`` can fix
+    automatically and therefore skips ``och`` here to avoid duplicate reports.
+
+    Only periods are reported. Question marks and exclamation marks can belong
+    to a quoted sentence and need a human decision.
+    """
+    flat: list[tuple[int, int, str]] = []
+    for chapter_number, verses in chapters:
+        for verse_number in sorted(verses):
+            text = (verses[verse_number] or "").strip()
+            if text:
+                flat.append((chapter_number, verse_number, text))
+
+    issues: list[dict] = []
+    for (chapter, verse, text), (next_chapter, next_verse, next_text) in zip(
+        flat, flat[1:]
+    ):
+        if CONTINUATION_MARKER.match(next_text):
+            continue
+        match = SENTENCE_END.search(text)
+        if not match or match.group(1) != ".":
+            continue
+        letter = first_letter(next_text)
+        if letter is None or not letter.islower():
+            continue
+        issues.append(
+            {
+                "chapter": chapter,
+                "verse": verse,
+                "next_chapter": next_chapter,
+                "next_verse": next_verse,
+                "initial": letter,
+                "closing": match.group(2),
+                "punctuation": ".",
+            }
+        )
+    return issues
+
+
 def remove_final_period(text: str) -> str:
     """Remove a sentence-ending period, preserving closing quotes and spacing."""
     stripped = text.rstrip()

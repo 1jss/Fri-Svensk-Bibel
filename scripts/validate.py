@@ -10,8 +10,8 @@ structural invariants that the project relies on:
 - verse numbering gaps and empty verses are reported
 - double quotation marks are balanced across each book; single quotes are
   balanced per chapter (warning)
-- a verse that starts with lowercase ``och`` does not follow a verse ending
-  with a period (warning)
+- a verse that starts with lowercase text does not follow a verse ending with
+  a period (warning); the specific lowercase ``och`` check has an automatic fix
 
 By default only ``data/bibles/FSB.xml`` is validated. With ``--include-1917``
 the fixed 1917 reference is parsed as before, its verse keys are compared with
@@ -47,6 +47,7 @@ from biblelib import (
     continuation_issues,
     double_quote_status,
     load_dataset,
+    lowercase_continuation_issues,
     quote_issues,
     resolve_book,
     split_reference,
@@ -236,7 +237,12 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
                 continue
             result.continuation_details.setdefault(
                 (number, issue["chapter"]), []
-            ).append(issue)
+            ).append({**issue, "kind": "och"})
+
+        for issue in lowercase_continuation_issues(book_chapters):
+            result.continuation_details.setdefault(
+                (number, issue["chapter"]), []
+            ).append({**issue, "kind": "lowercase"})
 
         if chapter_numbers and chapter_numbers != list(range(1, max(chapter_numbers) + 1)):
             missing = sorted(set(range(1, max(chapter_numbers) + 1)) - set(chapter_numbers))
@@ -341,6 +347,11 @@ def _continuation_warning(book_number: int, issue: dict) -> str:
     label = PUNCTUATION_LABELS.get(
         issue["punctuation"], repr(issue["punctuation"])
     )
+    if issue.get("kind") == "lowercase":
+        return (
+            f"{previous}: sentence continues in {following} with lowercase "
+            f"\"{issue['initial']}\" but ends with a {label}"
+        )
     article = "an" if issue["punctuation"] == "!" else "a"
     return (
         f"{previous}: sentence continues in {following} with \"och\" "
@@ -349,13 +360,14 @@ def _continuation_warning(book_number: int, issue: dict) -> str:
 
 
 def continuation_warnings(result: Result) -> None:
-    """Warn when a verse ends with a period before a lowercase ``och``.
+    """Warn when a verse ends with a period before a lowercase continuation.
 
-    A lowercase ``och`` at the start of a verse marks a continued sentence, so
-    the previous verse must not end with a period. The preferred fix is to
-    remove the period and keep ``och``. Question marks and exclamation marks are
-    left to ``fix_continuations.py`` because they can be part of a quoted
-    sentence inside a larger continuation.
+    Any lowercase initial is checked. A verse that continues a sentence starts
+    with a lowercase letter, so the previous verse must not end with a period.
+    The specific lowercase ``och`` check can be fixed automatically by
+    ``fix_continuations.py``. Question marks and exclamation marks are left to
+    that tool because they can be part of a quoted sentence inside a larger
+    continuation.
     """
     if result.root is None:
         return

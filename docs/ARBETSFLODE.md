@@ -331,6 +331,19 @@ Första kommandot är en provkörning. `--apply` tar bort slutpunkten men behål
 verktyget listar dem separat. Verktyget validerar och rullar tillbaka om något
 går fel. Använd `--details` för att lista varje ändrad vers.
 
+Samma validering kontrollerar i Nya testamentet också alla andra verspar där
+föregående vers slutar med punkt men nästa börjar med gemen, oavsett
+inledningsord. Träffarna visas som varningar med versreferenser:
+
+```sh
+python3 scripts/validate.py --json --details
+python3 scripts/validate.py --json --details --chapter "Luk 2"
+```
+
+Använd `--strict` om varningarna ska ge exitkod 1. Rättelsen är oftast att byta
+slutpunkten mot komma, men varje träff behöver bedömas: nästa vers kan också
+vara en ny mening som ska börja med versal.
+
 Valideringen omfattar som standard bara FSB. 1917 ingår inte. Använd
 `--include-1917` bara när referensen uttryckligen behövs.
 
