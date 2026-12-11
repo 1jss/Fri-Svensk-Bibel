@@ -77,6 +77,13 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "30:9": {
+      "date": "2026-12-11",
+      "fsb_sha256": "5a8ca79c3f1bd10bdf750f8631e9e6073f312ed665e7b3ed9474c720b2a014b6",
+      "hebrew_sha256": "9e672465cb11cf6bde2e3aff8c1276a99c983d1fa006fe471b206e74fa1e3c9d",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "31:1": {
       "date": "2026-12-11",
       "fsb_sha256": "a054eb9af52c44a87e2af9103bd8b9b2eb59be40853447b8a26ef88dbcbd5fb9",
