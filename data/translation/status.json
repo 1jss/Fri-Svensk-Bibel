@@ -1,5 +1,40 @@
 {
   "chapters": {
+    "25:1": {
+      "date": "2026-12-11",
+      "fsb_sha256": "ccd1666bb92a222f26c97bf79994f8b6ce6d28a4a1ffb098a108c85b3d0aeaeb",
+      "hebrew_sha256": "0c20a536ef23acd82cd42b3435c2ab8aceff34581f11af86c0cffe32ecffede7",
+      "notes_sha256": "2421c31c512f44ee5420d3bb9c1b8522e04734628a859beec3de60b32889e17c",
+      "status": "self_checked"
+    },
+    "25:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "3010b4ae6ec367b8da80ce29c14ffa45ceafc10d5178708e086f3638783138f3",
+      "hebrew_sha256": "c1c57b6cd7f5c16f7f5c21826638b455cb1af1a809a0784b321fc4a41883d627",
+      "notes_sha256": "815f6afbdf02ccdac9557ace9cee2a1a990ffdd9155b0593a58375f057252d9c",
+      "status": "self_checked"
+    },
+    "25:3": {
+      "date": "2026-12-11",
+      "fsb_sha256": "bdb5102cc7ff8d538a89dc962bd5c33a7e10fb67bbdd0416e78eb801beea6832",
+      "hebrew_sha256": "6f5a7dd67f4fa5756994d45c3baed46eaf8020c6d9ef75942b2fea5fcbe1e64c",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "25:4": {
+      "date": "2026-12-11",
+      "fsb_sha256": "dac89eeba1f335680aaa4f04b9b96850a3ae4719413b1859055c6a4a6af16957",
+      "hebrew_sha256": "ad03ca42d19b64f1f20f6c973564187b36be57f496b6455458fdd3e57e4d04f4",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "25:5": {
+      "date": "2026-12-11",
+      "fsb_sha256": "21edd41650b6aaf0673a7be01c7569ca024581b83f6c6123766c65665d57053b",
+      "hebrew_sha256": "4b201e15b57566d32170e105cad4e745cba751305f7815637028d380a532c67e",
+      "notes_sha256": "6226cf80d6b692d8db99d2da57495962b071cc6219b863ad6f69ae8b5f650b06",
+      "status": "self_checked"
+    },
     "28:1": {
       "date": "2026-12-11",
       "fsb_sha256": "bf8110877aaf8f9c4965aebf90d7a6cf4ac8349f2b2bb1180476302f450b0adf",
