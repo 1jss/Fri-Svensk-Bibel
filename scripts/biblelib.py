@@ -1989,11 +1989,14 @@ def load_morph_chapter(
 
 def load_morph_for_fsb_chapter(
     dataset: Dataset, book_number: int, chapter: int
-) -> dict[int, list[tuple[str, str, str, str]]]:
+) -> dict[int, list[dict]]:
     """Load Nestle morphology keyed by FSB verse number.
 
     One FSB verse may combine several Nestle verses, including verses from an
-    adjacent chapter (for example FSB Joh 8:1).
+    adjacent chapter (for example FSB Joh 8:1). Each word is a dict with
+    ``text``, ``function``, ``lemma``, ``strongs`` and the unified ``source``
+    (``{"chapter": ..., "verse": ...}``) plus a 1-based ``position`` that is
+    unique within the FSB verse even when several source verses are merged.
     """
     if not is_new_testament(book_number):
         return {}
@@ -2012,13 +2015,28 @@ def load_morph_for_fsb_chapter(
         greek_chapter: load_morph_chapter(dataset, book_number, greek_chapter)
         for greek_chapter in sorted({key[1] for key in greek_keys})
     }
-    result: dict[int, list[tuple[str, str, str, str]]] = {}
+    result: dict[int, list[dict]] = {}
     for verse in fsb_verses:
-        merged: list[tuple[str, str, str, str]] = []
+        merged: list[dict] = []
         for greek_key in dataset.greek_mapping.greek_verses_for_fsb(
             (book_number, chapter, verse)
         ):
-            merged.extend(by_chapter.get(greek_key[1], {}).get(greek_key[2], []))
+            for text, function, lemma, strongs in by_chapter.get(
+                greek_key[1], {}
+            ).get(greek_key[2], []):
+                merged.append(
+                    {
+                        "position": len(merged) + 1,
+                        "source": {
+                            "chapter": greek_key[1],
+                            "verse": greek_key[2],
+                        },
+                        "text": text,
+                        "function": function,
+                        "lemma": lemma,
+                        "strongs": strongs,
+                    }
+                )
         result[verse] = merged
     return result
 
@@ -2141,12 +2159,15 @@ def load_hebrew_words_for_fsb_chapter(
 
 def load_hebrew_words_with_strongs_for_fsb_chapter(
     dataset: Dataset, book_number: int, chapter: int
-) -> dict[int, list[tuple[int, str, str, str, str, str]]]:
+) -> dict[int, list[dict]]:
     """Load UXLC words with Strong's data keyed by FSB verse number.
 
-    Returns tuples of ``(word_index, kind, text, note, strongs, dstrong)``.
-    Strong's data is keyed by word position, so ketiv and qere share the same
-    numbers. The order matches ``load_hebrew_words_for_fsb_chapter``.
+    Each word is a dict with ``word_index``, ``kind``, ``text``, ``note``,
+    ``strongs`` and ``dstrong``. Strong's data is keyed by word position, so
+    ketiv and qere share the same numbers. ``word_index`` remains the original
+    index within the UXLC verse, while the unified ``source``
+    (``{"chapter": ..., "verse": ...}``) and the 1-based ``position`` remove
+    any ambiguity when one FSB verse merges several UXLC verses.
     """
     if not is_old_testament(book_number):
         return {}
@@ -2211,7 +2232,7 @@ def load_hebrew_words_with_strongs_for_fsb_chapter(
     for uxlc_key in words_by_uxlc:
         words_by_uxlc[uxlc_key].sort(key=lambda item: (item[0], item[1]))
 
-    result: dict[int, list[tuple[int, str, str, str, str, str]]] = {}
+    result: dict[int, list[dict]] = {}
     for verse in fsb_verses:
         merged: list[
             tuple[VerseKey, tuple[int, str, str, str]]
@@ -2222,11 +2243,25 @@ def load_hebrew_words_with_strongs_for_fsb_chapter(
             for item in words_by_uxlc.get(uxlc_key, []):
                 merged.append((uxlc_key, item))
         merged.sort(key=lambda pair: (pair[0], pair[1][0], pair[1][1]))
-        result[verse] = [
-            (
-                *item,
-                *strongs_by_position.get((uxlc_key, item[0]), ("", "")),
+        words: list[dict] = []
+        for position, (uxlc_key, item) in enumerate(merged, start=1):
+            strongs, dstrong = strongs_by_position.get(
+                (uxlc_key, item[0]), ("", "")
             )
-            for uxlc_key, item in merged
-        ]
+            words.append(
+                {
+                    "position": position,
+                    "source": {
+                        "chapter": uxlc_key[1],
+                        "verse": uxlc_key[2],
+                    },
+                    "word_index": item[0],
+                    "kind": item[1],
+                    "text": item[2],
+                    "note": item[3],
+                    "strongs": strongs,
+                    "dstrong": dstrong,
+                }
+            )
+        result[verse] = words
     return result

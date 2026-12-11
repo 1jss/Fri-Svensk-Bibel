@@ -77,6 +77,25 @@ def text_block(label: str, text: str, width: int) -> str:
     )
 
 
+def word_source_key(word: dict) -> tuple[int, int] | None:
+    source = word.get("source")
+    if not isinstance(source, dict):
+        return None
+    chapter = source.get("chapter")
+    verse = source.get("verse")
+    if chapter is None or verse is None:
+        return None
+    return chapter, verse
+
+
+def show_source_headers(words: list[dict], chapter: int, verse: int) -> bool:
+    """Show source-verse headers only when they add information."""
+    return any(
+        key is not None and key != (chapter, verse)
+        for key in (word_source_key(word) for word in words)
+    )
+
+
 def parse_verses(spec: str, available: list[int]) -> list[int]:
     selected: set[int] = set()
     for part in spec.split(","):
@@ -118,8 +137,8 @@ def build_payload(
     fsb_map: dict[int, str],
     greek_map: dict[int, str],
     hebrew_map: dict[int, str],
-    morph: dict[int, list[tuple[str, str, str, str]]],
-    hebrew_words: dict[int, list[tuple[int, str, str, str, str, str]]],
+    morph: dict[int, list[dict]],
+    hebrew_words: dict[int, list[dict]],
     include_morph: bool,
     include_hebrew: bool,
     include_words: bool,
@@ -164,26 +183,28 @@ def build_payload(
         if include_morph:
             item["morph"] = [
                 {
-                    "text": text,
-                    "function": function,
-                    "lemma": lemma,
-                    "strongs": strongs,
+                    "text": word["text"],
+                    "function": word["function"],
+                    "lemma": word["lemma"],
+                    "strongs": word["strongs"],
+                    "source": word["source"],
+                    "position": word["position"],
                 }
-                for text, function, lemma, strongs in morph.get(verse, [])
+                for word in morph.get(verse, [])
             ]
         if include_words:
             item["hebrew_words"] = [
                 {
-                    "word_index": word_index,
-                    "kind": kind,
-                    "text": text,
-                    "note": note,
-                    "strongs": strongs,
-                    "dstrong": dstrong,
+                    "word_index": word["word_index"],
+                    "kind": word["kind"],
+                    "text": word["text"],
+                    "note": word["note"],
+                    "strongs": word["strongs"],
+                    "dstrong": word["dstrong"],
+                    "source": word["source"],
+                    "position": word["position"],
                 }
-                for word_index, kind, text, note, strongs, dstrong in hebrew_words.get(
-                    verse, []
-                )
+                for word in hebrew_words.get(verse, [])
             ]
         verses.append(item)
 
@@ -230,6 +251,7 @@ def render_text(data: dict) -> str:
         )
 
     source = data.get("source", {})
+    source_name = "Nestle" if source.get("language") == "greek" else "UXLC"
     for item in data["verses"]:
         verse = item["verse"]
         lines.append("")
@@ -258,7 +280,21 @@ def render_text(data: dict) -> str:
             if note["anchor"]:
                 detail += f" (ankare: {note['anchor']})"
             lines.append(text_block("NOT", detail, width))
-        for word in item.get("morph", []):
+        morph_words = item.get("morph", [])
+        morph_headers = show_source_headers(morph_words, chapter, verse)
+        previous_source = None
+        for word in morph_words:
+            current_source = word_source_key(word)
+            if (
+                morph_headers
+                and current_source is not None
+                and current_source != previous_source
+            ):
+                lines.append(
+                    f"       -- {source_name} "
+                    f"{current_source[0]}:{current_source[1]} --"
+                )
+                previous_source = current_source
             detail = (
                 f"{word['text']}  [{word['function']}]  "
                 f"{word['lemma']}  {word['strongs']}"
@@ -271,7 +307,21 @@ def render_text(data: dict) -> str:
                     subsequent_indent="         ",
                 )
             )
-        for word in item.get("hebrew_words", []):
+        hebrew_word_items = item.get("hebrew_words", [])
+        hebrew_headers = show_source_headers(hebrew_word_items, chapter, verse)
+        previous_source = None
+        for word in hebrew_word_items:
+            current_source = word_source_key(word)
+            if (
+                hebrew_headers
+                and current_source is not None
+                and current_source != previous_source
+            ):
+                lines.append(
+                    f"       -- {source_name} "
+                    f"{current_source[0]}:{current_source[1]} --"
+                )
+                previous_source = current_source
             detail = f"{word['word_index']:>3} {word['kind']}  {word['text']}"
             if word.get("strongs"):
                 detail += f"  {word['strongs']}"

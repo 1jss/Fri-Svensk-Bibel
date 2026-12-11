@@ -343,16 +343,9 @@ def hebrew_chapter_data(
     tokens: list[str] = []
     strongs: set[str] = set()
     for verse in sorted(words):
-        for (
-            _word_index,
-            _kind,
-            text,
-            _note,
-            word_strongs,
-            _dstrong,
-        ) in words[verse]:
-            tokens.extend(normalize_hebrew(text).split())
-            strongs.update(strongs_numbers(word_strongs))
+        for word in words[verse]:
+            tokens.extend(normalize_hebrew(word["text"]).split())
+            strongs.update(strongs_numbers(word["strongs"]))
     return tokens, strongs
 
 
@@ -374,8 +367,9 @@ def build_chapter_data(
     if scope == "nt":
         morph = load_morph_for_fsb_chapter(dataset, book.number, chapter)
         for words in morph.values():
-            for _word, _function, lemma, strongs in words:
-                chapter_strongs.update(strongs_numbers(strongs))
+            for word in words:
+                chapter_strongs.update(strongs_numbers(word["strongs"]))
+                lemma = word["lemma"]
                 if lemma:
                     chapter_lemmas.add(normalize_greek(lemma))
     else:
