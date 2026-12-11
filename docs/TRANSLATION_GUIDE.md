@@ -1,7 +1,10 @@
 # Språkguide för Fri Svensk Bibel (FSB)
 
-**Status:** principdokument, version 0.6, 2026-12-06.
+**Status:** principdokument, version 0.7, 2026-12-11.
 **Gäller:** revision av Nya testamentet mot Nestle 1904.
+**Gäller GT:** principerna i denna guide gäller även GT där de är
+tillämpliga; grundtext, versnumrering och GT-specifika frågor finns i
+[`TRANSLATION_GUIDE_OT.md`](TRANSLATION_GUIDE_OT.md).
 **Målgrupp:** en kompetent översättare, människa eller LLM-agent. Guiden är
 inte en nybörjarmanual i svenska.
 
@@ -304,11 +307,12 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 ## 11. Omfattning och ordning
 
-- **Nya testamentet revideras först** mot Nestle 1904.
-- **Gamla testamentet** läses mot UXLC i `data/hebrew/` (Leningradcodex).
-  FSB är svensk referens tills GT-principerna är utformade.
-- Guiden gäller i första hand Nya testamentet. GT-principerna utformas när den
-  hebreiska fasen börjar.
+- **Nya testamentet** revideras mot Nestle 1904.
+- **Gamla testamentet** revideras mot UXLC i `data/hebrew/`
+  (Leningradcodex). GT-specifika principer finns i
+  [`TRANSLATION_GUIDE_OT.md`](TRANSLATION_GUIDE_OT.md).
+- Guiden gäller båda testamentena där den är tillämplig. GT:s grundtext,
+  versnumrering och läsarter hanteras i den separata GT-guiden.
 
 ## 12. Arbetsflöde
 
@@ -360,8 +364,10 @@ En vers är klar först när:
 
 Följande är fortsatt öppna:
 
-- ordlistans terminologi växer fram i `data/translation/glossary.tsv`,
-- GT-principer och versmappning mellan hebreisk och svensk numrering,
+- ordlistans terminologi växer fram i `data/translation/glossary-nt.tsv` och
+  `data/translation/glossary-ot.tsv`,
+- versmappning mellan hebreisk och svensk numrering i de böcker där den
+  skiljer sig (se [`TRANSLATION_GUIDE_OT.md`](TRANSLATION_GUIDE_OT.md)),
 - eventuell variantapparat för studerande.
 
 Hantering av fotnoter, kommentarer och textvarianter finns i

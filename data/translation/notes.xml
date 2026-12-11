@@ -50,7 +50,7 @@
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
  <NOTE id="n40-012-027-01" book="40" chapter="12" verse="27" type="comment" status="proposed" anchor="era söner">
-  <TEXT>Grundtexten säger ordagrant ’era söner’. Uttrycket kan avse era egna anhängare eller era egna utdrivare av onda andar.</TEXT>
+  <TEXT>Grundtexten säger ordagrant ’era söner’. Uttrycket kan avse era egna anhängare eller era egna utdrivare av demoner.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
  <NOTE id="n40-013-052-01" book="40" chapter="13" verse="52" type="comment" status="proposed" anchor="har blivit lärjunge för himmelriket">
@@ -75,6 +75,10 @@
  </NOTE>
  <NOTE id="n40-016-019-01" book="40" chapter="16" verse="19" type="culture" status="proposed" anchor="binder">
   <TEXT>Att binda och lösa var ett judiskt uttryck för att förbjuda och tillåta.</TEXT>
+ </NOTE>
+ <NOTE id="n40-016-023-01" book="40" chapter="16" verse="23" type="comment" status="proposed" anchor="Gå bakom mig">
+  <TEXT>Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.</TEXT>
+  <SOURCE>Nestle 1904</SOURCE>
  </NOTE>
  <NOTE id="n40-016-026-01" book="40" chapter="16" verse="26" type="comment" status="proposed" anchor="lösen för sin själ">
   <TEXT>Grundtextens ψυχή kan betyda både ’liv’ och ’själ’. I v. 25 återges det som ’liv’ och här som ’själ’.</TEXT>
@@ -378,7 +382,7 @@
   <TEXT>Legion var en romersk militärenhet på flera tusen soldater. Namnet antyder att det var mycket många andar.</TEXT>
  </NOTE>
  <NOTE id="n42-008-031-01" book="42" chapter="8" verse="31" type="culture" status="proposed" anchor="avgrunden">
-  <TEXT>Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.</TEXT>
+  <TEXT>Avgrunden är i judisk föreställning de dödas och demonernas tillhåll.</TEXT>
  </NOTE>
  <NOTE id="n42-008-043-01" book="42" chapter="8" verse="43" type="variant" status="proposed" anchor="blödningar">
   <TEXT>Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.</TEXT>

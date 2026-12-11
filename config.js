@@ -14,7 +14,8 @@ module.exports = {
     },
     translation: {
       status: path.join(__dirname, 'data/translation/status.json'),
-      glossary: path.join(__dirname, 'data/translation/glossary.tsv'),
+      glossaryNt: path.join(__dirname, 'data/translation/glossary-nt.tsv'),
+      glossaryOt: path.join(__dirname, 'data/translation/glossary-ot.tsv'),
       notes: path.join(__dirname, 'data/translation/notes.tsv'),
       notesXml: path.join(__dirname, 'data/translation/notes.xml'),
     },

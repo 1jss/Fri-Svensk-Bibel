@@ -9,24 +9,27 @@
       "status": "self_checked"
     },
     "40:10": {
-      "date": "2026-12-10",
-      "fsb_sha256": "57bb5d5964316d2bb9934e88b4ce1dc4a448a96779cc823d4edece91f3ebd032",
+      "date": "2026-12-11",
+      "fsb_sha256": "a57e5c2febd1da857190fa5c26013c241869b3027e88b14662b3d029902b264e",
       "greek_sha256": "01ff21e747e8f3bbe1617284e92e9e88ebe97af82bdd4023cd1b60f03f71de22",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "098a0e0ae947fd09e58c489790059b2721ccb26b79327936fd8483bd767699e1",
       "status": "self_checked"
     },
     "40:11": {
-      "date": "2026-12-05",
-      "fsb_sha256": "ac8265ba0fa200441873c64be4026e455b546150ac80bda029a9554949bd9cb9",
+      "date": "2026-12-11",
+      "fsb_sha256": "2c094e076cbb9dbc355e844b56e7591f30e6ff90f660019ac1a78db6cc7fd3cf",
       "greek_sha256": "d212562d2bd35205c10bb74b753c6aad6ab5cf235508f5c2154c57dd9416498f",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "d39ab0e927b283835c19279a715fcb6ff1beb525a9c727d45fba6de2b93ab503",
       "status": "self_checked"
     },
     "40:12": {
-      "date": "2026-12-10",
-      "fsb_sha256": "a7a2ad891dbda596fba5d658a97bda888ea8197ea7df94395735ca8056794d97",
+      "date": "2026-12-11",
+      "fsb_sha256": "7829496c7407e53d4069cb7fd555f0038b8e195d7a6f77730c3c0cd2ea9b9e5f",
       "greek_sha256": "50b19130f7442208128ef1d03d26f680dd69c0123a72f000d07aba8e4d6d9b03",
-      "notes_sha256": "00292db3fb1349d6b6da42725f9d744d0e1338fbd6831d809d3920e8ea903504",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
+      "notes_sha256": "78fe670f9af6d2171b1f6281d89c97250ed43ec47a52185c7bb99410218f6797",
       "status": "self_checked"
     },
     "40:13": {
@@ -44,23 +47,25 @@
       "status": "self_checked"
     },
     "40:15": {
-      "date": "2026-12-05",
-      "fsb_sha256": "c71c2144b8ae7b33ff87f42a9630aab1b0f1588d71c2e4c11fe4fa0b95e85f06",
+      "date": "2026-12-11",
+      "fsb_sha256": "e3dbeb1d43bde8901548956f1c7874385aa23eed8fd44c007b35aa1adc61d737",
       "greek_sha256": "a150bf7d90f52e3c3bba0f269a2a1b4adfcb27262a61709272fc05d32db8f923",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "08fdf7907df155d49e95750f0b7ce14aa0a61eb49dacc9d890fce72be3f7e1a2",
       "status": "self_checked"
     },
     "40:16": {
-      "date": "2026-12-05",
-      "fsb_sha256": "64dcc7ca24762aab013b3f544da07b05b40d42e3705bd934170f485e9dd8e609",
+      "date": "2026-12-11",
+      "fsb_sha256": "291ae99357b1812fd5cc59d0908c7cf064071e5d43d38cb69bc5cca4d3fc17d4",
       "greek_sha256": "e1a5d8d00298fbe51c82fc5079aa3e1d2dcfdec2c81d247dd42d6c4e14851700",
-      "notes_sha256": "a1f5a570914c79663e6adcb062cddae67bbc90fb7fb2431e642cc394e09f1f49",
+      "notes_sha256": "5cec797932a73afcccffbb9fa2c68fde3a617bc4a5d8bfb6ac32f6a1d458ed26",
       "status": "self_checked"
     },
     "40:17": {
-      "date": "2026-12-10",
-      "fsb_sha256": "6f9f2aeebacf18c61624de9fde5507028933d7128f656bcd35ae092c86b4703c",
+      "date": "2026-12-11",
+      "fsb_sha256": "4ad22495a2d93640d6e6594dbc2cb37f176d5991e7181d215a7b33221b5acc63",
       "greek_sha256": "166631fcb5d34b269720d5964c2837485ed93a6643b51593154c7e83f942f5b7",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
@@ -79,8 +84,8 @@
       "status": "self_checked"
     },
     "40:2": {
-      "date": "2026-12-05",
-      "fsb_sha256": "f9b31a5bc93e9ed4c64df21327ff73c237f6b8654a1dd0b65bf7e220c187bf5f",
+      "date": "2026-12-11",
+      "fsb_sha256": "6082a2e0c69193fa90ad714c354a7bb2fb183629d56a67e91e05e0b3b4c8ff85",
       "greek_sha256": "456a71f494330e8cada2c3dd2445ccbf32d53f792a305f141fb368c43e5a6c1d",
       "notes_sha256": "52fdb18d268fd9b7fee0f9be733c39efe77607aa009b4ace77213fc22c87ec46",
       "status": "self_checked"
@@ -156,9 +161,10 @@
       "status": "self_checked"
     },
     "40:4": {
-      "date": "2026-12-06",
-      "fsb_sha256": "33cd84c5c33aef879366ceeabc60b414fda414c23a80b43a910a277d212d47bd",
+      "date": "2026-12-11",
+      "fsb_sha256": "6308cdcc9d9e462e77798456c53ac009dd96c2e6344c73fc0d55a696958185d7",
       "greek_sha256": "556737d05c5e1a661cfb70aabfa885c0d8e1df7b0c91386c7cc8b848cd3fba4e",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "edca23ac8e7fff495e5ea157aed96d18784406b88de123a28be465d86b1582ad",
       "status": "self_checked"
     },
@@ -177,30 +183,34 @@
       "status": "self_checked"
     },
     "40:7": {
-      "date": "2026-12-05",
-      "fsb_sha256": "a9930793df87c650c6833a69f3d65d6a6788c1d70930e311b2b7777fe72aea2f",
+      "date": "2026-12-11",
+      "fsb_sha256": "d9f1f4d93408d8bdbaac64f9f9568f09525414855c8c21a08bd56ef5bf4a62a0",
       "greek_sha256": "262509b294ce8cc4c2d1c1cffd1c3b0cce9c1266da8938076daeb1c239571a9f",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "40:8": {
-      "date": "2026-12-10",
-      "fsb_sha256": "e901c1f03b2d88d09882d51c92206ee167f907d5bb11aca5ae7bcc196c33848a",
+      "date": "2026-12-11",
+      "fsb_sha256": "50377394db00c64a5f401c224a00001ef7e4e309ccafb5dbee33035c29cbcabb",
       "greek_sha256": "647358fb7c8c73234d972d7534913c5eb1ca3029fcb641db5503dffeaf798cd5",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "40:9": {
-      "date": "2026-12-10",
-      "fsb_sha256": "a514a955d160736dea9cc15b36cf70ca009a60fb13114aa1c67224c63a2976fa",
+      "date": "2026-12-11",
+      "fsb_sha256": "0a3c73e6c999173cf71730b33e547ddfcc50796a760e2aa2c7f554a6c15bfd25",
       "greek_sha256": "cab84cc508c15d0b345877dd58453f99eb921acb6cd0840ba55d0e011caed5c0",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "30f522191479dd5066f9289bd070b741c2b0050d5b424929931ec748b274eb05",
       "status": "self_checked"
     },
     "41:1": {
-      "date": "2026-12-07",
-      "fsb_sha256": "84f8ee486891cde22608889bab4b4c413ec1d4c1bef125335e387203fd99568a",
+      "date": "2026-12-11",
+      "fsb_sha256": "b4dc25f0c09ab819fcf9b01ad8158acfacd2d8de73651feab62fc91eebb9a204",
       "greek_sha256": "28f8fea302e01a82f9f7b2e79a9ff0a70da7353ae0c403aa1ea79659dcb54929",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "c34a0dce170d33e13cbf0bc243834ae0c06ebb96f7374a1e027952603584eded",
       "status": "self_checked"
     },
@@ -247,9 +257,10 @@
       "status": "self_checked"
     },
     "41:16": {
-      "date": "2026-12-10",
-      "fsb_sha256": "0e9df7309403251c06ae1d529e65f11c80128aac7110103ca353310472d1b06d",
+      "date": "2026-12-11",
+      "fsb_sha256": "4a50123720a94a8d2cccab7186ba41b2a1df4802cd2414b5a48191dc7a97797e",
       "greek_sha256": "cc4fef7ec80fc417d0a28c6479e86985a39fab4ff1c34f0b2049fd75a3ba6dbb",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "ad066624649dba4d5b9dc8ea43af7fd4a004bd7aba09b74cb520fd624496f708",
       "status": "self_checked"
     },
@@ -261,9 +272,10 @@
       "status": "self_checked"
     },
     "41:3": {
-      "date": "2026-12-10",
-      "fsb_sha256": "dd48452acf9f28d6219a82a5b1d66af3d3bf83ad22d58e4a5f7abf4209cfe221",
+      "date": "2026-12-11",
+      "fsb_sha256": "7780c7eebe4a0f778139b3fb63c0d09d9e26ad32b8d42be2313d3ef836b3796c",
       "greek_sha256": "704359869b51acf4381ca51603d1f4b30adbbabfd75b00354802c2f9f0956910",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "3f1f5cca06929df9ce54a187a2d2daef8ec03af85c863bff8e932649464f0116",
       "status": "self_checked"
     },
@@ -275,23 +287,26 @@
       "status": "self_checked"
     },
     "41:5": {
-      "date": "2026-12-10",
-      "fsb_sha256": "3eddc3569985101a207006a800b3d660390c7cde994334ee64861b8103d7af3e",
+      "date": "2026-12-11",
+      "fsb_sha256": "539e95839dc1ce29bd32078765f45880f9ffaa0977d9c8d4c61f6f974bab41d9",
       "greek_sha256": "9912d99d6f84c8adca484013466a310285a8409cf9fc4d754514a528e31d8827",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "bb81fe68413702cfd98848833ebe4d42b8d1f717c90e28b632dd2ffada2e1864",
       "status": "self_checked"
     },
     "41:6": {
-      "date": "2026-12-10",
-      "fsb_sha256": "7371260cc5646fe5f83170fee9bf73223adada5b6a648ab86c59e6829da4a23a",
+      "date": "2026-12-11",
+      "fsb_sha256": "86685e844d65ba0566760e39783a1ab548134bba2724bfe0ea40cacd77674ee1",
       "greek_sha256": "2685286b82b35aa67984f419a8893b3adf99ec3080e4a02354d78c0b97d1373f",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "92061b000e7e06eab95c6b6786763e005e34064aef9b3c4e923c6a49915d1e97",
       "status": "self_checked"
     },
     "41:7": {
-      "date": "2026-12-07",
-      "fsb_sha256": "a2a7ab73541c70a7abec43d482f5f62828c97a584bdde5217c10bfac75503705",
+      "date": "2026-12-11",
+      "fsb_sha256": "034212399b2490bdc74d2f8c77bed87eb2ed67118b7dc28bf624e8c5968c1167",
       "greek_sha256": "55ad430df44f7efae3d1e7e68433afe7ce34332a0173193ab7345ab3bcbe4cce",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "52df34e59f63b0b71a3ea17a5a0a85e58074d66b6cfc9dff51cd89581f00a5c5",
       "status": "self_checked"
     },
@@ -303,9 +318,10 @@
       "status": "self_checked"
     },
     "41:9": {
-      "date": "2026-12-10",
-      "fsb_sha256": "54f7b8be082b180c9b3a843411622dce52d80b19ccc0d38983b62218eb127e35",
+      "date": "2026-12-11",
+      "fsb_sha256": "478281098fe286fa2893772744f76c29c3dfbba059423d6b4d73c4ca51cd20f0",
       "greek_sha256": "5fee3c3ca75e9717140688cbd4fd06d089f5f7861fc220bedb3ecca669805ba2",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "3618951b4c13403daa4332a4e8531046d720253697147151fc86b6acc400ae09",
       "status": "self_checked"
     },
@@ -317,16 +333,18 @@
       "status": "self_checked"
     },
     "42:10": {
-      "date": "2026-12-10",
-      "fsb_sha256": "f297c7b9685fee744d217465e32857abc7ec56bdaa7161d55e203bafe69c5c9d",
+      "date": "2026-12-11",
+      "fsb_sha256": "4af956916f0d334f8342cfd9b5d45205fd9ae74738d7d7c29d9eb72c283008a1",
       "greek_sha256": "7de498a3159a340884988aca0b7dfe377c09054e5c953cca2e4923824a2e2453",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "34f9b35a67562d7551263e5c2af2069ac1dd53a66983000bb1cd6f3315ab5928",
       "status": "self_checked"
     },
     "42:11": {
-      "date": "2026-12-10",
-      "fsb_sha256": "8632dfb03071091e9eb1847a9ab1dca5a3952e81ea38b9e01e8b174d8e71c2c9",
+      "date": "2026-12-11",
+      "fsb_sha256": "770f64d479daf06b6b71b0ded6f3ba29356a24e8748a5dd5f9155e7d71e4c8f3",
       "greek_sha256": "5fb3cffc5aa5aa2df1b0db190e2c6a254f1b2b28ac171bef21623f65791cd641",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "fb45e3c4be0b3ec2565acb189c3a5dfb6cebdfeb2bbaeaeb44c64323eb3b2db9",
       "status": "self_checked"
     },
@@ -338,9 +356,10 @@
       "status": "self_checked"
     },
     "42:13": {
-      "date": "2026-12-08",
-      "fsb_sha256": "8375951fb8c70c27bd8efbf5fe896391cd046b7eb06139f2dabd08d76a59b712",
+      "date": "2026-12-11",
+      "fsb_sha256": "6cf242706462abf8ec015a99da7dbc390e7ab69e99140e1cfe6f781e423d06bf",
       "greek_sha256": "ddb7912fac4da5846a771fd55dede184ca68462f375226dc985d69d1640511e2",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "b88d82fa71deded6d6690a41d7ce2f48ac001a7be837af65f6e01546c89d13c4",
       "status": "self_checked"
     },
@@ -436,9 +455,10 @@
       "status": "self_checked"
     },
     "42:4": {
-      "date": "2026-12-08",
-      "fsb_sha256": "e49a8e5cdb0ca591ed364c03f6355c0abde353d973f98db23db9741496417f8e",
+      "date": "2026-12-11",
+      "fsb_sha256": "4a16f596e7b8cb717f94b55dfb34d0e182415ece49245aef97a79be49baa5820",
       "greek_sha256": "678aae4ffbc171b26517d69132178bd55cdd3309b4fb6877dc9b1e33c1be4326",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "a72148583d79ed50c83c7a2b60b03a6c4fcc5a627110b4c1d03b90774bdcae74",
       "status": "self_checked"
     },
@@ -457,23 +477,26 @@
       "status": "self_checked"
     },
     "42:7": {
-      "date": "2026-12-10",
-      "fsb_sha256": "fa0b1b768f7b896f99bfa7dd089c9aff0fc949a6b39dcbd6bb33f9c441bfcdbf",
+      "date": "2026-12-11",
+      "fsb_sha256": "96fcb24c98412b4b1281149dd3f832d2e5c176906cddf599348a0db3dca72994",
       "greek_sha256": "6e5b9a494a3ca5600360ef7735ee1be0ae8631e85ddf45d1d6389cf383d33dc4",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "8a8d22a3ce0719b4b7b4c14ebce673a1035aa0b2255cb1d0da1eab031170c5a0",
       "status": "self_checked"
     },
     "42:8": {
-      "date": "2026-12-08",
-      "fsb_sha256": "b48bddd34fc04f2309eecb3acde7c836b2a6959279bf29c76ff6a065f7ec043c",
+      "date": "2026-12-11",
+      "fsb_sha256": "a88f133f754ac54793d93ffac6ccb7eaa94c3a5e11846114d71359489130fb9e",
       "greek_sha256": "cd586c1dc4063fd031bc9f7b62c90310b0fd5f006987afe7351167b891b1685e",
-      "notes_sha256": "69aacaafedbeccfef46e5fad958eb390d9ce1f471fceb4ae739ddce26e0183be",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
+      "notes_sha256": "e00fdc790f66efb0e39655bef14eb8daeaa5d6159e7add232ca41652ed536e25",
       "status": "self_checked"
     },
     "42:9": {
-      "date": "2026-12-10",
-      "fsb_sha256": "e4fbe21f9792a8e804c4e5a1008e8ce3b6c34a0157c0258f95f826ed692e86f7",
+      "date": "2026-12-11",
+      "fsb_sha256": "43289b728254e05954a458338514e107339df8a752e71ba72cd1e8b555bcec0e",
       "greek_sha256": "6877824f52ffe5547899606fb09b9b657ec85ea5fcf3fa885f6137ed52f55a64",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "0210f20b6b7ad92dd388876b31fa304523a3b6c18c4c21d96070a1c4573b0b4d",
       "status": "self_checked"
     },
@@ -485,9 +508,10 @@
       "status": "self_checked"
     },
     "43:10": {
-      "date": "2026-12-08",
-      "fsb_sha256": "390ae0d5449e106ade17d0bafd3ec8eb4d778f1d8ead0ac3d9252f2ac5edf66b",
+      "date": "2026-12-11",
+      "fsb_sha256": "7e44e259090bae6bb58f10297b1674fd4587732891a27487be2a33191c5037f3",
       "greek_sha256": "a9f5d2e43e5cefe5d2a06ee432042541ddb1a0db99d64e97ab93b5f061855191",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
@@ -604,16 +628,18 @@
       "status": "self_checked"
     },
     "43:7": {
-      "date": "2026-12-08",
-      "fsb_sha256": "4a77d24c636cf5e4d236f1a09772690e676f3c9b2f9e6e815d07910b76a40309",
+      "date": "2026-12-11",
+      "fsb_sha256": "3e37507a994eca0cebd0261da488fd86d979e640c7dfd41086a41d40ac8dd916",
       "greek_sha256": "7544571cde8116fe8f6dcf460b32171e25143a8df6fce46498c1c83fd63eef85",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "3fdb19abb192f5c6244fe495e520182a289b963941032b85a3ff850bb9670a5e",
       "status": "self_checked"
     },
     "43:8": {
-      "date": "2026-12-08",
-      "fsb_sha256": "5b7871683b8ada1e6c5ba31222c4fe43f724023879c9b9d947c812d67ea82c64",
+      "date": "2026-12-11",
+      "fsb_sha256": "49201be285f9ee04c6705758ce51f75e53f7233d7a80f3eae4ae13e45e1f8f57",
       "greek_sha256": "5f0c55723d6f4a1730146eeb4b626a88818e2b81e48fa7b8bc3355bdbd6ca57f",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
@@ -940,9 +966,10 @@
       "status": "self_checked"
     },
     "46:10": {
-      "date": "2026-12-10",
-      "fsb_sha256": "d401050c4e402b1c5b688c9b5208d8061d3b9b84775b9495724b9084e5717426",
+      "date": "2026-12-11",
+      "fsb_sha256": "6c19a273f831dd906fa79359b7a935114dc3cbd77b3d137e3bbbda3c10f4bcef",
       "greek_sha256": "70d159a04821a3052b9dd0b802556e4cea651ce24184059fd490e9fe68ec2c9a",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "a7c5f110ef4cda58fe986cd3860b730f46382e4091832d8c6a1accdd9028a42a",
       "status": "self_checked"
     },
@@ -1353,9 +1380,10 @@
       "status": "self_checked"
     },
     "54:4": {
-      "date": "2026-12-10",
-      "fsb_sha256": "25dd7d8b883608b9c55ee0365ce0fea213e38973c2529b03b1622a1f622c1c7b",
+      "date": "2026-12-11",
+      "fsb_sha256": "a0e84251cf7c1f3ec4552066122d3d6f9e619edd51ec8eab50256898ca08a0a9",
       "greek_sha256": "a3277468365fb5f6a93ab95a56412093ce136530e88f950d0e67785f34db127a",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
@@ -1528,9 +1556,10 @@
       "status": "self_checked"
     },
     "59:2": {
-      "date": "2026-12-09",
-      "fsb_sha256": "ff87e896aec4c9fcbc2d1cd63d214d0d33d0e317586f574ae675a0114f53ce6e",
+      "date": "2026-12-11",
+      "fsb_sha256": "3d01e0742ae23c16fc16343d822494107cd323d32c330af312fb7dad851b5a1b",
       "greek_sha256": "b6da7fe7391845634c85923b758feaf5bb7efb4cd224c230b3a8468277f0eb4e",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
@@ -1732,9 +1761,10 @@
       "status": "self_checked"
     },
     "66:18": {
-      "date": "2026-12-10",
-      "fsb_sha256": "c46e1420ce2020d00dd0dd588ddf4cd0f7595141370b5e33bf84ed9bacd84ff6",
+      "date": "2026-12-11",
+      "fsb_sha256": "5f9846929300359d63ee7a753e742b21f8765161ef69176421e5ee408c0d40a3",
       "greek_sha256": "008abf9a40a9fc1b99770057aacb58abbf4e5846201ab0cb552a3d96d61fd7b9",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "a98cae583945115d70ee94f4d71ba20be1dec3e4cd4719f32068784f4eae49d2",
       "status": "self_checked"
     },
@@ -1816,13 +1846,14 @@
       "status": "self_checked"
     },
     "66:9": {
-      "date": "2026-12-10",
-      "fsb_sha256": "9d4ec77bb02087fce97aef6bc22ec8a27065a056e4281136ae277aa409fd5332",
+      "date": "2026-12-11",
+      "fsb_sha256": "65f289ca3af6944f0bb4dc2c54bebe136e4fa96105f1847d1afee04c3126e8aa",
       "greek_sha256": "e48523e9482b2f62d9de46ed4917e681b03c4e63e20d3a63835c82b4db443805",
+      "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     }
   },
-  "scope": "NT",
+  "scope": "Bible",
   "version": 1
 }

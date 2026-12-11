@@ -30,6 +30,7 @@ GREEK_VERSES_PATH = ROOT / "data" / "greek" / "nestle1904-verses.tsv"
 GREEK_MORPH_PATH = ROOT / "data" / "greek" / "nestle1904-morph.tsv"
 BOOK_MAP_PATH = ROOT / "data" / "greek" / "osis_to_fsb.json"
 HEBREW_VERSES_PATH = ROOT / "data" / "hebrew" / "uxlc-verses.tsv"
+HEBREW_WORDS_PATH = ROOT / "data" / "hebrew" / "uxlc-words.tsv"
 HEBREW_BOOK_MAP_PATH = ROOT / "data" / "hebrew" / "osis_to_fsb.json"
 STATUS_PATH = Path(
     os.environ.get("FSB_STATUS_FILE", ROOT / "data" / "translation" / "status.json")
@@ -37,9 +38,22 @@ STATUS_PATH = Path(
 NOTES_PATH = Path(
     os.environ.get("FSB_NOTES_FILE", ROOT / "data" / "translation" / "notes.tsv")
 )
-GLOSSARY_PATH = Path(
-    os.environ.get("FSB_GLOSSARY_FILE", ROOT / "data" / "translation" / "glossary.tsv")
+GLOSSARY_NT_PATH = Path(
+    os.environ.get(
+        "FSB_GLOSSARY_NT_FILE",
+        os.environ.get(
+            "FSB_GLOSSARY_FILE", ROOT / "data" / "translation" / "glossary-nt.tsv"
+        ),
+    )
 )
+GLOSSARY_OT_PATH = Path(
+    os.environ.get(
+        "FSB_GLOSSARY_OT_FILE", ROOT / "data" / "translation" / "glossary-ot.tsv"
+    )
+)
+# Backwards-compatible alias. New code should choose the glossary by testament
+# with ``glossary_path_for`` instead.
+GLOSSARY_PATH = GLOSSARY_NT_PATH
 
 OT_FIRST = 1
 OT_LAST = 39
@@ -636,34 +650,80 @@ def notes_hash(
     return hashlib.sha256("\n".join(payload).encode("utf-8")).hexdigest()
 
 
+def is_old_testament(book_number: int) -> bool:
+    return OT_FIRST <= book_number <= OT_LAST
+
+
+def is_new_testament(book_number: int) -> bool:
+    return NT_FIRST <= book_number <= NT_LAST
+
+
+def testament_scope(book_number: int) -> str:
+    """Return ``"ot"`` or ``"nt"`` for an FSB book number."""
+    return "ot" if is_old_testament(book_number) else "nt"
+
+
+def source_label(book_number: int) -> str:
+    if is_old_testament(book_number):
+        return "Hebreiska (UXLC)"
+    return "Grekiska (Nestle 1904)"
+
+
+def source_hash_key(book_number: int) -> str:
+    """Return the status/hash key for the original-language text."""
+    return "hebrew_sha256" if is_old_testament(book_number) else "greek_sha256"
+
+
+def glossary_path_for(book_number: int) -> Path:
+    return GLOSSARY_OT_PATH if is_old_testament(book_number) else GLOSSARY_NT_PATH
+
+
 def chapter_hashes(
     dataset: Dataset,
     book_number: int,
     chapter: int,
     notes_rows: Iterable[dict[str, str]] | None = None,
 ) -> tuple[str, str, str]:
-    """Return SHA-256 hashes for FSB text, Greek text and active notes."""
+    """Return SHA-256 hashes for FSB text, source text and active notes.
+
+    The source text is Nestle 1904 for the New Testament and UXLC for the Old
+    Testament. The middle value is therefore Greek for books 40–66 and Hebrew
+    for books 1–39.
+    """
     book = dataset.books[book_number]
     fsb_rows = book.chapters.get(chapter)
     if fsb_rows is None:
         raise KeyError(f"kapitlet {book_number}:{chapter} finns inte i FSB")
-    greek_rows = dataset.greek.get((book_number, chapter), {})
+    source_rows = (
+        dataset.hebrew.get((book_number, chapter), {})
+        if is_old_testament(book_number)
+        else dataset.greek.get((book_number, chapter), {})
+    )
     if notes_rows is None:
         notes_rows = load_notes()
     return (
         _hash_rows(fsb_rows),
-        _hash_rows(greek_rows.items()),
+        _hash_rows(source_rows.items()),
         notes_hash(notes_rows, book_number, chapter),
     )
 
 
-def nt_chapters(dataset: Dataset) -> Iterable[tuple[Book, int]]:
+def testament_chapters(
+    dataset: Dataset, scope: str
+) -> Iterable[tuple[Book, int]]:
+    """Yield chapters for ``all``, ``nt`` or ``ot``."""
     for number in sorted(dataset.books):
-        if number < NT_FIRST or number > NT_LAST:
+        if scope == "nt" and not is_new_testament(number):
+            continue
+        if scope == "ot" and not is_old_testament(number):
             continue
         book = dataset.books[number]
         for chapter in sorted(book.chapters):
             yield book, chapter
+
+
+def nt_chapters(dataset: Dataset) -> Iterable[tuple[Book, int]]:
+    return testament_chapters(dataset, "nt")
 
 
 def chapter_key(book_number: int, chapter: int) -> str:
@@ -672,12 +732,12 @@ def chapter_key(book_number: int, chapter: int) -> str:
 
 def load_status(path: Path = STATUS_PATH) -> dict:
     if not path.exists():
-        return {"version": 1, "scope": "NT", "chapters": {}}
+        return {"version": 1, "scope": "Bible", "chapters": {}}
     data = json.loads(path.read_text(encoding="utf-8-sig"))
     if not isinstance(data, dict):
         raise ValueError(f"statusfilen {path} innehåller inte ett JSON-objekt")
     data.setdefault("version", 1)
-    data.setdefault("scope", "NT")
+    data.setdefault("scope", "Bible")
     data.setdefault("chapters", {})
     return data
 
@@ -704,12 +764,12 @@ def chapter_state(
     if stored not in STATUSES:
         return "not_started"
     if stored == "self_checked":
-        fsb_hash, greek_hash, notes_digest = chapter_hashes(
+        fsb_hash, source_hash, notes_digest = chapter_hashes(
             dataset, book_number, chapter, notes_rows=notes_rows
         )
         if (
             entry.get("fsb_sha256") != fsb_hash
-            or entry.get("greek_sha256") != greek_hash
+            or entry.get(source_hash_key(book_number)) != source_hash
             or entry.get("notes_sha256") != notes_digest
         ):
             return "stale"
@@ -751,3 +811,52 @@ def load_morph_chapter(
                 continue
             morph.setdefault(verse, []).append((row[1], row[2], row[5], row[4]))
     return morph
+
+
+def load_hebrew_words_chapter(
+    dataset: Dataset, book_number: int, chapter: int
+) -> dict[int, list[tuple[int, str, str, str]]]:
+    """Load UXLC word-level data for one Old Testament chapter.
+
+    Returns a mapping from verse number to tuples of
+    ``(word_index, kind, text, note)``. ``kind`` is ``w`` (written form),
+    ``q`` (qere) or ``k`` (ketiv). Ketiv and qere share a ``word_index``.
+    """
+    if not is_old_testament(book_number):
+        return {}
+    osis_name = next(
+        (
+            name
+            for name, number in dataset.osis_to_bnumber.items()
+            if number == book_number
+        ),
+        None,
+    )
+    if osis_name is None:
+        return {}
+
+    words: dict[int, list[tuple[int, str, str, str]]] = {}
+    with HEBREW_WORDS_PATH.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle, delimiter="\t")
+        for row in reader:
+            if (
+                row.get("osis_book") != osis_name
+                or row.get("chapter") != str(chapter)
+            ):
+                continue
+            try:
+                verse = int(row["verse"])
+                word_index = int(row["word_index"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            words.setdefault(verse, []).append(
+                (
+                    word_index,
+                    row.get("kind", "w"),
+                    row.get("text", ""),
+                    row.get("note", ""),
+                )
+            )
+    for verse in words:
+        words[verse].sort(key=lambda item: (item[0], item[1]))
+    return words

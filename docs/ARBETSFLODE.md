@@ -31,13 +31,16 @@ inte `data/bibles/FSB.xml` direkt och ändra den aldrig för hand.
 Gamla testamentet läses mot UXLC (Leningradcodex):
 
 ```sh
-python3 scripts/chapter.py "Ps 1" --hebrew
+python3 scripts/chapter.py "Ps 1"
+python3 scripts/chapter.py "Gen 1" --words
 ```
 
-`--hebrew` visar `HB`-rader. Källa, format och versnumrering finns i
-[`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
+`HB`-raderna visas automatiskt för GT. `--words` lägger till UXLC:s ordnivå
+med ketiv/qere och transkriptionsnoter. Källa, format och versnumrering finns
+i [`../data/hebrew/README.md`](../data/hebrew/README.md). Hebreisk och svensk
 numrering skiljer sig i några böcker; jämför med
-`python3 scripts/parse_hebrew.py --details`.
+`python3 scripts/parse_hebrew.py --details`. En fullständig versmappning är
+fortfarande ett separat steg.
 
 ### Läsa i webbläsare
 
@@ -57,10 +60,11 @@ hämtat från läsaren på `stighem.se/bibeln`.
 ## 2. Ordstatistik
 
 Ordstatistiken hjälper dig att hitta ovanliga och ålderdomliga ord och att
-följa moderniseringen mot baslinjen. Baslinjen är `FSB.xml` omedelbart före den
-grekiska revisionen. Revisionen anges i `data/translation/baseline.json` och
-läses från git, så ingen separat textkopia behöver underhållas. Verktyget
-ändrar aldrig bibeltexten.
+följa moderniseringen mot baslinjen. NT-baslinjen är `FSB.xml` omedelbart före
+den grekiska revisionen och anges i `data/translation/baseline.json`.
+GT-baslinjen är `FSB.xml` när GT-arbetet börjar och anges i
+`data/translation/baseline-ot.json`. Revisionerna läses från git, så ingen
+separat textkopia behöver underhållas. Verktyget ändrar aldrig bibeltexten.
 
 Kör kapitelvyn innan du skriver utkastet. Den visar ovanliga ord, deras
 percentil och skillnaden mot baslinjens kapitel:
@@ -76,12 +80,13 @@ faktiskt försvann och tillkom i kapitlet:
 python3 scripts/wordstats.py chapter "Matt 5" --changes-only --format text
 ```
 
-Hela bibeln eller bara Nya testamentet:
+Hela bibeln, Nya testamentet eller Gamla testamentet:
 
 ```sh
 python3 scripts/wordstats.py report --format text
 python3 scripts/wordstats.py report --scope nt --format text
-python3 scripts/wordstats.py compare --scope nt --limit 30 --format text
+python3 scripts/wordstats.py report --scope ot --format text
+python3 scripts/wordstats.py compare --scope ot --limit 30 --format text
 ```
 
 Kapitelöversikt för pågående arbete:
@@ -108,24 +113,41 @@ automatiska byten: nya ord kan vara korrekta facktermer, namn eller
 Använd `--baseline-rev` eller `--baseline-file` om du tillfälligt vill jämföra
 mot en annan revision eller en sparad XML-fil.
 
-## 3. Ordlista
+## 3. Ordlistor
 
-Läs de ordlisteposter som förekommer i kapitlet:
+Ordlistorna är separerade per testamente:
+
+- `data/translation/glossary-nt.tsv` – grekiska former.
+- `data/translation/glossary-ot.tsv` – hebreiska former.
+
+`chapter` väljer ordlista automatiskt från boken:
 
 ```sh
 python3 scripts/glossary.py chapter "Lukas 2"
+python3 scripts/glossary.py chapter "Gen 1"
 ```
 
 Markeringen visar om den valda svenska formen finns i FSB-kapitlet. Följ valda
-termer. Sök en post i hela ordlistan med id, grekiska, svenska eller beslut:
+termer. Sök i en eller båda ordlistorna med id, källform, svenska eller beslut:
 
 ```sh
-python3 scripts/glossary.py list --search "förvaltare"
+python3 scripts/glossary.py list --scope nt --search "förvaltare"
+python3 scripts/glossary.py list --scope all --search "förbund"
 ```
 
 Lägg bara till termer, namn, mått och mynt som behöver ett beslut, inte vanliga
 innehållsord. Lägg till eller ändra med `glossary.py add` / `glossary.py edit`;
-de uppdaterar `docs/GLOSSARY.md` automatiskt.
+de uppdaterar rätt Markdown-fil automatiskt. Ange `--scope` när id:t finns i
+båda testamentena:
+
+```sh
+python3 scripts/glossary.py add --scope ot --id elohim --category term \
+  --hebrew "אֱלֹהִים" --swedish "Gud" --decision "..."
+python3 scripts/glossary.py edit --scope nt charis --status approved
+```
+
+`glossary.py validate` kontrollerar båda filerna. `glossary.py export
+--scope all` skriver `docs/GLOSSARY-NT.md` och `docs/GLOSSARY-OT.md`.
 
 ## 4. Ändra
 
@@ -212,20 +234,28 @@ python3 scripts/glossary.py chapter "Lukas 2"
 
 ## 6. Markera
 
-Samma referenssyntax som `chapter.py`:
+Samma referenssyntax som `chapter.py`. Statusen gäller hela bibeln; välj
+testamente i översikten med `--scope`:
 
 ```sh
+python3 scripts/track.py status --scope nt
+python3 scripts/track.py status --scope ot
 python3 scripts/track.py show "Lukas 2"
+python3 scripts/track.py show "Gen 1"
 python3 scripts/track.py set "Lukas 2" in_progress
+python3 scripts/track.py set "Gen 1" in_progress
 python3 scripts/track.py set "Lukas 2" self_checked
 ```
+
+Utan `--scope` visar `status` hela bibeln. Självkontrollerade GT-kapitel
+hashas mot UXLC i stället för Nestle 1904.
 
 Statusar:
 
 - `not_started`: inte påbörjat
 - `in_progress`: pågår
 - `self_checked`: agenten har kontrollerat sitt eget arbete
-- `stale`: var klart, men FSB-text, grekisk text eller noter har ändrats
+- `stale`: var klart, men FSB-text, grundtext eller noter har ändrats
 
 Statusordningen är hård: `in_progress` → `self_checked`. Kapitlet är klart när
 det är `self_checked` och valideringen går igenom.
@@ -260,10 +290,13 @@ TSV-filen har redigerats för hand. Nya noter är `proposed` tills de granskats.
 
 ## Kanoniska filer
 
-- `data/translation/glossary.tsv`
+- `data/translation/glossary-nt.tsv`
+- `data/translation/glossary-ot.tsv`
 - `data/translation/notes.tsv`
-- `data/translation/baseline.json` (baslinjerevision för `wordstats.py`)
-- `docs/GLOSSARY.md` (genererad, redigera inte)
+- `data/translation/baseline.json` (NT-baslinje för `wordstats.py`)
+- `data/translation/baseline-ot.json` (GT-baslinje för `wordstats.py --scope ot`)
+- `docs/GLOSSARY-NT.md` (genererad, redigera inte)
+- `docs/GLOSSARY-OT.md` (genererad, redigera inte)
 - `data/translation/notes.xml` (genererad)
 - `data/build/FSB_with_notes.xml` (genererad)
 

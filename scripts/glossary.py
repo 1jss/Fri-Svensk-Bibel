@@ -1,26 +1,27 @@
 #!/usr/bin/env python3
-"""Manage the translation glossary.
+"""Manage the New and Old Testament translation glossaries.
 
 Machine interface (default): JSON on stdout.
 Human interface: ``--format text``.
 
-The canonical glossary is ``data/translation/glossary.tsv``. This script
-validates it, searches it, shows which entries occur in a chapter, and exports
-a generated Markdown overview to ``docs/GLOSSARY.md``.
+The canonical glossaries are separated by testament:
+
+- ``data/translation/glossary-nt.tsv`` – Greek forms and Strong's numbers.
+- ``data/translation/glossary-ot.tsv`` – Hebrew forms and Strong's numbers.
+
+Each glossary is a decision log, not a complete word list. Add entries only
+for terms, names, measures and coins that need a decision. This script
+validates the files, searches them, shows which entries occur in a chapter and
+exports generated Markdown overviews.
 
 Examples:
     python3 scripts/glossary.py validate
-    python3 scripts/glossary.py list --category term --pretty
+    python3 scripts/glossary.py list --scope nt --category term --pretty
     python3 scripts/glossary.py list --search "förvaltare"
     python3 scripts/glossary.py show charis
     python3 scripts/glossary.py chapter "Rom 3"
-    python3 scripts/glossary.py export
-
-``chapter`` shows the entries that occur in a chapter and marks whether the
-chosen Swedish form is found in the FSB text. ``list --search`` finds an entry
-by id, Greek form, Swedish form or decision. The glossary is a decision log,
-not a complete word list; add entries only for terms, names, measures and coins
-that need a decision.
+    python3 scripts/glossary.py chapter "Gen 1"
+    python3 scripts/glossary.py export --scope all
 """
 
 from __future__ import annotations
@@ -31,22 +32,26 @@ import io
 import re
 import sys
 import unicodedata
+from dataclasses import dataclass
 from pathlib import Path
 
 from biblelib import (
-    GLOSSARY_PATH,
+    GLOSSARY_NT_PATH,
+    GLOSSARY_OT_PATH,
     ROOT,
     acquire_file_lock,
     atomic_write_text,
     chapter_verse_map,
     load_dataset,
+    load_hebrew_words_chapter,
     load_morph_chapter,
     resolve_book,
     split_reference,
+    testament_scope,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
 
-GLOSSARY_COLUMNS = (
+NT_COLUMNS = (
     "id",
     "category",
     "greek",
@@ -56,6 +61,18 @@ GLOSSARY_COLUMNS = (
     "decision",
     "references",
 )
+OT_COLUMNS = (
+    "id",
+    "category",
+    "hebrew",
+    "strongs",
+    "swedish",
+    "status",
+    "decision",
+    "references",
+)
+# Backwards-compatible alias for the former single-glossary schema.
+GLOSSARY_COLUMNS = NT_COLUMNS
 CATEGORIES = ("term", "name", "divine-title", "measure", "coin", "style")
 CATEGORY_LABELS = {
     "term": "Termer",
@@ -66,40 +83,98 @@ CATEGORY_LABELS = {
     "style": "Stilval",
 }
 STATUSES = ("approved", "proposed", "deprecated")
-DEFAULT_EXPORT = ROOT / "docs" / "GLOSSARY.md"
+SCOPES = ("nt", "ot")
+SCOPE_CHOICES = ("all", "nt", "ot")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 STRONGS_RE = re.compile(r"^\d+(,\d+)*$")
 
 
-def load_glossary(path: Path = GLOSSARY_PATH) -> list[dict[str, str]]:
-    if not path.exists():
-        raise ValueError(f"ordlistan {path} finns inte")
-    with path.open(encoding="utf-8-sig", newline="") as handle:
+@dataclass(frozen=True)
+class GlossaryScope:
+    key: str
+    label: str
+    title: str
+    source_column: str
+    source_label: str
+    columns: tuple[str, ...]
+    path: Path
+    export_path: Path
+
+
+SCOPE_CONFIG = {
+    "nt": GlossaryScope(
+        key="nt",
+        label="Nya testamentet",
+        title="Ordlista – Nya testamentet",
+        source_column="greek",
+        source_label="Grekiska",
+        columns=NT_COLUMNS,
+        path=GLOSSARY_NT_PATH,
+        export_path=ROOT / "docs" / "GLOSSARY-NT.md",
+    ),
+    "ot": GlossaryScope(
+        key="ot",
+        label="Gamla testamentet",
+        title="Ordlista – Gamla testamentet",
+        source_column="hebrew",
+        source_label="Hebreiska",
+        columns=OT_COLUMNS,
+        path=GLOSSARY_OT_PATH,
+        export_path=ROOT / "docs" / "GLOSSARY-OT.md",
+    ),
+}
+DEFAULT_EXPORT = SCOPE_CONFIG["nt"].export_path
+
+
+def scope_config(scope: str) -> GlossaryScope:
+    try:
+        return SCOPE_CONFIG[scope]
+    except KeyError as exc:
+        raise ValueError(f"okänt scope {scope!r}; använd nt eller ot") from exc
+
+
+def selected_scopes(scope: str) -> list[str]:
+    if scope == "all":
+        return list(SCOPES)
+    return [scope_config(scope).key]
+
+
+def load_glossary(scope: str, path: Path | None = None) -> list[dict[str, str]]:
+    config = scope_config(scope)
+    source = path or config.path
+    if not source.exists():
+        raise ValueError(f"ordlistan {source} finns inte")
+    with source.open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle, delimiter="\t")
-        if tuple(reader.fieldnames or ()) != GLOSSARY_COLUMNS:
+        if tuple(reader.fieldnames or ()) != config.columns:
             raise ValueError(
-                f"ordlistan {path} har fel kolumner; förväntade {GLOSSARY_COLUMNS}"
+                f"ordlistan {source} har fel kolumner; förväntade {config.columns}"
             )
         rows: list[dict[str, str]] = []
         for row in reader:
             if not any((value or "").strip() for value in row.values()):
                 continue
-            rows.append({column: (row.get(column) or "") for column in GLOSSARY_COLUMNS})
+            rows.append({column: (row.get(column) or "") for column in config.columns})
     return rows
 
 
-def save_glossary(rows: list[dict[str, str]], path: Path = GLOSSARY_PATH) -> None:
+def save_glossary(rows: list[dict[str, str]], scope: str) -> None:
+    config = scope_config(scope)
     buffer = io.StringIO()
     writer = csv.DictWriter(
-        buffer, delimiter="\t", fieldnames=GLOSSARY_COLUMNS, lineterminator="\n"
+        buffer, delimiter="\t", fieldnames=config.columns, lineterminator="\n"
     )
     writer.writeheader()
     for row in rows:
-        writer.writerow({column: row.get(column, "") for column in GLOSSARY_COLUMNS})
-    atomic_write_text(path, buffer.getvalue())
+        writer.writerow({column: row.get(column, "") for column in config.columns})
+    atomic_write_text(config.path, buffer.getvalue())
 
 
-def validate_rows(rows: list[dict[str, str]]) -> tuple[list[str], list[str]]:
+def validate_rows(
+    rows: list[dict[str, str]], scope: str
+) -> tuple[list[str], list[str]]:
+    config = scope_config(scope)
+    source_column = config.source_column
     errors: list[str] = []
     warnings: list[str] = []
     seen_ids: set[str] = set()
@@ -107,7 +182,7 @@ def validate_rows(rows: list[dict[str, str]]) -> tuple[list[str], list[str]]:
 
     for line, row in enumerate(rows, start=2):
         entry_id = row["id"].strip()
-        prefix = f"rad {line} ({entry_id or 'utan id'})"
+        prefix = f"{scope.upper()} rad {line} ({entry_id or 'utan id'})"
         if not entry_id:
             errors.append(f"{prefix}: id saknas")
         elif not ID_RE.match(entry_id):
@@ -124,18 +199,19 @@ def validate_rows(rows: list[dict[str, str]]) -> tuple[list[str], list[str]]:
             errors.append(f"{prefix}: svensk form saknas")
         if not row["decision"].strip():
             warnings.append(f"{prefix}: beslut/motivering saknas")
-        if row["category"] != "style" and not row["greek"].strip():
-            errors.append(f"{prefix}: grekisk form saknas")
+        if row["category"] != "style" and not row[source_column].strip():
+            errors.append(f"{prefix}: {config.source_label.lower()} form saknas")
         if row["strongs"].strip() and not STRONGS_RE.match(row["strongs"].strip()):
             errors.append(
                 f"{prefix}: strongs ska vara siffror åtskilda av kommatecken"
             )
 
-        key = (row["greek"].strip(), row["strongs"].strip())
+        key = (row[source_column].strip(), row["strongs"].strip())
         if key != ("", ""):
             if key in seen_terms:
                 warnings.append(
-                    f"{prefix}: samma grekiska form som {seen_terms[key]}"
+                    f"{prefix}: samma {config.source_label.lower()} form som "
+                    f"{seen_terms[key]}"
                 )
             else:
                 seen_terms[key] = entry_id
@@ -143,25 +219,35 @@ def validate_rows(rows: list[dict[str, str]]) -> tuple[list[str], list[str]]:
     return errors, warnings
 
 
-def format_table(rows: list[dict[str, str]]) -> str:
+def format_table(
+    rows: list[dict[str, str]], scope: str, show_scope: bool = False
+) -> str:
+    config = scope_config(scope)
     if not rows:
         return "Inga poster."
     widths = {
         "id": max(len("ID"), *(len(row["id"]) for row in rows)),
         "category": max(len("Kategori"), *(len(row["category"]) for row in rows)),
-        "greek": max(len("Grekiska"), *(len(row["greek"]) for row in rows)),
+        "source": max(
+            len(config.source_label), *(len(row[config.source_column]) for row in rows)
+        ),
         "swedish": max(len("Svenska"), *(len(row["swedish"]) for row in rows)),
         "status": max(len("Status"), *(len(row["status"]) for row in rows)),
     }
+    scope_header = "Testamente  " if show_scope else ""
     lines = [
-        f"{'ID':<{widths['id']}}  {'Kategori':<{widths['category']}}  "
-        f"{'Grekiska':<{widths['greek']}}  {'Svenska':<{widths['swedish']}}  "
-        f"{'Status':<{widths['status']}}"
+        f"{scope_header}{'ID':<{widths['id']}}  "
+        f"{'Kategori':<{widths['category']}}  "
+        f"{config.source_label:<{widths['source']}}  "
+        f"{'Svenska':<{widths['swedish']}}  {'Status':<{widths['status']}}"
     ]
     for row in rows:
+        scope_value = f"{scope.upper():<12}" if show_scope else ""
         lines.append(
-            f"{row['id']:<{widths['id']}}  {row['category']:<{widths['category']}}  "
-            f"{row['greek']:<{widths['greek']}}  {row['swedish']:<{widths['swedish']}}  "
+            f"{scope_value}{row['id']:<{widths['id']}}  "
+            f"{row['category']:<{widths['category']}}  "
+            f"{row[config.source_column]:<{widths['source']}}  "
+            f"{row['swedish']:<{widths['swedish']}}  "
             f"{row['status']:<{widths['status']}}"
         )
     return "\n".join(lines)
@@ -175,6 +261,20 @@ SWEDISH_FORM_ENDINGS = ("erna", "arna", "orna", "en", "et", "na", "n", "t")
 def normalize_greek(value: str) -> str:
     value = unicodedata.normalize("NFD", value).lower().replace("ς", "σ")
     value = "".join(char for char in value if not unicodedata.combining(char))
+    value = re.sub(r"[^\w]+", " ", value, flags=re.UNICODE)
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def normalize_hebrew(value: str) -> str:
+    """Strip niqqud and te'amim and return an unpointed search form.
+
+    Final letter forms are kept distinct because they are distinct letters in
+    the source text. Maqqef and punctuation become word boundaries.
+    """
+    value = unicodedata.normalize("NFD", value).replace("\u05be", " ")
+    value = "".join(
+        char for char in value if not (0x0591 <= ord(char) <= 0x05C7)
+    )
     value = re.sub(r"[^\w]+", " ", value, flags=re.UNICODE)
     return re.sub(r"\s+", " ", value).strip()
 
@@ -217,44 +317,87 @@ def strongs_numbers(value: str) -> set[str]:
     }
 
 
+def source_forms(value: str) -> list[str]:
+    return [form.strip() for form in re.split(r"\s+/\s+|;", value) if form.strip()]
+
+
+def phrase_in_tokens(phrase: str, tokens: list[str]) -> bool:
+    parts = phrase.split()
+    if not parts:
+        return False
+    if len(parts) == 1:
+        return parts[0] in tokens
+    for index in range(len(tokens) - len(parts) + 1):
+        if tokens[index : index + len(parts)] == parts:
+            return True
+    return False
+
+
+def hebrew_chapter_tokens(
+    dataset, book_number: int, chapter: int
+) -> list[str]:
+    words = load_hebrew_words_chapter(dataset, book_number, chapter)
+    tokens: list[str] = []
+    for verse in sorted(words):
+        for _word_index, _kind, text, _note in words[verse]:
+            tokens.extend(normalize_hebrew(text).split())
+    return tokens
+
+
 def build_chapter_data(
     dataset,
     rows,
     book,
     chapter: int,
     show_all: bool,
+    scope: str,
 ) -> dict:
+    config = scope_config(scope)
     fsb_map = chapter_verse_map(book, chapter)
     fsb_text = " ".join(text for text in fsb_map.values()).lower()
-    morph = load_morph_chapter(dataset, book.number, chapter)
 
     chapter_strongs: set[str] = set()
     chapter_lemmas: set[str] = set()
-    for words in morph.values():
-        for _word, _function, lemma, strongs in words:
-            chapter_strongs.update(strongs_numbers(strongs))
-            if lemma:
-                chapter_lemmas.add(normalize_greek(lemma))
+    chapter_tokens: list[str] = []
+    if scope == "nt":
+        morph = load_morph_chapter(dataset, book.number, chapter)
+        for words in morph.values():
+            for _word, _function, lemma, strongs in words:
+                chapter_strongs.update(strongs_numbers(strongs))
+                if lemma:
+                    chapter_lemmas.add(normalize_greek(lemma))
+    else:
+        chapter_tokens = hebrew_chapter_tokens(dataset, book.number, chapter)
 
     entries = []
     for row in rows:
         if row["status"] == "deprecated":
             continue
+        source_value = row[config.source_column]
         if row["category"] == "style":
             present = False
             matched_by = None
-        elif row["strongs"].strip():
+        elif row["strongs"].strip() and chapter_strongs:
             wanted = strongs_numbers(row["strongs"])
             present = bool(wanted) and wanted.issubset(chapter_strongs)
             matched_by = "strongs"
-        elif row["greek"].strip():
-            wanted_lemmas = [
-                token for token in normalize_greek(row["greek"]).split() if token
-            ]
-            present = bool(wanted_lemmas) and all(
-                lemma in chapter_lemmas for lemma in wanted_lemmas
-            )
-            matched_by = "lemma"
+        elif source_value.strip():
+            if scope == "nt":
+                wanted_lemmas = [
+                    token for token in normalize_greek(source_value).split() if token
+                ]
+                present = bool(wanted_lemmas) and all(
+                    lemma in chapter_lemmas for lemma in wanted_lemmas
+                )
+                matched_by = "lemma"
+            else:
+                forms = [
+                    normalize_hebrew(form) for form in source_forms(source_value)
+                ]
+                present = any(
+                    phrase_in_tokens(form, chapter_tokens) for form in forms if form
+                )
+                matched_by = "hebrew-form"
         else:
             present = False
             matched_by = None
@@ -271,22 +414,27 @@ def build_chapter_data(
                 break
             if match == "stem":
                 swedish_match = "stem"
-        entries.append(
-            {
-                "id": row["id"],
-                "category": row["category"],
-                "greek": row["greek"],
-                "strongs": row["strongs"],
-                "swedish": row["swedish"],
-                "status": row["status"],
-                "present_in_greek": present,
-                "matched_by": matched_by,
-                "swedish_form_found": swedish_match != "none",
-                "swedish_match": swedish_match,
-            }
-        )
+        entry = {
+            "id": row["id"],
+            "category": row["category"],
+            config.source_column: source_value,
+            "strongs": row["strongs"],
+            "swedish": row["swedish"],
+            "status": row["status"],
+            "present_in_source": present,
+            "matched_by": matched_by,
+            "swedish_form_found": swedish_match != "none",
+            "swedish_match": swedish_match,
+        }
+        entry[
+            "present_in_greek" if scope == "nt" else "present_in_hebrew"
+        ] = present
+        entries.append(entry)
 
-    data = {
+    return {
+        "scope": scope,
+        "scope_label": config.label,
+        "source": config.source_column,
         "book": {
             "number": book.number,
             "swedish_name": book.swedish_name,
@@ -295,11 +443,12 @@ def build_chapter_data(
         "count": len(entries),
         "entries": entries,
     }
-    return data
 
 
 def render_chapter_text(data: dict) -> str:
-    lines = [f"{data['book']['swedish_name']} {data['chapter']}"]
+    scope = data["scope"]
+    config = scope_config(scope)
+    lines = [f"{data['book']['swedish_name']} {data['chapter']} – {config.label}"]
     lines.append(
         "  ✓ = vald svensk form finns i FSB-kapitlet (exakt eller enkel "
         "böjningsmatchning), – = ingen träff."
@@ -317,7 +466,7 @@ def render_chapter_text(data: dict) -> str:
             detail_parts.append("stam")
         detail = f" ({', '.join(detail_parts)})" if detail_parts else ""
         lines.append(
-            f"  {entry['id']:<20}  {entry['greek']:<18}  "
+            f"  {entry['id']:<20}  {entry[config.source_column]:<18}  "
             f"{entry['swedish']:<24}  {marker}{detail}"
         )
     if not data["entries"]:
@@ -326,15 +475,22 @@ def render_chapter_text(data: dict) -> str:
     return "\n".join(lines)
 
 
-def export_markdown(rows: list[dict[str, str]], output: Path) -> None:
+def export_markdown(
+    rows: list[dict[str, str]], output: Path, scope: str
+) -> None:
+    config = scope_config(scope)
+    try:
+        source_path = str(config.path.relative_to(ROOT))
+    except ValueError:
+        source_path = str(config.path)
     lines = [
-        "# Ordlista",
+        f"# {config.title}",
         "",
-        "**Genererad från `data/translation/glossary.tsv`.** Redigera inte den här",
-        "filen för hand. Ändra i TSV-filen och kör:",
+        f"**Genererad från `{source_path}`.** Redigera inte den",
+        "här filen för hand. Ändra i TSV-filen och kör:",
         "",
         "```sh",
-        "python3 scripts/glossary.py export",
+        f"python3 scripts/glossary.py export --scope {scope}",
         "```",
         "",
         f"Antal poster: {len(rows)}.",
@@ -346,12 +502,15 @@ def export_markdown(rows: list[dict[str, str]], output: Path) -> None:
             continue
         lines.append(f"## {CATEGORY_LABELS[category]}")
         lines.append("")
-        lines.append("| ID | Grekiska | Strong | Svenska | Status | Beslut | Referens |")
+        lines.append(
+            f"| ID | {config.source_label} | Strong | Svenska | Status | "
+            "Beslut | Referens |"
+        )
         lines.append("|---|---|---|---|---|---|---|")
         for row in sorted(group, key=lambda item: item["id"]):
             values = [
                 row["id"],
-                row["greek"],
+                row[config.source_column],
                 row["strongs"],
                 row["swedish"],
                 row["status"],
@@ -365,103 +524,186 @@ def export_markdown(rows: list[dict[str, str]], output: Path) -> None:
     output.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
 
-def save_and_export(rows: list[dict[str, str]]) -> tuple[bool, list[str], list[str]]:
-    errors, warnings = validate_rows(rows)
+def save_and_export(
+    rows: list[dict[str, str]], scope: str
+) -> tuple[bool, list[str], list[str]]:
+    errors, warnings = validate_rows(rows, scope)
     if errors:
         return False, errors, warnings
-    save_glossary(rows)
-    export_markdown(rows, DEFAULT_EXPORT)
+    save_glossary(rows, scope)
+    export_markdown(rows, scope_config(scope).export_path, scope)
     return True, [], warnings
+
+
+def all_rows(scope: str) -> list[tuple[str, list[dict[str, str]]]]:
+    return [(key, load_glossary(key)) for key in selected_scopes(scope)]
+
+
+def find_rows(
+    scope: str, entry_id: str
+) -> list[tuple[str, list[dict[str, str]], int]]:
+    matches: list[tuple[str, list[dict[str, str]], int]] = []
+    for key in selected_scopes(scope):
+        rows = load_glossary(key)
+        for index, row in enumerate(rows):
+            if row["id"] == entry_id:
+                matches.append((key, rows, index))
+    return matches
+
+
+def resolve_add_scope(args) -> str:
+    if args.scope == "all":
+        raise ValueError("--scope all kan inte användas med add; välj nt eller ot")
+    if args.scope:
+        return args.scope
+    if args.greek and not args.hebrew:
+        return "nt"
+    if args.hebrew and not args.greek:
+        return "ot"
+    raise ValueError("ange --scope nt eller --scope ot (eller rätt källformsflagga)")
+
+
+def add_scope_argument(
+    parser: argparse.ArgumentParser, default: str = "all"
+) -> None:
+    parser.add_argument(
+        "--scope",
+        choices=SCOPE_CHOICES,
+        default=default,
+        help="Nya testamentet (nt), Gamla testamentet (ot) eller båda (all)",
+    )
 
 
 def main() -> int:
     parser = JsonArgumentParser(
         tool="glossary",
-        description="Ordlista och termbas för FSB.",
-        epilog="Kanonisk fil: data/translation/glossary.tsv. JSON är standard.",
+        description="Ordlistor och termbaser för FSB, separerade per testamente.",
+        epilog=(
+            "Kanoniska filer: data/translation/glossary-nt.tsv och "
+            "data/translation/glossary-ot.tsv. JSON är standard."
+        ),
     )
     subparsers = parser.add_subparsers(dest="command")
 
-    validate_parser = subparsers.add_parser("validate", help="validera ordlistan")
+    validate_parser = subparsers.add_parser("validate", help="validera ordlistorna")
+    add_scope_argument(validate_parser)
     add_output_options(validate_parser)
 
     list_parser = subparsers.add_parser("list", help="lista poster")
+    add_scope_argument(list_parser)
     list_parser.add_argument("--category", choices=CATEGORIES)
     list_parser.add_argument("--status", choices=STATUSES)
     list_parser.add_argument(
-        "--search", help="sök i id, kategori, grekiska, strongs, svenska, beslut och referenser"
+        "--search",
+        help="sök i id, kategori, källform, strongs, svenska, beslut och referenser",
     )
     add_output_options(list_parser)
 
     show_parser = subparsers.add_parser("show", help="visa en post")
     show_parser.add_argument("id")
+    add_scope_argument(show_parser)
     add_output_options(show_parser)
 
     chapter_parser = subparsers.add_parser(
         "chapter",
         help="visa ordlisteposter som förekommer i ett kapitel",
     )
-    chapter_parser.add_argument("reference", help="t.ex. 'Rom 3'")
+    chapter_parser.add_argument("reference", help="t.ex. 'Rom 3' eller 'Gen 1'")
     chapter_parser.add_argument("chapter", nargs="?", type=int)
     chapter_parser.add_argument(
         "--all", action="store_true", help="visa även poster som inte matchar"
     )
+    add_scope_argument(chapter_parser, default="all")
     add_output_options(chapter_parser)
 
     add_parser = subparsers.add_parser("add", help="lägg till en post")
     add_parser.add_argument("--id", required=True)
     add_parser.add_argument("--category", required=True, choices=CATEGORIES)
-    add_parser.add_argument("--greek", default="")
+    add_parser.add_argument("--greek", default="", help="grekisk form (NT)")
+    add_parser.add_argument("--hebrew", default="", help="hebreisk form (GT)")
     add_parser.add_argument("--strongs", default="")
     add_parser.add_argument("--swedish", required=True)
     add_parser.add_argument("--status", choices=STATUSES, default="proposed")
     add_parser.add_argument("--decision", default="")
     add_parser.add_argument("--references", default="")
+    add_scope_argument(add_parser, default=None)
     add_output_options(add_parser)
 
     edit_parser = subparsers.add_parser("edit", help="ändra en post")
     edit_parser.add_argument("id")
     edit_parser.add_argument("--category", choices=CATEGORIES)
     edit_parser.add_argument("--greek")
+    edit_parser.add_argument("--hebrew")
     edit_parser.add_argument("--strongs")
     edit_parser.add_argument("--swedish")
     edit_parser.add_argument("--status", choices=STATUSES)
     edit_parser.add_argument("--decision")
     edit_parser.add_argument("--references")
+    add_scope_argument(edit_parser, default=None)
     add_output_options(edit_parser)
 
-    export_parser = subparsers.add_parser("export", help="skriv docs/GLOSSARY.md")
-    export_parser.add_argument("--output", type=Path, default=DEFAULT_EXPORT)
+    export_parser = subparsers.add_parser(
+        "export", help="skriv docs/GLOSSARY-NT.md och docs/GLOSSARY-OT.md"
+    )
+    export_parser.add_argument("--output", type=Path)
+    add_scope_argument(export_parser)
     add_output_options(export_parser)
 
     args = parser.parse_args()
 
     if args.command in ("add", "edit"):
-        _lock = acquire_file_lock(GLOSSARY_PATH)  # held until process exit
-
-    try:
-        rows = load_glossary()
-    except (OSError, ValueError) as exc:
-        return emit_failure("glossary", "data_error", str(exc))
-
-    errors, warnings = validate_rows(rows)
+        # The target file is not known until the scope has been resolved.
+        pass
 
     if args.command == "validate":
-        details = {"valid": not errors, "count": len(rows), "errors": errors, "warnings": warnings}
-        if errors:
+        details = {
+            "valid": True,
+            "count": 0,
+            "scopes": {},
+            "errors": [],
+            "warnings": [],
+        }
+        for key in selected_scopes(args.scope):
+            try:
+                rows = load_glossary(key)
+            except (OSError, ValueError) as exc:
+                return emit_failure("glossary", "data_error", str(exc))
+            errors, warnings = validate_rows(rows, key)
+            details["scopes"][key] = {
+                "count": len(rows),
+                "errors": errors,
+                "warnings": warnings,
+            }
+            details["count"] += len(rows)
+            details["errors"].extend(errors)
+            details["warnings"].extend(warnings)
+        details["valid"] = not details["errors"]
+        if details["errors"]:
             return emit_failure(
                 "glossary", "validation_failed", "ordlistan har fel", details
             )
         if args.format == "text":
-            for warning in warnings:
+            for warning in details["warnings"]:
                 print(f"Varning: {warning}")
-            print(f"Ordlistan är giltig: {len(rows)} poster.")
+            counts = ", ".join(
+                f"{key.upper()}: {value['count']}"
+                for key, value in details["scopes"].items()
+            )
+            print(f"Ordlistorna är giltiga: {details['count']} poster ({counts}).")
         else:
             print_json(success("glossary", details), pretty=args.pretty)
         return 0
 
     if args.command == "list":
-        selected = rows
+        selected = []
+        show_scope = len(selected_scopes(args.scope)) > 1
+        for key in selected_scopes(args.scope):
+            try:
+                rows = load_glossary(key)
+            except (OSError, ValueError) as exc:
+                return emit_failure("glossary", "data_error", str(exc))
+            for row in rows:
+                selected.append({**row, "scope": key})
         if args.category:
             selected = [row for row in selected if row["category"] == args.category]
         if args.status:
@@ -476,32 +718,61 @@ def main() -> int:
                     (
                         row["id"],
                         row["category"],
-                        row["greek"],
+                        row.get("greek", ""),
+                        row.get("hebrew", ""),
                         row["strongs"],
                         row["swedish"],
                         row["decision"],
                         row["references"],
+                        row["scope"],
                     )
                 ).lower()
             ]
         data = {"count": len(selected), "entries": selected}
         if args.format == "text":
-            print(format_table(selected))
+            if show_scope:
+                for key in selected_scopes(args.scope):
+                    scoped = [row for row in selected if row["scope"] == key]
+                    if not scoped:
+                        continue
+                    print(f"\n{SCOPE_CONFIG[key].label}:")
+                    print(
+                        format_table(
+                            scoped, key, show_scope=False
+                        )
+                    )
+            else:
+                print(format_table(selected, args.scope))
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0
 
     if args.command == "show":
-        matches = [row for row in rows if row["id"] == args.id]
+        matches = find_rows(args.scope, args.id)
         if not matches:
             return emit_failure(
                 "glossary", "not_found", f"ingen ordlistepost med id {args.id!r}"
             )
+        if len(matches) > 1:
+            return emit_failure(
+                "glossary",
+                "ambiguous_id",
+                f"id {args.id!r} finns i flera testamenten; ange --scope",
+                {"scopes": [key for key, _rows, _index in matches]},
+            )
+        key, rows, index = matches[0]
+        row = rows[index]
         if args.format == "text":
-            for key, value in matches[0].items():
-                print(f"{key}: {value}")
+            print(f"scope: {key}")
+            for column in SCOPE_CONFIG[key].columns:
+                print(f"{column}: {row[column]}")
         else:
-            print_json(success("glossary", {"entry": matches[0]}), pretty=args.pretty)
+            print_json(
+                success(
+                    "glossary", {"scope": key, "entry": row}
+                ),
+                pretty=args.pretty,
+            )
         return 0
 
     if args.command == "chapter":
@@ -521,12 +792,24 @@ def main() -> int:
                 f"{book.swedish_name} har inget kapitel {chapter}",
                 {"available_chapters": sorted(book.chapters)},
             )
+        inferred = testament_scope(book.number)
+        if args.scope != "all" and args.scope != inferred:
+            return emit_failure(
+                "glossary",
+                "scope_mismatch",
+                f"{book.swedish_name} tillhör inte scope {args.scope}",
+            )
+        try:
+            rows = load_glossary(inferred)
+        except (OSError, ValueError) as exc:
+            return emit_failure("glossary", "data_error", str(exc))
         data = build_chapter_data(
             dataset,
             rows,
             book,
             chapter,
             args.all,
+            inferred,
         )
         if args.format == "text":
             print(render_chapter_text(data))
@@ -535,22 +818,39 @@ def main() -> int:
         return 0
 
     if args.command == "add":
+        try:
+            key = resolve_add_scope(args)
+            config = scope_config(key)
+            rows = load_glossary(key)
+        except (OSError, ValueError) as exc:
+            return emit_failure("glossary", "data_error", str(exc))
+        if key == "nt" and args.hebrew:
+            return emit_failure(
+                "glossary", "scope_mismatch", "--hebrew kan inte användas för NT"
+            )
+        if key == "ot" and args.greek:
+            return emit_failure(
+                "glossary", "scope_mismatch", "--greek kan inte användas för GT"
+            )
         if any(row["id"] == args.id for row in rows):
             return emit_failure(
-                "glossary", "duplicate_id", f"id {args.id!r} finns redan"
+                "glossary", "duplicate_id", f"id {args.id!r} finns redan i {key}"
             )
         row = {
             "id": args.id,
             "category": args.category,
-            "greek": args.greek,
+            config.source_column: (
+                args.greek if key == "nt" else args.hebrew
+            ),
             "strongs": args.strongs,
             "swedish": args.swedish,
             "status": args.status,
             "decision": args.decision,
             "references": args.references,
         }
+        _lock = acquire_file_lock(config.path)  # held until process exit
         candidate = rows + [row]
-        ok, errors, warnings = save_and_export(candidate)
+        ok, errors, warnings = save_and_export(candidate, key)
         if not ok:
             return emit_failure(
                 "glossary",
@@ -559,28 +859,44 @@ def main() -> int:
                 {"errors": errors, "warnings": warnings},
             )
         data = {
+            "scope": key,
             "entry": row,
             "count": len(candidate),
-            "markdown_output": str(DEFAULT_EXPORT.relative_to(ROOT)),
+            "markdown_output": str(config.export_path.relative_to(ROOT)),
         }
         if args.format == "text":
-            print(f"Lade till {args.id}.")
+            print(f"Lade till {args.id} ({key.upper()}).")
             print(f"Uppdaterade {data['markdown_output']} automatiskt.")
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0
 
     if args.command == "edit":
-        matches = [index for index, row in enumerate(rows) if row["id"] == args.id]
+        matches = find_rows(args.scope or "all", args.id)
         if not matches:
             return emit_failure(
                 "glossary", "not_found", f"ingen ordlistepost med id {args.id!r}"
             )
-        index = matches[0]
+        if len(matches) > 1:
+            return emit_failure(
+                "glossary",
+                "ambiguous_id",
+                f"id {args.id!r} finns i flera testamenten; ange --scope",
+                {"scopes": [key for key, _rows, _index in matches]},
+            )
+        key, rows, index = matches[0]
+        config = scope_config(key)
+        if key == "nt" and args.hebrew is not None:
+            return emit_failure(
+                "glossary", "scope_mismatch", "--hebrew kan inte användas för NT"
+            )
+        if key == "ot" and args.greek is not None:
+            return emit_failure(
+                "glossary", "scope_mismatch", "--greek kan inte användas för GT"
+            )
         changed = False
         for field in (
             "category",
-            "greek",
             "strongs",
             "swedish",
             "status",
@@ -591,9 +907,14 @@ def main() -> int:
             if value is not None:
                 rows[index][field] = value
                 changed = True
+        source_value = args.greek if key == "nt" else args.hebrew
+        if source_value is not None:
+            rows[index][config.source_column] = source_value
+            changed = True
         if not changed:
             return emit_failure("glossary", "no_changes", "inga ändringar angavs")
-        ok, errors, warnings = save_and_export(rows)
+        _lock = acquire_file_lock(config.path)  # held until process exit
+        ok, errors, warnings = save_and_export(rows, key)
         if not ok:
             return emit_failure(
                 "glossary",
@@ -602,22 +923,48 @@ def main() -> int:
                 {"errors": errors, "warnings": warnings},
             )
         data = {
+            "scope": key,
             "entry": rows[index],
             "count": len(rows),
-            "markdown_output": str(DEFAULT_EXPORT.relative_to(ROOT)),
+            "markdown_output": str(config.export_path.relative_to(ROOT)),
         }
         if args.format == "text":
-            print(f"Uppdaterade {args.id}.")
+            print(f"Uppdaterade {args.id} ({key.upper()}).")
             print(f"Uppdaterade {data['markdown_output']} automatiskt.")
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0
 
     if args.command == "export":
-        export_markdown(rows, args.output)
-        data = {"output": str(args.output), "count": len(rows)}
+        keys = selected_scopes(args.scope)
+        if args.output and len(keys) > 1:
+            return emit_failure(
+                "glossary",
+                "usage_error",
+                "--output kan bara användas med ett testamente i taget",
+            )
+        exports = []
+        try:
+            for key in keys:
+                config = scope_config(key)
+                rows = load_glossary(key)
+                output = args.output or config.export_path
+                export_markdown(rows, output, key)
+                exports.append(
+                    {
+                        "scope": key,
+                        "output": str(output.relative_to(ROOT))
+                        if output.is_relative_to(ROOT)
+                        else str(output),
+                        "count": len(rows),
+                    }
+                )
+        except (OSError, ValueError) as exc:
+            return emit_failure("glossary", "data_error", str(exc))
+        data = {"exports": exports, "count": sum(item["count"] for item in exports)}
         if args.format == "text":
-            print(f"Skrev {args.output.relative_to(ROOT)}")
+            for item in exports:
+                print(f"Skrev {item['output']} ({item['count']} poster).")
         else:
             print_json(success("glossary", data), pretty=args.pretty)
         return 0

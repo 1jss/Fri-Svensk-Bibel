@@ -122,7 +122,8 @@ def validate_rows(
         if "\t" in row["text"] or "\n" in row["text"]:
             errors.append(f"{prefix}: text får inte innehålla tabb eller radbrytning")
         if row["type"] == "variant" and not row["reading"].strip():
-            warnings.append(f"{prefix}: variantnot saknar grekisk läsning")
+            language = "hebreisk" if book_number <= 39 else "grekisk"
+            warnings.append(f"{prefix}: variantnot saknar {language} läsning")
         if row["type"] in SOURCE_REQUIRED_TYPES and not row["source"].strip():
             warnings.append(f"{prefix}: källa saknas för {row['type']}-not")
 

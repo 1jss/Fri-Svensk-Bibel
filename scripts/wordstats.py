@@ -2,10 +2,11 @@
 """Vocabulary statistics for the FSB translation.
 
 The tool counts unique words, frequency percentiles and text coverage in the
-canonical FSB text and compares the result with the baseline: ``FSB.xml`` as it
-was immediately before the Greek-first revision began. The baseline revision
-is recorded in ``data/translation/baseline.json`` and read from git, so the
-comparison never depends on a hand-maintained copy of the text.
+canonical FSB text and compares the result with a baseline read from git, so
+the comparison never depends on a hand-maintained copy of the text. The New
+Testament baseline is recorded in ``data/translation/baseline.json`` and the
+Old Testament baseline in ``data/translation/baseline-ot.json``. With
+``--scope ot`` the OT baseline is used.
 
 Machine interface (default): JSON on stdout. Human interface:
 ``--format text``.
@@ -38,20 +39,21 @@ from pathlib import Path
 
 from biblelib import (
     FSB_PATH,
-    NT_FIRST,
-    NT_LAST,
     ROOT,
     STATUS_LABELS,
     chapter_state,
+    is_old_testament,
     load_dataset,
     load_notes,
     load_status,
     resolve_book,
     split_reference,
+    testament_chapters,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
 
 BASELINE_CONFIG_PATH = ROOT / "data" / "translation" / "baseline.json"
+BASELINE_OT_CONFIG_PATH = ROOT / "data" / "translation" / "baseline-ot.json"
 DEFAULT_BASELINE_PATH = "data/bibles/FSB.xml"
 WORD_RE = re.compile(r"[a-zåäöáéíóúü]+")
 COVERAGE_PERCENTAGES = (10, 20, 30, 40, 50, 60, 70, 80, 90, 95, 99, 99.9)
@@ -194,17 +196,15 @@ def parse_fsb_file(path: Path, label: str | None = None) -> Corpus:
     return parse_fsb_text(text, label or str(path), str(path))
 
 
-def load_baseline_config() -> dict:
-    if not BASELINE_CONFIG_PATH.exists():
-        raise ValueError(
-            f"baslinjekonfigurationen {BASELINE_CONFIG_PATH} finns inte"
-        )
+def load_baseline_config(path: Path = BASELINE_CONFIG_PATH) -> dict:
+    if not path.exists():
+        raise ValueError(f"baslinjekonfigurationen {path} finns inte")
     try:
-        data = json.loads(BASELINE_CONFIG_PATH.read_text(encoding="utf-8"))
+        data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
-        raise ValueError(f"kunde inte läsa {BASELINE_CONFIG_PATH}: {exc}") from exc
+        raise ValueError(f"kunde inte läsa {path}: {exc}") from exc
     if not isinstance(data, dict) or not data.get("revision"):
-        raise ValueError(f"{BASELINE_CONFIG_PATH} saknar fältet revision")
+        raise ValueError(f"{path} saknar fältet revision")
     return data
 
 
@@ -237,7 +237,12 @@ def load_corpora(args: argparse.Namespace) -> tuple[Corpus, Corpus, dict]:
         }
         return current, baseline, metadata
 
-    config = load_baseline_config()
+    config_path = (
+        BASELINE_OT_CONFIG_PATH
+        if getattr(args, "scope", None) == "ot"
+        else BASELINE_CONFIG_PATH
+    )
+    config = load_baseline_config(config_path)
     revision = getattr(args, "baseline_rev", None) or config["revision"]
     path = config.get("path", DEFAULT_BASELINE_PATH)
     text = git_show(revision, path)
@@ -256,18 +261,30 @@ def load_corpora(args: argparse.Namespace) -> tuple[Corpus, Corpus, dict]:
     return current, baseline, metadata
 
 
+def in_scope(book_number: int, scope: str) -> bool:
+    if scope == "all":
+        return True
+    if scope == "ot":
+        return is_old_testament(book_number)
+    return not is_old_testament(book_number)
+
+
 def scoped_counts(corpus: Corpus, scope: str) -> Counter[str]:
     if scope == "all":
         return corpus.counts
     counts: Counter[str] = Counter()
     for (book_number, _chapter), chapter_counts in corpus.chapters.items():
-        if NT_FIRST <= book_number <= NT_LAST:
+        if in_scope(book_number, scope):
             counts.update(chapter_counts)
     return counts
 
 
 def scope_label(scope: str) -> str:
-    return "hela bibeln" if scope == "all" else "Nya testamentet"
+    return {
+        "all": "hela bibeln",
+        "nt": "Nya testamentet",
+        "ot": "Gamla testamentet",
+    }[scope]
 
 
 def rank_and_percentile_maps(counts: Counter[str]) -> tuple[dict[int, int], dict[int, float]]:
@@ -849,7 +866,7 @@ def render_chapter(data: dict) -> str:
 def render_chapters(data: dict) -> str:
     meta = data["baseline"]
     lines = [
-        "Kapitelöversikt – ordstatistik mot baslinjen",
+        f"Kapitelöversikt – ordstatistik mot baslinjen ({data['scope_label']})",
         f"  Baslinje: {meta.get('label', 'okänd')} "
         f"({meta.get('revision') or meta.get('path', '')}"
         f"{', ' + meta['commit_date'] if meta.get('commit_date') else ''})",
@@ -899,12 +916,13 @@ def build_chapters(
     status_filter: str,
     include_all: bool,
     changed_only: bool,
+    scope: str = "nt",
 ) -> dict:
     status_data = load_status()
     notes_rows = load_notes()
     rows = []
     for book, chapter in sorted(
-        ((book, chapter) for book, chapter in _nt_chapters(dataset)),
+        ((book, chapter) for book, chapter in testament_chapters(dataset, scope)),
         key=lambda pair: (pair[0].number, pair[1]),
     ):
         if book_filter is not None and book.number != book_filter.number:
@@ -913,7 +931,7 @@ def build_chapters(
             dataset, status_data, book.number, chapter, notes_rows=notes_rows
         )
         if status_filter == "started":
-            if status == "not_started":
+            if status == "not_started" and not include_all:
                 continue
         elif status_filter != "all":
             if status != status_filter:
@@ -960,6 +978,8 @@ def build_chapters(
         )
     return {
         "baseline": metadata,
+        "scope": scope,
+        "scope_label": scope_label(scope),
         "filters": {
             "book": book_filter.swedish_name if book_filter else None,
             "status": status_filter,
@@ -989,7 +1009,7 @@ def build_watch(
             continue
         references = []
         for (book_number, chapter), chapter_counts in current.chapters.items():
-            if scope == "nt" and not (NT_FIRST <= book_number <= NT_LAST):
+            if not in_scope(book_number, scope):
                 continue
             count = chapter_counts.get(word, 0)
             if count:
@@ -1074,18 +1094,9 @@ def render_watch(data: dict) -> str:
         lines.append(f"  {item['word']}: {references}")
     lines.append("")
     lines.append(
-        "  Listan är ett underlag. Byt bara när grekiskan och språkguiden stöder det."
+        "  Listan är ett underlag. Byt bara när grundtexten och språkguiden stöder det."
     )
     return "\n".join(lines)
-
-
-def _nt_chapters(dataset):
-    for number in sorted(dataset.books):
-        if number < NT_FIRST or number > NT_LAST:
-            continue
-        book = dataset.books[number]
-        for chapter in sorted(book.chapters):
-            yield book, chapter
 
 
 def add_baseline_options(parser: argparse.ArgumentParser) -> None:
@@ -1100,12 +1111,17 @@ def add_baseline_options(parser: argparse.ArgumentParser) -> None:
     )
 
 
-def add_scope_option(parser: argparse.ArgumentParser) -> None:
+def add_scope_option(
+    parser: argparse.ArgumentParser, default: str = "all"
+) -> None:
     parser.add_argument(
         "--scope",
-        choices=("all", "nt"),
-        default="all",
-        help="räkna på hela bibeln (all) eller bara Nya testamentet (nt)",
+        choices=("all", "nt", "ot"),
+        default=default,
+        help=(
+            "räkna på hela bibeln (all), Nya testamentet (nt) eller Gamla "
+            "testamentet (ot)"
+        ),
     )
 
 
@@ -1114,8 +1130,9 @@ def main() -> int:
         tool="wordstats",
         description="Ordstatistik och jämförelse mot FSB-baslinjen.",
         epilog=(
-            "Baslinjen är FSB.xml omedelbart före den grekiska revisionen. "
-            "Revisionen anges i data/translation/baseline.json."
+            "Baslinjerna är FSB.xml före NT-revisionen respektive GT-arbetets "
+            "början. Revisionerna anges i data/translation/baseline.json och "
+            "data/translation/baseline-ot.json."
         ),
     )
     subparsers = parser.add_subparsers(dest="command")
@@ -1197,9 +1214,10 @@ def main() -> int:
     add_output_options(chapter_parser)
 
     chapters_parser = subparsers.add_parser(
-        "chapters", help="kapitelöversikt för Nya testamentet"
+        "chapters", help="kapitelöversikt per testamente eller bok"
     )
     add_baseline_options(chapters_parser)
+    add_scope_option(chapters_parser, default="nt")
     chapters_parser.add_argument("--book", help="begränsa till en bok, t.ex. 'Matteus'")
     chapters_parser.add_argument(
         "--status",
@@ -1313,11 +1331,12 @@ def main() -> int:
                     f"{book.swedish_name} har inget kapitel {chapter}",
                     {"available_chapters": sorted(book.chapters)},
                 )
-            if args.scope == "nt" and not (NT_FIRST <= book.number <= NT_LAST):
+            if args.scope != "all" and not in_scope(book.number, args.scope):
                 return emit_failure(
                     "wordstats",
                     "invalid_argument",
-                    "--scope nt kan bara användas för nytestamentliga kapitel",
+                    f"--scope {args.scope} kan inte användas för "
+                    f"{book.swedish_name}",
                 )
             data = build_chapter(
                 current,
@@ -1346,11 +1365,14 @@ def main() -> int:
                     book_filter = resolve_book(dataset, args.book)
                 except ValueError as exc:
                     return emit_failure("wordstats", "invalid_reference", str(exc))
-                if not (NT_FIRST <= book_filter.number <= NT_LAST):
+                if args.scope != "all" and not in_scope(
+                    book_filter.number, args.scope
+                ):
                     return emit_failure(
                         "wordstats",
                         "invalid_argument",
-                        f"{book_filter.swedish_name} är inte en nytestamentlig bok",
+                        f"{book_filter.swedish_name} ingår inte i scope "
+                        f"{args.scope}",
                     )
             data = build_chapters(
                 current,
@@ -1361,6 +1383,7 @@ def main() -> int:
                 status_filter,
                 include_all,
                 args.changed_only,
+                args.scope,
             )
             if args.format == "text":
                 print(render_chapters(data))

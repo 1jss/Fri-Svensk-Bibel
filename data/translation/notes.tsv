@@ -11,7 +11,7 @@ n40-010-012-01	40	10	12	comment	hälsa dem som bor där	Grundtexten säger ordag
 n40-011-012-01	40	11	12	comment	utsätts himmelriket för våld	Grundtextens βιάζεται kan förstås antingen som ’utsätts för våld’ eller som ’tränger sig fram med kraft’. Här återges det som ’utsätts för våld’.	Nestle 1904		proposed
 n40-011-019-01	40	11	19	variant	gärningar	Nestle 1904 har ἀπὸ τῶν ἔργων αὐτῆς, ’genom sina gärningar’. En del handskrifter har τέκνων, ’barn’, vilket ligger bakom formuleringen ’genom sina barn’.	Nestle 1904	τέκνων	proposed
 n40-012-022-01	40	12	22	comment	stum	Grundtextens κωφός kan betyda både ’döv’ och ’stum’. Här återges det som ’stum’ eftersom healingen beskrivs som att mannen började tala.	Nestle 1904		proposed
-n40-012-027-01	40	12	27	comment	era söner	Grundtexten säger ordagrant ’era söner’. Uttrycket kan avse era egna anhängare eller era egna utdrivare av onda andar.	Nestle 1904		proposed
+n40-012-027-01	40	12	27	comment	era söner	Grundtexten säger ordagrant ’era söner’. Uttrycket kan avse era egna anhängare eller era egna utdrivare av demoner.	Nestle 1904		proposed
 n40-013-052-01	40	13	52	comment	har blivit lärjunge för himmelriket	Grundtextens μαθητευθεὶς τῇ βασιλείᾳ kan förstås som ’har blivit lärjunge för himmelriket’ eller ’har undervisats om himmelriket’.	Nestle 1904		proposed
 n40-014-033-01	40	14	33	comment	Guds Son	Grundtexten har 'Guds Son' utan bestämd artikel; det kan också förstås som 'en son till Gud'.	Nestle 1904		proposed
 n40-015-005-01	40	15	5	culture	en gåva	En gåva (δῶρον) kunde vara något som helgades åt Gud och därför inte längre ansågs tillgängligt för föräldrarna. Jämför Mark 7:11, där ordet förklaras som ’korban’.	Mark 7:11		proposed
@@ -94,7 +94,7 @@ n42-007-041-01	42	7	41	coin	femhundra denarer	En denar motsvarade ungefär en da
 n42-007-050-01	42	7	50	comment	räddat dig	Grundtextens σῴζω kan betyda både ’rädda’ och ’frälsa’.	Nestle 1904		proposed
 n42-008-026-01	42	8	26	variant	gerasenernas	Vissa handskrifter har ’gergesenernas’ eller ’gadarenernas’ i stället för ’gerasenernas’.	Nestle 1904	Γεργεσηνῶν / Γαδαρηνῶν	proposed
 n42-008-030-01	42	8	30	culture	Legion	Legion var en romersk militärenhet på flera tusen soldater. Namnet antyder att det var mycket många andar.			proposed
-n42-008-031-01	42	8	31	culture	avgrunden	Avgrunden är i judisk föreställning de dödas och de onda andarnas tillhåll.			proposed
+n42-008-031-01	42	8	31	culture	avgrunden	Avgrunden är i judisk föreställning de dödas och demonernas tillhåll.			proposed
 n42-008-043-01	42	8	43	variant	blödningar	Vissa handskrifter tillägger att kvinnan hade lagt ut allt hon ägde på läkare.	Nestle 1904	ἥτις ἰατροῖς προσαναλώσασα ὅλον τὸν βίον οὐκ ἴσχυσεν ἀπ’ οὐδενὸς θεραπευθῆναι	proposed
 n42-009-031-01	42	9	31	wordplay	uttåg	Grekiskans ἔξοδος betyder ’utgång’ eller ’uttåg’ och för tanken till Israels uttåg ur Egypten.	Nestle 1904	ἔξοδος	proposed
 n42-009-035-01	42	9	35	variant	utvalde	Vissa handskrifter har ’den älskade’ i stället för ’den utvalde’.	Nestle 1904	ὁ ἀγαπητός	proposed
@@ -270,3 +270,4 @@ n66-021-017-01	66	21	17	measure	etthundrafyrtiofyra alnar	En aln (πῆχυς) v
 n58-002-011-01	58	2	11	comment	samma ursprung	Grundtextens ord för ”av en” (ἐξ ἑνός) kan syfta på en och samme Far eller på ett och samma ursprung.	Nestle 1904		proposed
 n58-005-007-01	58	5	7	comment	sin gudsfruktan	Grundtextens εὐλάβεια kan också förstås som 'rädsla', alltså: 'och blev bönhörd och räddad ur sin rädsla'.	Nestle 1904		proposed
 n58-009-016-01	58	9	16	comment	testamente	Samma grekiska ord (διαθήκη) kan betyda både ”förbund” och ”testamente”. I vers 16–17 återges det som ”testamente” för att bevara ordleken om den som upprättar ett testamente och måste dö.	Nestle 1904		proposed
+n40-016-023-01	40	16	23	comment	Gå bakom mig	Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.	Nestle 1904		proposed

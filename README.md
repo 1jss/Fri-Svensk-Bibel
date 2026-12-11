@@ -8,7 +8,7 @@ användas, ändras och spridas utan attributionskrav.
 - `data/bibles/FSB.xml` – kanonisk FSB-text, 66 böcker och 31 168 verser.
 - `data/greek/` – Nestle 1904, ordnivå och versnivå.
 - `data/hebrew/` – UXLC (Leningradcodex), ordnivå och versnivå.
-- `data/translation/` – status, ordlista och noter.
+- `data/translation/` – status, ordlistor för NT och GT samt noter.
 - `archive/` – historik och äldre verktyg. Inte aktivt arbetsmaterial.
 
 ## Snabbstart
@@ -17,8 +17,9 @@ Läs ett kapitel och kontrollera projektet:
 
 ```sh
 python3 scripts/chapter.py "Matt 1"
-python3 scripts/chapter.py "Ps 1" --hebrew
+python3 scripts/chapter.py "Gen 1" --words
 python3 scripts/wordstats.py chapter "Matt 1" --format text
+python3 scripts/wordstats.py chapter "Gen 1" --format text
 python3 scripts/validate.py --json
 ```
 
@@ -55,7 +56,10 @@ filerna.
   översättning.
 - [`docs/NOTES_POLICY.md`](docs/NOTES_POLICY.md) – noter, kommentarer och
   textvarianter.
-- [`docs/GLOSSARY.md`](docs/GLOSSARY.md) – genererad ordlista.
+- [`docs/GLOSSARY-NT.md`](docs/GLOSSARY-NT.md) – genererad ordlista för NT.
+- [`docs/GLOSSARY-OT.md`](docs/GLOSSARY-OT.md) – genererad ordlista för GT.
+- [`docs/TRANSLATION_GUIDE_OT.md`](docs/TRANSLATION_GUIDE_OT.md) – principer
+  för GT-översättningen.
 - [`data/translation/README.md`](data/translation/README.md) – datafilerna.
 - [`data/greek/README.md`](data/greek/README.md) – källa och format för
   Nestle 1904.

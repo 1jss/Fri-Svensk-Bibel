@@ -52,7 +52,8 @@ id	book	chapter	verse	type	anchor	text	source	reading	status
 
 - `id`: stabilt, `n40-001-001-01`.
 - `anchor`: valfritt exakt svenskt ord eller fras i versen. Tomt = hela versen.
-- `reading`: grekisk variantläsning för `variant`.
+- `reading`: grundtextens variantläsning för `variant` (grekisk i NT,
+  hebreisk eller arameisk i GT).
 - `status`: `proposed`, `approved` eller `deprecated`.
 
 ## XML-format
@@ -81,6 +82,8 @@ redigering.
 ## Varianter
 
 - Nestle 1904:s `[...]` och `[[...]]` behålls i den grekiska filen.
+- UXLC:s ketiv/qere och transkriptionsnoter behålls i de hebreiska filerna.
+  Löptexten använder qere där en sådan finns.
 - Viktiga varianter får en `variant`-not med `reading`.
 - Mark 16:99 är ett specialblock och blir inte en vanlig FSB-vers. Hanteras
   som not vid Mark 16:20 om den behöver förklaras.

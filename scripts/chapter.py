@@ -2,15 +2,19 @@
 """Read one Bible chapter with the original-language text, FSB and notes.
 
 The New Testament uses Nestle 1904. The Old Testament uses the Unicode/XML
-Leningrad Codex (UXLC); pass ``--hebrew`` to include it. Output format is
-``text`` when stdout is a terminal and ``json`` when stdout is piped or
-redirected. Use ``--format text`` or ``--format json`` to force a format. JSON
-output is always valid, machine-readable JSON on stdout.
+Leningrad Codex (UXLC). Hebrew is included automatically for Old Testament
+chapters; ``--hebrew`` is kept for explicit requests. ``--morph`` shows Greek
+morphology for the New Testament, and ``--words`` shows UXLC word-level data
+for the Old Testament. Output format is ``text`` when stdout is a terminal and
+``json`` when stdout is piped or redirected. Use ``--format text`` or
+``--format json`` to force a format. JSON output is always valid,
+machine-readable JSON on stdout.
 
 Examples:
     python3 scripts/chapter.py "Matt 1"
     python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
-    python3 scripts/chapter.py "Ps 1" --hebrew
+    python3 scripts/chapter.py "Ps 1"
+    python3 scripts/chapter.py "Gen 1" --words
     python3 scripts/chapter.py "Matt 1" --format text
     python3 scripts/chapter.py "Matt 1" --xml
     python3 scripts/chapter.py "Matt 1" --format json | python3 -m json.tool
@@ -32,13 +36,17 @@ from biblelib import (
     chapter_hashes,
     chapter_state,
     chapter_verse_map,
+    is_old_testament,
     load_dataset,
+    load_hebrew_words_chapter,
     load_morph_chapter,
     load_notes,
     load_status,
     notes_for_chapter,
     raw_chapter_xml,
     resolve_book,
+    source_hash_key,
+    source_label,
     split_reference,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
@@ -111,8 +119,10 @@ def build_payload(
     greek_map: dict[int, str],
     hebrew_map: dict[int, str],
     morph: dict[int, list[tuple[str, str, str, str]]],
+    hebrew_words: dict[int, list[tuple[int, str, str, str]]],
     include_morph: bool,
     include_hebrew: bool,
+    include_words: bool,
     notes_rows: list[dict[str, str]],
     warnings: list[str],
 ) -> dict:
@@ -128,9 +138,11 @@ def build_payload(
     for row in notes_for_chapter(notes_rows, book.number, chapter):
         notes_by_verse.setdefault(int(row["verse"]), []).append(note_payload(row))
 
-    fsb_hash, greek_hash, notes_digest = chapter_hashes(
+    fsb_hash, source_hash, notes_digest = chapter_hashes(
         dataset, book.number, chapter, notes_rows=notes_rows
     )
+    old_testament = is_old_testament(book.number)
+    source = "hebrew" if old_testament else "greek"
 
     verses = []
     for verse in verse_numbers:
@@ -159,6 +171,16 @@ def build_payload(
                 }
                 for text, function, lemma, strongs in morph.get(verse, [])
             ]
+        if include_words:
+            item["hebrew_words"] = [
+                {
+                    "word_index": word_index,
+                    "kind": kind,
+                    "text": text,
+                    "note": note,
+                }
+                for word_index, kind, text, note in hebrew_words.get(verse, [])
+            ]
         verses.append(item)
 
     data = {
@@ -169,10 +191,16 @@ def build_payload(
         },
         "chapter": chapter,
         "status": state,
+        "source": {
+            "language": source,
+            "label": source_label(book.number),
+            "sha256": source_hash,
+        },
         "verses": verses,
         "hashes": {
             "fsb_sha256": fsb_hash,
-            "greek_sha256": greek_hash,
+            "source_sha256": source_hash,
+            source_hash_key(book.number): source_hash,
             "notes_sha256": notes_digest,
         },
     }
@@ -197,19 +225,19 @@ def render_text(data: dict) -> str:
             "självkontrollerat igen när texten är kontrollerad."
         )
 
+    source = data.get("source", {})
     for item in data["verses"]:
         verse = item["verse"]
         lines.append("")
         lines.append(f"{chapter}:{verse}")
-        if item["greek"] is None:
-            if item.get("hebrew") is None:
-                lines.append(
-                    text_block("GR", "– (saknas i Nestle 1904)", width)
-                )
-        else:
+        if item["greek"] is not None:
             lines.append(text_block("GR", item["greek"], width))
+        elif item.get("hebrew") is None and source.get("language") != "hebrew":
+            lines.append(text_block("GR", "– (saknas i Nestle 1904)", width))
         if item.get("hebrew") is not None:
             lines.append(text_block("HB", item["hebrew"], width))
+        elif source.get("language") == "hebrew":
+            lines.append(text_block("HB", "– (saknas i UXLC)", width))
         if item["fsb"] is None:
             fsb_display = "– (saknas i FSB)"
         elif item["fsb_empty"]:
@@ -235,6 +263,19 @@ def render_text(data: dict) -> str:
                     subsequent_indent="         ",
                 )
             )
+        for word in item.get("hebrew_words", []):
+            detail = (
+                f"{word['word_index']:>3} {word['kind']}  {word['text']}"
+                + (f"  [{word['note']}]" if word["note"] else "")
+            )
+            lines.append(
+                textwrap.fill(
+                    detail,
+                    width=width,
+                    initial_indent="       · ",
+                    subsequent_indent="         ",
+                )
+            )
     return "\n".join(lines)
 
 
@@ -245,8 +286,9 @@ def main() -> int:
         epilog=(
             "Standard: text när stdout är en terminal, annars JSON (lämpat för "
             "piping). Använd --format text eller --format json för att tvinga "
-            "fram ett format. NT använder Nestle 1904; GT använder UXLC med "
-            "--hebrew. Exempel: python3 scripts/chapter.py 'Ps 1' --hebrew"
+            "fram ett format. NT använder Nestle 1904. GT använder UXLC, som "
+            "visas automatiskt; --words ger ordnivå. Exempel: "
+            "python3 scripts/chapter.py 'Gen 1' --words"
         ),
     )
     parser.add_argument(
@@ -267,12 +309,17 @@ def main() -> int:
     parser.add_argument(
         "--morph",
         action="store_true",
-        help="inkludera ord-för-ord-morfologi",
+        help="inkludera grekisk ord-för-ord-morfologi (NT)",
+    )
+    parser.add_argument(
+        "--words",
+        action="store_true",
+        help="inkludera UXLC:s ordnivå med ketiv/qere (GT)",
     )
     parser.add_argument(
         "--hebrew",
         action="store_true",
-        help="inkludera hebreisk grundtext (UXLC) för Gamla testamentet",
+        help="begär hebreisk grundtext (UXLC); visas automatiskt för GT",
     )
     parser.add_argument(
         "--xml",
@@ -302,12 +349,27 @@ def main() -> int:
             {"available_chapters": available},
         )
 
+    old_testament = is_old_testament(book.number)
+    if args.morph and old_testament:
+        return emit_failure(
+            "chapter",
+            "usage_error",
+            "GT har ingen grekisk morfologi; använd --words för UXLC:s ordnivå",
+        )
+    if args.words and not old_testament:
+        return emit_failure(
+            "chapter",
+            "usage_error",
+            "--words är bara tillgängligt för Gamla testamentet",
+        )
+
     if args.xml:
-        if args.verses or args.morph or args.hebrew:
+        if args.verses or args.morph or args.words or args.hebrew:
             return emit_failure(
                 "chapter",
                 "usage_error",
-                "--xml kan inte kombineras med --verses, --morph eller --hebrew",
+                "--xml kan inte kombineras med --verses, --morph, --words "
+                "eller --hebrew",
             )
         try:
             print(raw_chapter_xml(book.number, chapter))
@@ -315,11 +377,12 @@ def main() -> int:
             return emit_failure("chapter", "xml_export_error", str(exc))
         return 0
 
+    include_hebrew = args.hebrew or old_testament
     fsb_map = chapter_verse_map(book, chapter)
     greek_map = dataset.greek.get((book.number, chapter), {})
     hebrew_map = dataset.hebrew.get((book.number, chapter), {})
     verse_numbers = sorted(set(fsb_map) | set(greek_map))
-    if args.hebrew:
+    if include_hebrew:
         verse_numbers = sorted(set(verse_numbers) | set(hebrew_map))
     if args.verses:
         try:
@@ -332,7 +395,7 @@ def main() -> int:
         )
 
     warnings: list[str] = []
-    if args.hebrew and book.number <= 39:
+    if include_hebrew and old_testament:
         if book.number in HEBREW_VERSIFICATION_WARNINGS:
             warnings.append(HEBREW_VERSIFICATION_WARNINGS[book.number])
         elif not hebrew_map:
@@ -360,6 +423,11 @@ def main() -> int:
         return emit_failure("chapter", "status_error", str(exc))
 
     morph = load_morph_chapter(dataset, book.number, chapter) if args.morph else {}
+    hebrew_words = (
+        load_hebrew_words_chapter(dataset, book.number, chapter)
+        if args.words
+        else {}
+    )
     data = build_payload(
         dataset,
         book,
@@ -370,8 +438,10 @@ def main() -> int:
         greek_map,
         hebrew_map,
         morph,
+        hebrew_words,
         args.morph,
-        args.hebrew,
+        include_hebrew,
+        args.words,
         notes_rows,
         warnings,
     )

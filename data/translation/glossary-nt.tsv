@@ -52,7 +52,7 @@ rahab	name	Ῥαχάβ	4477	Rahab	approved	Etablerad svensk form; FSB hade Rakab
 sera	name	Ζαρά	2196	Sera	approved	Etablerad svensk form för Ζαρά, skild från Sara (Σάρρα); FSB hade Sara i Matt 1:3.	guide §7; Matt 1:3
 immanuel	name	Ἐμμανουήλ	1694	Immanuel	approved	Etablerad svensk form; FSB hade Emmanuel i Matt 1:23.	guide §7; Matt 1:23
 jekonja	name	Ἰεχονίας	2423	Jekonja	approved	Etablerad svensk form; enhetlig i Matt 1:11–12 (FSB hade Jekonia/Jekonias).	guide §7; Matt 1:11–12
-daimonion	term	δαιμόνιον	1140	ond ande	approved	Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36.	Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36; Luk 9:1,42,49; 13:32
+daimonion	term	δαιμόνιον	1140	demon	approved	Δαιμόνιον återges 'demon' för att skilja det från πνεῦμα πονηρόν 'ond ande' och πνεῦμα ἀκάθαρτον 'oren ande'. Plural 'demoner', bestämd form 'demonerna'. ἄρχων τῶν δαιμονίων återges 'demonernas ledare'. I Apg 17:18 återges δαιμόνια kontextuellt 'främmande gudar'. πνεύματα δαιμονίων återges 'demoniska andar'.	Matt 7:22; 9:33–34; 12:24; Mark 1:34; 5:15; Luk 8:2,29–30; 11:15; Joh 7:20; 1 Kor 10:20–21; Jak 2:19; Upp 9:20
 pterygion	term	πτερύγιον	4419	avsats	approved	Hög, utskjutande del av templet. Matt 4:5 och Luk 4:9 använder 'avsats'.	Matt 4:5; Luk 4:9
 praus	term	πραΰς	4239	ödmjuk	proposed	Ödmjuk återger πραΰς i Matt 5:5. Saktmodig är traditionellt men mer ålderdomligt; ödmjuk är klarare.	Matt 5:5
 makarios	term	μακάριος	3107	lycklig / salig	proposed	Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig.	Matt 5:3–11; Luk 23:29; 1 Tim 1:11; 1 Tim 6:15
@@ -96,7 +96,7 @@ hilasmos	term	ἱλασμός	2434	försoning	proposed	ἱλασμός återges 
 anomia	term	ἀνομία	458	laglöshet	approved	Återges laglöshet som term; verbalt kan det uttryckas bryta mot lagen.	1 Joh 3:4
 entole	term	ἐντολή	1785	bud	approved	Återges bud, inte uppmaning.	1 Joh 3:22-24; Luk 23:56
 parresia	term	παρρησία	3954	frimodighet	approved	Mod och tillförsikt inför Gud; återges frimodighet.	1 Joh 2:28; 3:21; 4:17; 5:14
-poneros	term	πονηρός	4190	ond / den onde	approved	Substantiverat ὁ πονηρός återges den onde.	1 Joh 3:12; 5:18–19; Luk 19:22
+poneros	term	πονηρός	4190	ond / den onde	approved	Substantiverat ὁ πονηρός återges den onde. Som bestämning till πνεῦμα återges πονηρός 'ond': πνεῦμα πονηρόν → ond ande. Komparativ πονηρότερα → ondare.	1 Joh 3:12; 5:18–19; Luk 19:22; Matt 12:45; Luk 7:21; 8:2; 11:26; Apg 19:12–16
 adikia	term	ἀδικία	93	orättfärdighet	proposed	ἀδικία återges orättfärdighet i 1 Joh 5:17 för att skilja det från vardaglig orättvisa och knyta det till rättfärdighet. I Luk 13:27 återges ἐργάται ἀδικίας idiomatiskt som ’alla ni som gör orätt’. I Luk 16:8–11 används ἀδικία och ἄδικος om förvaltaren och Mammon och återges ’orättfärdig’.	1 Joh 5:17; Luk 13:27; Luk 16:8,9,11
 diaspora	term	διασπορά	1290	Diaspora	approved	Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not.	guide §7; 1 Pet 1:1
 arete	term	ἀρετή	703	dygd / härliga gärningar	proposed	Kontextstyrt: dygd i 2 Pet 1:3,5; härliga gärningar i 1 Pet 2:9, där ἀρετάς avser Guds storverk.	1 Pet 2:9; 2 Pet 1:3,5
@@ -185,7 +185,7 @@ kerysso	term	κηρύσσω	2784	predika	approved	'predika' i berättelsen och '
 proskyneo	term	προσκυνέω	4352	tillbe	approved	Kärnterm enligt språkguiden; återges 'tillbe'.	guide §4.1; Luk 4:7,8
 latreuo	term	λατρεύω	3000	tjäna	approved	Återges 'tjäna' om gudstjänst i Luk 4:8.	Luk 4:8
 hieron	term	ἱερόν	2411	tempel	approved	ἱερόν återges 'tempel' i Luk 4:9. ἱερόν återges 'tempel' (Luk 4:9; 21:5,37,38).	Luk 4:9; Luk 19:45,47; Luk 21:5,37,38; Luk 22:53
-akathartos	term	ἀκάθαρτος	169	oren	approved	Återges 'oren' om andar i Luk 4:33,36. πνεῦμα ἀκάθαρτον återges ’oren ande’ i Luk 8:29, medan δαιμόνιον återges ’ond ande’.	Luk 4:33,36; Luk 8:29; Luk 9:42
+akathartos	term	ἀκάθαρτος	169	oren	approved	Ἀκάθαρτος återges 'oren' om andar. πνεῦμα ἀκάθαρτον återges 'oren ande' och skiljs från πνεῦμα πονηρόν 'ond ande' och δαιμόνιον 'demon'. I Luk 4:33 återges πνεῦμα δαιμονίου ἀκαθάρτου 'oren demonisk ande'.	Luk 4:33,36; 8:29; 9:42; Apg 5:16; 8:7; Upp 16:13; 18:2
 ophrys	term	ὀφρῦς	3790	brant	approved	ὀφρῦς återges 'branten' i Luk 4:29.	Luk 4:29
 pyretos	term	πυρετός	4446	feber	approved	Återges 'feber'.	Luk 4:38,39
 lepros	term	λεπρός	3015	spetälsk	approved	Återges 'spetälska' i Luk 4:27.	Luk 4:27; Luk 17:12
@@ -393,3 +393,6 @@ choinix	measure	χοῖνιξ	5518	mått	proposed	χοῖνιξ var ett antikt r
 limne-tou-pyros	term	λίμνη τοῦ πυρός	3041	eldsjön	approved	λίμνη τοῦ πυρός återges ’eldsjön’. FSB:s växlande ’den brinnande sjön’ normaliseras till eldsjön. När grundtexten också har θεῖον återges svavlet, t.ex. ’sjön av eld och svavel’ i Upp 20:10.	Upp 19:20; 20:10,14–15; 21:8
 porne	term	πόρνη	4204	sköka	approved	ἡ πόρνη återges ’skökan’ i Uppenbarelseboken (17:1,5,15,16; 19:2). Grundordet betyder sköka/prostituerad; πορνεία återges ’otukt’ i samma bildkrets.	Upp 17:1,5,15,16; 19:2
 phiale	term	φιάλη	5357	skål	approved	φιάλη återges skål, inte bägare. ποτήριον återges bägare (jfr 17:4; 18:6).	Upp 15:7; 16:1–4,8,10,12,17; 21:9
+daimonizomai	term	δαιμονίζομαι	1139	demoniserad	approved	Δαιμονίζομαι (passivt/mellansyntaktiskt) återges 'demoniserad', inte 'besatt av ond ande'. Participformer: demoniserad, demoniserade. Verbet beskriver tillståndet att stå under demonisk makt.	Matt 4:24; 8:16,28,33; 9:32; 12:22; 15:22; Mark 1:32; 5:15–16,18; Luk 8:36; Joh 10:21
+pneuma-poneron	term	πνεῦμα πονηρόν	4151,4190	ond ande	approved	Πνεῦμα πονηρόν återges 'ond ande' och skiljs från δαιμόνιον 'demon' och πνεῦμα ἀκάθαρτον 'oren ande'. Plural 'onda andar'. Komparativen πνεύματα πονηρότερα återges 'andar som är ondare' i Matt 12:45 och Luk 11:26.	Matt 12:45; Luk 7:21; 8:2; 11:26; Apg 19:12,13,15,16
+daimon	term	δαίμων	1142	demon	approved	Δαίμων förekommer bara i Matt 8:31 och återges 'demoner', i linje med δαιμόνιον. Termen skiljs från πνεῦμα πονηρόν 'ond ande' och πνεῦμα ἀκάθαρτον 'oren ande'.	Matt 8:31

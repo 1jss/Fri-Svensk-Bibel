@@ -1,13 +1,13 @@
-# Ordlista
+# Ordlista – Nya testamentet
 
-**Genererad från `data/translation/glossary.tsv`.** Redigera inte den här
-filen för hand. Ändra i TSV-filen och kör:
+**Genererad från `data/translation/glossary-nt.tsv`.** Redigera inte den
+här filen för hand. Ändra i TSV-filen och kör:
 
 ```sh
-python3 scripts/glossary.py export
+python3 scripts/glossary.py export --scope nt
 ```
 
-Antal poster: 394.
+Antal poster: 397.
 
 ## Termer
 
@@ -20,7 +20,7 @@ Antal poster: 394.
 | adikos | ἄδικος | 94 | orättfärdig | proposed | ἄδικος återges ”orättfärdig” i Luk 16:8–11, i linje med ἀδικία. | Luk 16:8,10,11 |
 | aetos | ἀετός | 105 | rovfågel / örn | proposed | Ἀετός betyder 'örn' men används i bilden om rovfåglar kring ett kadaver. I Luk 17:37 återges pluralis 'rovfåglar'; 'örnar' är en möjlig mer ordagrann läsning. | Luk 17:37 |
 | agnaphos | ἄγναφος | 46 | okrympt | approved | ἄγναφος avser tyg som inte valkats eller krympt. Återges okrympt som fackterm; jfr Matt 9:16. | Mark 2:21; Matt 9:16 |
-| akathartos | ἀκάθαρτος | 169 | oren | approved | Återges 'oren' om andar i Luk 4:33,36. πνεῦμα ἀκάθαρτον återges ’oren ande’ i Luk 8:29, medan δαιμόνιον återges ’ond ande’. | Luk 4:33,36; Luk 8:29; Luk 9:42 |
+| akathartos | ἀκάθαρτος | 169 | oren | approved | Ἀκάθαρτος återges 'oren' om andar. πνεῦμα ἀκάθαρτον återges 'oren ande' och skiljs från πνεῦμα πονηρόν 'ond ande' och δαιμόνιον 'demon'. I Luk 4:33 återges πνεῦμα δαιμονίου ἀκαθάρτου 'oren demonisk ande'. | Luk 4:33,36; 8:29; 9:42; Apg 5:16; 8:7; Upp 16:13; 18:2 |
 | alabastron | ἀλάβαστρον | 211 | alabasterflaska | approved | Ett smalt kärl av alabaster eller glas för dyrbar olja. Behålls som alabasterflaska i texten. | Mark 14:3 |
 | allogenes | ἀλλογενής | 241 | främling | proposed | Ἀλλογενής betyder 'av annat folk, utlänning' och återges 'främling' i Luk 17:18. | Luk 17:18 |
 | anablepo | ἀναβλέπω | 308 | få synen igen | approved | ἀναβλέπω återges ’få synen igen’ i berättelsen om den blinda mannen (Luk 18:41–43); imperativen betyder ’få din syn tillbaka’, inte allmänt ’se’. I Luk 21:1 betyder ἀναβλέψας ’lyfta blicken’ och återges ’tittade upp’. | Luk 18:41,42,43; Luk 21:1 |
@@ -62,7 +62,9 @@ Antal poster: 394.
 | chreopheiletes | χρεοφειλέτης | 5533 | gäldenär | approved | Χρεοφειλέτης återges gäldenär i liknelsen i Luk 7:41 och i Luk 16:5. | Luk 7:41; Luk 16:5 |
 | chrisma | χρῖσμα | 5545 | smörjelse | proposed | χρῖσμα återges smörjelse i 1 Joh 2:20 och 2:27. Bilden av smörjelsen behålls; ordet avser den andliga smörjelsen, inte en yttre ceremoni. | 1 Joh 2:20,27 |
 | christianos | Χριστιανός | 5546 | kristen | approved | Beteckning för Jesu efterföljare. Återges kristen; första förekomsten i NT. | 1 Pet 4:16 |
-| daimonion | δαιμόνιον | 1140 | ond ande | approved | Ond ande är projektets enhetliga form för δαιμόνιον. Används i Matt 7:22, 8:16, 8:28, 8:31, 9:32–34, Mark 1:34,39 och Luk 8:36. | Matt 7:22; 8:16,28,31; 9:32–34; Mark 1:34,39; Luk 8:36; Luk 9:1,42,49; 13:32 |
+| daimon | δαίμων | 1142 | demon | approved | Δαίμων förekommer bara i Matt 8:31 och återges 'demoner', i linje med δαιμόνιον. Termen skiljs från πνεῦμα πονηρόν 'ond ande' och πνεῦμα ἀκάθαρτον 'oren ande'. | Matt 8:31 |
+| daimonion | δαιμόνιον | 1140 | demon | approved | Δαιμόνιον återges 'demon' för att skilja det från πνεῦμα πονηρόν 'ond ande' och πνεῦμα ἀκάθαρτον 'oren ande'. Plural 'demoner', bestämd form 'demonerna'. ἄρχων τῶν δαιμονίων återges 'demonernas ledare'. I Apg 17:18 återges δαιμόνια kontextuellt 'främmande gudar'. πνεύματα δαιμονίων återges 'demoniska andar'. | Matt 7:22; 9:33–34; 12:24; Mark 1:34; 5:15; Luk 8:2,29–30; 11:15; Joh 7:20; 1 Kor 10:20–21; Jak 2:19; Upp 9:20 |
+| daimonizomai | δαιμονίζομαι | 1139 | demoniserad | approved | Δαιμονίζομαι (passivt/mellansyntaktiskt) återges 'demoniserad', inte 'besatt av ond ande'. Participformer: demoniserad, demoniserade. Verbet beskriver tillståndet att stå under demonisk makt. | Matt 4:24; 8:16,28,33; 9:32; 12:22; 15:22; Mark 1:32; 5:15–16,18; Luk 8:36; Joh 10:21 |
 | danistes | δανιστής | 1157 | långivare | approved | Δανιστής återges långivare i liknelsen i Luk 7:41. | Luk 7:41 |
 | deipnon | δεῖπνον | 1173 | middag / festmåltid | approved | δεῖπνον avser kvällens huvudmåltid. Återges 'middag' i Luk 14:12,17,24 och 'festmiddag' i 14:16. | Luk 14:12,16–17,24 |
 | diabolos | διάβολος | 1228 | djävulen | approved | Återges 'djävulen' i Luk 4. | Luk 4:2,3,5,6,13 |
@@ -195,9 +197,10 @@ Antal poster: 394.
 | phragmos | φραγμός | 5418 | stig / hägnad | proposed | φραγμός betyder hägnad eller stängsel. I Luk 14:23 avses vägarna som löper längs hägnaderna; återges idiomatiskt 'stigar'. I Ef 2:14 ingår φραγμός i μεσότοιχον τοῦ φραγμοῦ, som återges 'den mur som skilde oss'. | Luk 14:23; Ef 2:14 |
 | phthora | φθορά | 5356 | förgänglighet | approved | Återges 'förgänglighet' i kontrast till ἀφθαρσία. | 1 Kor 15:42, 50 |
 | pistos | πιστός | 4103 | trogen / troende | approved | πιστός återges ”trogen” i Luk 16:10–12. πιστεύω i 16:11 återges ”anförtro”. Som beteckning på personer som tror återges πιστός ”troende” (1 Tim 6:2). | Luk 16:10,11,12; Luk 19:17; 1 Tim 6:2 |
+| pneuma-poneron | πνεῦμα πονηρόν | 4151,4190 | ond ande | approved | Πνεῦμα πονηρόν återges 'ond ande' och skiljs från δαιμόνιον 'demon' och πνεῦμα ἀκάθαρτον 'oren ande'. Plural 'onda andar'. Komparativen πνεύματα πονηρότερα återges 'andar som är ondare' i Matt 12:45 och Luk 11:26. | Matt 12:45; Luk 7:21; 8:2; 11:26; Apg 19:12,13,15,16 |
 | pollaplasion | πολλαπλασίων | 4179 | mångdubbelt | proposed | πολλαπλασίων återges ’mångdubbelt’ (många gånger mer) i löftet om ersättning (Luk 18:30). | Luk 18:30 |
 | polos | πῶλος | 4454 | åsneföl | approved | Πῶλος återges 'åsneföl' i Luk 19:30–35. Ordet betyder ungt djur, föl, och avser här en ungåsna. | Luk 19:30,33,35 |
-| poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. | 1 Joh 3:12; 5:18–19; Luk 19:22 |
+| poneros | πονηρός | 4190 | ond / den onde | approved | Substantiverat ὁ πονηρός återges den onde. Som bestämning till πνεῦμα återges πονηρός 'ond': πνεῦμα πονηρόν → ond ande. Komparativ πονηρότερα → ondare. | 1 Joh 3:12; 5:18–19; Luk 19:22; Matt 12:45; Luk 7:21; 8:2; 11:26; Apg 19:12–16 |
 | porne | πόρνη | 4204 | sköka | approved | ἡ πόρνη återges ’skökan’ i Uppenbarelseboken (17:1,5,15,16; 19:2). Grundordet betyder sköka/prostituerad; πορνεία återges ’otukt’ i samma bildkrets. | Upp 17:1,5,15,16; 19:2 |
 | porneia | πορνεία | 4202 | sexuell omoral | proposed | Grundordet är bredare än äktenskapsbrott och återges ’sexuell omoral’ i Matt 5:32. | Matt 5:32 |
 | porphyra | πορφύρα | 4209 | purpurfärgad mantel | approved | Purpurfärgat plagg; återges purpurfärgad mantel i Mark 15:17 och 15:20. I Luk 16:19 återges πορφύρα som ”purpur” (färg och material). | Mark 15:17,20; Luk 16:19 |

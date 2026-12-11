@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
-"""Track self-checked New Testament chapters.
+"""Track self-checked Bible chapters.
 
 Machine interface (default): JSON on stdout.
 Human interface: ``--format text``.
 
 Status is stored per chapter in ``data/translation/status.json``.
-Self-checked chapters store SHA-256 hashes for FSB text, Greek text and active
-notes.
+Self-checked chapters store SHA-256 hashes for FSB text, the original-language
+text and active notes. The source is Greek (Nestle 1904) for the New Testament
+and Hebrew (UXLC) for the Old Testament.
 
 Examples:
     python3 scripts/track.py
+    python3 scripts/track.py status --scope ot --pretty
     python3 scripts/track.py status --book "Matteusevangeliet" --pretty
     python3 scripts/track.py show "Lukas 2"
-    python3 scripts/track.py show "Lukasevangeliet" 2
+    python3 scripts/track.py show "Första Moseboken 1"
     python3 scripts/track.py set "Lukas 2" in_progress
-    python3 scripts/track.py set "Lukasevangeliet" 2 in_progress
+    python3 scripts/track.py set "Första Moseboken 1" in_progress
     python3 scripts/track.py set "Matteusevangeliet" 1 self_checked
 """
 
@@ -25,22 +27,24 @@ import sys
 from datetime import date
 
 from biblelib import (
-    NT_FIRST,
-    NT_LAST,
     STATUS_LABELS,
     STATUSES,
     chapter_hashes,
     chapter_key,
     chapter_state,
     chapter_verse_map,
+    is_old_testament,
     load_dataset,
     load_notes,
     load_status,
     notes_for_chapter,
-    nt_chapters,
     resolve_book,
     save_status,
+    source_hash_key,
+    source_label,
     split_reference,
+    testament_chapters,
+    testament_scope,
 )
 from cli import JsonArgumentParser, add_output_options, emit_failure, print_json, success
 
@@ -60,6 +64,26 @@ STATUS_ALIASES = {
 
 
 STATUS_HELP = "not_started, in_progress eller self_checked"
+SCOPES = ("all", "nt", "ot")
+SCOPE_LABELS = {
+    "all": "hela bibeln",
+    "nt": "Nya testamentet",
+    "ot": "Gamla testamentet",
+}
+
+
+def add_scope_option(
+    parser: argparse.ArgumentParser, default: str | None = "all"
+) -> None:
+    parser.add_argument(
+        "--scope",
+        choices=SCOPES,
+        default=default,
+        help=(
+            "välj hela bibeln (all), Nya testamentet (nt) eller Gamla "
+            "testamentet (ot)"
+        ),
+    )
 
 
 def normalize_status(raw: str) -> str:
@@ -176,11 +200,13 @@ def book_payload(dataset, status_data, notes_rows, book) -> dict:
     }
 
 
-def find_next_chapter(dataset, status_data, notes_rows, selected_book=None):
+def find_next_chapter(
+    dataset, status_data, notes_rows, selected_book=None, scope="all"
+):
     candidates = (
         [(selected_book, chapter) for chapter in sorted(selected_book.chapters)]
         if selected_book is not None
-        else list(nt_chapters(dataset))
+        else list(testament_chapters(dataset, scope))
     )
     for wanted in ("in_progress", "stale", "not_started"):
         for book, chapter in candidates:
@@ -192,11 +218,13 @@ def find_next_chapter(dataset, status_data, notes_rows, selected_book=None):
     return None
 
 
-def find_stale_chapters(dataset, status_data, notes_rows, selected_book=None):
+def find_stale_chapters(
+    dataset, status_data, notes_rows, selected_book=None, scope="all"
+):
     candidates = (
         [(selected_book, chapter) for chapter in sorted(selected_book.chapters)]
         if selected_book is not None
-        else list(nt_chapters(dataset))
+        else list(testament_chapters(dataset, scope))
     )
     return [
         (book, chapter)
@@ -214,6 +242,7 @@ def build_report_data(
     notes_rows,
     selected_book=None,
     include_books: bool = False,
+    scope: str = "all",
 ) -> dict:
     books = (
         [selected_book]
@@ -221,7 +250,9 @@ def build_report_data(
         else [
             dataset.books[number]
             for number in sorted(dataset.books)
-            if NT_FIRST <= number <= NT_LAST
+            if scope == "all"
+            or (scope == "ot" and is_old_testament(number))
+            or (scope == "nt" and not is_old_testament(number))
         ]
     )
     book_rows = [
@@ -233,10 +264,10 @@ def build_report_data(
     not_started = sum(row["not_started"] for row in book_rows)
     stale = sum(row["stale"] for row in book_rows)
     next_chapter = find_next_chapter(
-        dataset, status_data, notes_rows, selected_book
+        dataset, status_data, notes_rows, selected_book, scope
     )
     stale_chapters = find_stale_chapters(
-        dataset, status_data, notes_rows, selected_book
+        dataset, status_data, notes_rows, selected_book, scope
     )
 
     next_payload = None
@@ -252,7 +283,8 @@ def build_report_data(
 
     show_book_rows = include_books or selected_book is not None
     return {
-        "scope": "NT",
+        "scope": scope,
+        "scope_label": SCOPE_LABELS[scope],
         "selected_book": (
             {
                 "number": selected_book.number,
@@ -286,11 +318,18 @@ def render_report_text(data: dict) -> str:
     title = (
         data["selected_book"]["swedish_name"]
         if data["selected_book"]
-        else "Nya testamentet"
+        else data["scope_label"]
+    )
+    source = (
+        "Nestle 1904 (NT) · UXLC (GT)"
+        if data["scope"] == "all"
+        else "UXLC"
+        if data["scope"] == "ot"
+        else "Nestle 1904"
     )
     lines = [
         f"Översättningsstatus – {title}",
-        "Grundtext: Nestle 1904 · Svensk text: FSB · Noter: notes.tsv",
+        f"Grundtext: {source} · Svensk text: FSB · Noter: notes.tsv",
         f"Självkontrollerade: {data['self_checked']}/{data['total']} kapitel "
         f"({str(data['percent_self_checked']).replace('.', ',')} %)",
         f"Pågår: {data['in_progress']} · Ej påbörjade: {data['not_started']} · "
@@ -332,10 +371,16 @@ def build_show_data(dataset, status_data, notes_rows, book, chapter: int) -> dic
         dataset, status_data, book.number, chapter, notes_rows=notes_rows
     )
     fsb_map = chapter_verse_map(book, chapter)
-    greek_map = dataset.greek.get((book.number, chapter), {})
-    fsb_hash, greek_hash, notes_digest = chapter_hashes(
+    old_testament = is_old_testament(book.number)
+    source_map = (
+        dataset.hebrew.get((book.number, chapter), {})
+        if old_testament
+        else dataset.greek.get((book.number, chapter), {})
+    )
+    fsb_hash, source_hash, notes_digest = chapter_hashes(
         dataset, book.number, chapter, notes_rows=notes_rows
     )
+    hash_key = source_hash_key(book.number)
     chapter_notes = notes_for_chapter(notes_rows, book.number, chapter)
 
     def hash_payload(stored_key: str, current: str) -> dict:
@@ -353,17 +398,21 @@ def build_show_data(dataset, status_data, notes_rows, book, chapter: int) -> dic
         },
         "chapter": chapter,
         "reference": f"{book.swedish_name} {chapter}",
+        "source": {
+            "language": "hebrew" if old_testament else "greek",
+            "label": source_label(book.number),
+        },
         "status": state,
         "stale": state == "stale",
         "entry": entry,
         "hashes": {
             "fsb_sha256": hash_payload("fsb_sha256", fsb_hash),
-            "greek_sha256": hash_payload("greek_sha256", greek_hash),
+            hash_key: hash_payload(hash_key, source_hash),
             "notes_sha256": hash_payload("notes_sha256", notes_digest),
         },
         "counts": {
             "fsb_verses": len(fsb_map),
-            "greek_verses": len(greek_map),
+            "source_verses": len(source_map),
             "empty_fsb_verses": sum(
                 1 for text in fsb_map.values() if not text.strip()
             ),
@@ -390,7 +439,7 @@ def render_show_text(data: dict) -> str:
         lines.append(f"Anteckning: {entry['note']}")
     for label, key in (
         ("FSB-text", "fsb_sha256"),
-        ("Grekisk text", "greek_sha256"),
+        (data["source"]["label"], source_hash_key(data["book"]["number"])),
         ("Noter", "notes_sha256"),
     ):
         matches = data["hashes"][key]["matches"]
@@ -407,8 +456,8 @@ def render_show_text(data: dict) -> str:
             )
     counts = data["counts"]
     lines.append(
-        f"Verser: {counts['fsb_verses']} i FSB, {counts['greek_verses']} i Nestle 1904, "
-        f"{counts['empty_fsb_verses']} tomma i FSB"
+        f"Verser: {counts['fsb_verses']} i FSB, {counts['source_verses']} i "
+        f"{data['source']['label']}, {counts['empty_fsb_verses']} tomma i FSB"
     )
     lines.append(
         f"Noter: {counts['active_notes']} aktiva, "
@@ -437,15 +486,16 @@ def apply_status(
         if note is not None:
             entry["note"] = note
         if status == "self_checked":
-            fsb_hash, greek_hash, notes_digest = chapter_hashes(
+            fsb_hash, source_hash, notes_digest = chapter_hashes(
                 dataset, book.number, chapter, notes_rows=notes_rows
             )
             entry["fsb_sha256"] = fsb_hash
-            entry["greek_sha256"] = greek_hash
+            entry[source_hash_key(book.number)] = source_hash
             entry["notes_sha256"] = notes_digest
         else:
             entry.pop("fsb_sha256", None)
             entry.pop("greek_sha256", None)
+            entry.pop("hebrew_sha256", None)
             entry.pop("notes_sha256", None)
         status_data["chapters"][key] = entry
         removed = None
@@ -466,7 +516,10 @@ def apply_status(
 def main() -> int:
     parser = JsonArgumentParser(
         tool="track",
-        description="Status för revision av Nya testamentet mot Nestle 1904.",
+        description=(
+            "Status för revision av Nya och Gamla testamentet mot Nestle 1904 "
+            "och UXLC."
+        ),
         epilog=(
             "JSON är standard. Använd --format text för mänsklig läsning. "
             "Statusfil: data/translation/status.json."
@@ -480,6 +533,7 @@ def main() -> int:
     status_parser.add_argument(
         "--books", action="store_true", help="inkludera per-bok-tabellen"
     )
+    add_scope_option(status_parser, default=None)
     add_output_options(status_parser)
 
     show_parser = subparsers.add_parser("show", help="visa status för ett kapitel")
@@ -512,18 +566,24 @@ def main() -> int:
 
     if args.command in (None, "status"):
         selected_book = None
+        scope = getattr(args, "scope", None)
         book_raw = getattr(args, "book", None)
         if book_raw:
             try:
                 selected_book = resolve_book(dataset, book_raw)
             except ValueError as exc:
                 return emit_failure("track", "invalid_reference", str(exc))
-            if not (NT_FIRST <= selected_book.number <= NT_LAST):
+            book_scope = testament_scope(selected_book.number)
+            if scope is None:
+                scope = book_scope
+            elif scope != "all" and scope != book_scope:
                 return emit_failure(
                     "track",
-                    "old_testament_not_tracked",
-                    f"{selected_book.swedish_name} tillhör Gamla testamentet",
+                    "scope_mismatch",
+                    f"{selected_book.swedish_name} tillhör inte scope {scope}",
                 )
+        if scope is None:
+            scope = "all"
         try:
             data = build_report_data(
                 dataset,
@@ -531,6 +591,7 @@ def main() -> int:
                 notes_rows,
                 selected_book=selected_book,
                 include_books=getattr(args, "books", False),
+                scope=scope,
             )
         except (OSError, ValueError) as exc:
             return emit_failure("track", "hash_error", str(exc))
@@ -559,13 +620,6 @@ def main() -> int:
         book = resolve_book(dataset, book_raw)
     except ValueError as exc:
         return emit_failure("track", "invalid_reference", str(exc))
-
-    if not (NT_FIRST <= book.number <= NT_LAST):
-        return emit_failure(
-            "track",
-            "old_testament_not_tracked",
-            f"{book.swedish_name} tillhör Gamla testamentet",
-        )
 
     if args.command == "show":
         if chapter not in book.chapters:
