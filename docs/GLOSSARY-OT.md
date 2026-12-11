@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 37.
+Antal poster: 38.
 
 ## Termer
 
@@ -19,6 +19,7 @@ Antal poster: 37.
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
 | sacktyg | שַׂק | 8242 | säcktyg | approved | שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'. | Jona 3:5–8 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
+| tsemach | צֶמַח | 6780 | Telningen | proposed | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Telningen' i båda verserna, i linje med den etablerade svenska bibeltermen. | Sakarja 3:8; 6:12 |
 
 ## Namn
 
