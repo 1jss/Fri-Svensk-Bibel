@@ -1,12 +1,46 @@
-# Språkguide för Gamla testamentet
+# GT-tillägg till språkguiden
 
-**Status:** första version, 2026-12-11.
+**Status:** utkast 0.2, 2026-12-11.
 **Gäller:** revision av Gamla testamentet mot UXLC.
-**Komplement:** den allmänna språkguiden i
-[`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md) gäller även GT där den är
-tillämplig. Den här filen anger vad som skiljer GT-arbetet från NT-arbetet.
+**Huvudguide:** [`TRANSLATION_GUIDE.md`](TRANSLATION_GUIDE.md). Allt som står
+där gäller även GT. Det här dokumentet ersätter inte huvudguiden utan anger
+bara det som skiljer GT-arbetet från NT-arbetet.
+**Målgrupp:** en kompetent översättare, människa eller LLM-agent.
 
-## 1. Källhierarki
+## 1. Samma svenska som NT
+
+GT har inte en egen stilnivå. Samma moderna, enkla och naturliga svenska som
+NT-revisionen använder gäller även GT.
+
+- **Källtroget men naturligt.** Betydelsen ska vara exakt, svenskan naturlig.
+- **Modern bas med variation.** Ingen arkaiserande bibelstil, ingen
+  kanslisvenska och inga semitiska konstruktioner som inte fungerar på svenska.
+- **Poesi får rytm och bildspråk**, men inte ålderdomlig syntax eller
+  oförklarliga traditionalismer.
+- **Samma ordval och interpunktion som NT.** Alla regler i huvudguiden §2–§10
+  gäller oförändrat.
+
+Följande NT-regler är särskilt lätta att tappa bort i GT:
+
+| Regel | Gäller GT | Exempel |
+|---|---|---|
+| Moderna småord | Ja | `sade` → `sa`, `ty` → `för`, `såsom` → `som`, `icke` → `inte`, `samt` → `och` |
+| Ingen gammal namn-genitiv | Ja | `Mose ord`, inte `Mosis ord` eller `Jesu`-former |
+| Inga talstreck eller semikolon | Ja | Använd punkt, kolon eller komma |
+| Korta meningar | Ja | Dela hebreiska particip- och genitivkedjor där svenskan kräver det |
+| Tal med bokstäver | Ja | `fyrtio år`, `tolv stammar`; siffror i noter och stora summar |
+| Citattecken över versgränser | Ja | Ett sammanhängande tal har ett par citattecken, även över flera verser |
+| Mening över versgräns | Ja | Fortsätter meningen i nästa vers börjar nästa vers med liten bokstav |
+| Inkluderande språk | Ja | Följ grundtexten och kontexten, inte en svensk agenda |
+| Mått och mynt | Ja | Behåll `aln`, `talent` osv. och förklara i ordlista eller not |
+| Tomma versnummer | Ja | Behåll dem enligt huvudguiden §9 tills projektet beslutar annat |
+| Fotnoter sparsamt | Ja | Samma policy som NT, se [`NOTES_POLICY.md`](NOTES_POLICY.md) |
+
+GT får alltså inte bli mer högtidligt, äldre eller mer "bibliskt" än NT bara
+för att grundtexten är hebreisk. Om en formulering inte skulle godkännas i NT
+ska den inte heller godkännas i GT utan särskilt skäl.
+
+## 2. Källhierarki
 
 1. **UXLC är normerande.** Den hebreiska grundtexten är Unicode/XML
    Leningrad Codex (UXLC) i `data/hebrew/uxlc-verses.tsv`, med ordnivå i
@@ -20,43 +54,47 @@ tillämplig. Den här filen anger vad som skiljer GT-arbetet från NT-arbetet.
 När FSB och UXLC går isär vinner UXLC. När den hebreiska texten är tvetydig får
 FSB vara ett av flera stöd, men får inte avgöra betydelsen.
 
-Andra svenska bibelöversättningar ska inte användas som formuleringskälla eller
-imiteras. Det skyddar både källtroheten och CC0-licensen.
+**Svenska Folkbibeln** används bara för jämförelse av versnumrering. Den får
+inte användas som formuleringskälla, och text från Folkbibeln får inte
+imiteras eller kopieras. Det skyddar både källtroheten och CC0-licensen.
 
-## 2. Text och läsarter
+## 3. Text och läsarter
 
 UXLC är en diplomatisk text: den återger en viss handskrift, inte en
-rekonstruerad eklektisk text. Det innebär att:
+rekonstruerad eklektisk text.
 
-- ketiv och qere är två läsningar av samma textställe. Löptexten använder
+- Ketiv och qere är två läsningar av samma textställe. Löptexten använder
   qere där en sådan finns, annars ketiv, annars den skrivna formen.
-- skillnaden mellan ketiv och qere bara behöver förklaras i not när den
-  påverkar betydelsen eller är viktig för läsaren.
-- transkriptionsnoter från UXLC aldrig blir en del av den svenska
-  verstexten.
-- cantillation (te'amim) inte översätts. Den kan användas för att dela in
+- Skillnaden mellan ketiv och qere förklaras bara i not när den påverkar
+  betydelsen eller är viktig för läsaren.
+- Transkriptionsnoter från UXLC blir aldrig en del av den svenska verstexten.
+- Cantillation (te'amim) översätts inte. Den kan användas för att dela in
   satser och förstå betoning, men påverkar inte ordens betydelse.
-- texten inte normaliseras till NFC. Bevara källans tecken i datafilerna.
+- Texten normaliseras inte till NFC. Bevara källans tecken i datafilerna.
 
 Arameiska partier översätts från den arameiska texten på samma sätt som
 hebreiskan: Daniel 2:4–7:28, Ezra 4:8–6:18 och 7:12–26, Jeremia 10:11 och
 Genesis 31:47.
 
-## 3. Versnumrering
+## 4. Versifiering
 
-Svensk och hebreisk numrering skiljer sig i ett antal böcker, bland annat
-Genesis 31/32, Exodus 7/8 och 21/22, Leviticus 5/6, Joel 2/3/4, Malaki 3/4,
-Daniel 3/4, 5/6 och 6/7 samt Psaltarens överskrifter.
-
-- Den svenska FSB-numreringen är den som används i FSB.xml och i
+- Den svenska FSB-numreringen är den som används i `FSB.xml` och i
   översättningsarbetet.
-- `chapter.py` visar UXLC:s kapitelnummer. När FSB och UXLC har olika
-  numrering varnar verktyget.
-- En fullständig versmappning mellan UXLC och FSB är ett separat steg innan
-  GT-revisionen börjar på allvar. Till dess ska kapitel med känd förskjutning
-  kontrolleras manuellt mot `python3 scripts/parse_hebrew.py --details`.
+- Projektets mål är att FSB:s versnummer följer Svenska Folkbibeln (SFB15).
+  SFB15 och SFB98 skiljer sig bara i Joh 7:53, som är NT, så för GT räcker
+  SFB15 som jämförelse. Arbetet med att justera FSB pågår.
+- En fullständig versmappning mellan UXLC och FSB byggs som ett separat steg.
+  Till dess ska kapitel med känd förskjutning kontrolleras manuellt mot
+  `python3 scripts/parse_hebrew.py --details`.
+- Den pågående Folkbibeljämförelsen är arbetsmaterial. Den anger var
+  versgränser och tomma verser skiljer sig, men den är inte en
+  översättningskälla.
 
-## 4. Gudsnamnet och gudsbeteckningar
+Kända områden som kräver särskild kontroll: Genesis 31/32, Exodus 7/8 och
+21/22, Leviticus 5/6, Numeri 12/13 och 16/17, 1 Samuelsboken 20/21, Joel
+2/3/4, Malaki 3/4, Daniel 5/6 och Psaltarens överskrifter.
+
+## 5. Gudsnamnet och gudsbeteckningar
 
 Gudsbeteckningar är ordlisteärenden. Följ `glossary-ot.tsv` när ett beslut
 finns. Om ett beslut saknas:
@@ -66,39 +104,42 @@ finns. Om ett beslut saknas:
 - skilj tetragrammet från אֱלֹהִים (Gud) och אֲדֹנָי (Herren),
 - registrera beslutet med referenser innan det börjar användas brett.
 
-FSB:s befintliga bruk är en rådgivande utgångspunkt, inte ett beslut.
+Samma versalregler som NT gäller: `Gud`, `Herren`, `Fadern`, `Sonen`,
+`Anden` och `Ordet` som titlar; `den helige Ande` som enhetlig form. Gamla
+namn-genitiver undviks även i GT.
 
-## 5. Poesi och bildspråk
+## 6. Poesi
 
 GT innehåller mycket poesi, särskilt Psaltaren, Profeterna och
 vishetslitteraturen.
 
-- Behåll parallellism och radstruktur när det går. Dela inte en vers i
-  korta fragment bara för att hebreiskan har korta rader.
+- Behåll parallellism och radstruktur när det går. Dela inte en vers i korta
+  fragment bara för att hebreiskan har korta rader.
 - Bevara bilder, upprepningar och nyckelord som återkommer i ett stycke.
 - Harmonisera inte parallellställen.
 - Fyll inte ut elliptiska satser med förklaringar. Använd svensk syntax som
   bär fram samma innebörd.
 - Poesi får behålla rytm, men ska fortfarande vara begriplig för en vanlig
-  läsare.
+  läsare. Rytmen får inte köpas med arkaismer.
 
-## 6. Ord, namn och realia
+## 7. Ord, namn och realia
 
 - Följ den svenska namnformen i ordlistan. Nya namn läggs in när de behöver
-  ett beslut.
+  ett beslut. GT-namn följer hebreiskan och etablerat svenskt bruk, t.ex.
+  `Mirjam`, `Noa`, `Josef` och `Mose`.
 - Mått, vikter och mynt behålls som termer och förklaras i not när läsaren
   annars inte förstår dem. Registrera mått och mynt i `glossary-ot.tsv`.
 - Ordlekar och ljudlikheter som inte kan återges får en `wordplay`-not enligt
   [`NOTES_POLICY.md`](NOTES_POLICY.md).
-- Bruket av `Herren`, `Gud`, `den Helige Ande` och liknande titlar ska vara
+- Bruket av `Herren`, `Gud`, `den helige Ande` och liknande titlar ska vara
   konsekvent och följa ordlistan.
 
-## 7. Verktygsstöd
+## 8. Verktygsstöd
 
 ```sh
 python3 scripts/chapter.py "Gen 1" --words
 python3 scripts/glossary.py chapter "Gen 1"
-python3 scripts/wordstats.py chapter "Gen 1" --format text
+python3 scripts/wordstats.py chapter "Gen 1" --scope ot --format text
 python3 scripts/track.py set "Gen 1" in_progress
 ```
 
@@ -113,24 +154,20 @@ ger ordnivå men inte lemman eller Strong's-nummer. Vid behov används externa
 lexikon som stöd; översättningsbeslut ska ändå vila på UXLC och registreras i
 ordlistan.
 
-## 8. Kvalitetskrav för ett GT-kapitel
+## 9. Kvalitetskrav
 
-Ett kapitel är klart först när:
+Alla kvalitetskrav i huvudguiden §13 gäller. För GT tillkommer:
 
 - betydelsen stämmer med UXLC,
 - ketiv/qere och versnumrering är kontrollerade,
-- inga namn, platser eller siffror har ändrats,
-- ingen negation har ändrats,
-- subjekt och objekt står kvar,
-- inga nya tolkningar eller förklaringar har lagts till,
+- hebreiska particip-, genitiv- och infinitivkedjor är upplösta till naturlig
+  svensk syntax,
 - poesins bildspråk och parallellism är bevarade där det är möjligt,
+- GT-texten håller samma moderna stilnivå som NT,
 - terminologin är konsekvent och registrerad i `glossary-ot.tsv`,
-- noter följer [`NOTES_POLICY.md`](NOTES_POLICY.md),
-- XML, citattecken och valideringen är intakta,
-- kapitlet är kontrollerat med `wordstats.py chapter` före och
-  `--changes-only` efter.
+- noter följer [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
-## 9. Rekommenderat första provkapitel
+## 10. Rekommenderat första provkapitel
 
 **Genesis 1** är ett lämpligt första provkapitel: det är en sammanhängande
 berättelse, versnumreringen stämmer med FSB i kapitlet och det innehåller

@@ -1,6 +1,6 @@
 # Språkguide för Fri Svensk Bibel (FSB)
 
-**Status:** principdokument, version 0.7, 2026-12-11.
+**Status:** principdokument, version 0.8, 2026-12-11.
 **Gäller:** revision av Nya testamentet mot Nestle 1904.
 **Gäller GT:** principerna i denna guide gäller även GT där de är
 tillämpliga; grundtext, versnumrering och GT-specifika frågor finns i
@@ -25,15 +25,19 @@ När FSB och grekiskan går isär vinner grekiskan. När grekiskan är tvetydig 
 FSB vara ett av flera stöd, men får inte avgöra betydelsen.
 
 Andra svenska bibelöversättningar ska inte användas som formuleringskälla eller
-imiteras. Det skyddar både källtroheten och CC0-licensen.
+imiteras. Det skyddar både källtroheten och CC0-licensen. **Svenska
+Folkbibeln** får bara användas för att jämföra versnumrering, inte som
+formuleringskälla. GT:s versifiering följer SFB15 där FSB avviker; se
+[`TRANSLATION_GUIDE_OT.md`](TRANSLATION_GUIDE_OT.md).
 
 ## 2. Översättningsprincip
 
 **Källtroget men naturligt.**
 
 - Betydelsen ska vara exakt, inte ungefärlig.
-- Svenskan ska vara naturlig och följa svensk syntax, inte grekisk ordföljd.
-- Översättaren får omstrukturera meningar fritt när grekiskan kräver det.
+- Svenskan ska vara naturlig och följa svensk syntax, inte grekisk eller
+  hebreisk ordföljd.
+- Översättaren får omstrukturera meningar fritt när grundtexten kräver det.
 - Behåll källans bildspråk, upprepningar, kontraster och retoriska struktur.
 - Bevara helst ambiguitet som finns i grundtexten. När svenskan kräver en
   formulering ska alternativa läsarter anges i en kommentar eller fotnot enligt
@@ -55,7 +59,7 @@ eller teologiska begrepp.
 - Modernisera formen, inte betydelsen. Behåll teologiska kärntermer, egennamn,
   konkreta bilder och ambiguitet.
 - Använd korta meningar och vanliga ord. En huvudhandling per mening. Dela
-  grekiska participkedjor och genitivus absolutus.
+  grekiska eller hebreiska participkedjor och genitivus absolutus.
 - Variera meningslängd och inledning. Undvik att tre meningar i rad börjar med
   `Då`, `Och` eller `Men`. Variationen ska följa genre och sammanhang.
 - Anpassa rytmen efter genre: berättelse är kort och rörlig, lära är klar och
@@ -185,13 +189,13 @@ inte vid vers- eller kapitelgränserna inuti ett tal.
 
 FSB är en startpunkt och rådgivare, inte facit.
 
-- Behåll FSB:s formulering när den stämmer med grekiskan och är tydlig.
-- Skriv om när grekiskan kräver det, när FSB är otydlig eller när FSB bär spår
-  av en äldre tolkning som inte stöds av grundtexten.
+- Behåll FSB:s formulering när den stämmer med grundtexten och är tydlig.
+- Skriv om när grundtexten kräver det, när FSB är otydlig eller när FSB bär
+  spår av en äldre tolkning som inte stöds av grundtexten.
 - Bevara inte FSB-fel av tradition.
 - Använd FSB för att hitta naturlig svensk formulering, inte för att styra
   betydelsen.
-- Större avvikelser från FSB bör kunna motiveras mot grekiskan.
+- Större avvikelser från FSB bör kunna motiveras mot grundtexten.
 
 ## 6. Teologiska termer
 
@@ -261,13 +265,13 @@ för vanliga substantiv.
 
 ## 8. Inkluderande språk
 
-Utgå från grekiskan och kontexten.
+Utgå från grundtexten och kontexten.
 
 - Lägg inte till könade eller könsneutrala formuleringar som inte finns i
   grundtexten.
 - `bröder`, `syskon` eller `människor` väljs efter vad som faktiskt avses.
-- När grekiskan använder ett maskulint kollektivt tilltal får `bröder` behållas
-  om det är källtroget.
+- När grundtexten använder ett maskulint kollektivt tilltal får `bröder`
+  behållas om det är källtroget.
 - När sammanhanget uppenbart omfattar både kvinnor och män och `bröder` blir
   missvisande kan `syskon` användas.
 - Dokumentera sådana val i ordlistan.
@@ -309,23 +313,26 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 - **Nya testamentet** revideras mot Nestle 1904.
 - **Gamla testamentet** revideras mot UXLC i `data/hebrew/`
-  (Leningradcodex). GT-specifika principer finns i
+  (Leningradcodex). GT använder samma svenska stilnivå som NT.
+  GT-specifika principer finns i
   [`TRANSLATION_GUIDE_OT.md`](TRANSLATION_GUIDE_OT.md).
 - Guiden gäller båda testamentena där den är tillämplig. GT:s grundtext,
   versnumrering och läsarter hanteras i den separata GT-guiden.
 
 ## 12. Arbetsflöde
 
-1. Läs den grekiska versen i sitt sammanhang.
+1. Läs grundtextversen i sitt sammanhang.
 2. Jämför med FSB som svensk referens.
 3. Kör `python3 scripts/wordstats.py chapter "<BOK> <KAP>" --format text` och
-   notera ovanliga ord samt skillnaden mot baslinjen. Listan är ett underlag;
-   byt bara ord när grekiskan och språkguiden stöder det.
-4. Skriv en naturlig svensk version utifrån grekiskan.
+   notera ovanliga ord samt skillnaden mot baslinjen. Använd `--scope ot` för
+   GT. Listan är ett underlag; byt bara ord när grundtexten och språkguiden
+   stöder det.
+4. Skriv en naturlig svensk version utifrån grundtexten.
 5. Kontrollera betydelse, namn, platser, siffror, negation och subjekt/objekt.
 6. Läs högt, gör arkaismkontroll enligt §3.1 och förenkla där det behövs.
-7. Kör samma `wordstats.py chapter` med `--changes-only` och kontrollera att
-   inga oavsiktliga arkaismer eller nya udda ord har tillkommit.
+7. Kör samma `wordstats.py chapter` med `--changes-only` (och `--scope ot` för
+   GT) och kontrollera att inga oavsiktliga arkaismer eller nya udda ord har
+   tillkommit.
 8. Kontrollera terminologi och namn mot ordlistan.
 9. Ändra endast textinnehållet i `<VERS>`.
 10. Validera enligt [`ARBETSFLODE.md`](ARBETSFLODE.md).
@@ -336,7 +343,7 @@ Format och rutin finns i [`NOTES_POLICY.md`](NOTES_POLICY.md).
 
 En vers är klar först när:
 
-- betydelsen stämmer med Nestle 1904,
+- betydelsen stämmer med Nestle 1904 (NT) eller UXLC (GT),
 - inga namn, platser eller siffror har ändrats,
 - ingen negation har ändrats,
 - subjekt och objekt står kvar,
