@@ -1860,6 +1860,13 @@
       "note": "Ny genomgång mot UXLC: förtydligade 1:1, 1:6 och 1:9, bevarade bilden i 1:13 samt rättade noten (Noomi).",
       "notes_sha256": "f95e9439bdcb5ef9ed46aca0877cbea44b84c4dad187066c7999d5a2151a607b",
       "status": "self_checked"
+    },
+    "8:2": {
+      "date": "2026-12-11",
+      "fsb_sha256": "c99156c1f72b281af6e5f9eea368a8c96c98081a965a5ed841924f54332f730d",
+      "hebrew_sha256": "5882741dd254387398baa02061c6d99b70d7ecd44139aa532195b06d7d3879b1",
+      "notes_sha256": "95553436bd58fa39556dcf8df7a4cf9ab278bc51632ef89de69e500e93c800c5",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
