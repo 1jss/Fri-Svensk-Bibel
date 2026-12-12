@@ -1330,6 +1330,104 @@ class ValidateWarningCapTests(CliTestCase):
         ]
         self.assertEqual(len(json_warnings), total)
 
+    def test_stats_reports_the_same_warning_total_as_validate(self) -> None:
+        code, out, err = self.run_cli(
+            "stats", "--ref", "Matt 1", "--data-dir", self.data_dir
+        )
+        self.assertEqual(code, 0, err)
+        stats_total = int(re.search(r"varningar: (\d+)", out).group(1))
+
+        code, out, err = self.run_cli(
+            "validate", "--ref", "Matt 1", "--data-dir", self.data_dir
+        )
+        self.assertEqual(code, 0, err)
+        validate_total = int(
+            re.search(r"varningar: (\d+)\.", out).group(1)
+        )
+
+        self.assertEqual(stats_total, validate_total)
+        self.assertGreater(stats_total, 5)
+
+
+class RemoveScopeTests(CliTestCase):
+    def _draft_rows_in_two_verses(self) -> dict[str, tuple[int, int, str]]:
+        fsb = sources.load_fsb()
+        config: dict[str, tuple[int, int, str]] = {}
+        for verse in (1, 2):
+            src = sources.source_words_for_ref(40, 1, verse)[0].id
+            verse_text = fsb.verse_text(40, 1, verse)
+            start, end = model.target_word_spans(verse_text)[0]
+            config[src] = (start, end - start, verse_text[start:end])
+        self.configure_rows(
+            {
+                src: ("draft", offset, length, text)
+                for src, (offset, length, text) in config.items()
+            }
+        )
+        return config
+
+    def test_remove_src_accepts_chapter_reference(self) -> None:
+        config = self._draft_rows_in_two_verses()
+        target_src, other_src = list(config)
+        code, out, err = self.run_cli(
+            "remove",
+            "--ref",
+            "Matt 1",
+            "--src",
+            target_src,
+            "--data-dir",
+            self.data_dir,
+        )
+        self.assertEqual(code, 0, err)
+        self.assertIn("tog bort 1 target(s)", out)
+        rows = self.rows_by_src()
+        self.assertFalse(rows[target_src].has_target)
+        self.assertTrue(rows[other_src].has_target)
+
+    def test_remove_all_accepts_range_reference(self) -> None:
+        config = self._draft_rows_in_two_verses()
+        code, out, err = self.run_cli(
+            "remove",
+            "--ref",
+            "Matt 1:1-2",
+            "--all",
+            "--data-dir",
+            self.data_dir,
+        )
+        self.assertEqual(code, 0, err)
+        self.assertIn("Matt 1:1: tog bort 1 target(s)", out)
+        self.assertIn("Matt 1:2: tog bort 1 target(s)", out)
+        rows = self.rows_by_src()
+        for src in config:
+            self.assertFalse(rows[src].has_target)
+
+    def test_if_present_with_chapter_and_unknown_src_is_a_noop(self) -> None:
+        before = self.snapshot()
+        code, _out, err = self.run_cli(
+            "remove",
+            "--ref",
+            "Matt 1",
+            "--src",
+            "G:40:1:99:1",
+            "--if-present",
+            "--data-dir",
+            self.data_dir,
+        )
+        self.assertEqual(code, 0, err)
+        self.assertEqual(self.snapshot(), before)
+
+        code, _out, err = self.run_cli(
+            "remove",
+            "--ref",
+            "Matt 1",
+            "--src",
+            "G:40:1:99:1",
+            "--data-dir",
+            self.data_dir,
+        )
+        self.assertNotEqual(code, 0)
+        self.assertIn("hittade ingen target-referens", err)
+
 
 class LinkSyncTests(CliTestCase):
     def _patch_sync(self) -> tuple[list[tuple], object]:

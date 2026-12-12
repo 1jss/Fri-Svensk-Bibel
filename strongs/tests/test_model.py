@@ -98,6 +98,34 @@ class FindOccurrencesTests(unittest.TestCase):
         )
         self.assertEqual((offset, length, text), (0, 3, "Gud"))
 
+    def test_quotation_apostrophe_is_a_separator(self) -> None:
+        self.assertEqual(
+            model.find_occurrences("'Bered vägen'", "Bered"), [(1, 6)]
+        )
+        self.assertEqual(
+            model.find_occurrences("'Bered vägen'", "vägen"), [(7, 12)]
+        )
+        offset, length, text, warnings = model.resolve_target(
+            "'Bered vägen'", text="Bered"
+        )
+        self.assertEqual((offset, length, text), (1, 5, "Bered"))
+        self.assertEqual(warnings, [])
+        _offset, _length, _text, warnings = model.resolve_target(
+            "'Bered vägen'", text="vägen"
+        )
+        self.assertEqual(warnings, [])
+
+    def test_intra_word_apostrophe_still_joins(self) -> None:
+        self.assertEqual(model.find_occurrences("rock'n'roll", "n"), [])
+        self.assertEqual(model.find_occurrences("rock'n'roll", "rock"), [])
+        self.assertEqual(
+            model.find_occurrences("rock'n'roll", "rock'n'roll"), [(0, 11)]
+        )
+        _offset, _length, _text, warnings = model.resolve_target(
+            "rock'n'roll", text="rock", offset=0, length=4
+        )
+        self.assertIn("spannen slutar inuti ett ord", warnings)
+
     def test_suggestions_and_sync_do_not_link_inside_words(self) -> None:
         entry = model.IndexEntry(
             testament="G",

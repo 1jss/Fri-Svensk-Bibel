@@ -648,6 +648,8 @@ python3 strongs/tools/strongs.py index --out /tmp/mapping-index.tsv
   sätt om spannet.
 - **”spannen börjar/slutar inuti ett ord”** – du har valt en delsträng av ett
   ord. Använd hela ordet, eller kontrollera att delningen är avsiktlig.
+  Citatapostrofer räknas inte som ordtecken, så `Bered` i `'Bered` är ett helt
+  ord; bara apostrofer mellan två ordtecken binder ihop ett ord.
 - **”källordet har både tom rad och målspann”** – använd `add` (som tar bort
   den tomma raden) eller `remove` följt av `link`.
 - **”src finns inte i versen”** – fel vers eller fel id. Kopiera id:t från
@@ -667,6 +669,8 @@ python3 strongs/tools/strongs.py index --out /tmp/mapping-index.tsv
 
 ```sh
 python3 strongs/tools/strongs.py remove --ref "Matt 1:1" --src G:40:1:1:1
+python3 strongs/tools/strongs.py remove --ref "Matt 1" --src G:40:1:1:1
+python3 strongs/tools/strongs.py remove --ref "Matt 1:1-3" --all
 python3 strongs/tools/strongs.py remove --ref "Matt 1:1" --src G:40:1:1:5 --offset 57 --length 3
 python3 strongs/tools/strongs.py remove --ref "Matt 1:1" --items '[{"src":"G:40:1:1:1"}]'
 python3 strongs/tools/strongs.py remove --ref "Matt 1:1" --src G:40:1:1:1 --if-present
@@ -678,6 +682,11 @@ nollställer alla target-spann i versen och ser till att varje källord har en
 tom rad kvar. `--items` tar samma postformat som `link` (utan `status`), och
 `--if-present` gör ingenting i stället för att felanropa när det redan saknas
 en target-referens.
+
+`--ref` kan vara en vers, en range eller ett kapitel. I en range eller ett
+kapitel letar `--src` och `--text` i alla verser i området, och `--all`
+nollställer varje vers i området. `--text` som inte finns i en viss vers
+hoppas över där i stället för att avbryta hela området.
 
 ## Validera
 
@@ -711,6 +720,9 @@ varning; en `draft`/`reviewed`-referens som plötsligt inte matchar är ett fel.
 python3 strongs/tools/strongs.py stats
 python3 strongs/tools/strongs.py stats --ref "Matt 1"
 ```
+
+`stats` använder samma per-versvalidering som `validate`, så antalet varningar
+stämmer mellan kommandona även när varningstaket per vers slår till.
 
 ## Bygg läsar-JSON
 

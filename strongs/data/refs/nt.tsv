@@ -18305,707 +18305,715 @@ book	chapter	verse	src	offset	length	text	status
 40	28	20	G:40:28:20:19				empty
 40	28	20	G:40:28:20:20				empty
 40	28	20	G:40:28:20:21				empty
-41	1	1	G:41:1:1:1				empty
-41	1	1	G:41:1:1:2	25	5	Jesus	suggested
-41	1	1	G:41:1:1:3	25	5	Jesus	suggested
-41	1	1	G:41:1:1:4	25	5	Jesus	suggested
-41	1	1	G:41:1:1:5	31	7	Kristus	suggested
-41	1	1	G:41:1:1:6				empty
-41	1	1	G:41:1:1:7				empty
-41	1	2	G:41:1:2:1				empty
-41	1	2	G:41:1:2:2				empty
-41	1	2	G:41:1:2:3				empty
-41	1	2	G:41:1:2:4				empty
-41	1	2	G:41:1:2:5				empty
-41	1	2	G:41:1:2:6	17	8	profeten	suggested
-41	1	2	G:41:1:2:7	17	8	profeten	suggested
-41	1	2	G:41:1:2:8	35	2	Se	suggested
-41	1	2	G:41:1:2:9				empty
-41	1	2	G:41:1:2:10				empty
-41	1	2	G:41:1:2:11				empty
-41	1	2	G:41:1:2:12				empty
-41	1	2	G:41:1:2:13				empty
-41	1	2	G:41:1:2:14				empty
-41	1	2	G:41:1:2:15				empty
-41	1	2	G:41:1:2:16				empty
-41	1	2	G:41:1:2:17				empty
-41	1	2	G:41:1:2:18				empty
-41	1	2	G:41:1:2:19				empty
-41	1	2	G:41:1:2:20				empty
-41	1	3	G:41:1:3:1				empty
-41	1	3	G:41:1:3:2				empty
-41	1	3	G:41:1:3:3				empty
-41	1	3	G:41:1:3:4				empty
-41	1	3	G:41:1:3:5				empty
-41	1	3	G:41:1:3:6				empty
-41	1	3	G:41:1:3:7				empty
-41	1	3	G:41:1:3:8				empty
-41	1	3	G:41:1:3:9	40	6	Herren	suggested
-41	1	3	G:41:1:3:10				empty
-41	1	3	G:41:1:3:11				empty
-41	1	3	G:41:1:3:12				empty
-41	1	3	G:41:1:3:13				empty
-41	1	3	G:41:1:3:14				empty
-41	1	4	G:41:1:4:1				empty
-41	1	4	G:41:1:4:2				empty
-41	1	4	G:41:1:4:3				empty
-41	1	4	G:41:1:4:4				empty
-41	1	4	G:41:1:4:5				empty
-41	1	4	G:41:1:4:6				empty
-41	1	4	G:41:1:4:7				empty
-41	1	4	G:41:1:4:8				empty
-41	1	4	G:41:1:4:9				empty
-41	1	4	G:41:1:4:10				empty
+41	1	1	G:41:1:1:1	0	10	Här börjar	draft
+41	1	1	G:41:1:1:2	11	10	evangeliet	draft
+41	1	1	G:41:1:1:3	11	10	evangeliet	draft
+41	1	1	G:41:1:1:4	25	5	Jesus	draft
+41	1	1	G:41:1:1:5	31	7	Kristus	draft
+41	1	1	G:41:1:1:6	45	3	Son	draft
+41	1	1	G:41:1:1:7	40	4	Guds	draft
+41	1	2	G:41:1:2:1	0	3	Som	draft
+41	1	2	G:41:1:2:2	4	8	det står	draft
+41	1	2	G:41:1:2:3	13	3	hos	draft
+41	1	2	G:41:1:2:4	17	8	profeten	draft
+41	1	2	G:41:1:2:5	26	6	Jesaja	draft
+41	1	2	G:41:1:2:6	17	8	profeten	draft
+41	1	2	G:41:1:2:7	17	8	profeten	draft
+41	1	2	G:41:1:2:8	35	2	Se	draft
+41	1	2	G:41:1:2:9	39	10	jag sänder	draft
+41	1	2	G:41:1:2:10	54	9	budbärare	draft
+41	1	2	G:41:1:2:11	54	9	budbärare	draft
+41	1	2	G:41:1:2:12	50	3	min	draft
+41	1	2	G:41:1:2:13	64	7	framför	draft
+41	1	2	G:41:1:2:14	64	11	framför dig	draft
+41	1	2	G:41:1:2:15	72	3	dig	draft
+41	1	2	G:41:1:2:16	77	3	som	draft
+41	1	2	G:41:1:2:17	81	10	ska bereda	draft
+41	1	2	G:41:1:2:18	96	3	väg	draft
+41	1	2	G:41:1:2:19	96	3	väg	draft
+41	1	2	G:41:1:2:20	92	3	din	draft
+41	1	3	G:41:1:3:1	0	7	En röst	draft
+41	1	3	G:41:1:3:2	8	5	ropar	draft
+41	1	3	G:41:1:3:3	14	1	i	draft
+41	1	3	G:41:1:3:4	16	5	öknen	draft
+41	1	3	G:41:1:3:5	16	5	öknen	draft
+41	1	3	G:41:1:3:6	24	5	Bered	draft
+41	1	3	G:41:1:3:7	30	5	vägen	draft
+41	1	3	G:41:1:3:8	30	5	vägen	draft
+41	1	3	G:41:1:3:9	36	10	för Herren	draft
+41	1	3	G:41:1:3:10	64	4	raka	draft
+41	1	3	G:41:1:3:11	48	3	gör	draft
+41	1	3	G:41:1:3:12	57	6	stigar	draft
+41	1	3	G:41:1:3:13	57	6	stigar	draft
+41	1	3	G:41:1:3:14	52	4	hans	draft
+41	1	4	G:41:1:4:1	17	10	framträdde	draft
+41	1	4	G:41:1:4:2	0	8	Johannes	draft
+41	1	4	G:41:1:4:3	9	7	döparen	draft
+41	1	4	G:41:1:4:4	9	7	döparen	draft
+41	1	4	G:41:1:4:5	28	1	i	draft
+41	1	4	G:41:1:4:6	30	5	öknen	draft
+41	1	4	G:41:1:4:7	30	5	öknen	draft
+41	1	4	G:41:1:4:8	40	9	predikade	draft
+41	1	4	G:41:1:4:9	50	7	ett dop	draft
+41	1	4	G:41:1:4:10	58	22	som innebar omvändelse	draft
 41	1	4	G:41:1:4:11				empty
-41	1	4	G:41:1:4:12				empty
-41	1	4	G:41:1:4:13				empty
+41	1	4	G:41:1:4:12	95	10	förlåtelse	draft
+41	1	4	G:41:1:4:13	85	9	syndernas	draft
 41	1	5	G:41:1:5:1				empty
-41	1	5	G:41:1:5:2				empty
-41	1	5	G:41:1:5:3				empty
-41	1	5	G:41:1:5:4				empty
-41	1	5	G:41:1:5:5				empty
-41	1	5	G:41:1:5:6				empty
-41	1	5	G:41:1:5:7				empty
-41	1	5	G:41:1:5:8				empty
-41	1	5	G:41:1:5:9				empty
-41	1	5	G:41:1:5:10				empty
-41	1	5	G:41:1:5:11				empty
-41	1	5	G:41:1:5:12				empty
-41	1	5	G:41:1:5:13				empty
-41	1	5	G:41:1:5:14				empty
-41	1	5	G:41:1:5:15				empty
-41	1	5	G:41:1:5:16				empty
-41	1	5	G:41:1:5:17				empty
-41	1	5	G:41:1:5:18				empty
-41	1	5	G:41:1:5:19				empty
-41	1	5	G:41:1:5:20				empty
-41	1	5	G:41:1:5:21				empty
-41	1	5	G:41:1:5:22	112	6	synder	suggested
-41	1	5	G:41:1:5:23	112	6	synder	suggested
-41	1	5	G:41:1:5:24				empty
+41	1	5	G:41:1:5:2	41	7	gick ut	draft
+41	1	5	G:41:1:5:3	49	4	till	draft
+41	1	5	G:41:1:5:4	54	5	honom	draft
+41	1	5	G:41:1:5:5	0	4	Hela	draft
+41	1	5	G:41:1:5:6	0	4	Hela	draft
+41	1	5	G:41:1:5:7	5	6	Judeen	draft
+41	1	5	G:41:1:5:8	0	11	Hela Judeen	draft
+41	1	5	G:41:1:5:9	12	3	och	draft
+41	1	5	G:41:1:5:10	32	8	invånare	draft
+41	1	5	G:41:1:5:11	21	19	Jerusalems invånare	draft
+41	1	5	G:41:1:5:12	16	4	alla	draft
+41	1	5	G:41:1:5:13	60	3	och	draft
+41	1	5	G:41:1:5:14	64	6	döptes	draft
+41	1	5	G:41:1:5:15	71	2	av	draft
+41	1	5	G:41:1:5:16	74	5	honom	draft
+41	1	5	G:41:1:5:17	80	1	i	draft
+41	1	5	G:41:1:5:18	82	12	Jordanfloden	draft
+41	1	5	G:41:1:5:19	82	12	Jordanfloden	draft
+41	1	5	G:41:1:5:20	82	12	Jordanfloden	draft
+41	1	5	G:41:1:5:21	99	7	bekände	draft
+41	1	5	G:41:1:5:22	112	6	synder	draft
+41	1	5	G:41:1:5:23	112	6	synder	draft
+41	1	5	G:41:1:5:24	107	4	sina	draft
 41	1	6	G:41:1:6:1				empty
-41	1	6	G:41:1:6:2	9	3	var	suggested
-41	1	6	G:41:1:6:3				empty
-41	1	6	G:41:1:6:4				empty
-41	1	6	G:41:1:6:5				empty
-41	1	6	G:41:1:6:6				empty
-41	1	6	G:41:1:6:7				empty
-41	1	6	G:41:1:6:8				empty
-41	1	6	G:41:1:6:9				empty
-41	1	6	G:41:1:6:10				empty
-41	1	6	G:41:1:6:11				empty
-41	1	6	G:41:1:6:12				empty
-41	1	6	G:41:1:6:13				empty
+41	1	6	G:41:1:6:2	9	3	var	draft
+41	1	6	G:41:1:6:3	0	8	Johannes	draft
+41	1	6	G:41:1:6:4	0	8	Johannes	draft
+41	1	6	G:41:1:6:5	13	5	klädd	draft
+41	1	6	G:41:1:6:6	21	8	kamelhår	draft
+41	1	6	G:41:1:6:7	21	8	kamelhår	draft
+41	1	6	G:41:1:6:8	30	3	och	draft
+41	1	6	G:41:1:6:9	43	10	läderbälte	draft
+41	1	6	G:41:1:6:10	43	10	läderbälte	draft
+41	1	6	G:41:1:6:11	54	4	runt	draft
+41	1	6	G:41:1:6:12	59	6	midjan	draft
+41	1	6	G:41:1:6:13	59	6	midjan	draft
 41	1	6	G:41:1:6:14				empty
-41	1	6	G:41:1:6:15				empty
-41	1	6	G:41:1:6:16				empty
-41	1	6	G:41:1:6:17				empty
-41	1	6	G:41:1:6:18				empty
-41	1	6	G:41:1:6:19				empty
-41	1	6	G:41:1:6:20				empty
+41	1	6	G:41:1:6:15	91	3	och	draft
+41	1	6	G:41:1:6:16	71	8	levde på	draft
+41	1	6	G:41:1:6:17	80	10	gräshoppor	draft
+41	1	6	G:41:1:6:18	91	3	och	draft
+41	1	6	G:41:1:6:19	95	10	vildhonung	draft
+41	1	6	G:41:1:6:20	95	10	vildhonung	draft
 41	1	7	G:41:1:7:1				empty
-41	1	7	G:41:1:7:2				empty
-41	1	7	G:41:1:7:3				empty
-41	1	7	G:41:1:7:4				empty
-41	1	7	G:41:1:7:5				empty
-41	1	7	G:41:1:7:6				empty
-41	1	7	G:41:1:7:7				empty
-41	1	7	G:41:1:7:8				empty
-41	1	7	G:41:1:7:9				empty
-41	1	7	G:41:1:7:10				empty
-41	1	7	G:41:1:7:11				empty
-41	1	7	G:41:1:7:12	19	6	kommer	suggested
-41	1	7	G:41:1:7:13				empty
-41	1	7	G:41:1:7:14				empty
-41	1	7	G:41:1:7:15				empty
-41	1	7	G:41:1:7:16				empty
-41	1	7	G:41:1:7:17				empty
-41	1	7	G:41:1:7:18				empty
-41	1	7	G:41:1:7:19				empty
-41	1	7	G:41:1:7:20				empty
-41	1	8	G:41:1:8:1				empty
-41	1	8	G:41:1:8:2				empty
-41	1	8	G:41:1:8:3				empty
-41	1	8	G:41:1:8:4				empty
-41	1	8	G:41:1:8:5				empty
-41	1	8	G:41:1:8:6				empty
-41	1	8	G:41:1:8:7				empty
-41	1	8	G:41:1:8:8				empty
-41	1	8	G:41:1:8:9	60	4	Ande	suggested
-41	1	8	G:41:1:8:10	53	6	helige	suggested
+41	1	7	G:41:1:7:2	4	2	sa	draft
+41	1	7	G:41:1:7:3	4	2	sa	draft
+41	1	7	G:41:1:7:4	19	6	kommer	draft
+41	1	7	G:41:1:7:5	26	3	den	draft
+41	1	7	G:41:1:7:6	37	8	starkare	draft
+41	1	7	G:41:1:7:7	46	6	än jag	draft
+41	1	7	G:41:1:7:8	9	5	Efter	draft
+41	1	7	G:41:1:7:9	15	3	mig	draft
+41	1	7	G:41:1:7:10	30	3	som	draft
+41	1	7	G:41:1:7:11	61	4	inte	draft
+41	1	7	G:41:1:7:12	58	2	är	draft
+41	1	7	G:41:1:7:13	70	6	värdig	draft
+41	1	7	G:41:1:7:14	77	16	att böja mig ner	draft
+41	1	7	G:41:1:7:15	98	9	knyta upp	draft
+41	1	7	G:41:1:7:16	108	6	remmen	draft
+41	1	7	G:41:1:7:17	108	6	remmen	draft
+41	1	7	G:41:1:7:18	123	8	sandaler	draft
+41	1	7	G:41:1:7:19	123	8	sandaler	draft
+41	1	7	G:41:1:7:20	118	4	hans	draft
+41	1	8	G:41:1:8:1	0	3	Jag	draft
+41	1	8	G:41:1:8:2	4	5	döper	draft
+41	1	8	G:41:1:8:3	10	2	er	draft
+41	1	8	G:41:1:8:4	13	10	med vatten	draft
+41	1	8	G:41:1:8:5	29	3	han	draft
+41	1	8	G:41:1:8:6	25	3	men	draft
+41	1	8	G:41:1:8:7	33	8	ska döpa	draft
+41	1	8	G:41:1:8:8	42	2	er	draft
+41	1	8	G:41:1:8:9	60	4	Ande	draft
+41	1	8	G:41:1:8:10	53	6	helige	draft
 41	1	9	G:41:1:9:1				empty
 41	1	9	G:41:1:9:2				empty
-41	1	9	G:41:1:9:3				empty
-41	1	9	G:41:1:9:4				empty
-41	1	9	G:41:1:9:5				empty
-41	1	9	G:41:1:9:6				empty
-41	1	9	G:41:1:9:7				empty
-41	1	9	G:41:1:9:8	18	5	Jesus	suggested
-41	1	9	G:41:1:9:9				empty
-41	1	9	G:41:1:9:10				empty
-41	1	9	G:41:1:9:11				empty
-41	1	9	G:41:1:9:12				empty
-41	1	9	G:41:1:9:13				empty
-41	1	9	G:41:1:9:14				empty
-41	1	9	G:41:1:9:15				empty
-41	1	9	G:41:1:9:16				empty
-41	1	9	G:41:1:9:17				empty
-41	1	9	G:41:1:9:18				empty
-41	1	9	G:41:1:9:19				empty
+41	1	9	G:41:1:9:3	0	3	Vid	draft
+41	1	9	G:41:1:9:4	4	3	den	draft
+41	1	9	G:41:1:9:5	8	5	tiden	draft
+41	1	9	G:41:1:9:6	8	5	tiden	draft
+41	1	9	G:41:1:9:7	14	3	kom	draft
+41	1	9	G:41:1:9:8	18	5	Jesus	draft
+41	1	9	G:41:1:9:9	24	4	från	draft
+41	1	9	G:41:1:9:10	29	7	Nasaret	draft
+41	1	9	G:41:1:9:11	39	8	Galileen	draft
+41	1	9	G:41:1:9:12	39	8	Galileen	draft
+41	1	9	G:41:1:9:13	48	3	och	draft
+41	1	9	G:41:1:9:14	52	6	döptes	draft
+41	1	9	G:41:1:9:15	59	1	i	draft
+41	1	9	G:41:1:9:16	61	6	Jordan	draft
+41	1	9	G:41:1:9:17	61	6	Jordan	draft
+41	1	9	G:41:1:9:18	68	2	av	draft
+41	1	9	G:41:1:9:19	71	8	Johannes	draft
 41	1	10	G:41:1:10:1				empty
-41	1	10	G:41:1:10:2				empty
-41	1	10	G:41:1:10:3				empty
-41	1	10	G:41:1:10:4				empty
-41	1	10	G:41:1:10:5				empty
-41	1	10	G:41:1:10:6				empty
-41	1	10	G:41:1:10:7				empty
-41	1	10	G:41:1:10:8				empty
-41	1	10	G:41:1:10:9				empty
-41	1	10	G:41:1:10:10				empty
-41	1	10	G:41:1:10:11				empty
-41	1	10	G:41:1:10:12				empty
-41	1	10	G:41:1:10:13	69	4	Ande	suggested
-41	1	10	G:41:1:10:14	94	3	som	suggested
-41	1	10	G:41:1:10:15				empty
-41	1	10	G:41:1:10:16				empty
-41	1	10	G:41:1:10:17				empty
-41	1	10	G:41:1:10:18				empty
+41	1	10	G:41:1:10:2	0	7	Så fort	draft
+41	1	10	G:41:1:10:3	12	8	steg upp	draft
+41	1	10	G:41:1:10:4	21	2	ur	draft
+41	1	10	G:41:1:10:5	24	7	vattnet	draft
+41	1	10	G:41:1:10:6	24	7	vattnet	draft
+41	1	10	G:41:1:10:7	32	3	såg	draft
+41	1	10	G:41:1:10:8	51	9	slets upp	draft
+41	1	10	G:41:1:10:9	44	6	himlen	draft
+41	1	10	G:41:1:10:10	44	6	himlen	draft
+41	1	10	G:41:1:10:11	61	3	och	draft
+41	1	10	G:41:1:10:12	69	5	Anden	draft
+41	1	10	G:41:1:10:13	69	5	Anden	draft
+41	1	10	G:41:1:10:14	94	3	som	draft
+41	1	10	G:41:1:10:15	98	7	en duva	draft
+41	1	10	G:41:1:10:16	75	7	kom ner	draft
+41	1	10	G:41:1:10:17	83	4	över	draft
+41	1	10	G:41:1:10:18	88	5	honom	draft
 41	1	11	G:41:1:11:1				empty
-41	1	11	G:41:1:11:2				empty
-41	1	11	G:41:1:11:3				empty
-41	1	11	G:41:1:11:4				empty
-41	1	11	G:41:1:11:5				empty
-41	1	11	G:41:1:11:6				empty
-41	1	11	G:41:1:11:7				empty
-41	1	11	G:41:1:11:8				empty
-41	1	11	G:41:1:11:9				empty
-41	1	11	G:41:1:11:10				empty
-41	1	11	G:41:1:11:11				empty
-41	1	11	G:41:1:11:12				empty
-41	1	11	G:41:1:11:13				empty
-41	1	11	G:41:1:11:14				empty
-41	1	11	G:41:1:11:15				empty
-41	1	11	G:41:1:11:16				empty
+41	1	11	G:41:1:11:2	0	7	En röst	draft
+41	1	11	G:41:1:11:3	8	6	hördes	draft
+41	1	11	G:41:1:11:4	15	4	från	draft
+41	1	11	G:41:1:11:5	20	6	himlen	draft
+41	1	11	G:41:1:11:6	20	6	himlen	draft
+41	1	11	G:41:1:11:7	29	2	Du	draft
+41	1	11	G:41:1:11:8	32	2	är	draft
+41	1	11	G:41:1:11:9	47	3	Son	draft
+41	1	11	G:41:1:11:10	47	3	Son	draft
+41	1	11	G:41:1:11:11	35	3	min	draft
+41	1	11	G:41:1:11:12	39	7	älskade	draft
+41	1	11	G:41:1:11:13	39	7	älskade	draft
+41	1	11	G:41:1:11:14	52	1	I	draft
+41	1	11	G:41:1:11:15	54	3	dig	draft
+41	1	11	G:41:1:11:16	58	18	har jag min glädje	draft
 41	1	12	G:41:1:12:1				empty
-41	1	12	G:41:1:12:2				empty
-41	1	12	G:41:1:12:3				empty
-41	1	12	G:41:1:12:4	12	4	Ande	suggested
-41	1	12	G:41:1:12:5				empty
-41	1	12	G:41:1:12:6				empty
-41	1	12	G:41:1:12:7				empty
-41	1	12	G:41:1:12:8				empty
-41	1	12	G:41:1:12:9				empty
+41	1	12	G:41:1:12:2	0	6	Genast	draft
+41	1	12	G:41:1:12:3	12	5	Anden	draft
+41	1	12	G:41:1:12:4	12	5	Anden	draft
+41	1	12	G:41:1:12:5	18	5	honom	draft
+41	1	12	G:41:1:12:6	7	4	drev	draft
+41	1	12	G:41:1:12:6	24	2	ut	draft
+41	1	12	G:41:1:12:7	27	1	i	draft
+41	1	12	G:41:1:12:8	29	5	öknen	draft
+41	1	12	G:41:1:12:9	29	5	öknen	draft
 41	1	13	G:41:1:13:1				empty
-41	1	13	G:41:1:13:2	4	3	var	suggested
-41	1	13	G:41:1:13:3				empty
-41	1	13	G:41:1:13:4				empty
-41	1	13	G:41:1:13:5				empty
-41	1	13	G:41:1:13:6				empty
-41	1	13	G:41:1:13:7				empty
-41	1	13	G:41:1:13:8				empty
-41	1	13	G:41:1:13:9				empty
-41	1	13	G:41:1:13:10				empty
-41	1	13	G:41:1:13:11				empty
-41	1	13	G:41:1:13:12				empty
-41	1	13	G:41:1:13:13				empty
-41	1	13	G:41:1:13:14				empty
-41	1	13	G:41:1:13:15				empty
-41	1	13	G:41:1:13:16				empty
-41	1	13	G:41:1:13:17				empty
-41	1	13	G:41:1:13:18				empty
-41	1	13	G:41:1:13:19				empty
-41	1	13	G:41:1:13:20				empty
-41	1	13	G:41:1:13:21				empty
-41	1	14	G:41:1:14:1				empty
-41	1	14	G:41:1:14:2				empty
-41	1	14	G:41:1:14:3				empty
-41	1	14	G:41:1:14:4				empty
-41	1	14	G:41:1:14:5				empty
-41	1	14	G:41:1:14:6				empty
-41	1	14	G:41:1:14:7				empty
-41	1	14	G:41:1:14:8				empty
-41	1	14	G:41:1:14:9	48	5	Jesus	suggested
-41	1	14	G:41:1:14:10				empty
-41	1	14	G:41:1:14:11				empty
-41	1	14	G:41:1:14:12				empty
-41	1	14	G:41:1:14:13				empty
-41	1	14	G:41:1:14:14				empty
-41	1	14	G:41:1:14:15				empty
-41	1	14	G:41:1:14:16	82	3	Gud	suggested
-41	1	14	G:41:1:14:17	82	3	Gud	suggested
-41	1	15	G:41:1:15:1				empty
-41	1	15	G:41:1:15:2	0	6	och sa	suggested
+41	1	13	G:41:1:13:2	4	3	var	draft
+41	1	13	G:41:1:13:3	8	1	i	draft
+41	1	13	G:41:1:13:4	10	5	öknen	draft
+41	1	13	G:41:1:13:5	10	5	öknen	draft
+41	1	13	G:41:1:13:6	18	6	fyrtio	draft
+41	1	13	G:41:1:13:7	25	5	dagar	draft
+41	1	13	G:41:1:13:8	35	9	frestades	draft
+41	1	13	G:41:1:13:9	45	2	av	draft
+41	1	13	G:41:1:13:10	48	5	Satan	draft
+41	1	13	G:41:1:13:11	48	5	Satan	draft
+41	1	13	G:41:1:13:12	31	3	och	draft
+41	1	13	G:41:1:13:13	59	5	levde	draft
+41	1	13	G:41:1:13:14	65	5	bland	draft
+41	1	13	G:41:1:13:15	71	6	djuren	draft
+41	1	13	G:41:1:13:16	71	6	djuren	draft
+41	1	13	G:41:1:13:17	79	3	och	draft
+41	1	13	G:41:1:13:18	83	8	änglarna	draft
+41	1	13	G:41:1:13:19	83	8	änglarna	draft
+41	1	13	G:41:1:13:20	92	7	tjänade	draft
+41	1	13	G:41:1:13:21	100	5	honom	draft
+41	1	14	G:41:1:14:1	0	3	Men	draft
+41	1	14	G:41:1:14:2	4	5	efter	draft
+41	1	14	G:41:1:14:3	10	3	att	draft
+41	1	14	G:41:1:14:4	23	20	hade blivit fängslad	draft
+41	1	14	G:41:1:14:5	14	8	Johannes	draft
+41	1	14	G:41:1:14:6	14	8	Johannes	draft
+41	1	14	G:41:1:14:7	44	3	kom	draft
+41	1	14	G:41:1:14:8	48	5	Jesus	draft
+41	1	14	G:41:1:14:9	48	5	Jesus	draft
+41	1	14	G:41:1:14:10	54	4	till	draft
+41	1	14	G:41:1:14:11	59	8	Galileen	draft
+41	1	14	G:41:1:14:12	59	8	Galileen	draft
+41	1	14	G:41:1:14:13	72	9	predikade	draft
+41	1	14	G:41:1:14:14	87	10	evangelium	draft
+41	1	14	G:41:1:14:15	87	10	evangelium	draft
+41	1	14	G:41:1:14:16	82	4	Guds	draft
+41	1	14	G:41:1:14:17	82	4	Guds	draft
+41	1	15	G:41:1:15:1	0	3	och	draft
+41	1	15	G:41:1:15:2	4	2	sa	draft
 41	1	15	G:41:1:15:3				empty
-41	1	15	G:41:1:15:4				empty
-41	1	15	G:41:1:15:5				empty
-41	1	15	G:41:1:15:6				empty
-41	1	15	G:41:1:15:7				empty
-41	1	15	G:41:1:15:8				empty
-41	1	15	G:41:1:15:9				empty
-41	1	15	G:41:1:15:10				empty
-41	1	15	G:41:1:15:11	27	3	Gud	suggested
-41	1	15	G:41:1:15:12	27	3	Gud	suggested
-41	1	15	G:41:1:15:13				empty
-41	1	15	G:41:1:15:14				empty
-41	1	15	G:41:1:15:15				empty
-41	1	15	G:41:1:15:16				empty
-41	1	15	G:41:1:15:17				empty
-41	1	15	G:41:1:15:18				empty
+41	1	15	G:41:1:15:4	15	7	är inne	draft
+41	1	15	G:41:1:15:5	9	5	Tiden	draft
+41	1	15	G:41:1:15:6	9	5	Tiden	draft
+41	1	15	G:41:1:15:7	23	3	och	draft
+41	1	15	G:41:1:15:8	37	7	är nära	draft
+41	1	15	G:41:1:15:9	32	4	rike	draft
+41	1	15	G:41:1:15:10	32	4	rike	draft
+41	1	15	G:41:1:15:11	27	4	Guds	draft
+41	1	15	G:41:1:15:12	27	4	Guds	draft
+41	1	15	G:41:1:15:13	46	9	Omvänd er	draft
+41	1	15	G:41:1:15:14	56	3	och	draft
+41	1	15	G:41:1:15:15	60	3	tro	draft
+41	1	15	G:41:1:15:16	64	2	på	draft
+41	1	15	G:41:1:15:17	67	10	evangeliet	draft
+41	1	15	G:41:1:15:18	67	10	evangeliet	draft
 41	1	16	G:41:1:16:1				empty
-41	1	16	G:41:1:16:2				empty
-41	1	16	G:41:1:16:3				empty
-41	1	16	G:41:1:16:4				empty
-41	1	16	G:41:1:16:5				empty
-41	1	16	G:41:1:16:6				empty
-41	1	16	G:41:1:16:7				empty
-41	1	16	G:41:1:16:8				empty
-41	1	16	G:41:1:16:9				empty
-41	1	16	G:41:1:16:10				empty
-41	1	16	G:41:1:16:11				empty
-41	1	16	G:41:1:16:12				empty
-41	1	16	G:41:1:16:13				empty
-41	1	16	G:41:1:16:14				empty
-41	1	16	G:41:1:16:15				empty
-41	1	16	G:41:1:16:16				empty
-41	1	16	G:41:1:16:17				empty
-41	1	16	G:41:1:16:18				empty
-41	1	16	G:41:1:16:19	101	3	var	suggested
-41	1	16	G:41:1:16:20				empty
-41	1	16	G:41:1:16:21				empty
+41	1	16	G:41:1:16:2	8	4	gick	draft
+41	1	16	G:41:1:16:3	13	5	längs	draft
+41	1	16	G:41:1:16:4	30	4	sjön	draft
+41	1	16	G:41:1:16:5	30	4	sjön	draft
+41	1	16	G:41:1:16:6	19	10	Galileiska	draft
+41	1	16	G:41:1:16:7	19	10	Galileiska	draft
+41	1	16	G:41:1:16:8	35	3	såg	draft
+41	1	16	G:41:1:16:9	43	5	Simon	draft
+41	1	16	G:41:1:16:10	49	3	och	draft
+41	1	16	G:41:1:16:11	63	7	Andreas	draft
+41	1	16	G:41:1:16:12	58	4	bror	draft
+41	1	16	G:41:1:16:13	58	4	bror	draft
+41	1	16	G:41:1:16:14	53	4	hans	draft
+41	1	16	G:41:1:16:15	71	9	kasta nät	draft
+41	1	16	G:41:1:16:16	81	1	i	draft
+41	1	16	G:41:1:16:17	83	4	sjön	draft
+41	1	16	G:41:1:16:18	83	4	sjön	draft
+41	1	16	G:41:1:16:19	101	3	var	draft
+41	1	16	G:41:1:16:20	89	8	eftersom	draft
+41	1	16	G:41:1:16:21	105	7	fiskare	draft
 41	1	17	G:41:1:17:1				empty
-41	1	17	G:41:1:17:2				empty
-41	1	17	G:41:1:17:3				empty
-41	1	17	G:41:1:17:4				empty
-41	1	17	G:41:1:17:5	0	5	Jesus	suggested
-41	1	17	G:41:1:17:6				empty
-41	1	17	G:41:1:17:7				empty
-41	1	17	G:41:1:17:8				empty
-41	1	17	G:41:1:17:9				empty
-41	1	17	G:41:1:17:10				empty
-41	1	17	G:41:1:17:11				empty
-41	1	17	G:41:1:17:12				empty
-41	1	17	G:41:1:17:13				empty
-41	1	17	G:41:1:17:14				empty
+41	1	17	G:41:1:17:2	6	2	sa	draft
+41	1	17	G:41:1:17:3	9	8	till dem	draft
+41	1	17	G:41:1:17:4	0	5	Jesus	draft
+41	1	17	G:41:1:17:5	0	5	Jesus	draft
+41	1	17	G:41:1:17:6	20	4	Följ	draft
+41	1	17	G:41:1:17:7	25	3	mig	draft
+41	1	17	G:41:1:17:8	25	3	mig	draft
+41	1	17	G:41:1:17:9	30	2	så	draft
+41	1	17	G:41:1:17:10	33	12	ska jag göra	draft
+41	1	17	G:41:1:17:11	46	2	er	draft
+41	1	17	G:41:1:17:12	49	12	till fiskare	draft
+41	1	17	G:41:1:17:13	54	7	fiskare	draft
+41	1	17	G:41:1:17:14	62	12	av människor	draft
 41	1	18	G:41:1:18:1				empty
-41	1	18	G:41:1:18:2				empty
-41	1	18	G:41:1:18:3				empty
-41	1	18	G:41:1:18:4				empty
-41	1	18	G:41:1:18:5				empty
-41	1	18	G:41:1:18:6				empty
-41	1	18	G:41:1:18:7				empty
+41	1	18	G:41:1:18:2	11	6	genast	draft
+41	1	18	G:41:1:18:3	3	7	lämnade	draft
+41	1	18	G:41:1:18:4	18	5	näten	draft
+41	1	18	G:41:1:18:5	18	5	näten	draft
+41	1	18	G:41:1:18:6	28	6	följde	draft
+41	1	18	G:41:1:18:7	35	5	honom	draft
 41	1	19	G:41:1:19:1				empty
-41	1	19	G:41:1:19:2				empty
-41	1	19	G:41:1:19:3				empty
-41	1	19	G:41:1:19:4	32	2	Se	suggested
-41	1	19	G:41:1:19:5				empty
-41	1	19	G:41:1:19:6				empty
-41	1	19	G:41:1:19:7				empty
-41	1	19	G:41:1:19:8				empty
-41	1	19	G:41:1:19:9				empty
-41	1	19	G:41:1:19:10				empty
-41	1	19	G:41:1:19:11				empty
-41	1	19	G:41:1:19:12				empty
-41	1	19	G:41:1:19:13				empty
-41	1	19	G:41:1:19:14				empty
-41	1	19	G:41:1:19:15				empty
-41	1	19	G:41:1:19:16				empty
-41	1	19	G:41:1:19:17				empty
-41	1	19	G:41:1:19:18				empty
-41	1	19	G:41:1:19:19				empty
-41	1	19	G:41:1:19:20				empty
-41	1	19	G:41:1:19:21				empty
+41	1	19	G:41:1:19:2	5	11	längre fram	draft
+41	1	19	G:41:1:19:3	0	4	Lite	draft
+41	1	19	G:41:1:19:4	17	3	såg	draft
+41	1	19	G:41:1:19:5	25	5	Jakob	draft
+41	1	19	G:41:1:19:6	41	3	son	draft
+41	1	19	G:41:1:19:7	32	8	Sebedeus	draft
+41	1	19	G:41:1:19:8	32	8	Sebedeus	draft
+41	1	19	G:41:1:19:9	46	3	och	draft
+41	1	19	G:41:1:19:10	60	8	Johannes	draft
+41	1	19	G:41:1:19:11	55	4	bror	draft
+41	1	19	G:41:1:19:12	55	4	bror	draft
+41	1	19	G:41:1:19:13	50	4	hans	draft
+41	1	19	G:41:1:19:14	85	3	och	draft
+41	1	19	G:41:1:19:15	70	6	De var	draft
+41	1	19	G:41:1:19:16	77	1	i	draft
+41	1	19	G:41:1:19:17	79	5	båten	draft
+41	1	19	G:41:1:19:18	79	5	båten	draft
+41	1	19	G:41:1:19:19	89	6	lagade	draft
+41	1	19	G:41:1:19:20	101	3	nät	draft
+41	1	19	G:41:1:19:21	101	3	nät	draft
 41	1	20	G:41:1:20:1				empty
-41	1	20	G:41:1:20:2				empty
-41	1	20	G:41:1:20:3				empty
-41	1	20	G:41:1:20:4				empty
-41	1	20	G:41:1:20:5				empty
-41	1	20	G:41:1:20:6				empty
-41	1	20	G:41:1:20:7				empty
-41	1	20	G:41:1:20:8				empty
-41	1	20	G:41:1:20:9				empty
-41	1	20	G:41:1:20:10				empty
-41	1	20	G:41:1:20:11				empty
-41	1	20	G:41:1:20:12				empty
-41	1	20	G:41:1:20:13				empty
-41	1	20	G:41:1:20:14				empty
-41	1	20	G:41:1:20:15				empty
-41	1	20	G:41:1:20:16				empty
-41	1	20	G:41:1:20:17				empty
-41	1	20	G:41:1:20:18				empty
-41	1	20	G:41:1:20:19				empty
-41	1	21	G:41:1:21:1				empty
-41	1	21	G:41:1:21:2				empty
-41	1	21	G:41:1:21:3				empty
-41	1	21	G:41:1:21:4				empty
-41	1	21	G:41:1:21:5				empty
-41	1	21	G:41:1:21:6				empty
-41	1	21	G:41:1:21:7				empty
-41	1	21	G:41:1:21:8				empty
-41	1	21	G:41:1:21:9				empty
-41	1	21	G:41:1:21:10				empty
-41	1	21	G:41:1:21:11				empty
-41	1	21	G:41:1:21:12				empty
-41	1	21	G:41:1:21:13				empty
+41	1	20	G:41:1:20:2	0	6	Genast	draft
+41	1	20	G:41:1:20:3	7	7	kallade	draft
+41	1	20	G:41:1:20:4	19	3	dem	draft
+41	1	20	G:41:1:20:5	24	3	och	draft
+41	1	20	G:41:1:20:6	31	7	lämnade	draft
+41	1	20	G:41:1:20:7	43	3	far	draft
+41	1	20	G:41:1:20:8	43	3	far	draft
+41	1	20	G:41:1:20:9	39	3	sin	draft
+41	1	20	G:41:1:20:10	47	8	Sebedeus	draft
+41	1	20	G:41:1:20:11	56	1	i	draft
+41	1	20	G:41:1:20:12	58	5	båten	draft
+41	1	20	G:41:1:20:13	58	5	båten	draft
+41	1	20	G:41:1:20:14	64	15	tillsammans med	draft
+41	1	20	G:41:1:20:15	89	9	arbetarna	draft
+41	1	20	G:41:1:20:16	83	15	hyrda arbetarna	draft
+41	1	20	G:41:1:20:17	103	6	följde	draft
+41	1	20	G:41:1:20:18	103	6	följde	draft
+41	1	20	G:41:1:20:19	110	5	honom	draft
+41	1	21	G:41:1:21:1	0	5	Sedan	draft
+41	1	21	G:41:1:21:2	6	4	gick	draft
+41	1	21	G:41:1:21:2	14	2	in	draft
+41	1	21	G:41:1:21:3	17	1	i	draft
+41	1	21	G:41:1:21:4	19	9	Kapernaum	draft
+41	1	21	G:41:1:21:5	30	3	och	draft
+41	1	21	G:41:1:21:6	34	6	genast	draft
+41	1	21	G:41:1:21:7	41	11	på sabbaten	draft
+41	1	21	G:41:1:21:8	41	11	på sabbaten	draft
+41	1	21	G:41:1:21:9	53	4	gick	draft
+41	1	21	G:41:1:21:9	62	2	in	draft
+41	1	21	G:41:1:21:10	65	1	i	draft
+41	1	21	G:41:1:21:11	67	9	synagogan	draft
+41	1	21	G:41:1:21:12	67	9	synagogan	draft
+41	1	21	G:41:1:21:13	81	11	undervisade	draft
 41	1	22	G:41:1:22:1				empty
-41	1	22	G:41:1:22:2				empty
-41	1	22	G:41:1:22:3				empty
-41	1	22	G:41:1:22:4				empty
-41	1	22	G:41:1:22:5				empty
-41	1	22	G:41:1:22:6				empty
-41	1	22	G:41:1:22:7				empty
-41	1	22	G:41:1:22:8				empty
-41	1	22	G:41:1:22:9				empty
+41	1	22	G:41:1:22:2	5	14	blev förvånade	draft
+41	1	22	G:41:1:22:3	20	4	över	draft
+41	1	22	G:41:1:22:4	30	12	undervisning	draft
+41	1	22	G:41:1:22:5	30	12	undervisning	draft
+41	1	22	G:41:1:22:6	25	4	hans	draft
+41	1	22	G:41:1:22:7	57	11	undervisade	draft
+41	1	22	G:41:1:22:8	44	8	eftersom	draft
+41	1	22	G:41:1:22:9	57	11	undervisade	draft
 41	1	22	G:41:1:22:10				empty
-41	1	22	G:41:1:22:11	49	3	som	suggested
-41	1	22	G:41:1:22:12				empty
-41	1	22	G:41:1:22:13				empty
+41	1	22	G:41:1:22:11	90	3	som	draft
+41	1	22	G:41:1:22:12	69	14	med auktoritet	draft
+41	1	22	G:41:1:22:13	69	14	med auktoritet	draft
 41	1	22	G:41:1:22:14				empty
-41	1	22	G:41:1:22:15				empty
-41	1	22	G:41:1:22:16	90	3	som	suggested
-41	1	22	G:41:1:22:17				empty
-41	1	22	G:41:1:22:18				empty
+41	1	22	G:41:1:22:15	85	4	inte	draft
+41	1	22	G:41:1:22:16	90	3	som	draft
+41	1	22	G:41:1:22:17	94	14	de skriftlärda	draft
+41	1	22	G:41:1:22:18	97	11	skriftlärda	draft
 41	1	23	G:41:1:23:1				empty
-41	1	23	G:41:1:23:2				empty
-41	1	23	G:41:1:23:3	10	3	var	suggested
-41	1	23	G:41:1:23:4				empty
-41	1	23	G:41:1:23:5				empty
-41	1	23	G:41:1:23:6				empty
-41	1	23	G:41:1:23:7				empty
-41	1	23	G:41:1:23:8				empty
-41	1	23	G:41:1:23:9				empty
-41	1	23	G:41:1:23:10				empty
-41	1	23	G:41:1:23:11				empty
+41	1	23	G:41:1:23:2	0	9	Plötsligt	draft
+41	1	23	G:41:1:23:3	10	3	var	draft
+41	1	23	G:41:1:23:4	25	1	i	draft
+41	1	23	G:41:1:23:5	33	8	synagoga	draft
+41	1	23	G:41:1:23:6	33	8	synagoga	draft
+41	1	23	G:41:1:23:7	27	5	deras	draft
+41	1	23	G:41:1:23:8	18	6	en man	draft
+41	1	23	G:41:1:23:9	46	4	hade	draft
+41	1	23	G:41:1:23:10	59	4	ande	draft
+41	1	23	G:41:1:23:11	54	4	oren	draft
 41	1	23	G:41:1:23:12				empty
-41	1	23	G:41:1:23:13				empty
+41	1	23	G:41:1:23:13	69	6	ropade	draft
 41	1	24	G:41:1:24:1				empty
-41	1	24	G:41:1:24:2				empty
-41	1	24	G:41:1:24:3				empty
-41	1	24	G:41:1:24:4				empty
-41	1	24	G:41:1:24:5				empty
-41	1	24	G:41:1:24:6	30	5	Jesus	suggested
-41	1	24	G:41:1:24:7				empty
-41	1	24	G:41:1:24:8				empty
-41	1	24	G:41:1:24:9				empty
-41	1	24	G:41:1:24:10				empty
-41	1	24	G:41:1:24:11				empty
-41	1	24	G:41:1:24:12				empty
-41	1	24	G:41:1:24:13				empty
-41	1	24	G:41:1:24:14				empty
-41	1	24	G:41:1:24:15				empty
-41	1	24	G:41:1:24:16				empty
-41	1	24	G:41:1:24:17	105	3	Gud	suggested
-41	1	24	G:41:1:24:18	105	3	Gud	suggested
-41	1	25	G:41:1:25:1				empty
-41	1	25	G:41:1:25:2				empty
-41	1	25	G:41:1:25:3				empty
-41	1	25	G:41:1:25:4				empty
-41	1	25	G:41:1:25:5	4	5	Jesus	suggested
-41	1	25	G:41:1:25:6				empty
+41	1	24	G:41:1:24:2	1	3	Vad	draft
+41	1	24	G:41:1:24:3	9	2	vi	draft
+41	1	24	G:41:1:24:4	12	3	med	draft
+41	1	24	G:41:1:24:5	16	3	dig	draft
+41	1	24	G:41:1:24:6	30	5	Jesus	draft
+41	1	24	G:41:1:24:7	36	12	från Nasaret	draft
+41	1	24	G:41:1:24:8	50	13	Har du kommit	draft
+41	1	24	G:41:1:24:9	64	16	för att förstöra	draft
+41	1	24	G:41:1:24:10	81	3	oss	draft
+41	1	24	G:41:1:24:11	86	7	Jag vet	draft
+41	1	24	G:41:1:24:12	98	2	du	draft
+41	1	24	G:41:1:24:13	94	3	vem	draft
+41	1	24	G:41:1:24:14	101	2	är	draft
+41	1	24	G:41:1:24:15	110	6	Helige	draft
+41	1	24	G:41:1:24:16	110	6	Helige	draft
+41	1	24	G:41:1:24:17	105	4	Guds	draft
+41	1	24	G:41:1:24:18	105	4	Guds	draft
+41	1	25	G:41:1:25:1	0	3	Men	draft
+41	1	25	G:41:1:25:2	10	10	sa strängt	draft
+41	1	25	G:41:1:25:3	21	10	till honom	draft
+41	1	25	G:41:1:25:4	4	5	Jesus	draft
+41	1	25	G:41:1:25:5	4	5	Jesus	draft
+41	1	25	G:41:1:25:6	34	4	Tyst	draft
 41	1	25	G:41:1:25:7				empty
-41	1	25	G:41:1:25:8				empty
-41	1	25	G:41:1:25:9				empty
-41	1	25	G:41:1:25:10				empty
-41	1	26	G:41:1:26:1				empty
-41	1	26	G:41:1:26:2				empty
-41	1	26	G:41:1:26:3				empty
-41	1	26	G:41:1:26:4				empty
-41	1	26	G:41:1:26:5				empty
-41	1	26	G:41:1:26:6				empty
-41	1	26	G:41:1:26:7				empty
-41	1	26	G:41:1:26:8				empty
-41	1	26	G:41:1:26:9				empty
-41	1	26	G:41:1:26:10				empty
-41	1	26	G:41:1:26:11				empty
-41	1	26	G:41:1:26:12				empty
-41	1	26	G:41:1:26:13				empty
-41	1	26	G:41:1:26:14				empty
+41	1	25	G:41:1:25:8	40	6	Far ut	draft
+41	1	25	G:41:1:25:9	47	2	ur	draft
+41	1	25	G:41:1:25:10	50	5	honom	draft
+41	1	26	G:41:1:26:1	0	2	Då	draft
+41	1	26	G:41:1:26:2	3	4	slet	draft
+41	1	26	G:41:1:26:3	24	7	i honom	draft
+41	1	26	G:41:1:26:4	8	3	den	draft
+41	1	26	G:41:1:26:5	18	5	anden	draft
+41	1	26	G:41:1:26:6	8	3	den	draft
+41	1	26	G:41:1:26:7	12	5	orena	draft
+41	1	26	G:41:1:26:8	44	3	och	draft
+41	1	26	G:41:1:26:9	33	5	skrek	draft
+41	1	26	G:41:1:26:10	39	4	högt	draft
+41	1	26	G:41:1:26:11	39	4	högt	draft
+41	1	26	G:41:1:26:12	48	6	for ut	draft
+41	1	26	G:41:1:26:13	55	2	ur	draft
+41	1	26	G:41:1:26:14	58	5	honom	draft
 41	1	27	G:41:1:27:1				empty
-41	1	27	G:41:1:27:2				empty
-41	1	27	G:41:1:27:3				empty
-41	1	27	G:41:1:27:4				empty
-41	1	27	G:41:1:27:5				empty
-41	1	27	G:41:1:27:6				empty
-41	1	27	G:41:1:27:7				empty
-41	1	27	G:41:1:27:8				empty
-41	1	27	G:41:1:27:9	38	3	var	suggested
-41	1	27	G:41:1:27:10	56	5	detta	suggested
-41	1	27	G:41:1:27:11				empty
-41	1	27	G:41:1:27:12				empty
-41	1	27	G:41:1:27:13				empty
-41	1	27	G:41:1:27:14				empty
-41	1	27	G:41:1:27:15				empty
-41	1	27	G:41:1:27:16				empty
-41	1	27	G:41:1:27:17				empty
-41	1	27	G:41:1:27:18				empty
-41	1	27	G:41:1:27:19				empty
-41	1	27	G:41:1:27:20				empty
-41	1	27	G:41:1:27:21				empty
-41	1	27	G:41:1:27:22				empty
-41	1	27	G:41:1:27:23				empty
+41	1	27	G:41:1:27:2	5	4	blev	draft
+41	1	27	G:41:1:27:2	13	9	förvånade	draft
+41	1	27	G:41:1:27:3	0	4	Alla	draft
+41	1	27	G:41:1:27:4	10	2	så	draft
+41	1	27	G:41:1:27:4	23	3	att	draft
+41	1	27	G:41:1:27:5	30	7	frågade	draft
+41	1	27	G:41:1:27:6	38	8	varandra	draft
+41	1	27	G:41:1:27:7	30	7	frågade	draft
+41	1	27	G:41:1:27:8	49	3	Vad	draft
+41	1	27	G:41:1:27:9	53	2	är	draft
+41	1	27	G:41:1:27:10	56	5	detta	draft
+41	1	27	G:41:1:27:11	69	4	lära	draft
+41	1	27	G:41:1:27:12	66	2	ny	draft
+41	1	27	G:41:1:27:13	74	3	med	draft
+41	1	27	G:41:1:27:14	78	10	auktoritet	draft
+41	1	27	G:41:1:27:15	103	12	till och med	draft
+41	1	27	G:41:1:27:16	125	7	andarna	draft
+41	1	27	G:41:1:27:17	125	7	andarna	draft
+41	1	27	G:41:1:27:18	116	2	de	draft
+41	1	27	G:41:1:27:19	119	5	orena	draft
+41	1	27	G:41:1:27:20	94	8	befaller	draft
+41	1	27	G:41:1:27:21	134	3	och	draft
+41	1	27	G:41:1:27:22	141	5	lyder	draft
+41	1	27	G:41:1:27:23	147	5	honom	draft
 41	1	28	G:41:1:28:1				empty
-41	1	28	G:41:1:28:2				empty
-41	1	28	G:41:1:28:3				empty
-41	1	28	G:41:1:28:4				empty
-41	1	28	G:41:1:28:5				empty
-41	1	28	G:41:1:28:6				empty
-41	1	28	G:41:1:28:7				empty
-41	1	28	G:41:1:28:8				empty
-41	1	28	G:41:1:28:9				empty
-41	1	28	G:41:1:28:10				empty
-41	1	28	G:41:1:28:11				empty
-41	1	28	G:41:1:28:12				empty
-41	1	28	G:41:1:28:13				empty
+41	1	28	G:41:1:28:2	16	6	spreds	draft
+41	1	28	G:41:1:28:3	0	6	Ryktet	draft
+41	1	28	G:41:1:28:4	0	6	Ryktet	draft
+41	1	28	G:41:1:28:5	7	8	om honom	draft
+41	1	28	G:41:1:28:6	23	6	genast	draft
+41	1	28	G:41:1:28:7	30	8	överallt	draft
+41	1	28	G:41:1:28:8	39	1	i	draft
+41	1	28	G:41:1:28:9	41	4	hela	draft
+41	1	28	G:41:1:28:10	46	7	trakten	draft
+41	1	28	G:41:1:28:11	46	7	trakten	draft
+41	1	28	G:41:1:28:12	54	14	kring Galileen	draft
+41	1	28	G:41:1:28:13	60	8	Galileen	draft
 41	1	29	G:41:1:29:1				empty
-41	1	29	G:41:1:29:2				empty
-41	1	29	G:41:1:29:3				empty
-41	1	29	G:41:1:29:4				empty
-41	1	29	G:41:1:29:5				empty
-41	1	29	G:41:1:29:6				empty
-41	1	29	G:41:1:29:7				empty
-41	1	29	G:41:1:29:8				empty
-41	1	29	G:41:1:29:9				empty
-41	1	29	G:41:1:29:10				empty
-41	1	29	G:41:1:29:11				empty
-41	1	29	G:41:1:29:12				empty
-41	1	29	G:41:1:29:13				empty
-41	1	29	G:41:1:29:14				empty
-41	1	29	G:41:1:29:15				empty
-41	1	29	G:41:1:29:16				empty
-41	1	29	G:41:1:29:17				empty
-41	1	30	G:41:1:30:1				empty
-41	1	30	G:41:1:30:2				empty
-41	1	30	G:41:1:30:3				empty
-41	1	30	G:41:1:30:4				empty
-41	1	30	G:41:1:30:5				empty
-41	1	30	G:41:1:30:6				empty
-41	1	30	G:41:1:30:7				empty
-41	1	30	G:41:1:30:8				empty
-41	1	30	G:41:1:30:9				empty
-41	1	30	G:41:1:30:10				empty
-41	1	30	G:41:1:30:11				empty
-41	1	30	G:41:1:30:12				empty
-41	1	31	G:41:1:31:1				empty
-41	1	31	G:41:1:31:2				empty
-41	1	31	G:41:1:31:3				empty
-41	1	31	G:41:1:31:4				empty
-41	1	31	G:41:1:31:5				empty
-41	1	31	G:41:1:31:6				empty
-41	1	31	G:41:1:31:7				empty
-41	1	31	G:41:1:31:8				empty
-41	1	31	G:41:1:31:9				empty
-41	1	31	G:41:1:31:10				empty
-41	1	31	G:41:1:31:11				empty
-41	1	31	G:41:1:31:12				empty
-41	1	31	G:41:1:31:13				empty
-41	1	31	G:41:1:31:14				empty
-41	1	31	G:41:1:31:15				empty
-41	1	32	G:41:1:32:1				empty
+41	1	29	G:41:1:29:2	41	6	genast	draft
+41	1	29	G:41:1:29:3	20	2	ur	draft
+41	1	29	G:41:1:29:4	23	9	synagogan	draft
+41	1	29	G:41:1:29:5	23	9	synagogan	draft
+41	1	29	G:41:1:29:6	7	12	hade gått ut	draft
+41	1	29	G:41:1:29:7	33	4	gick	draft
+41	1	29	G:41:1:29:8	83	4	till	draft
+41	1	29	G:41:1:29:9	107	3	hus	draft
+41	1	29	G:41:1:29:10	107	3	hus	draft
+41	1	29	G:41:1:29:11	88	6	Simons	draft
+41	1	29	G:41:1:29:12	95	3	och	draft
+41	1	29	G:41:1:29:13	99	7	Andreas	draft
+41	1	29	G:41:1:29:14	48	15	tillsammans med	draft
+41	1	29	G:41:1:29:15	64	5	Jakob	draft
+41	1	29	G:41:1:29:16	70	3	och	draft
+41	1	29	G:41:1:29:17	74	8	Johannes	draft
+41	1	30	G:41:1:30:1	11	7	svärmor	draft
+41	1	30	G:41:1:30:2	0	3	Men	draft
+41	1	30	G:41:1:30:3	11	7	svärmor	draft
+41	1	30	G:41:1:30:4	4	6	Simons	draft
+41	1	30	G:41:1:30:5	19	14	låg till sängs	draft
+41	1	30	G:41:1:30:6	34	9	med feber	draft
+41	1	30	G:41:1:30:7	45	3	och	draft
+41	1	30	G:41:1:30:8	62	6	genast	draft
+41	1	30	G:41:1:30:9	52	9	berättade	draft
+41	1	30	G:41:1:30:10	69	9	för Jesus	draft
+41	1	30	G:41:1:30:11	79	2	om	draft
+41	1	30	G:41:1:30:12	82	5	henne	draft
+41	1	31	G:41:1:31:1	0	2	Då	draft
+41	1	31	G:41:1:31:2	3	4	gick	draft
+41	1	31	G:41:1:31:2	12	4	fram	draft
+41	1	31	G:41:1:31:3	41	17	hjälpte henne upp	draft
+41	1	31	G:41:1:31:4	22	5	henne	draft
+41	1	31	G:41:1:31:5	18	3	tog	draft
+41	1	31	G:41:1:31:6	28	8	i handen	draft
+41	1	31	G:41:1:31:7	30	6	handen	draft
+41	1	31	G:41:1:31:8	37	3	och	draft
+41	1	31	G:41:1:31:9	67	8	försvann	draft
+41	1	31	G:41:1:31:10	49	5	henne	draft
+41	1	31	G:41:1:31:11	60	6	Febern	draft
+41	1	31	G:41:1:31:12	60	6	Febern	draft
+41	1	31	G:41:1:31:13	77	3	och	draft
+41	1	31	G:41:1:31:14	85	7	tjänade	draft
+41	1	31	G:41:1:31:15	93	3	dem	draft
+41	1	32	G:41:1:32:1	13	5	kväll	draft
 41	1	32	G:41:1:32:2				empty
-41	1	32	G:41:1:32:3				empty
-41	1	32	G:41:1:32:4				empty
-41	1	32	G:41:1:32:5				empty
-41	1	32	G:41:1:32:6				empty
-41	1	32	G:41:1:32:7				empty
-41	1	32	G:41:1:32:8				empty
-41	1	32	G:41:1:32:9				empty
-41	1	32	G:41:1:32:10				empty
-41	1	32	G:41:1:32:11				empty
-41	1	32	G:41:1:32:12				empty
-41	1	32	G:41:1:32:13				empty
-41	1	32	G:41:1:32:14				empty
-41	1	32	G:41:1:32:15				empty
-41	1	32	G:41:1:32:16				empty
-41	1	32	G:41:1:32:17				empty
+41	1	32	G:41:1:32:3	0	12	När det blev	draft
+41	1	32	G:41:1:32:4	20	3	när	draft
+41	1	32	G:41:1:32:5	30	13	hade gått ner	draft
+41	1	32	G:41:1:32:6	24	5	solen	draft
+41	1	32	G:41:1:32:7	24	5	solen	draft
+41	1	32	G:41:1:32:8	45	5	förde	draft
+41	1	32	G:41:1:32:9	83	4	till	draft
+41	1	32	G:41:1:32:10	88	5	honom	draft
+41	1	32	G:41:1:32:11	55	4	alla	draft
+41	1	32	G:41:1:32:12	60	5	sjuka	draft
+41	1	32	G:41:1:32:13	60	5	sjuka	draft
+41	1	32	G:41:1:32:14	60	5	sjuka	draft
+41	1	32	G:41:1:32:15	66	3	och	draft
+41	1	32	G:41:1:32:16	70	12	demoniserade	draft
+41	1	32	G:41:1:32:17	70	12	demoniserade	draft
 41	1	33	G:41:1:33:1				empty
-41	1	33	G:41:1:33:2				empty
-41	1	33	G:41:1:33:3				empty
-41	1	33	G:41:1:33:4				empty
-41	1	33	G:41:1:33:5				empty
-41	1	33	G:41:1:33:6				empty
-41	1	33	G:41:1:33:7				empty
-41	1	33	G:41:1:33:8				empty
-41	1	33	G:41:1:33:9				empty
+41	1	33	G:41:1:33:2	12	7	samlade	draft
+41	1	33	G:41:1:33:3	0	4	Hela	draft
+41	1	33	G:41:1:33:4	5	6	staden	draft
+41	1	33	G:41:1:33:5	5	6	staden	draft
+41	1	33	G:41:1:33:6	12	11	samlade sig	draft
+41	1	33	G:41:1:33:7	24	7	utanför	draft
+41	1	33	G:41:1:33:8	32	6	dörren	draft
+41	1	33	G:41:1:33:9	32	6	dörren	draft
 41	1	34	G:41:1:34:1				empty
-41	1	34	G:41:1:34:2				empty
-41	1	34	G:41:1:34:3				empty
-41	1	34	G:41:1:34:4				empty
-41	1	34	G:41:1:34:5				empty
-41	1	34	G:41:1:34:6				empty
-41	1	34	G:41:1:34:7				empty
+41	1	34	G:41:1:34:2	4	6	botade	draft
+41	1	34	G:41:1:34:3	11	5	många	draft
+41	1	34	G:41:1:34:4	32	9	sjukdomar	draft
+41	1	34	G:41:1:34:5	21	4	hade	draft
+41	1	34	G:41:1:34:6	26	5	olika	draft
+41	1	34	G:41:1:34:7	32	9	sjukdomar	draft
 41	1	34	G:41:1:34:8				empty
-41	1	34	G:41:1:34:9				empty
-41	1	34	G:41:1:34:10				empty
-41	1	34	G:41:1:34:11				empty
-41	1	34	G:41:1:34:12				empty
-41	1	34	G:41:1:34:13				empty
-41	1	34	G:41:1:34:14				empty
-41	1	34	G:41:1:34:15				empty
-41	1	34	G:41:1:34:16				empty
-41	1	34	G:41:1:34:17				empty
-41	1	34	G:41:1:34:18				empty
-41	1	34	G:41:1:34:19				empty
-41	1	34	G:41:1:34:20				empty
+41	1	34	G:41:1:34:9	61	7	demoner	draft
+41	1	34	G:41:1:34:10	55	5	många	draft
+41	1	34	G:41:1:34:11	47	7	drev ut	draft
+41	1	34	G:41:1:34:12	70	3	men	draft
+41	1	34	G:41:1:34:13	82	4	inte	draft
+41	1	34	G:41:1:34:14	78	3	lät	draft
+41	1	34	G:41:1:34:15	97	4	tala	draft
+41	1	34	G:41:1:34:16	87	9	demonerna	draft
+41	1	34	G:41:1:34:17	87	9	demonerna	draft
+41	1	34	G:41:1:34:18	103	8	eftersom	draft
+41	1	34	G:41:1:34:19	115	6	visste	draft
+41	1	34	G:41:1:34:20	122	11	vem han var	draft
 41	1	35	G:41:1:35:1				empty
-41	1	35	G:41:1:35:2				empty
-41	1	35	G:41:1:35:3				empty
-41	1	35	G:41:1:35:4				empty
+41	1	35	G:41:1:35:2	0	18	Tidigt på morgonen	draft
+41	1	35	G:41:1:35:3	20	31	medan det fortfarande var mörkt	draft
+41	1	35	G:41:1:35:4	30	11	fortfarande	draft
 41	1	35	G:41:1:35:5				empty
-41	1	35	G:41:1:35:6				empty
-41	1	35	G:41:1:35:7				empty
-41	1	35	G:41:1:35:8				empty
-41	1	35	G:41:1:35:9				empty
-41	1	35	G:41:1:35:10				empty
-41	1	35	G:41:1:35:11				empty
-41	1	35	G:41:1:35:12				empty
-41	1	35	G:41:1:35:13				empty
+41	1	35	G:41:1:35:6	53	4	gick	draft
+41	1	35	G:41:1:35:6	62	2	ut	draft
+41	1	35	G:41:1:35:7	83	3	och	draft
+41	1	35	G:41:1:35:8	53	4	gick	draft
+41	1	35	G:41:1:35:9	65	4	till	draft
+41	1	35	G:41:1:35:10	73	3	öde	draft
+41	1	35	G:41:1:35:11	77	5	plats	draft
+41	1	35	G:41:1:35:12	83	3	och	draft
+41	1	35	G:41:1:35:13	87	3	bad	draft
 41	1	36	G:41:1:36:1				empty
-41	1	36	G:41:1:36:2				empty
-41	1	36	G:41:1:36:3				empty
-41	1	36	G:41:1:36:4				empty
-41	1	36	G:41:1:36:5				empty
-41	1	36	G:41:1:36:6				empty
-41	1	36	G:41:1:36:7				empty
-41	1	36	G:41:1:36:8				empty
-41	1	37	G:41:1:37:1				empty
-41	1	37	G:41:1:37:2				empty
-41	1	37	G:41:1:37:3				empty
+41	1	36	G:41:1:36:2	31	14	skyndade efter	draft
+41	1	36	G:41:1:36:3	46	5	honom	draft
+41	1	36	G:41:1:36:4	0	5	Simon	draft
+41	1	36	G:41:1:36:5	6	3	och	draft
+41	1	36	G:41:1:36:6	10	2	de	draft
+41	1	36	G:41:1:36:7	21	3	med	draft
+41	1	36	G:41:1:36:8	25	5	honom	draft
+41	1	37	G:41:1:37:1	0	3	När	draft
+41	1	37	G:41:1:37:2	7	7	hittade	draft
+41	1	37	G:41:1:37:3	15	5	honom	draft
 41	1	37	G:41:1:37:4				empty
-41	1	37	G:41:1:37:5				empty
-41	1	37	G:41:1:37:6				empty
+41	1	37	G:41:1:37:5	22	2	sa	draft
+41	1	37	G:41:1:37:6	28	10	till honom	draft
 41	1	37	G:41:1:37:7				empty
-41	1	37	G:41:1:37:8				empty
-41	1	37	G:41:1:37:9				empty
-41	1	37	G:41:1:37:10				empty
-41	1	38	G:41:1:38:1				empty
-41	1	38	G:41:1:38:2				empty
-41	1	38	G:41:1:38:3				empty
-41	1	38	G:41:1:38:4				empty
-41	1	38	G:41:1:38:5				empty
-41	1	38	G:41:1:38:6				empty
-41	1	38	G:41:1:38:7				empty
-41	1	38	G:41:1:38:8				empty
-41	1	38	G:41:1:38:9				empty
-41	1	38	G:41:1:38:10				empty
-41	1	38	G:41:1:38:11				empty
-41	1	38	G:41:1:38:12				empty
-41	1	38	G:41:1:38:13				empty
-41	1	38	G:41:1:38:14				empty
-41	1	38	G:41:1:38:15				empty
-41	1	38	G:41:1:38:16				empty
-41	1	38	G:41:1:38:17				empty
+41	1	37	G:41:1:37:8	41	4	Alla	draft
+41	1	37	G:41:1:37:9	46	11	söker efter	draft
+41	1	37	G:41:1:37:10	58	3	dig	draft
+41	1	38	G:41:1:38:1	0	2	Då	draft
+41	1	38	G:41:1:38:2	3	2	sa	draft
+41	1	38	G:41:1:38:3	10	8	till dem	draft
+41	1	38	G:41:1:38:4	21	10	Låt oss gå	draft
+41	1	38	G:41:1:38:5	32	16	någon annanstans	draft
+41	1	38	G:41:1:38:6	50	4	till	draft
+41	1	38	G:41:1:38:7	55	6	byarna	draft
+41	1	38	G:41:1:38:8	62	14	här i närheten	draft
+41	1	38	G:41:1:38:9	55	6	byarna	draft
+41	1	38	G:41:1:38:10	78	6	så att	draft
+41	1	38	G:41:1:38:11	105	5	också	draft
+41	1	38	G:41:1:38:12	101	3	där	draft
+41	1	38	G:41:1:38:13	85	15	jag kan predika	draft
+41	1	38	G:41:1:38:14	112	6	Det är	draft
+41	1	38	G:41:1:38:15	112	6	Det är	draft
+41	1	38	G:41:1:38:16	119	6	därför	draft
+41	1	38	G:41:1:38:17	126	15	jag har gått ut	draft
 41	1	39	G:41:1:39:1				empty
-41	1	39	G:41:1:39:2				empty
-41	1	39	G:41:1:39:3				empty
-41	1	39	G:41:1:39:4				empty
-41	1	39	G:41:1:39:5				empty
-41	1	39	G:41:1:39:6				empty
-41	1	39	G:41:1:39:7				empty
-41	1	39	G:41:1:39:8				empty
-41	1	39	G:41:1:39:9				empty
-41	1	39	G:41:1:39:10				empty
-41	1	39	G:41:1:39:11				empty
-41	1	39	G:41:1:39:12				empty
-41	1	39	G:41:1:39:13				empty
-41	1	39	G:41:1:39:14				empty
-41	1	39	G:41:1:39:15				empty
+41	1	39	G:41:1:39:2	4	9	gick runt	draft
+41	1	39	G:41:1:39:3	34	9	predikade	draft
+41	1	39	G:41:1:39:4	44	1	i	draft
+41	1	39	G:41:1:39:5	52	9	synagogor	draft
+41	1	39	G:41:1:39:6	52	9	synagogor	draft
+41	1	39	G:41:1:39:7	46	5	deras	draft
+41	1	39	G:41:1:39:8	14	1	i	draft
+41	1	39	G:41:1:39:9	16	4	hela	draft
+41	1	39	G:41:1:39:10	21	8	Galileen	draft
+41	1	39	G:41:1:39:11	21	8	Galileen	draft
+41	1	39	G:41:1:39:12	62	3	och	draft
+41	1	39	G:41:1:39:13	74	9	demonerna	draft
+41	1	39	G:41:1:39:14	74	9	demonerna	draft
+41	1	39	G:41:1:39:15	66	7	drev ut	draft
 41	1	40	G:41:1:40:1				empty
-41	1	40	G:41:1:40:2				empty
-41	1	40	G:41:1:40:3				empty
-41	1	40	G:41:1:40:4				empty
-41	1	40	G:41:1:40:5				empty
-41	1	40	G:41:1:40:6				empty
-41	1	40	G:41:1:40:7				empty
-41	1	40	G:41:1:40:8				empty
-41	1	40	G:41:1:40:9				empty
-41	1	40	G:41:1:40:10				empty
-41	1	40	G:41:1:40:11				empty
+41	1	40	G:41:1:40:2	16	8	kom fram	draft
+41	1	40	G:41:1:40:3	25	4	till	draft
+41	1	40	G:41:1:40:4	30	5	honom	draft
+41	1	40	G:41:1:40:5	0	15	En spetälsk man	draft
+41	1	40	G:41:1:40:6	57	3	bad	draft
+41	1	40	G:41:1:40:7	61	5	honom	draft
+41	1	40	G:41:1:40:8	53	3	och	draft
+41	1	40	G:41:1:40:9	37	15	föll ner på knä	draft
+41	1	40	G:41:1:40:10	57	3	bad	draft
+41	1	40	G:41:1:40:11	61	5	honom	draft
 41	1	40	G:41:1:40:12				empty
-41	1	40	G:41:1:40:13				empty
-41	1	40	G:41:1:40:14				empty
-41	1	40	G:41:1:40:15				empty
-41	1	40	G:41:1:40:16				empty
-41	1	40	G:41:1:40:17				empty
+41	1	40	G:41:1:40:13	69	2	Om	draft
+41	1	40	G:41:1:40:14	72	7	du vill	draft
+41	1	40	G:41:1:40:15	80	6	kan du	draft
+41	1	40	G:41:1:40:16	92	3	mig	draft
+41	1	40	G:41:1:40:17	87	4	göra	draft
+41	1	40	G:41:1:40:17	96	3	ren	draft
 41	1	41	G:41:1:41:1				empty
-41	1	41	G:41:1:41:2				empty
-41	1	41	G:41:1:41:3				empty
-41	1	41	G:41:1:41:4				empty
-41	1	41	G:41:1:41:5				empty
+41	1	41	G:41:1:41:2	6	21	fylldes av medlidande	draft
+41	1	41	G:41:1:41:3	29	9	räckte ut	draft
+41	1	41	G:41:1:41:4	39	6	handen	draft
+41	1	41	G:41:1:41:5	39	6	handen	draft
 41	1	41	G:41:1:41:6				empty
-41	1	41	G:41:1:41:7				empty
-41	1	41	G:41:1:41:8				empty
-41	1	41	G:41:1:41:9	63	6	och sa	suggested
+41	1	41	G:41:1:41:7	47	15	rörde vid honom	draft
+41	1	41	G:41:1:41:8	63	3	och	draft
+41	1	41	G:41:1:41:9	67	2	sa	draft
 41	1	41	G:41:1:41:10				empty
-41	1	41	G:41:1:41:11				empty
-41	1	41	G:41:1:41:12				empty
+41	1	41	G:41:1:41:11	72	8	Jag vill	draft
+41	1	41	G:41:1:41:12	82	7	Bli ren	draft
 41	1	42	G:41:1:42:1				empty
-41	1	42	G:41:1:42:2				empty
-41	1	42	G:41:1:42:3				empty
-41	1	42	G:41:1:42:4				empty
-41	1	42	G:41:1:42:5				empty
-41	1	42	G:41:1:42:6				empty
-41	1	42	G:41:1:42:7				empty
-41	1	42	G:41:1:42:8				empty
-41	1	42	G:41:1:42:9				empty
+41	1	42	G:41:1:42:2	0	6	Genast	draft
+41	1	42	G:41:1:42:3	7	8	försvann	draft
+41	1	42	G:41:1:42:4	27	4	från	draft
+41	1	42	G:41:1:42:5	32	5	honom	draft
+41	1	42	G:41:1:42:6	16	10	spetälskan	draft
+41	1	42	G:41:1:42:7	16	10	spetälskan	draft
+41	1	42	G:41:1:42:8	39	3	och	draft
+41	1	42	G:41:1:42:9	43	12	han blev ren	draft
 41	1	43	G:41:1:43:1				empty
-41	1	43	G:41:1:43:2				empty
-41	1	43	G:41:1:43:3				empty
-41	1	43	G:41:1:43:4				empty
-41	1	43	G:41:1:43:5				empty
-41	1	43	G:41:1:43:6				empty
-41	1	44	G:41:1:44:1				empty
-41	1	44	G:41:1:44:2	0	6	och sa	suggested
-41	1	44	G:41:1:44:3				empty
-41	1	44	G:41:1:44:4	20	2	Se	suggested
-41	1	44	G:41:1:44:5				empty
-41	1	44	G:41:1:44:6				empty
-41	1	44	G:41:1:44:7				empty
-41	1	44	G:41:1:44:8				empty
-41	1	44	G:41:1:44:9				empty
-41	1	44	G:41:1:44:10				empty
-41	1	44	G:41:1:44:11				empty
-41	1	44	G:41:1:44:12				empty
-41	1	44	G:41:1:44:13				empty
-41	1	44	G:41:1:44:14				empty
-41	1	44	G:41:1:44:15				empty
-41	1	44	G:41:1:44:16				empty
-41	1	44	G:41:1:44:17				empty
-41	1	44	G:41:1:44:18				empty
-41	1	44	G:41:1:44:19				empty
-41	1	44	G:41:1:44:20				empty
-41	1	44	G:41:1:44:21				empty
-41	1	44	G:41:1:44:22				empty
-41	1	44	G:41:1:44:23				empty
-41	1	44	G:41:1:44:24				empty
-41	1	44	G:41:1:44:25				empty
-41	1	45	G:41:1:45:1				empty
-41	1	45	G:41:1:45:2				empty
-41	1	45	G:41:1:45:3				empty
-41	1	45	G:41:1:45:4				empty
-41	1	45	G:41:1:45:5				empty
-41	1	45	G:41:1:45:6				empty
-41	1	45	G:41:1:45:7				empty
-41	1	45	G:41:1:45:8				empty
-41	1	45	G:41:1:45:9				empty
-41	1	45	G:41:1:45:10				empty
-41	1	45	G:41:1:45:11				empty
-41	1	45	G:41:1:45:12				empty
-41	1	45	G:41:1:45:13				empty
-41	1	45	G:41:1:45:14				empty
-41	1	45	G:41:1:45:15				empty
-41	1	45	G:41:1:45:16				empty
-41	1	45	G:41:1:45:17				empty
-41	1	45	G:41:1:45:18				empty
-41	1	45	G:41:1:45:19				empty
-41	1	45	G:41:1:45:20				empty
-41	1	45	G:41:1:45:21				empty
-41	1	45	G:41:1:45:22				empty
-41	1	45	G:41:1:45:23				empty
-41	1	45	G:41:1:45:24	140	3	var	suggested
+41	1	43	G:41:1:43:2	4	14	talade strängt	draft
+41	1	43	G:41:1:43:3	19	10	till honom	draft
+41	1	43	G:41:1:43:4	43	6	genast	draft
+41	1	43	G:41:1:43:5	34	20	skickade genast iväg	draft
+41	1	43	G:41:1:43:6	55	5	honom	draft
+41	1	44	G:41:1:44:1	0	3	och	draft
+41	1	44	G:41:1:44:2	4	2	sa	draft
+41	1	44	G:41:1:44:3	7	10	till honom	draft
+41	1	44	G:41:1:44:4	20	11	Se till att	draft
+41	1	44	G:41:1:44:5	52	10	till någon	draft
+41	1	44	G:41:1:44:6	46	5	något	draft
+41	1	44	G:41:1:44:7	32	13	du inte säger	draft
+41	1	44	G:41:1:44:8	64	3	Men	draft
+41	1	44	G:41:1:44:9	68	2	gå	draft
+41	1	44	G:41:1:44:10	80	3	dig	draft
+41	1	44	G:41:1:44:11	71	8	och visa	draft
+41	1	44	G:41:1:44:12	84	11	för prästen	draft
+41	1	44	G:41:1:44:13	88	7	prästen	draft
+41	1	44	G:41:1:44:14	96	3	och	draft
+41	1	44	G:41:1:44:15	100	5	offra	draft
+41	1	44	G:41:1:44:16	127	3	för	draft
+41	1	44	G:41:1:44:17	135	6	rening	draft
+41	1	44	G:41:1:44:18	135	6	rening	draft
+41	1	44	G:41:1:44:19	131	3	din	draft
+41	1	44	G:41:1:44:20	106	7	det som	draft
+41	1	44	G:41:1:44:21	119	7	befallt	draft
+41	1	44	G:41:1:44:22	114	4	Mose	draft
+41	1	44	G:41:1:44:23	143	3	som	draft
+41	1	44	G:41:1:44:24	147	15	ett vittnesbörd	draft
+41	1	44	G:41:1:44:25	163	7	för dem	draft
+41	1	45	G:41:1:45:1	8	3	han	draft
+41	1	45	G:41:1:45:2	0	3	Men	draft
+41	1	45	G:41:1:45:3	12	12	hade gått ut	draft
+41	1	45	G:41:1:45:4	25	7	började	draft
+41	1	45	G:41:1:45:5	37	8	förkunna	draft
+41	1	45	G:41:1:45:6	63	8	överallt	draft
+41	1	45	G:41:1:45:7	46	3	och	draft
+41	1	45	G:41:1:45:8	50	6	sprida	draft
+41	1	45	G:41:1:45:9	57	5	ordet	draft
+41	1	45	G:41:1:45:10	57	5	ordet	draft
+41	1	45	G:41:1:45:11	73	6	så att	draft
+41	1	45	G:41:1:45:12	86	11	inte längre	draft
+41	1	45	G:41:1:45:13	80	5	Jesus	draft
+41	1	45	G:41:1:45:14	104	5	kunde	draft
+41	1	45	G:41:1:45:15	98	5	öppet	draft
+41	1	45	G:41:1:45:16	116	1	i	draft
+41	1	45	G:41:1:45:17	118	10	någon stad	draft
+41	1	45	G:41:1:45:18	110	5	gå in	draft
+41	1	45	G:41:1:45:19	130	4	utan	draft
+41	1	45	G:41:1:45:20	145	3	ute	draft
+41	1	45	G:41:1:45:21	149	2	på	draft
+41	1	45	G:41:1:45:22	152	3	öde	draft
+41	1	45	G:41:1:45:23	156	7	platser	draft
+41	1	45	G:41:1:45:24	135	9	fick vara	draft
 41	1	45	G:41:1:45:25				empty
-41	1	45	G:41:1:45:26				empty
-41	1	45	G:41:1:45:27				empty
-41	1	45	G:41:1:45:28				empty
-41	1	45	G:41:1:45:29				empty
+41	1	45	G:41:1:45:26	170	3	kom	draft
+41	1	45	G:41:1:45:27	174	4	till	draft
+41	1	45	G:41:1:45:28	179	5	honom	draft
+41	1	45	G:41:1:45:29	185	14	från alla håll	draft
 41	2	1	G:41:2:1:1				empty
 41	2	1	G:41:2:1:2				empty
 41	2	1	G:41:2:1:3				empty

@@ -557,12 +557,34 @@ WORD_CHAR_EXTRA = ("'", "’")
 
 
 def _is_word_char(char: str) -> bool:
-    """Return True for a character that belongs to a word.
+    """Return True for a character that can belong to a word.
 
     Alphanumerics (including ``åäö``) and apostrophes are word characters.
-    Hyphens are separators.
+    Hyphens are separators. Whether an apostrophe actually joins two parts of
+    a word is context-dependent; see ``_continues_word``.
     """
     return char.isalnum() or char in WORD_CHAR_EXTRA
+
+
+def _continues_word(text: str, index: int) -> bool:
+    """Return True if ``text[index]`` continues a word across the boundary.
+
+    An apostrophe only joins a word when it sits between two word characters,
+    as in ``rock'n'roll``. A quotation apostrophe (``'Bered``, ``vägen'``) is a
+    separator, so a target next to it is still a whole word.
+    """
+    if not 0 <= index < len(text):
+        return False
+    char = text[index]
+    if char.isalnum():
+        return True
+    if char not in WORD_CHAR_EXTRA:
+        return False
+    return (
+        0 < index < len(text) - 1
+        and text[index - 1].isalnum()
+        and text[index + 1].isalnum()
+    )
 
 
 def find_occurrences(
@@ -571,12 +593,13 @@ def find_occurrences(
     """Return every occurrence of ``target`` in ``text``.
 
     With ``whole_words`` (the default) an occurrence must not start or end
-    inside a word: the character before and after the span may not be a word
-    character (alphanumeric, ``åäö`` or an apostrophe). A target that begins or
-    ends with punctuation only checks the side that is a word character, so
-    ``"Gud,"`` still matches. Hyphens are separators, so ``Gud`` matches in
-    ``Gud-Fader`` but not in ``Guds``. Pass ``whole_words=False`` for the old
-    plain substring behaviour.
+    inside a word: the character before and after the span may not continue a
+    word (alphanumeric, ``åäö`` or an apostrophe between two word characters).
+    A target that begins or ends with punctuation only checks the side that is
+    a word character, so ``"Gud,"`` still matches. Hyphens are separators, so
+    ``Gud`` matches in ``Gud-Fader`` but not in ``Guds``. Quotation apostrophes
+    are separators too, so ``Bered`` matches in ``'Bered``. Pass
+    ``whole_words=False`` for the old plain substring behaviour.
     """
     if not target:
         return []
@@ -593,12 +616,12 @@ def find_occurrences(
             (
                 not require_start
                 or found == 0
-                or not _is_word_char(text[found - 1])
+                or not _continues_word(text, found - 1)
             )
             and (
                 not require_end
                 or end == len(text)
-                or not _is_word_char(text[end])
+                or not _continues_word(text, end)
             )
         ):
             spans.append((found, end))
@@ -1294,14 +1317,14 @@ def resolve_target(
 
     if (
         offset > 0
-        and _is_word_char(verse_text[offset - 1])
+        and _continues_word(verse_text, offset - 1)
         and _is_word_char(actual[:1])
     ):
         warnings.append("spannen börjar inuti ett ord")
     end = offset + length
     if (
         end < len(verse_text)
-        and _is_word_char(verse_text[end])
+        and _continues_word(verse_text, end)
         and _is_word_char(actual[-1:])
     ):
         warnings.append("spannen slutar inuti ett ord")

@@ -2197,6 +2197,28 @@ def remove_batch_items(
     return summaries, total
 
 
+def resolve_target_for_scope(
+    args: argparse.Namespace,
+    verse_text: str,
+    allow_missing: bool,
+) -> tuple[int, int, str] | None:
+    """Resolve target args for one verse in a verse/chapter/range scope.
+
+    In a multi-verse scope a textual target may simply not occur in every
+    verse, so those verses are skipped. A single-verse scope keeps the strict
+    behaviour: a missing target is an error.
+    """
+    if allow_missing:
+        if args.text and args.offset is None:
+            if not model.find_occurrences(verse_text, args.text):
+                return None
+        if args.offset is not None:
+            length = args.length if args.length is not None else len(args.text or "")
+            if args.text and verse_text[args.offset : args.offset + length] != args.text:
+                return None
+    return resolve_target_args(args, verse_text)
+
+
 def cmd_remove(args: argparse.Namespace) -> int:
     fsb = sources.load_fsb()
 
@@ -2251,82 +2273,150 @@ def cmd_remove(args: argparse.Namespace) -> int:
         ]
         return finish("remove", args, data, text)
 
-    book, chapter, verse = fsb.resolve_verse_ref(args.ref)
-    verse_text = fsb.verse_text(book, chapter, verse)
-    path = refs_path_for_book(args.data_dir, book)
-    keys = {(book, chapter, verse)}
-    verse_refs = model.load_refs_for_keys(path, keys)
-    source_words = sources.source_words_for_ref(book, chapter, verse)
+    keys = set(resolve_ref_keys(fsb, args.ref))
+    scope_refs = load_refs_for_keys(args.data_dir, keys)
+    refs_by_verse: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for ref in scope_refs:
+        refs_by_verse[(ref.book, ref.chapter, ref.verse)].append(ref)
 
-    if args.all:
-        removed = [ref for ref in verse_refs if ref.has_target]
-        kept = [
-            model.empty_reference(book, chapter, verse, word.id)
-            for word in source_words
-        ]
-    else:
-        if args.src:
-            if args.text or args.offset is not None:
-                offset, length, text = resolve_target_args(args, verse_text)
-                matches = [
-                    ref
-                    for ref in verse_refs
-                    if ref.src == args.src
-                    and ref.offset == offset
-                    and ref.length == length
-                ]
-            else:
-                matches = [
-                    ref for ref in verse_refs if ref.src == args.src
-                ]
-        elif args.text or args.offset is not None:
-            offset, length, text = resolve_target_args(args, verse_text)
-            matches = [
-                ref
-                for ref in verse_refs
-                if ref.offset == offset and ref.length == length
+    allow_missing = len(keys) > 1
+    removed_refs: list[Reference] = []
+    kept_refs: list[Reference] = []
+    summaries: list[dict[str, object]] = []
+
+    for key in sorted(keys):
+        book, chapter, verse = key
+        verse_text = fsb.verse_text(book, chapter, verse)
+        verse_refs = refs_by_verse.get(key, [])
+        source_words = sources.source_words_for_ref(book, chapter, verse)
+
+        if args.all:
+            removed_here = [ref for ref in verse_refs if ref.has_target]
+            kept_here = [
+                model.empty_reference(book, chapter, verse, word.id)
+                for word in source_words
             ]
         else:
-            raise ToolError("ange --src, --text/--offset eller --all")
-
-        matches = [ref for ref in matches if ref.has_target]
-        if not matches:
-            if not args.if_present:
-                raise ToolError("hittade ingen target-referens att ta bort")
-            kept = list(verse_refs)
-            if args.src and not any(
-                ref.src == args.src for ref in kept
-            ):
-                kept.append(
-                    model.empty_reference(
-                        book, chapter, verse, args.src
+            matches: list[Reference] = []
+            if args.src:
+                if args.text or args.offset is not None:
+                    resolved = resolve_target_for_scope(
+                        args, verse_text, allow_missing
                     )
+                    if resolved is not None:
+                        offset, length, _text = resolved
+                        matches = [
+                            ref
+                            for ref in verse_refs
+                            if ref.src == args.src
+                            and ref.offset == offset
+                            and ref.length == length
+                        ]
+                else:
+                    matches = [
+                        ref for ref in verse_refs if ref.src == args.src
+                    ]
+            elif args.text or args.offset is not None:
+                resolved = resolve_target_for_scope(
+                    args, verse_text, allow_missing
                 )
-            removed = []
-        else:
-            removed = matches
-            kept = [ref for ref in verse_refs if ref not in removed]
-            affected_srcs = {ref.src for ref in removed}
-            for src in affected_srcs:
-                still_there = any(
-                    ref.book == book
-                    and ref.chapter == chapter
-                    and ref.verse == verse
-                    and ref.src == src
-                    for ref in kept
-                )
-                if not still_there:
-                    kept.append(
-                        model.empty_reference(book, chapter, verse, src)
-                    )
+                if resolved is not None:
+                    offset, length, _text = resolved
+                    matches = [
+                        ref
+                        for ref in verse_refs
+                        if ref.offset == offset and ref.length == length
+                    ]
+            else:
+                raise ToolError("ange --src, --text/--offset eller --all")
 
-    if [ref.to_row() for ref in kept] != [
-        ref.to_row() for ref in verse_refs
-    ]:
-        model.replace_refs(path, keys, kept)
-    label = fsb.label(book, chapter, verse)
-    data = {"ref": label, "removed": len(removed), "status": "empty"}
-    text = [f"{label}: tog bort {len(removed)} target(s); tomma rader behölls."]
+            matches = [ref for ref in matches if ref.has_target]
+            if matches:
+                removed_here = matches
+                kept_here = [ref for ref in verse_refs if ref not in matches]
+                affected_srcs = {ref.src for ref in matches}
+                for src in affected_srcs:
+                    still_there = any(
+                        ref.book == book
+                        and ref.chapter == chapter
+                        and ref.verse == verse
+                        and ref.src == src
+                        for ref in kept_here
+                    )
+                    if not still_there:
+                        kept_here.append(
+                            model.empty_reference(book, chapter, verse, src)
+                        )
+            else:
+                removed_here = []
+                kept_here = list(verse_refs)
+
+        removed_refs.extend(removed_here)
+        kept_refs.extend(kept_here)
+        if removed_here:
+            summaries.append(
+                {
+                    "ref": fsb.label(book, chapter, verse),
+                    "removed": len(removed_here),
+                }
+            )
+
+    if not args.all and not removed_refs:
+        if not args.if_present:
+            raise ToolError("hittade ingen target-referens att ta bort")
+        if not allow_missing and args.src and not any(
+            ref.src == args.src for ref in kept_refs
+        ):
+            book, chapter, verse = next(iter(keys))
+            kept_refs.append(
+                model.empty_reference(book, chapter, verse, args.src)
+            )
+
+    def row_signature(row: dict[str, object]) -> tuple[str, ...]:
+        return tuple(
+            "" if row.get(column) is None else str(row.get(column))
+            for column in model.COLUMNS
+        )
+
+    if sorted(row_signature(ref.to_row()) for ref in kept_refs) != sorted(
+        row_signature(ref.to_row()) for ref in scope_refs
+    ):
+        ot_path, nt_path = refs_paths(args.data_dir)
+        ot_keys = {key for key in keys if key[0] <= 39}
+        nt_keys = {key for key in keys if key[0] >= 40}
+        if ot_keys:
+            model.replace_refs(
+                ot_path,
+                ot_keys,
+                [ref for ref in kept_refs if ref.book <= 39],
+            )
+        if nt_keys:
+            model.replace_refs(
+                nt_path,
+                nt_keys,
+                [ref for ref in kept_refs if ref.book >= 40],
+            )
+
+    if len(keys) == 1:
+        label = fsb.label(*next(iter(keys)))
+        data = {"ref": label, "removed": len(removed_refs), "status": "empty"}
+        text = [
+            f"{label}: tog bort {len(removed_refs)} target(s); "
+            "tomma rader behölls."
+        ]
+    else:
+        label = scope_ref_label(fsb, [args.ref], keys)
+        data = {
+            "ref": label,
+            "removed": len(removed_refs),
+            "status": "empty",
+            "verses": summaries,
+        }
+        text = [
+            f"{summary['ref']}: tog bort {summary['removed']} target(s); "
+            "tomma rader behölls."
+            for summary in summaries
+        ] or [f"{label}: tog bort 0 target(s); tomma rader behölls."]
     return finish("remove", args, data, text)
 
 
@@ -2459,7 +2549,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
 def cmd_stats(args: argparse.Namespace) -> int:
     fsb = sources.load_fsb()
     refs = load_refs_for_specs(args.data_dir, args.ref, fsb)
-    result = model.validate_refs(refs, fsb, sources.source_words_for_ref)
+    result = validate_refs_per_verse(refs, fsb)
     data = result.stats
     text = [
         "Rader: {refs} i {verses} verser".format(**data),
