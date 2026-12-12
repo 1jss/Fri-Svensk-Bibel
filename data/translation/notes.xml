@@ -32,6 +32,11 @@
   <TEXT>Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.</TEXT>
   <SOURCE>UXLC; jfr Esra 2:66</SOURCE>
  </NOTE>
+ <NOTE id="n21-007-030-01" book="21" chapter="7" verse="30" type="wordplay" status="proposed" anchor="påhitt">
+  <TEXT>Hebreiskans חִשְּׁבֹנוֹת, 'påhitt', har samma rot som חֶשְׁבּוֹן, som återges med 'förnuft' i 7:26 och 'summa' i 7:28. Ordleken går inte att återge fullt ut på svenska.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>חִשְּׁבֹנוֹת</READING>
+ </NOTE>
  <NOTE id="n22-006-011-01" book="22" chapter="6" verse="11" type="comment" status="proposed" anchor="en furstes vagnar">
   <TEXT>Grundtexten är svårläst: עַמִּי־נָדִיב kan förstås som ’mitt ädla folk’, ’en furste’ eller som namnet Amminadab.</TEXT>
   <SOURCE>UXLC</SOURCE>
