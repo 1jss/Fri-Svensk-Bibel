@@ -15,6 +15,11 @@ when stdout is piped or redirected. Use ``--format text`` or ``--format json``
 to force a format. JSON output is always valid, machine-readable JSON on
 stdout.
 
+With ``--fsb-only`` only the FSB text is shown: one ``N: text`` line per verse
+in text mode, and ``{"verse": N, "text": "..."}`` objects in JSON. It can be
+combined with ``--verses`` and ``--format``. It cannot be combined with
+``--xml``, ``--morph``, ``--words`` or ``--hebrew``.
+
 Examples:
     python3 scripts/chapter.py "Matt 1"
     python3 scripts/chapter.py "Matt 1" --verses 1-4 --morph --pretty
@@ -23,6 +28,8 @@ Examples:
     python3 scripts/chapter.py "Matt 1" --words
     python3 scripts/chapter.py "Matt 1" --format text
     python3 scripts/chapter.py "Matt 1" --xml
+    python3 scripts/chapter.py "Matt 1" --fsb-only --format text
+    python3 scripts/chapter.py "Matt 1" --fsb-only --verses 1-3
     python3 scripts/chapter.py "Matt 1" --format json | python3 -m json.tool
 
 ``--xml`` prints the raw ``<CHAPTER>`` block from ``FSB.xml`` unchanged. It is
@@ -234,6 +241,43 @@ def build_payload(
     return data
 
 
+def fsb_only_payload(
+    dataset,
+    book,
+    chapter: int,
+    verse_numbers: list[int],
+    fsb_map: dict[int, str],
+) -> dict:
+    """Return a minimal payload with only the FSB verse text."""
+    osis = next(
+        (
+            name
+            for name, number in dataset.osis_to_bnumber.items()
+            if number == book.number
+        ),
+        None,
+    )
+    return {
+        "book": {
+            "number": book.number,
+            "swedish_name": book.swedish_name,
+            "osis": osis,
+        },
+        "chapter": chapter,
+        "verses": [
+            {"verse": verse, "text": fsb_map.get(verse) or ""}
+            for verse in verse_numbers
+        ],
+    }
+
+
+def render_fsb_only(data: dict) -> str:
+    """Render one ``N: text`` line per verse, suitable for piping."""
+    return "\n".join(
+        f"{item['verse']}: {item['text']}" for item in data["verses"]
+    )
+
+
 def render_text(data: dict) -> str:
     width = terminal_width()
     book = data["book"]
@@ -348,7 +392,8 @@ def main() -> int:
             "Standard: text när stdout är en terminal, annars JSON (lämpat för "
             "piping). Använd --format text eller --format json för att tvinga "
             "fram ett format. NT använder Nestle 1904. GT använder UXLC, som "
-            "visas automatiskt; --words ger ordnivå. Exempel: "
+            "visas automatiskt; --words ger ordnivå. --fsb-only visar bara "
+            "FSB-texten och kan kombineras med --verses. Exempel: "
             "python3 scripts/chapter.py 'Gen 1' --words"
         ),
     )
@@ -387,6 +432,14 @@ def main() -> int:
         action="store_true",
         help="skriv ut kapitlets råa XML-block från FSB.xml (skrivskyddat)",
     )
+    parser.add_argument(
+        "--fsb-only",
+        action="store_true",
+        help=(
+            "visa bara FSB-texten: 'N: text' per vers i text och "
+            "{verse, text} i JSON"
+        ),
+    )
     add_output_options(parser, default_format=None)
     args = parser.parse_args()
     output_format = args.format or default_format()
@@ -411,6 +464,39 @@ def main() -> int:
         )
 
     old_testament = is_old_testament(book.number)
+
+    if args.fsb_only and (args.xml or args.morph or args.words or args.hebrew):
+        return emit_failure(
+            "chapter",
+            "usage_error",
+            "--fsb-only kan inte kombineras med --xml, --morph, --words "
+            "eller --hebrew",
+        )
+
+    if args.fsb_only:
+        fsb_map = chapter_verse_map(book, chapter)
+        verse_numbers = sorted(fsb_map)
+        if args.verses:
+            try:
+                verse_numbers = parse_verses(args.verses, verse_numbers)
+            except ValueError as exc:
+                return emit_failure(
+                    "chapter", "invalid_verse_selection", str(exc)
+                )
+        if not verse_numbers:
+            return emit_failure(
+                "chapter",
+                "empty_chapter",
+                f"{book.swedish_name} {chapter} har inga verser",
+            )
+        data = fsb_only_payload(
+            dataset, book, chapter, verse_numbers, fsb_map
+        )
+        if output_format == "text":
+            print(render_fsb_only(data))
+        else:
+            print_json(success("chapter", data), pretty=args.pretty)
+        return 0
 
     if args.xml:
         if args.verses or args.morph or args.words or args.hebrew:
