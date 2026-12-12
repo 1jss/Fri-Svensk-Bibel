@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 202.
+Antal poster: 206.
 
 ## Termer
 
@@ -45,6 +45,7 @@ Antal poster: 202.
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
 | musar | מוּסָר | 4148 | fostran | proposed | מוּסָר återges ’fostran’ i Ordspråksboken, i betydelsen fostran och tillrättavisning. Skiljs från תּוֹכַחַת ’tillrättavisning’. | Ordspr 1:2,3,7,8; 3:11; 5:12,23; 8:10,33; 10:17; 13:1; 15:5,10,32,33 |
+| nagid | נָגִיד | 5057 | furste | approved | נָגִיד återges 'furste' om den av Herren smorde ledaren över Israel. | 1 Sam 9:16; 10:1; 13:14 |
 | neshekh-tarbit | נֶשֶׁךְ / תַּרְבִּית | 5392,8636 | ocker och ränta | proposed | נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning. | Ordspr 28:8 |
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
@@ -164,6 +165,7 @@ Antal poster: 202.
 | leviatan | לִוְיָתָן |  | Leviatan | approved | Behåll Leviatan som egennamn för det stora havs- eller flododjuret i Job 40–41. Identiteten är omdiskuterad. | Job 3:8; 40:20 (FSB; UXLC 40:25); Job 41 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | mara | מָרָא |  | Mara | approved | Namnet betyder 'bitter' och används av Noomi i ordleken i Rut 1:20. | Rut 1:20 |
+| matri | מַטְרִי | 4309 | Matri | approved | Benjamitisk släkt ('Matris släkt') i 1 Sam 10:21. Namnet återges 'Matri'. | 1 Sam 10:21 |
 | mispa | מִצְפָּה | 4709 | Mispa | approved | Etablerad svensk form. Samlingsplatsen i Benjamin. | 1 Sam 7:5–7,16; 10:17 |
 | moab | מוֹאָב |  | Moab | approved | Etablerad svensk form. Folket kallas moabiter och språket/landet Moab. | Rut 1:1,2,6,22; Nehemja 13:1,23 |
 | monstringsporten | שַׁעַר הַמִּפְקָד | 8179,4662 | Mönstringsporten | approved | Portnamn; återges Mönstringsporten. | Nehemja 3:31 |
@@ -191,6 +193,7 @@ Antal poster: 202.
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
+| selsa | צֶלְצַח | 6766 | Selsa | approved | Ort vid Rakels grav i Benjamins område. FSB-formen 'Selsa' behålls. | 1 Sam 10:2 |
 | seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
 | serubbabel | זְרֻבָּבֶל | 2216 | Serubbabel | approved | Ledare för återvändarna; etablerad svensk form. | Esra 2:2; 3:2,8; 4:2–3; 5:2 |
 | sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
@@ -198,6 +201,7 @@ Antal poster: 202.
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
 | susans-borg | שׁוּשַׁן הַבִּירָה | 7800,1002 | Susans borg | approved | Platsen återges ’Susans borg’ genomgående. FSB:s växlande ’Susanborg’ och ’Susans fästning’ undviks. | Ester 1:2,5; 2:3,5,8; 3:15; 8:15; 9:6,11–12; Nehemja 1:1 |
+| tabor | תָּבוֹר | 8396 | Tabor | approved | Namnet återges 'Tabor'. I 1 Sam 10:3 avses terebinten vid Tabor. | 1 Sam 10:3; Dom 4:6 |
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
