@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 161.
+Antal poster: 170.
 
 ## Termer
 
@@ -30,6 +30,8 @@ Antal poster: 161.
 | forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
+| goel-haddam | גֹּאֵל הַדָּם | 1350 | blodshämnare | approved | גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp. | Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9 |
+| herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
 | irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
@@ -50,6 +52,7 @@ Antal poster: 161.
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt / slända | approved | Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’. | Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19 |
+| pesach | פֶּסַח | 6453 | påsk | approved | Festen återges 'påsk' även i GT, i linje med det nytestamentliga bruket. Skiljs inte från den nytestamentliga posten pascha utan har egen grundformsuppgift. | Ex 12; Jos 5:10–11 |
 | pethi | פֶּתִי / פְּתָאיִם / פְּתַיּוּת | 6612,6615 | naiv / naivitet | proposed | פֶּתִי återges ’naiv’ och פְּתַיּוּת ’naivitet’ genomgående i Ordspråksboken för att bevara ordstammens upprepning. Betecknar den lättledde och oerfarne, inte bara den intellektuellt okunnige. | Ordspr 1:4,22,32; 7:7; 9:4,6,13,16; 14:15,18; 21:11; 22:3; 27:12 |
 | pilegesh | פִּילֶגֶשׁ | 6370 | bihustru | approved | Återges ’bihustru’ i Ester 2:14, enligt FSB-bruk. | Ester 2:14 |
 | provins | מְדִינָה | 4082 | provins | approved | מְדִינָה återges ’provins’ genomgående i Ester. FSB:s växlande ’hövdingdöme’, ’högdomäne’, ’högdom’, ’område’ och ’län’ undviks. | Ester 1:1,3,16,22; 2:3,18; 3:8,12–14; 4:3,11; 8:5,9,12–13,17; 9:2–4,12,16,20,28,30; Esra 2:1; 5:8; 6:2; 7:16 |
@@ -65,7 +68,7 @@ Antal poster: 161.
 | satan-ot | שָׂטָן |  | Åklagaren | approved | הַשָּׂטָן med artikel återges som beteckningen Åklagaren med versal i Job 1–2 och Sakarja 3. Gemen form används inte som namn i löptexten. | Job 1:6–12; 2:1–7; Sakarja 3:1–2 |
 | satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
 | shachad | שֹׁחַד | 7810 | muta | proposed | שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang. | Ordspr 6:35; 17:8,23; 21:14 |
-| shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | proposed | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
+| shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | approved | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
@@ -92,6 +95,7 @@ Antal poster: 161.
 | artasasta | אַרְתַּחְשַׁסְתְּא | 783 | Artasasta | approved | Persisk kung; etablerad svensk form. Genitiv Artasastas. | Nehemja 2:1; 5:14; 13:6; Esra 4:7–23; 6:14; 7:1–21 |
 | barakel | בַּרַכְאֵל |  | Barakel | approved | Behåll Barakel. Undvik genitivformen Barakels; skriv ”son till Barakel”. | Job 32:2,6 |
 | behemot | בְּהֵמוֹת |  | Behemot | approved | Behåll translittereringen Behemot som egennamn för det stora urdjuret i Job 40. Översätt inte till ”vilddjur”; identiteten är omdiskuterad. | Job 40:10 (FSB; UXLC 40:15) |
+| bet-hajesimot | בֵּית הַיְשִׁמוֹת | 1020 | Bet-Hajesimot | approved | Platsnamnet återges 'Bet-Hajesimot' med pluraländelse, i linje med Numeri 33:49 och Josua 13:20. | Num 33:49; Jos 12:3; 13:20; 18:21 |
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22; Nehemja 7:26 |
 | bigtan | בִּגְתָן / בִּגְתָנָא | 904 | Bigtan | approved | En av de två hovmännen som ville lägga hand på kungen. FSB:s ’Bigetan’ normaliseras till Bigtan. | Ester 2:21; 6:2 |
 | bildad | בִּלְדַּד |  | Bildad | approved | Behåll etablerad svensk form Bildad. Gentiliciet הַשּׁוּחִי återges ”från Sua” enligt bruket i Job. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
@@ -106,7 +110,9 @@ Antal poster: 161.
 | ester | אֶסְתֵּר | 635 | Ester | approved | Etablerad svensk form för bokens huvudperson; Hadassa kallas Ester. | Ester 2:7–17; 4–9 |
 | fangelseporten | שַׁעַר הַמַּטָּרָה | 8179,4307 | Fängelseporten | approved | Portnamn; återges Fängelseporten. | Nehemja 12:39 |
 | farporten | שַׁעַר הַצֹּאן | 8179,6629 | Fårporten | approved | Portnamn; återges Fårporten. | Nehemja 3:1,32; 12:39 |
+| gelilot | גְּלִילוֹת |  | Gelilot | approved | Platsnamn vid Jordan; återges 'Gelilot' konsekvent i Josua 18:17 och 22:10–11. | Jos 18:17; 22:10–11 |
 | gesem | גֶּשֶׁם | 1654 | Gesem | approved | Hebreiskan växlar mellan גֶּשֶׁם och גַּשְׁמוּ; båda återges Gesem för konsekvens. | Nehemja 2:19; 6:1–2,6 |
+| gibeat-haaralot | גִּבְעַת הָעֲרָלוֹת |  | Förhudshöjden | approved | Det beskrivande ortnamnet återges 'Förhudshöjden' enligt FSB; betyder 'förhudarnas höjd'. | Jos 5:3 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
 | haman | הָמָן | 2001 | Haman | approved | Etablerad svensk form. | Ester 3–9 |
 | hammedata | הַמְּדָתָא | 4099 | Hammedata | approved | Haman kallas Hammedatas son. Formen hålls enhetlig i Ester. | Ester 3:1,10; 8:5; 9:10,24 |
@@ -123,6 +129,7 @@ Antal poster: 161.
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
+| kenaseen | קְנִזִּי | 7074 | kenaséen | approved | Släktbeteckningen återges 'kenaséen' (plural 'kenaséerna'), knuten till Kenas. Kaleb kallas kenaséen även i Numeri 32:12. | Gen 15:19; Num 32:12; Jos 14:6,14; 15:17 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
 | kittim | כִּתִּים | 3794 | Kittim | proposed | Namn på kustfolk och ö i väster; behålls som Kittim i Dan 11:30. | Dan 11:30 |
@@ -153,9 +160,11 @@ Antal poster: 161.
 | rut | רוּת |  | Rut | approved | Etablerad svensk form. | Rut 1:4–22 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
+| saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
 | serubbabel | זְרֻבָּבֶל | 2216 | Serubbabel | approved | Ledare för återvändarna; etablerad svensk form. | Esra 2:2; 3:2,8; 4:2–3; 5:2 |
 | sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
+| sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
 | susans-borg | שׁוּשַׁן הַבִּירָה | 7800,1002 | Susans borg | approved | Platsen återges ’Susans borg’ genomgående. FSB:s växlande ’Susanborg’ och ’Susans fästning’ undviks. | Ester 1:2,5; 2:3,5,8; 3:15; 8:15; 9:6,11–12; Nehemja 1:1 |

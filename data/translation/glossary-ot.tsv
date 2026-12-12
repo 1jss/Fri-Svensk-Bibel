@@ -125,7 +125,7 @@ etz-chayyim	term	עֵץ חַיִּים	6086,2416	livets träd	proposed	עֵץ ח
 abaddon	term	אֲבַדּוֹן	11	avgrunden	proposed	אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’.	Ordspr 15:11; 27:20
 yirat-yhwh	term	יִרְאַת יְהוָה	3374,3068	fruktan för Herren	proposed	יִרְאַת יְהוָה återges ’fruktan för Herren’ och tetragrammet återges ’Herren’. Frasen är en nyckelterm i Ordspråksboken.	Ordspr 1:7,29; 2:5; 9:10; 10:27; 14:2,26,27; 15:16,33; 16:6; 19:23; 22:4; 23:17; 31:30
 shachad	term	שֹׁחַד	7810	muta	proposed	שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang.	Ordspr 6:35; 17:8,23; 21:14
-shelamim	term	שְׁלָמִים	8002	gemenskapsoffer	proposed	שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה.	Ordspr 7:14
+shelamim	term	שְׁלָמִים	8002	gemenskapsoffer	approved	שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה.	Ordspr 7:14
 kikkar-lechem	term	כִּכַּר לֶחֶם	3603	brödlimpa	proposed	כִּכַּר לֶחֶם återges ’brödlimpa’ i Ordspr 6:26. Homonymen כִּכָּר betyder annars ’talent’ som viktmått.	Ordspr 6:26
 neshekh-tarbit	term	נֶשֶׁךְ / תַּרְבִּית	5392,8636	ocker och ränta	proposed	נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning.	Ordspr 28:8
 neter	term	נָתֶר	5427	soda/natron	proposed	נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’.	Ordspr 25:20
@@ -160,3 +160,12 @@ leviatan	name	לִוְיָתָן		Leviatan	approved	Behåll Leviatan som egennam
 qedeshim	term	קְדֵשִׁים		tempelprostituerade	approved	Används om män som var vigda till kultprostitution vid en helgedom. Återges ”tempelprostituerade” i Job 36:14.	Job 36:14
 ash	term	עָשׁ / עַיִשׁ		Karlavagnen	approved	Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild.	Job 9:9; 38:32
 reem	term	רְאֵם		vildoxe	approved	Behålls som ”vildoxe”. Ordet betecknar sannolikt uroxen (aurochs) och har ibland återgetts med ”enhörning”.	Job 39:12
+herem	term	חֵרֶם / הֶחֱרִים	2764,2763	till spillo	approved	חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua.	Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21
+goel-haddam	term	גֹּאֵל הַדָּם	1350	blodshämnare	approved	גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp.	Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9
+saron	name	שָׁרוֹן	8289	Saron	approved	Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן.	Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10
+bet-hajesimot	name	בֵּית הַיְשִׁמוֹת	1020	Bet-Hajesimot	approved	Platsnamnet återges 'Bet-Hajesimot' med pluraländelse, i linje med Numeri 33:49 och Josua 13:20.	Num 33:49; Jos 12:3; 13:20; 18:21
+gibeat-haaralot	name	גִּבְעַת הָעֲרָלוֹת		Förhudshöjden	approved	Det beskrivande ortnamnet återges 'Förhudshöjden' enligt FSB; betyder 'förhudarnas höjd'.	Jos 5:3
+kenaseen	name	קְנִזִּי	7074	kenaséen	approved	Släktbeteckningen återges 'kenaséen' (plural 'kenaséerna'), knuten till Kenas. Kaleb kallas kenaséen även i Numeri 32:12.	Gen 15:19; Num 32:12; Jos 14:6,14; 15:17
+gelilot	name	גְּלִילוֹת		Gelilot	approved	Platsnamn vid Jordan; återges 'Gelilot' konsekvent i Josua 18:17 och 22:10–11.	Jos 18:17; 22:10–11
+sion-issaskar	name	שִׁיאֹן	7866	Sion	approved	Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens.	Jos 19:19
+pesach	term	פֶּסַח	6453	påsk	approved	Festen återges 'påsk' även i GT, i linje med det nytestamentliga bruket. Skiljs inte från den nytestamentliga posten pascha utan har egen grundformsuppgift.	Ex 12; Jos 5:10–11
