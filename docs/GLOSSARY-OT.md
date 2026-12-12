@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 106.
+Antal poster: 110.
 
 ## Termer
 
@@ -26,23 +26,23 @@ Antal poster: 106.
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
-| netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21 |
+| netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt | approved | Administrativ enhet; återges distrikt. | Nehemja 3:9,12,14,15,16,17,18 |
 | pilegesh | פִּילֶגֶשׁ | 6370 | bihustru | approved | Återges ’bihustru’ i Ester 2:14, enligt FSB-bruk. | Ester 2:14 |
-| provins | מְדִינָה | 4082 | provins | approved | מְדִינָה återges ’provins’ genomgående i Ester. FSB:s växlande ’hövdingdöme’, ’högdomäne’, ’högdom’, ’område’ och ’län’ undviks. | Ester 1:1,3,16,22; 2:3,18; 3:8,12–14; 4:3,11; 8:5,9,12–13,17; 9:2–4,12,16,20,28,30 |
+| provins | מְדִינָה | 4082 | provins | approved | מְדִינָה återges ’provins’ genomgående i Ester. FSB:s växlande ’hövdingdöme’, ’högdomäne’, ’högdom’, ’område’ och ’län’ undviks. | Ester 1:1,3,16,22; 2:3,18; 3:8,12–14; 4:3,11; 8:5,9,12–13,17; 9:2–4,12,16,20,28,30; Esra 2:1; 5:8; 6:2; 7:16 |
 | pur | פּוּר | 6332 | pur | approved | Lånord som betyder ’lott’. Återges ’pur’ och förklaras i 3:7 och 9:24–26; festnamnet purim bygger på ordet. | Ester 3:7; 9:24,26 |
 | purim | פּוּרִים |  | purim | approved | Festens namn. Återges ’purim’ med gemen begynnelsebokstav enligt svenskt bruk; formen ’purimsdagarna’ används i 9:28. | Ester 9:26,28,31,32 |
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
 | sacktyg | שַׂק | 8242 | säcktyg | approved | שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'. | Jona 3:5–8 |
 | saris | סָרִיס | 5631 | hovman | approved | סָרִיס återges ’hovman’ i Ester, eftersom orden avser kungliga hovtjänare. ’Eunuck’ används inte i löptexten där hebreiskan inte kräver det. | Ester 1:10,12,15; 2:3,14–15,21; 4:4–5; 6:14; 7:9 |
-| satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3 |
+| satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
 | skadebrod | לֶחֶם הַפָּנִים | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33 |
-| stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26 |
+| stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tsemach | צֶמַח | 6780 | Skottet | approved | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt. | Sakarja 3:8; 6:12 |
 | urim-tummim | אוּרִים וְתֻמִּים | 224,8550 | urim och tummim | approved | Heligt förfarande för att utröna Guds vilja; behålls som urim och tummim. | Nehemja 7:65 |
@@ -55,10 +55,10 @@ Antal poster: 106.
 | agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
 | ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
-| artasasta | אַרְתַּחְשַׁסְתְּא | 783 | Artasasta | approved | Persisk kung; etablerad svensk form. Genitiv Artasastas. | Nehemja 2:1; 5:14; 13:6 |
+| artasasta | אַרְתַּחְשַׁסְתְּא | 783 | Artasasta | approved | Persisk kung; etablerad svensk form. Genitiv Artasastas. | Nehemja 2:1; 5:14; 13:6; Esra 4:7–23; 6:14; 7:1–21 |
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22; Nehemja 7:26 |
 | bigtan | בִּגְתָן / בִּגְתָנָא | 904 | Bigtan | approved | En av de två hovmännen som ville lägga hand på kungen. FSB:s ’Bigetan’ normaliseras till Bigtan. | Ester 2:21; 6:2 |
-| darius | דָּרְיָוֶשׁ | 1867 | Darejaves | proposed | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
+| darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter | approved | Demonym för invånare i Efrata/Betlehem; plural אֶפְרָתִים i Rut 1:2. | Rut 1:2 |
@@ -81,9 +81,11 @@ Antal poster: 106.
 | isai | יִשַׁי | 3448 | Isai | approved | Namn enligt hebreiskan; far till David. | Rut 4:17, 22 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
+| jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
 | kittim | כִּתִּים | 3794 | Kittim | proposed | Namn på kustfolk och ö i väster; behålls som Kittim i Dan 11:30. | Dan 11:30 |
+| kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
 | lea | לֵאָה | 3812 | Lea | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
@@ -106,6 +108,8 @@ Antal poster: 106.
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
 | seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
+| serubbabel | זְרֻבָּבֶל | 2216 | Serubbabel | approved | Ledare för återvändarna; etablerad svensk form. | Esra 2:2; 3:2,8; 4:2–3; 5:2 |
+| sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
 | susans-borg | שׁוּשַׁן הַבִּירָה | 7800,1002 | Susans borg | approved | Platsen återges ’Susans borg’ genomgående. FSB:s växlande ’Susanborg’ och ’Susans fästning’ undviks. | Ester 1:2,5; 2:3,5,8; 3:15; 8:15; 9:6,11–12; Nehemja 1:1 |
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
@@ -129,13 +133,13 @@ Antal poster: 106.
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
-| amah | אַמָּה | 520 | aln | approved | Antikt längdmått, omkring 45 cm. Behålls som ’aln’ i texten och förklaras i not. | Ester 5:14; 7:9; Nehemja 3:13 |
-| mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72 |
+| amah | אַמָּה | 520 | aln | approved | Antikt längdmått, omkring 45 cm. Behålls som ’aln’ i texten och förklaras i not. | Ester 5:14; 7:9; Nehemja 3:13; Esra 6:3 |
+| mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72; Esra 2:69; 8:26 |
 | sikel | שֶׁקֶל | 8255 | sikel | approved | Antikt viktmått för silver, omkring 11–12 gram. Behålls som sikel. | Nehemja 5:15; 10:32 |
 
 ## Mynt
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
-| dariker | דַּרְכְּמוֹן | 1871 | dariker | approved | Persiskt guldmynt, omkring 8,4 gram. Återges dariker; gulddariker i Nehemja 7:70–72. | Nehemja 7:70–72; Esra 8:27 |
-| kikkar | כִּכָּר | 3603 | talent | approved | Viktmått för silver, omkring 30–34 kg. Behålls som ’talent’ i texten och förklaras i not. | Ester 3:9 |
+| dariker | דַּרְכְּמוֹן | 1871 | dariker | approved | Persiskt guldmynt, omkring 8,4 gram. Återges dariker; gulddariker i Nehemja 7:70–72. | Nehemja 7:70–72; Esra 2:69; 8:27 |
+| kikkar | כִּכָּר | 3603 | talent | approved | Viktmått för silver, omkring 30–34 kg. Behålls som ’talent’ i texten och förklaras i not. | Ester 3:9; Esra 7:22; 8:26 |

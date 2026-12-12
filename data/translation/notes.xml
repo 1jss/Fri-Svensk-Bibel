@@ -28,6 +28,59 @@
   <TEXT>Hebreiskan har Salma i 4:20 och Salmon i 4:21, troligen samma person. Här används Salmon i båda verserna, samma form som i Matteus 1:5.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
+  <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
+  <SOURCE>UXLC; historiska mynt</SOURCE>
+ </NOTE>
+ <NOTE id="n15-002-069-02" book="15" chapter="2" verse="69" type="measure" status="proposed" anchor="5 000 minor i silver">
+  <TEXT>En mina var ett viktmått på omkring 500 gram. 5 000 minor motsvarar ungefär 2,5 ton silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n15-004-008-01" book="15" chapter="4" verse="8" type="culture" status="proposed">
+  <TEXT>Från och med här och till 6:18 är detta parti av Esras bok skrivet på arameiska.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n15-004-014-01" book="15" chapter="4" verse="14" type="culture" status="proposed" anchor="äter palatsets salt">
+  <TEXT>Att äta någons salt var ett uttryck för att stå i den personens tjänst och leva av hans underhåll.</TEXT>
+  <SOURCE>UXLC; historiska seder</SOURCE>
+ </NOTE>
+ <NOTE id="n15-006-003-01" book="15" chapter="6" verse="3" type="measure" status="proposed" anchor="sextio alnar">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 cm. Sextio alnar motsvarar ungefär 27 meter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n15-006-011-01" book="15" chapter="6" verse="11" type="comment" status="proposed" anchor="resas upp och fästas">
+  <TEXT>Grundtextens straff är omdiskuterat. Bilden kan avse att spetsas på en påle.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n15-006-015-01" book="15" chapter="6" verse="15" type="culture" status="proposed" anchor="adar">
+  <TEXT>Adar är den tolfte månaden i den babyloniska kalendern och motsvarar ungefär februari–mars.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n15-007-012-01" book="15" chapter="7" verse="12" type="culture" status="proposed">
+  <TEXT>Från och med här och till 7:26 är brevet skrivet på arameiska.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n15-007-022-01" book="15" chapter="7" verse="22" type="measure" status="proposed" anchor="hundra kor">
+  <TEXT>En kor var ett antikt rymdmått för torra varor, omkring 220 liter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n15-007-022-02" book="15" chapter="7" verse="22" type="measure" status="proposed" anchor="hundra fat vin">
+  <TEXT>Ett fat, bat, var ett antikt rymdmått för vätskor, omkring 22 liter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n15-008-014-01" book="15" chapter="8" verse="14" type="variant" status="proposed" anchor="Sackur">
+  <TEXT>Ketiv har Zabbud och qere Zakkur. Löptexten följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>ketiv זַבּוּד; qere זַכּוּר</READING>
+ </NOTE>
+ <NOTE id="n15-008-026-01" book="15" chapter="8" verse="26" type="coin" status="proposed" anchor="sexhundrafemtio talenter">
+  <TEXT>En talent var ett viktmått för silver, omkring 30–34 kg. Sexhundrafemtio talenter motsvarar ungefär 20 ton silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n15-008-027-01" book="15" chapter="8" verse="27" type="coin" status="proposed" anchor="tusen dariker">
+  <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. Tusen dariker motsvarar ungefär 8,4 kg guld.</TEXT>
+  <SOURCE>UXLC; historiska mynt</SOURCE>
+ </NOTE>
  <NOTE id="n16-003-013-01" book="16" chapter="3" verse="13" type="measure" status="proposed" anchor="1 000 alnar">
   <TEXT>En aln var ett antikt längdmått på omkring 45 cm. 1 000 alnar motsvarar ungefär 450 meter.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>

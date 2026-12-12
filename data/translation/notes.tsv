@@ -360,3 +360,16 @@ n16-012-017-01	16	12	17	comment	för Minjamin	Den hebreiska listan är kortfatta
 n16-012-039-01	16	12	39	culture	Hundratornet	Namnet betyder ordagrant ’de hundras torn’.	UXLC		proposed
 n16-013-014-01	16	13	14	comment	goda gärningar	Hebreiskan חֲסָדַי betyder här ’mina trofasta gärningar’ eller ’mina välgärningar’, inte ’nåd’ i abstrakt betydelse.	UXLC		proposed
 n16-013-024-01	16	13	24	comment	judiska	Hebreiskan יְהוּדִית avser judarnas språk, det vill säga hebreiska eller den lokala judiska dialekten.	UXLC		proposed
+n15-002-069-01	15	2	69	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
+n15-002-069-02	15	2	69	measure	5 000 minor i silver	En mina var ett viktmått på omkring 500 gram. 5 000 minor motsvarar ungefär 2,5 ton silver.	UXLC; historiska mått		proposed
+n15-004-008-01	15	4	8	culture		Från och med här och till 6:18 är detta parti av Esras bok skrivet på arameiska.	UXLC		proposed
+n15-004-014-01	15	4	14	culture	äter palatsets salt	Att äta någons salt var ett uttryck för att stå i den personens tjänst och leva av hans underhåll.	UXLC; historiska seder		proposed
+n15-006-003-01	15	6	3	measure	sextio alnar	En aln var ett antikt längdmått på omkring 45 cm. Sextio alnar motsvarar ungefär 27 meter.	UXLC; historiska mått		proposed
+n15-006-011-01	15	6	11	comment	resas upp och fästas	Grundtextens straff är omdiskuterat. Bilden kan avse att spetsas på en påle.	UXLC		proposed
+n15-006-015-01	15	6	15	culture	adar	Adar är den tolfte månaden i den babyloniska kalendern och motsvarar ungefär februari–mars.	UXLC		proposed
+n15-007-012-01	15	7	12	culture		Från och med här och till 7:26 är brevet skrivet på arameiska.	UXLC		proposed
+n15-007-022-01	15	7	22	measure	hundra kor	En kor var ett antikt rymdmått för torra varor, omkring 220 liter.	UXLC; historiska mått		proposed
+n15-007-022-02	15	7	22	measure	hundra fat vin	Ett fat, bat, var ett antikt rymdmått för vätskor, omkring 22 liter.	UXLC; historiska mått		proposed
+n15-008-014-01	15	8	14	variant	Sackur	Ketiv har Zabbud och qere Zakkur. Löptexten följer qere.	UXLC	ketiv זַבּוּד; qere זַכּוּר	proposed
+n15-008-026-01	15	8	26	coin	sexhundrafemtio talenter	En talent var ett viktmått för silver, omkring 30–34 kg. Sexhundrafemtio talenter motsvarar ungefär 20 ton silver.	UXLC; historiska mått		proposed
+n15-008-027-01	15	8	27	coin	tusen dariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. Tusen dariker motsvarar ungefär 8,4 kg guld.	UXLC; historiska mynt		proposed
