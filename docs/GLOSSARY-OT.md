@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 234.
+Antal poster: 247.
 
 ## Termer
 
@@ -81,6 +81,7 @@ Antal poster: 234.
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
 | tannin | תַּנִּין |  | havsvidunder | approved | I Job 7:12 återges תַּנִּין som ”havsvidunder”, det mytiska havsodjuret. På andra ställen kan ”drake” eller ”orm” passa bättre efter kontexten. | Job 7:12 |
 | tehorim | טְחֹרִים | 2914 | bölder | approved | טְחֹרִים (ketiv עֳפָלִים) återges 'bölder' i 1 Sam 5:6,9,12. Samma återgivning används i 1 Sam 6:5 och bör hållas enhetlig när 1 Sam 6 revideras. | 1 Sam 5:6,9,12; 6:4–5,11,17 |
+| terafim | תְּרָפִים | 8655 | terafim | approved | Husgudar/avgudsbilder återges 'terafim' (plural); singular 'teraf' används bara om sammanhanget kräver det. | 1 Sam 19:13,16 |
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
@@ -97,12 +98,17 @@ Antal poster: 234.
 | abigail | אֲבִיגַיִל | 26 | Abigail | approved | Etablerad svensk form. Nabals hustru. | 1 Sam 25:3–42; 27:3; 30:5 |
 | abihail | אֲבִיחַיִל | 32 | Abihail | approved | Ester far; Mordokais farbror. | Ester 2:15; 9:29 |
 | abinadab | אֲבִינָדָב | 41 | Abinadab | approved | Etablerad svensk form. Isais son. | 1 Sam 16:8; 17:13 |
+| abjatar | אֶבְיָתָר | 54 | Abjatar | approved | Etablerad svensk form. Ahimeleks son, präst. | 1 Sam 22:20–23; 23:6–9; 30:7 |
 | abner | אַבְנֵר | 74 | Abner | approved | Etablerad svensk form. Sauls härhövitsman. | 1 Sam 14:50–51; 17:55; 20:25; 26:5–15 |
+| adriel | עַדְרִיאֵל | 5741 | Adriel | approved | Etablerad svensk form. Merabs man. | 1 Sam 18:19 |
+| adullam | עֲדֻלָּם | 5725 | Adullam | approved | Ortnamn; återges 'Adullam' (jfr 'Adullams grotta'). | 1 Sam 22:1 |
 | afek | אֲפֵק | 663 | Afek | approved | Etablerad svensk form. Filistéisk stad där filistéerna slog läger inför slaget vid Eben-Haeser. | 1 Sam 4:1; 29:1 |
 | agag | אֲגָג | 90 | Agag | approved | Etablerad svensk form. Amaleks kung. | 1 Sam 15:8–33 |
 | agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
 | agur | אָגוּר | 94 | Agur | proposed | Namnet återges ’Agur’. | Ordspr 30:1 |
 | ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
+| ahimelek | אֲחִימֶלֶךְ | 288 | Ahimelek | approved | Etablerad svensk form. Prästen i Nob. | 1 Sam 21:1–8; 22:9–20 |
+| akis | אָכִישׁ | 397 | Akis | approved | Etablerad svensk form. Filistéisk kung i Gat. | 1 Sam 21:10–15; 27:2–12; 29:2–9 |
 | amalek | עֲמָלֵק | 6002 | Amalek | approved | Folket återges 'amalekiter'; landet/personen 'Amalek'. | 1 Sam 15:1–32; 27:8; 30:1–18 |
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
 | ammoniter | עַמּוֹנִי | 5984 | ammoniter | approved | Folket återges 'ammoniter' (singular 'ammonit'). | 1 Sam 11:1–11; 12:12; 14:47 |
@@ -126,6 +132,7 @@ Antal poster: 234.
 | dagon | דָּגוֹן | 1712 | Dagon | approved | Filistéernas gud i Asdod. Namnet behålls som 'Dagon'. | 1 Sam 5:2–7 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
+| doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
 | eben-haeser | אֶבֶן הָעֵזֶר | 72 | Eben-Haeser | approved | Etablerad svensk form med bindestreck. | 1 Sam 4:1; 5:1; 7:12 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter / efraimit | approved | Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit. | Rut 1:2; 1 Sam 1:1 |
@@ -136,6 +143,7 @@ Antal poster: 234.
 | elimelek | אֱלִימֶלֶךְ |  | Elimelek | approved | Etablerad svensk form. | Rut 1:2–3 |
 | elkana | אֶלְקָנָה | 511 | Elkana | approved | Etablerad svensk form. Efraimit från Ramataim-Sofim, Samuels far. | 1 Sam 1:1–23; 2:11,20 |
 | elul | אֱלוּל | 435 | elul | approved | Månadsnamn; behålls. | Nehemja 6:15 |
+| engedi | עֵין גֶּדִי | 5872 | En-Gedi | approved | Ortnamn; återges 'En-Gedi'. | 1 Sam 23:29; 24:1 |
 | ester | אֶסְתֵּר | 635 | Ester | approved | Etablerad svensk form för bokens huvudperson; Hadassa kallas Ester. | Ester 2:7–17; 4–9 |
 | fangelseporten | שַׁעַר הַמַּטָּרָה | 8179,4307 | Fängelseporten | approved | Portnamn; återges Fängelseporten. | Nehemja 12:39 |
 | farporten | שַׁעַר הַצֹּאן | 8179,6629 | Fårporten | approved | Portnamn; återges Fårporten. | Nehemja 3:1,32; 12:39 |
@@ -172,6 +180,7 @@ Antal poster: 234.
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | jonatan | יוֹנָתָן | 3129 | Jonatan | approved | Etablerad svensk form. Sauls son. | 1 Sam 13–14; 18–20; 23; 31 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
+| keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila'. | 1 Sam 23:1–13 |
 | kenaseen | קְנִזִּי | 7074 | kenaséen | approved | Släktbeteckningen återges 'kenaséen' (plural 'kenaséerna'), knuten till Kenas. Kaleb kallas kenaséen även i Numeri 32:12. | Gen 15:19; Num 32:12; Jos 14:6,14; 15:17 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kirjat-jearim | קִרְיַת יְעָרִים | 7157 | Kirjat-Jearim | approved | Etablerad svensk form. | 1 Sam 6:21; 7:1–2 |
@@ -184,8 +193,10 @@ Antal poster: 234.
 | lemuel | לְמוּאֵל | 3927 | Lemuel | proposed | Namnet återges ’Lemuel’ konsekvent. FSB:s sidoform ’Lemoel’ normaliseras. | Ordspr 31:1,4 |
 | leviatan | לִוְיָתָן |  | Leviatan | approved | Behåll Leviatan som egennamn för det stora havs- eller flododjuret i Job 40–41. Identiteten är omdiskuterad. | Job 3:8; 40:20 (FSB; UXLC 40:25); Job 41 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
+| maon | מָעוֹן | 4584 | Maon | approved | Ortnamn; återges 'Maon'. | 1 Sam 23:24–25; 25:2 |
 | mara | מָרָא |  | Mara | approved | Namnet betyder 'bitter' och används av Noomi i ordleken i Rut 1:20. | Rut 1:20 |
 | matri | מַטְרִי | 4309 | Matri | approved | Benjamitisk släkt ('Matris släkt') i 1 Sam 10:21. Namnet återges 'Matri'. | 1 Sam 10:21 |
+| merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
 | mikal | מִיכַל | 4324 | Mikal | approved | Etablerad svensk form. Sauls dotter. | 1 Sam 14:49; 18:20–28; 19:11–17; 25:44 |
 | mikmas | מִכְמָשׂ | 4363 | Mikmas | approved | Etablerad svensk form. | 1 Sam 13:2–23; 14:5,31 |
 | mispa | מִצְפָּה | 4709 | Mispa | approved | Etablerad svensk form. Samlingsplatsen i Benjamin. | 1 Sam 7:5–7,16; 10:17 |
@@ -199,6 +210,7 @@ Antal poster: 234.
 | nehemja | נְחֶמְיָה | 5166 | Nehemja | approved | Huvudpersonen i boken; etablerad svensk form. | Nehemja 1:1; 3:16; 7:7; 8:9; 10:1; 12:26 |
 | nineve | נִינְוֵה | 5210 | Nineve | approved | Ortnamn enligt hebreiskan. Svensk form 'Nineve' i både GT och NT. Folket kallas nineviter (jfr NT-posten ninevit). | Jona 1:2; 3:2–7; 4:11 |
 | nisan | נִיסָן | 5212 | nisan | approved | Månadsnamn; behålls i stället för april. | Nehemja 2:1 |
+| nob | נֹב | 5011 | Nob | approved | Präststaden i Benjamin; återges 'Nob'. | 1 Sam 21:1–11; 22:9–19 |
 | noomi | נָעֳמִי |  | Noomi | approved | Etablerad svensk form. Namnet förknippas med no'am, 'ljuvlighet', i ordleken i Rut 1:20. | Rut 1:2–22 |
 | obed | עוֹבֵד | 5744 | Obed | approved | Namn enligt hebreiskan; son till Boas och Rut, far till Isai. | Rut 4:17, 21–22 |
 | ofel | עֹפֶל | 6077 | Ofel | approved | Stadsdel eller kulle i Jerusalem; behålls som Ofel. | Nehemja 3:26–27; 11:21 |
@@ -239,6 +251,7 @@ Antal poster: 234.
 | ukal | אֻכָל | 401 | Ukal | proposed | Namnet återges ’Ukal’. | Ordspr 30:1 |
 | vasti | וַשְׁתִּי | 2060 | Vasti | approved | Etablerad svensk form. FSB:s sidoform ’Västis’ normaliseras till Vasti. | Ester 1:9–19; 2:1,4,17 |
 | vattenporten | שַׁעַר הַמַּיִם | 8179,4325 | Vattenporten | approved | Portnamn; återges Vattenporten. | Nehemja 3:26; 8:1,3,16; 12:37 |
+| zif | זִיף | 2128 | Zif | approved | Ortnamn och öknen; återges 'Zif'. | 1 Sam 23:14–24; 26:1–2 |
 
 ## Gudsbeteckningar
 
