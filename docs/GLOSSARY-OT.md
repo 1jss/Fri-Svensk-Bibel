@@ -103,7 +103,7 @@ Antal poster: 170.
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
-| efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter | approved | Demonym för invånare i Efrata/Betlehem; plural אֶפְרָתִים i Rut 1:2. | Rut 1:2 |
+| efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter / efraimit | approved | Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit. | Rut 1:2; 1 Sam 1:1 |
 | elihu | אֱלִיהוּא |  | Elihu | approved | Behåll Elihu enligt etablerat svenskt bruk. | Job 32:2,4,5,6; 34:1; 35:1; 36:1 |
 | elimelek | אֱלִימֶלֶךְ |  | Elimelek | approved | Etablerad svensk form. | Rut 1:2–3 |
 | elul | אֱלוּל | 435 | elul | approved | Månadsnamn; behålls. | Nehemja 6:15 |
