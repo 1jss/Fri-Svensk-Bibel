@@ -9,13 +9,16 @@ independent from the translation workflow.
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 import os
+import pickle
 import unicodedata
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
+from typing import Any, Callable
 
 from books import (
     Book,
@@ -154,8 +157,146 @@ def lexical_strongs(value: str) -> str:
     return ""
 
 
+# On-disk cache for the expensive source parsing. Parsing FSB.xml and the
+# original-language TSV files takes noticeably longer than reading a pickle, so
+# the parsed structures are stored in ``strongs/build/cache`` keyed by a
+# fingerprint of the input files. The in-process ``lru_cache`` still guarantees
+# that each dataset is loaded at most once per process.
+CACHE_FORMAT_VERSION = 1
+CACHE_DIR_ENV = "STRONGS_CACHE_DIR"
+CACHE_DISABLE_ENV = "STRONGS_NO_CACHE"
+_CACHE_MISS = object()
+_TRUE_ENV_VALUES = {"1", "true", "yes", "on"}
+
+
+def _cache_disabled() -> bool:
+    return os.environ.get(CACHE_DISABLE_ENV, "").strip().lower() in _TRUE_ENV_VALUES
+
+
+def _cache_directory() -> Path | None:
+    if _cache_disabled():
+        return None
+    override = os.environ.get(CACHE_DIR_ENV, "").strip()
+    if override:
+        return Path(override).expanduser()
+    return ROOT / "strongs" / "build" / "cache"
+
+
+def _absolute_path(path: Path) -> str:
+    return str(Path(path).expanduser().resolve())
+
+
+def _file_signature(paths: tuple[Path, ...]) -> list[tuple[str, int, int]] | None:
+    """Return ``(absolute path, mtime_ns, size)`` for every input file.
+
+    Returns ``None`` if any input is missing; callers then parse without
+    touching the cache.
+    """
+    signature: list[tuple[str, int, int]] = []
+    for path in paths:
+        try:
+            stat = Path(path).stat()
+        except OSError:
+            return None
+        signature.append((_absolute_path(path), stat.st_mtime_ns, stat.st_size))
+    return signature
+
+
+def _cache_digest(name: str, files: list[tuple[str, int, int]]) -> str:
+    payload = json.dumps(
+        {
+            "version": CACHE_FORMAT_VERSION,
+            "name": name,
+            "files": files,
+        },
+        ensure_ascii=False,
+        separators=(",", ":"),
+        sort_keys=True,
+    )
+    return hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
+
+
+def _read_cache(cache_file: Path, digest: str) -> Any:
+    try:
+        with cache_file.open("rb") as handle:
+            payload = pickle.load(handle)
+        if not isinstance(payload, dict):
+            return _CACHE_MISS
+        if payload.get("version") != CACHE_FORMAT_VERSION:
+            return _CACHE_MISS
+        if payload.get("digest") != digest:
+            return _CACHE_MISS
+        return payload["data"]
+    except Exception:
+        # Corrupt, truncated, old or unreadable cache: parse and rewrite.
+        return _CACHE_MISS
+
+
+def _write_cache(
+    cache_file: Path,
+    digest: str,
+    files: list[tuple[str, int, int]],
+    data: Any,
+) -> None:
+    temporary: Path | None = None
+    try:
+        cache_file.parent.mkdir(parents=True, exist_ok=True)
+        temporary = cache_file.with_name(f"{cache_file.name}.{os.getpid()}.tmp")
+        with temporary.open("wb") as handle:
+            pickle.dump(
+                {
+                    "version": CACHE_FORMAT_VERSION,
+                    "digest": digest,
+                    "files": files,
+                    "data": data,
+                },
+                handle,
+                protocol=pickle.HIGHEST_PROTOCOL,
+            )
+        os.replace(temporary, cache_file)
+    except Exception:
+        # A read-only or otherwise unusable cache directory must never make a
+        # command fail; the parsed data is still returned to the caller.
+        if temporary is not None:
+            try:
+                temporary.unlink()
+            except OSError:
+                pass
+
+
+def _load_cached(
+    name: str,
+    paths: tuple[Path, ...],
+    parse: Callable[[], Any],
+) -> Any:
+    files = _file_signature(paths)
+    cache_file: Path | None = None
+    digest = ""
+    directory = _cache_directory()
+    if files is not None and directory is not None:
+        digest = _cache_digest(name, files)
+        cache_file = directory / f"{name}-{digest}.pkl"
+        cached = _read_cache(cache_file, digest)
+        if cached is not _CACHE_MISS:
+            return cached
+
+    data = parse()
+
+    if files is not None and cache_file is not None:
+        _write_cache(cache_file, digest, files, data)
+    return data
+
+
 @lru_cache(maxsize=1)
 def load_osis_maps() -> dict[str, int]:
+    return _load_cached(
+        "osis-maps",
+        (GREEK_BOOK_MAP_PATH, HEBREW_BOOK_MAP_PATH),
+        _parse_osis_maps,
+    )
+
+
+def _parse_osis_maps() -> dict[str, int]:
     mapping: dict[str, int] = {}
     for path in (GREEK_BOOK_MAP_PATH, HEBREW_BOOK_MAP_PATH):
         if path.exists():
@@ -172,6 +313,14 @@ def load_osis_maps() -> dict[str, int]:
 
 @lru_cache(maxsize=1)
 def load_fsb() -> FsbData:
+    return _load_cached(
+        "fsb",
+        (FSB_PATH, GREEK_BOOK_MAP_PATH, HEBREW_BOOK_MAP_PATH),
+        _parse_fsb,
+    )
+
+
+def _parse_fsb() -> FsbData:
     root = ET.parse(FSB_PATH).getroot()
     books: dict[int, Book] = {}
     verses: dict[tuple[int, int, int], str] = {}
@@ -209,6 +358,14 @@ def load_fsb() -> FsbData:
 
 @lru_cache(maxsize=1)
 def load_greek_mapping() -> dict[tuple[int, int, int], tuple[tuple[int, int], ...]]:
+    return _load_cached(
+        "greek-mapping",
+        (GREEK_MAPPING_PATH,),
+        _parse_greek_mapping,
+    )
+
+
+def _parse_greek_mapping() -> dict[tuple[int, int, int], tuple[tuple[int, int], ...]]:
     mapping: dict[tuple[int, int, int], list[tuple[int, int]]] = {}
     with GREEK_MAPPING_PATH.open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
@@ -227,6 +384,14 @@ def load_greek_mapping() -> dict[tuple[int, int, int], tuple[tuple[int, int], ..
 
 @lru_cache(maxsize=1)
 def load_greek_morph() -> dict[tuple[int, int, int], tuple[SourceWord, ...]]:
+    return _load_cached(
+        "greek-morph",
+        (GREEK_MORPH_PATH, GREEK_BOOK_MAP_PATH, HEBREW_BOOK_MAP_PATH),
+        _parse_greek_morph,
+    )
+
+
+def _parse_greek_morph() -> dict[tuple[int, int, int], tuple[SourceWord, ...]]:
     osis_to_bnumber = load_osis_maps()
     grouped: dict[tuple[int, int, int], list[SourceWord]] = {}
     counters: dict[tuple[int, int, int], int] = {}
@@ -271,6 +436,14 @@ def load_greek_morph() -> dict[tuple[int, int, int], tuple[SourceWord, ...]]:
 
 @lru_cache(maxsize=1)
 def load_hebrew_words() -> dict[tuple[str, int, int, int, str], str]:
+    return _load_cached(
+        "hebrew-words",
+        (HEBREW_WORDS_PATH,),
+        _parse_hebrew_words,
+    )
+
+
+def _parse_hebrew_words() -> dict[tuple[str, int, int, int, str], str]:
     words: dict[tuple[str, int, int, int, str], str] = {}
     with HEBREW_WORDS_PATH.open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
@@ -290,6 +463,14 @@ def load_hebrew_words() -> dict[tuple[str, int, int, int, str], str]:
 
 @lru_cache(maxsize=1)
 def load_hebrew_strongs() -> dict[tuple[int, int, int], tuple[SourceWord, ...]]:
+    return _load_cached(
+        "hebrew-strongs",
+        (HEBREW_STRONGS_PATH, HEBREW_WORDS_PATH),
+        _parse_hebrew_strongs,
+    )
+
+
+def _parse_hebrew_strongs() -> dict[tuple[int, int, int], tuple[SourceWord, ...]]:
     words = load_hebrew_words()
     grouped: dict[tuple[int, int, int], list[SourceWord]] = {}
     with HEBREW_STRONGS_PATH.open(encoding="utf-8-sig", newline="") as handle:
@@ -334,6 +515,14 @@ def load_hebrew_strongs() -> dict[tuple[int, int, int], tuple[SourceWord, ...]]:
 
 @lru_cache(maxsize=1)
 def load_hebrew_mapping() -> dict[tuple[int, int, int], tuple[tuple[int, int], ...]]:
+    return _load_cached(
+        "hebrew-mapping",
+        (HEBREW_MAPPING_PATH,),
+        _parse_hebrew_mapping,
+    )
+
+
+def _parse_hebrew_mapping() -> dict[tuple[int, int, int], tuple[tuple[int, int], ...]]:
     mapping: dict[tuple[int, int, int], list[tuple[int, int]]] = {}
     with HEBREW_MAPPING_PATH.open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):

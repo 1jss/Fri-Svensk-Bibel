@@ -28,6 +28,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Callable, Iterable, Sequence
 
+from sources import FUNCTION_MORPH_PREFIXES, FUNCTION_MORPH_VALUES
+
 COLUMNS = (
     "book",
     "chapter",
@@ -69,12 +71,33 @@ class Reference:
             return None
         return self.offset + self.length
 
+    def src_sort_key(self) -> tuple:
+        """Return a numeric source-word key for stable table sorting.
+
+        The generated table orders ``G:40:1:20:10`` after ``G:40:1:20:2``.
+        Comparing the whole id as a string would instead put ``:10`` first and
+        make every rewrite reorder the verse. Invalid ids fall back to the raw
+        string so sorting never raises.
+        """
+        match = SOURCE_ID_RE.match(self.src)
+        if match:
+            testament, book, chapter, verse, position = match.groups()
+            return (
+                0,
+                testament,
+                int(book),
+                int(chapter),
+                int(verse),
+                int(position),
+            )
+        return (1, self.src)
+
     def sort_key(self) -> tuple:
         return (
             self.book,
             self.chapter,
             self.verse,
-            self.src,
+            self.src_sort_key(),
             -1 if self.offset is None else self.offset,
             self.length or 0,
         )
@@ -273,30 +296,59 @@ def replace_refs(
     keys: set[tuple[int, int, int]],
     rows: Iterable[Reference],
 ) -> None:
-    """Replace all rows for the given verse keys, preserving the rest.
+    """Replace all rows for the given verse keys, in their existing places.
 
-    New rows for a key that is not present are appended at the end. The file
-    order is not semantically important; the next full write can sort it.
+    Each key is replaced on the spot where its first row occurs in the file;
+    the key's remaining rows are skipped. Keys that are not present are
+    appended at the end in numeric verse order. The original header is kept
+    and the file is written atomically.
+
+    This keeps an unchanged table byte-identical: replacing a single verse
+    must not move later verses or reorder source words.
     """
     path.parent.mkdir(parents=True, exist_ok=True)
-    header = "\t".join(COLUMNS) + "\n"
-    lines = path.read_text(encoding="utf-8").splitlines(keepends=True) if path.exists() else []
-    body = lines[1:] if lines else []
-    replacement = [format_row(ref) for ref in sorted(rows, key=lambda ref: ref.sort_key())]
+
+    grouped: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for ref in rows:
+        grouped[(ref.book, ref.chapter, ref.verse)].append(ref)
+
+    lines = (
+        path.read_text(encoding="utf-8").splitlines(keepends=True)
+        if path.exists()
+        else []
+    )
+    if lines:
+        header = lines[0]
+        body = lines[1:]
+        if not header.endswith(("\n", "\r")):
+            header += "\n"
+    else:
+        header = "\t".join(COLUMNS) + "\n"
+        body = []
+
     out = [header]
-    inserted = False
+    written: set[tuple[int, int, int]] = set()
     for line in body:
         if not line.strip():
+            out.append(line)
             continue
         key = _line_key(line)
-        if key in keys:
-            if not inserted:
-                out.extend(replacement)
-                inserted = True
+        if key is not None and key in keys:
+            if key not in written:
+                replacement = sorted(
+                    grouped.get(key, []), key=lambda ref: ref.sort_key()
+                )
+                out.extend(format_row(ref) for ref in replacement)
+                written.add(key)
             continue
         out.append(line)
-    if not inserted:
-        out.extend(replacement)
+
+    for key in sorted(keys):
+        if key in written:
+            continue
+        replacement = sorted(grouped.get(key, []), key=lambda ref: ref.sort_key())
+        out.extend(format_row(ref) for ref in replacement)
+
     temporary = path.with_name(path.name + ".tmp")
     temporary.write_text("".join(out), encoding="utf-8")
     temporary.replace(path)
@@ -330,6 +382,18 @@ INDEX_COLUMNS = (
     "testament",
     "strongs_root",
     "lemma",
+    "morph",
+    "target",
+    "count",
+    "examples",
+)
+
+# Äldre indexfiler saknar morfologikolumnen. De läses fortfarande så att en
+# gammal fil inte kraschar ``view``; morfologin tolkas då som tom.
+LEGACY_INDEX_COLUMNS = (
+    "testament",
+    "strongs_root",
+    "lemma",
     "target",
     "count",
     "examples",
@@ -341,14 +405,17 @@ class IndexEntry:
     """One learned link: a source word's lexical identity -> Swedish text.
 
     The index is derived from filled rows. It is a glossary, not a source of
-    truth: the reference table still decides what a verse contains.
+    truth: the reference table still decides what a verse contains. ``morph``
+    bevarar den morfologiska formen så att exakta formträffar kan prioriteras
+    före enbart Strong-nummer eller lemma.
     """
 
     testament: str
     strongs_root: str
     lemma: str
-    target: str
-    count: int
+    morph: str = ""
+    target: str = ""
+    count: int = 0
     examples: tuple[str, ...] = ()
 
     def sort_key(self) -> tuple:
@@ -356,6 +423,7 @@ class IndexEntry:
             self.testament,
             self.strongs_root,
             self.lemma,
+            self.morph,
             -self.count,
             self.target,
         )
@@ -365,6 +433,7 @@ class IndexEntry:
             "testament": self.testament,
             "strongs_root": self.strongs_root,
             "lemma": self.lemma,
+            "morph": self.morph,
             "target": self.target,
             "count": str(self.count),
             "examples": ";".join(self.examples),
@@ -385,6 +454,7 @@ class IndexEntry:
             testament=(row.get("testament") or "").strip(),
             strongs_root=(row.get("strongs_root") or "").strip(),
             lemma=(row.get("lemma") or "").strip(),
+            morph=(row.get("morph") or "").strip(),
             target=(row.get("target") or ""),
             count=count,
             examples=examples,
@@ -415,8 +485,8 @@ def build_mapping_index(
             continue
         grouped[(ref.book, ref.chapter, ref.verse)].append(ref)
 
-    totals: Counter[tuple[str, str, str, str]] = Counter()
-    examples: dict[tuple[str, str, str, str], list[str]] = defaultdict(list)
+    totals: Counter[tuple[str, str, str, str, str]] = Counter()
+    examples: dict[tuple[str, str, str, str, str], list[str]] = defaultdict(list)
     for (book, chapter, verse), rows in sorted(grouped.items()):
         words = {word.id: word for word in source_loader(book, chapter, verse)}
         for ref in rows:
@@ -425,7 +495,8 @@ def build_mapping_index(
                 continue
             root = (word.strongs_root or word.strongs or "").strip()
             lemma = (word.lemma or "").strip()
-            key = (word.testament, root, lemma, ref.text)
+            morph = (getattr(word, "morph", "") or "").strip()
+            key = (word.testament, root, lemma, morph, ref.text)
             totals[key] += 1
             bucket = examples[key]
             if len(bucket) < max_examples and ref.src not in bucket:
@@ -436,11 +507,12 @@ def build_mapping_index(
             testament=testament,
             strongs_root=root,
             lemma=lemma,
+            morph=morph,
             target=target,
             count=count,
-            examples=tuple(examples[(testament, root, lemma, target)]),
+            examples=tuple(examples[(testament, root, lemma, morph, target)]),
         )
-        for (testament, root, lemma, target), count in totals.items()
+        for (testament, root, lemma, morph, target), count in totals.items()
     ]
     return sorted(entries, key=lambda entry: entry.sort_key())
 
@@ -466,10 +538,11 @@ def load_mapping_index(path: Path) -> list[IndexEntry]:
         return []
     with path.open(encoding="utf-8", newline="") as handle:
         reader = csv.DictReader(handle, delimiter="\t")
-        if tuple(reader.fieldnames or ()) != INDEX_COLUMNS:
+        fieldnames = tuple(reader.fieldnames or ())
+        if fieldnames not in (INDEX_COLUMNS, LEGACY_INDEX_COLUMNS):
             raise ValueError(
-                f"{path}: fel kolumner, väntade {INDEX_COLUMNS}, "
-                f"fick {reader.fieldnames}"
+                f"{path}: fel kolumner, väntade {INDEX_COLUMNS} eller äldre "
+                f"{LEGACY_INDEX_COLUMNS}, fick {reader.fieldnames}"
             )
         return [
             IndexEntry.from_row(row, f"{path}:{line_number}")
@@ -478,17 +551,57 @@ def load_mapping_index(path: Path) -> list[IndexEntry]:
         ]
 
 
-def find_occurrences(text: str, target: str) -> list[tuple[int, int]]:
-    """Return every exact occurrence of ``target`` in ``text``."""
+# Tecken som binder ihop ett svenskt ord. Bindestreck räknas medvetet inte
+# hit, så att ett mål kan matcha över en sammansättningsgräns som "Gud-Fader".
+WORD_CHAR_EXTRA = ("'", "’")
+
+
+def _is_word_char(char: str) -> bool:
+    """Return True for a character that belongs to a word.
+
+    Alphanumerics (including ``åäö``) and apostrophes are word characters.
+    Hyphens are separators.
+    """
+    return char.isalnum() or char in WORD_CHAR_EXTRA
+
+
+def find_occurrences(
+    text: str, target: str, whole_words: bool = True
+) -> list[tuple[int, int]]:
+    """Return every occurrence of ``target`` in ``text``.
+
+    With ``whole_words`` (the default) an occurrence must not start or end
+    inside a word: the character before and after the span may not be a word
+    character (alphanumeric, ``åäö`` or an apostrophe). A target that begins or
+    ends with punctuation only checks the side that is a word character, so
+    ``"Gud,"`` still matches. Hyphens are separators, so ``Gud`` matches in
+    ``Gud-Fader`` but not in ``Guds``. Pass ``whole_words=False`` for the old
+    plain substring behaviour.
+    """
     if not target:
         return []
+    require_start = _is_word_char(target[0])
+    require_end = _is_word_char(target[-1])
     spans: list[tuple[int, int]] = []
     start = 0
     while True:
         found = text.find(target, start)
         if found < 0:
             break
-        spans.append((found, found + len(target)))
+        end = found + len(target)
+        if not whole_words or (
+            (
+                not require_start
+                or found == 0
+                or not _is_word_char(text[found - 1])
+            )
+            and (
+                not require_end
+                or end == len(text)
+                or not _is_word_char(text[end])
+            )
+        ):
+            spans.append((found, end))
         start = found + 1
     return spans
 
@@ -499,23 +612,43 @@ class SuggestionIndex:
 
     The glossary can contain thousands of entries, so building the lookup once
     and reusing it is important when a whole chapter or Bible is auto-filled.
+    Uppslagen prövas i prioritetsordning: exakt Strong-nummer + morfologi,
+    enbart Strong-nummer, lemma + morfologi och till sist enbart lemma.
     """
 
+    by_root_morph: dict[tuple[str, str, str], list[IndexEntry]]
     by_root: dict[tuple[str, str], list[IndexEntry]]
+    by_lemma_morph: dict[tuple[str, str, str], list[IndexEntry]]
     by_lemma: dict[tuple[str, str], list[IndexEntry]]
     size: int
 
     @classmethod
     def from_entries(cls, entries: Sequence[IndexEntry]) -> "SuggestionIndex":
+        by_root_morph: dict[tuple[str, str, str], list[IndexEntry]] = defaultdict(
+            list
+        )
         by_root: dict[tuple[str, str], list[IndexEntry]] = defaultdict(list)
+        by_lemma_morph: dict[tuple[str, str, str], list[IndexEntry]] = defaultdict(
+            list
+        )
         by_lemma: dict[tuple[str, str], list[IndexEntry]] = defaultdict(list)
         for entry in entries:
             if entry.strongs_root:
                 by_root[(entry.testament, entry.strongs_root)].append(entry)
+                if entry.morph:
+                    by_root_morph[
+                        (entry.testament, entry.strongs_root, entry.morph)
+                    ].append(entry)
             if entry.lemma:
                 by_lemma[(entry.testament, entry.lemma)].append(entry)
+                if entry.morph:
+                    by_lemma_morph[
+                        (entry.testament, entry.lemma, entry.morph)
+                    ].append(entry)
         return cls(
+            by_root_morph=dict(by_root_morph),
             by_root=dict(by_root),
+            by_lemma_morph=dict(by_lemma_morph),
             by_lemma=dict(by_lemma),
             size=len(entries),
         )
@@ -533,12 +666,39 @@ class SuggestionIndex:
             or ""
         ).strip()
         lemma = (getattr(word, "lemma", "") or "").strip()
+        morph = (getattr(word, "morph", "") or "").strip()
 
-        chosen = self.by_root.get((testament, root), []) if root else []
-        matched_by = "strongs_root"
-        if not chosen and lemma:
-            chosen = self.by_lemma.get((testament, lemma), [])
-            matched_by = "lemma"
+        candidates: list[tuple[list[IndexEntry], str]] = []
+        if root and morph:
+            candidates.append(
+                (
+                    self.by_root_morph.get((testament, root, morph), []),
+                    "strongs+morph",
+                )
+            )
+        if root:
+            candidates.append(
+                (self.by_root.get((testament, root), []), "strongs")
+            )
+        if lemma and morph:
+            candidates.append(
+                (
+                    self.by_lemma_morph.get((testament, lemma, morph), []),
+                    "lemma+morph",
+                )
+            )
+        if lemma:
+            candidates.append(
+                (self.by_lemma.get((testament, lemma), []), "lemma")
+            )
+
+        chosen: list[IndexEntry] = []
+        matched_by = ""
+        for entries, label in candidates:
+            if entries:
+                chosen = entries
+                matched_by = label
+                break
         if not chosen:
             return []
 
@@ -571,10 +731,10 @@ def suggest_targets(
 ) -> list[dict[str, Any]]:
     """Suggest Swedish target texts for one source word.
 
-    A match on the full lexical ``strongs_root`` is preferred; the lemma is
-    used as a fallback when the root has not been seen before. Occurrences are
-    exact substring hits in the current verse, so a suggestion can be used
-    directly as ``--text`` when it occurs once.
+    A match on ``strongs_root`` plus exact ``morph`` is preferred, then the
+    root alone, then lemma plus morph, and finally the lemma alone. Occurrences
+    are word-boundary-aware hits in the current verse, so a suggestion can be
+    used directly as ``--text`` when it occurs once.
     """
     return SuggestionIndex.from_entries(entries).suggest(
         word, verse_text, limit
@@ -593,25 +753,36 @@ class SyncPattern:
     A pattern is built from a fully/partly filled draft verse. ``identities``
     is the ordered list of lexical source words linked to the same Swedish
     span. For example, a Greek article and its head noun produce the pattern
-    ``("G:3588", "G:976") -> "boken"``. Syncing that pattern links both source
-    words wherever the Swedish span occurs again.
+    ``("G:3588", "G:976") -> "boken"``. ``morph_identities`` is the matching
+    template with morphology included (``("G:3588:T-NSM", "G:976:N-NSM")``).
+    Syncing first tries the morphological template and falls back to the
+    lexical one, so a form-level match wins without losing recall.
     """
 
     identities: tuple[str | None, ...]
     target: str
     count: int = 1
     examples: tuple[str, ...] = ()
+    morph_identities: tuple[str | None, ...] = ()
 
     def sort_key(self) -> tuple:
         return (
             -self.count,
             self.target,
             tuple("" if identity is None else identity for identity in self.identities),
+            tuple(
+                "" if identity is None else identity
+                for identity in self.morph_identities
+            ),
         )
 
 
-def source_identity(word: Any) -> str:
-    """Return the lexical identity used by sync patterns."""
+def source_identity(word: Any, include_morph: bool = False) -> str:
+    """Return the lexical identity used by sync patterns.
+
+    With ``include_morph`` the stripped morphology is appended, for example
+    ``G:976:N-NSF``. A word without morphology keeps its lexical identity.
+    """
     testament = getattr(word, "testament", "") or ""
     root = (
         getattr(word, "strongs_root", "")
@@ -619,42 +790,96 @@ def source_identity(word: Any) -> str:
         or ""
     ).strip()
     if root:
-        return f"{testament}:{root}"
-    lemma = (getattr(word, "lemma", "") or "").strip()
-    if lemma:
-        return f"{testament}:lemma:{lemma}"
-    return f"{testament}:id:{getattr(word, 'id', '')}"
+        base = f"{testament}:{root}"
+    else:
+        lemma = (getattr(word, "lemma", "") or "").strip()
+        if lemma:
+            base = f"{testament}:lemma:{lemma}"
+        else:
+            return f"{testament}:id:{getattr(word, 'id', '')}"
+    morph = (getattr(word, "morph", "") or "").strip()
+    if include_morph and morph:
+        return f"{base}:{morph}"
+    return base
 
 
-def pattern_identities(span_words: Sequence[Any]) -> tuple[str | None, ...]:
+def pattern_identities(
+    span_words: Sequence[Any],
+    include_morph: bool = False,
+) -> tuple[str | None, ...]:
     """Build a structural template for source words linked to one span.
 
     Linked words keep their identity; unlinked words between them become
     ``None`` wildcards. This preserves the shape of the confirmed alignment
-    without treating every intervening word as irrelevant.
+    without treating every intervening word as irrelevant. With
+    ``include_morph`` each identity also carries its morphology.
     """
     by_position = {word.position: word for word in span_words}
     if not by_position:
         return ()
     first, last = min(by_position), max(by_position)
     return tuple(
-        source_identity(by_position[position])
+        source_identity(by_position[position], include_morph=include_morph)
         if position in by_position
         else None
         for position in range(first, last + 1)
     )
 
 
+def identity_is_function(identity: str | None) -> bool:
+    """Return True when a sync identity is a Greek function word.
+
+    ``identity`` is the lexical key with optional morphology that
+    :func:`source_identity` produces, for example ``G:3588:T-NSM`` or
+    ``G:1161:CONJ``. The morphology rules match
+    :func:`sources.is_function_word`: articles, pronouns, conjunctions and
+    particles are function words, while Hebrew words are not (UXLC attaches
+    Hebrew prefixes to the word). An identity without morphology cannot be
+    classified and returns ``False``.
+    """
+    if not identity:
+        return False
+    parts = identity.split(":")
+    if len(parts) < 3 or parts[0] != "G":
+        return False
+    if parts[1] == "id":
+        # ``source_identity`` never appends morphology to an id fallback.
+        return False
+    if parts[1] == "lemma":
+        if len(parts) < 4:
+            return False
+        morph = parts[3]
+    else:
+        morph = parts[2]
+    morph = morph.upper()
+    if not morph:
+        return False
+    if morph in FUNCTION_MORPH_VALUES:
+        return True
+    return any(morph.startswith(prefix) for prefix in FUNCTION_MORPH_PREFIXES)
+
+
 def build_sync_patterns(
     refs: Iterable[Reference],
     source_loader: Callable[[int, int, int], Sequence[Any]],
     max_examples: int = 5,
+    exclude_function_only: bool = True,
 ) -> list[SyncPattern]:
     """Build sync patterns from ``draft``/``reviewed`` rows.
 
     Rows that share a target span form one pattern. That is what makes
     many-to-one alignments work: an article and a head noun linked to the same
     Swedish word propagate together.
+
+    A pattern with exactly one identity is skipped when that identity is a
+    Greek function word (see :func:`identity_is_function`). A lone conjunction
+    such as δέ is far too ambiguous to propagate across the Bible: accepting
+    one such link once spread a single pattern to thousands of ``suggested``
+    rows. Function words that share a span with a content word (for example an
+    article plus its head noun) are kept, because the group is specific enough
+    to match. Pass ``exclude_function_only=False`` to restore the old
+    behaviour, which tests and the built-in protection in ``strongs.py`` rely
+    on.
     """
     grouped: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
     for ref in refs:
@@ -669,10 +894,13 @@ def build_sync_patterns(
             continue
         grouped[(ref.book, ref.chapter, ref.verse)].append(ref)
 
-    counts: Counter[tuple[tuple[str | None, ...], str]] = Counter()
-    examples: dict[tuple[tuple[str | None, ...], str], list[str]] = defaultdict(
-        list
-    )
+    counts: Counter[
+        tuple[tuple[str | None, ...], tuple[str | None, ...], str]
+    ] = Counter()
+    examples: dict[
+        tuple[tuple[str | None, ...], tuple[str | None, ...], str],
+        list[str],
+    ] = defaultdict(list)
     for (book, chapter, verse), rows in sorted(grouped.items()):
         words = {word.id: word for word in source_loader(book, chapter, verse)}
         spans: dict[tuple[int, int, str], dict[str, Any]] = defaultdict(dict)
@@ -685,7 +913,8 @@ def build_sync_patterns(
         for (_offset, _length, target), span_words in spans.items():
             ordered = sorted(span_words.values(), key=lambda word: word.position)
             identities = pattern_identities(ordered)
-            key = (identities, target)
+            morph_identities = pattern_identities(ordered, include_morph=True)
+            key = (identities, morph_identities, target)
             counts[key] += 1
             bucket = examples[key]
             if len(bucket) < max_examples:
@@ -698,24 +927,29 @@ def build_sync_patterns(
             identities=identities,
             target=target,
             count=count,
-            examples=tuple(examples[(identities, target)]),
+            examples=tuple(examples[(identities, morph_identities, target)]),
+            morph_identities=morph_identities,
         )
-        for (identities, target), count in counts.items()
+        for (identities, morph_identities, target), count in counts.items()
+        if not (
+            exclude_function_only
+            and len(identities) == 1
+            # The lexical identity has no morphology, so use the morph
+            # template when it is available.
+            and identity_is_function(
+                morph_identities[0] if morph_identities else identities[0]
+            )
+        )
     ]
     return sorted(patterns, key=lambda pattern: pattern.sort_key())
 
 
-def find_pattern_groups(
+def _find_pattern_groups(
     words: Sequence[Any],
     identities: Sequence[str | None],
+    include_morph: bool,
 ) -> list[list[Any]]:
-    """Find non-overlapping source-word windows matching a pattern.
-
-    ``None`` identities are wildcards that accept any one source word. The
-    window length is fixed by the confirmed alignment, so an article and noun
-    that were adjacent in the confirmed verse only match adjacent source words
-    elsewhere. This avoids linking an unrelated article several words away.
-    """
+    """Match one identity template against non-overlapping word windows."""
     if not identities:
         return []
     ordered = sorted(words, key=lambda word: word.position)
@@ -726,7 +960,7 @@ def find_pattern_groups(
         window = ordered[index : index + width]
         if all(
             identity is None
-            or source_identity(word) == identity
+            or source_identity(word, include_morph=include_morph) == identity
             for identity, word in zip(identities, window)
         ):
             matches.append(window)
@@ -734,6 +968,30 @@ def find_pattern_groups(
         else:
             index += 1
     return matches
+
+
+def find_pattern_groups(
+    words: Sequence[Any],
+    identities: Sequence[str | None],
+    morph_identities: Sequence[str | None] = (),
+) -> list[list[Any]]:
+    """Find non-overlapping source-word windows matching a pattern.
+
+    ``None`` identities are wildcards that accept any one source word. The
+    window length is fixed by the confirmed alignment, so an article and noun
+    that were adjacent in the confirmed verse only match adjacent source words
+    elsewhere. This avoids linking an unrelated article several words away.
+
+    Matching is a two-pass operation: first the morphological template
+    (``morph_identities``) is tried, then the lexical ``identities``. The
+    lexical pass is a fallback, so an exact form match wins but a verse that
+    only shares Strong-nummer/lemma still gets a suggestion.
+    """
+    if morph_identities:
+        matches = _find_pattern_groups(words, morph_identities, include_morph=True)
+        if matches:
+            return matches
+    return _find_pattern_groups(words, identities, include_morph=False)
 
 
 def pattern_links_for_verse(
@@ -750,7 +1008,9 @@ def pattern_links_for_verse(
     occurrences = find_occurrences(verse_text, pattern.target)
     if not occurrences:
         return {}
-    groups = find_pattern_groups(words, pattern.identities)
+    groups = find_pattern_groups(
+        words, pattern.identities, pattern.morph_identities
+    )
     if not groups:
         return {}
 
@@ -776,12 +1036,18 @@ def fill_rows_with_links(
     links_by_src: dict[str, dict[str, Any]],
     force: bool = False,
     label: str = "",
+    overwrite_suggested: bool = False,
 ) -> tuple[list[Reference], list[dict[str, Any]]]:
     """Fill empty source words with the given links.
 
     Manual rows (``draft``/``reviewed``/``stale``) are never touched. Suggested
-    rows are kept unless ``force`` is set. A source word with no link keeps one
-    empty row.
+    rows are kept unless ``force`` is set. With ``overwrite_suggested`` a link
+    replaces an earlier suggestion even when it points at a different span;
+    source words without a link keep their suggested rows. A source word with
+    no target keeps one empty row.
+
+    An applied link is marked ``"overwritten": True`` when it replaced an
+    existing suggested row with a different span.
     """
     word_ids = {word.id for word in words}
     by_src: dict[str, list[Reference]] = defaultdict(list)
@@ -800,14 +1066,21 @@ def fill_rows_with_links(
         if manual:
             output.extend(src_rows)
             continue
-        if not force and any(
-            ref.has_target and ref.status == "suggested" for ref in src_rows
-        ):
-            output.extend(src_rows)
-            continue
 
+        suggested_rows = [
+            ref
+            for ref in src_rows
+            if ref.has_target and ref.status == "suggested"
+        ]
         link = links_by_src.get(word.id)
+
         if link is None:
+            # Utan länk lämnas suggested-rader orörda, även när
+            # overwrite_suggested är satt. ``force`` behåller sitt gamla
+            # beteende och nollställer i stället raden.
+            if not force and suggested_rows:
+                output.extend(src_rows)
+                continue
             empty_rows = [ref for ref in src_rows if not ref.has_target]
             if empty_rows:
                 for ref in empty_rows:
@@ -817,6 +1090,20 @@ def fill_rows_with_links(
                 output.append(empty_reference(book, chapter, verse, word.id))
             continue
 
+        same_suggestion = any(
+            ref.offset == link["offset"]
+            and ref.length == link["length"]
+            and ref.text == link["text"]
+            for ref in suggested_rows
+        )
+        if not force and suggested_rows:
+            if not overwrite_suggested or same_suggestion:
+                output.extend(src_rows)
+                continue
+
+        overwritten = bool(
+            overwrite_suggested and suggested_rows and not same_suggestion
+        )
         output.append(
             Reference(
                 book=book,
@@ -829,17 +1116,18 @@ def fill_rows_with_links(
                 status="suggested",
             )
         )
-        applied.append(
-            {
-                "ref": label or f"{book}:{chapter}:{verse}",
-                "src": word.id,
-                "offset": link["offset"],
-                "length": link["length"],
-                "text": link["text"],
-                "count": link.get("count"),
-                "matchedBy": link.get("matchedBy", "pattern"),
-            }
-        )
+        item: dict[str, Any] = {
+            "ref": label or f"{book}:{chapter}:{verse}",
+            "src": word.id,
+            "offset": link["offset"],
+            "length": link["length"],
+            "text": link["text"],
+            "count": link.get("count"),
+            "matchedBy": link.get("matchedBy", "pattern"),
+        }
+        if overwritten:
+            item["overwritten"] = True
+        applied.append(item)
 
     # Preserve rows whose src is not a source word in this verse. They are
     # invalid, but validation should report them rather than this command
@@ -879,6 +1167,7 @@ def pattern_for_span(
     return SyncPattern(
         identities=pattern_identities(ordered),
         target=text,
+        morph_identities=pattern_identities(ordered, include_morph=True),
     )
 
 
@@ -888,12 +1177,14 @@ def apply_sync_patterns(
     source_loader: Callable[[int, int, int], Sequence[Any]],
     patterns: Sequence[SyncPattern],
     force: bool = False,
+    overwrite_suggested: bool = False,
 ) -> tuple[list[Reference], list[dict[str, Any]]]:
     """Apply sync patterns to the verses present in ``refs``.
 
     This is the in-memory core used by tests and by callers that already have
     the relevant rows loaded. The CLI pre-scans verses before loading rows so
     it can avoid rewriting the whole Bible for a single new pattern.
+    ``overwrite_suggested`` is forwarded to :func:`fill_rows_with_links`.
     """
     grouped: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
     for ref in refs:
@@ -927,6 +1218,7 @@ def apply_sync_patterns(
             links_by_src,
             force=force,
             label=label,
+            overwrite_suggested=overwrite_suggested,
         )
         output.extend(new_rows)
         applied.extend(verse_applied)
@@ -955,14 +1247,10 @@ def resolve_target(
     if offset is None:
         if not normalized:
             raise ValueError("ange antingen text eller offset och length")
-        matches = []
-        start = 0
-        while True:
-            found = verse_text.find(normalized, start)
-            if found < 0:
-                break
-            matches.append(found)
-            start = found + 1
+        matches = [
+            start
+            for start, _end in find_occurrences(verse_text, normalized)
+        ]
         if not matches:
             raise ValueError(f"texten {normalized!r} finns inte i versen")
         if len(matches) > 1:
@@ -1004,10 +1292,18 @@ def resolve_target(
             f"texten stämmer inte med offset/length: {actual!r} != {normalized!r}"
         )
 
-    if offset > 0 and verse_text[offset - 1].isalnum() and actual[:1].isalnum():
+    if (
+        offset > 0
+        and _is_word_char(verse_text[offset - 1])
+        and _is_word_char(actual[:1])
+    ):
         warnings.append("spannen börjar inuti ett ord")
     end = offset + length
-    if end < len(verse_text) and verse_text[end].isalnum() and actual[-1:].isalnum():
+    if (
+        end < len(verse_text)
+        and _is_word_char(verse_text[end])
+        and _is_word_char(actual[-1:])
+    ):
         warnings.append("spannen slutar inuti ett ord")
 
     return offset, length, normalized, warnings

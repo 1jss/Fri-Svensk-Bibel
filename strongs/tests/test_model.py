@@ -8,6 +8,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
+from typing import Callable
 
 TOOLS = Path(__file__).resolve().parents[1] / "tools"
 sys.path.insert(0, str(TOOLS))
@@ -45,6 +46,82 @@ class TargetResolutionTests(unittest.TestCase):
         words = ["åäö", "test", "3:16"]
         self.assertEqual(
             [("åäö test, 3:16."[start:end]) for start, end in spans], words
+        )
+
+
+class FindOccurrencesTests(unittest.TestCase):
+    def test_does_not_match_inside_word(self) -> None:
+        self.assertEqual(model.find_occurrences("Josef", "se"), [])
+        self.assertEqual(model.find_occurrences("tills", "till"), [])
+
+    def test_matches_whole_words(self) -> None:
+        self.assertEqual(model.find_occurrences("till dig", "till"), [(0, 4)])
+        self.assertEqual(
+            model.find_occurrences("Davids son kom", "Davids son"),
+            [(0, 10)],
+        )
+
+    def test_hyphen_is_a_separator(self) -> None:
+        self.assertEqual(
+            model.find_occurrences("Gud-Fader", "Gud"), [(0, 3)]
+        )
+
+    def test_does_not_match_genitive(self) -> None:
+        self.assertEqual(model.find_occurrences("Guds", "Gud"), [])
+
+    def test_punctuation_only_requires_boundary_on_word_side(self) -> None:
+        self.assertEqual(
+            model.find_occurrences("Gud, vår Fader", "Gud,"), [(0, 4)]
+        )
+
+    def test_whole_words_false_restores_substring_matching(self) -> None:
+        self.assertEqual(
+            model.find_occurrences("Josef", "se", whole_words=False), [(2, 4)]
+        )
+        self.assertEqual(
+            model.find_occurrences("tills", "till", whole_words=False),
+            [(0, 4)],
+        )
+        self.assertEqual(
+            model.find_occurrences("Guds", "Gud", whole_words=False),
+            [(0, 3)],
+        )
+
+    def test_empty_target_has_no_occurrences(self) -> None:
+        self.assertEqual(model.find_occurrences("Josef", ""), [])
+
+    def test_resolve_target_text_lookup_is_word_boundary_aware(self) -> None:
+        with self.assertRaises(ValueError):
+            model.resolve_target("Josef", text="se")
+        offset, length, text, _warnings = model.resolve_target(
+            "Gud-Fader", text="Gud"
+        )
+        self.assertEqual((offset, length, text), (0, 3, "Gud"))
+
+    def test_suggestions_and_sync_do_not_link_inside_words(self) -> None:
+        entry = model.IndexEntry(
+            testament="G",
+            strongs_root="2400",
+            lemma="ἰδού",
+            target="se",
+            count=1,
+        )
+        word = SimpleNamespace(
+            id="G:40:1:1:1",
+            testament="G",
+            strongs_root="2400",
+            strongs="2400",
+            lemma="ἰδού",
+            morph="",
+            position=1,
+        )
+        suggestions = model.suggest_targets([entry], word, "Josef")
+        self.assertEqual(suggestions[0]["text"], "se")
+        self.assertEqual(suggestions[0]["occurrences"], [])
+
+        pattern = model.SyncPattern(("G:2400",), "se", 1)
+        self.assertEqual(
+            model.pattern_links_for_verse(pattern, "Josef", [word]), {}
         )
 
 
@@ -127,6 +204,136 @@ class StorageTests(unittest.TestCase):
             self.assertEqual(verse_2[0].text, "D")
             self.assertEqual(verse_2[0].status, "draft")
 
+    def _empty_refs(
+        self, chapter: int, verse: int, positions: range
+    ) -> list[model.Reference]:
+        return [
+            model.Reference(
+                book=40,
+                chapter=chapter,
+                verse=verse,
+                src=f"G:40:{chapter}:{verse}:{position}",
+                status="empty",
+            )
+            for position in positions
+        ]
+
+    def test_replace_refs_preserves_numeric_src_order(self) -> None:
+        refs = self._empty_refs(1, 20, range(1, 13))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "nt.tsv"
+            model.write_refs(path, refs)
+            original = path.read_text(encoding="utf-8").splitlines(
+                keepends=True
+            )
+            loaded = model.load_refs(path)
+            changed = next(
+                ref for ref in loaded if ref.src == "G:40:1:20:2"
+            )
+            changed.offset = 0
+            changed.length = 1
+            changed.text = "X"
+            changed.status = "draft"
+            model.replace_refs(path, {(40, 1, 20)}, loaded)
+            after = path.read_text(encoding="utf-8").splitlines(keepends=True)
+
+        self.assertEqual(after[0], original[0])
+        self.assertEqual(len(after), len(original))
+        positions = [
+            int(line.split("\t")[3].split(":")[-1])
+            for line in after[1:]
+            if line.strip()
+        ]
+        self.assertEqual(positions, list(range(1, 13)))
+        diffs = [
+            index
+            for index, (before, now) in enumerate(zip(original, after))
+            if before != now
+        ]
+        self.assertEqual(diffs, [2])
+
+    def test_replace_refs_unchanged_table_is_byte_identical(self) -> None:
+        refs = self._empty_refs(1, 3, range(1, 13))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "nt.tsv"
+            model.write_refs(path, refs)
+            original = path.read_text(encoding="utf-8")
+            loaded = model.load_refs(path)
+            model.replace_refs(path, {(40, 1, 3)}, loaded)
+            after = path.read_text(encoding="utf-8")
+        self.assertEqual(after, original)
+
+    def test_replace_refs_keeps_multiple_verses_in_place(self) -> None:
+        refs = (
+            self._empty_refs(1, 1, range(1, 4))
+            + self._empty_refs(1, 2, range(1, 4))
+            + self._empty_refs(1, 3, range(1, 4))
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "nt.tsv"
+            model.write_refs(path, refs)
+            original = path.read_text(encoding="utf-8").splitlines(
+                keepends=True
+            )
+            loaded = model.load_refs(path)
+            first = next(ref for ref in loaded if ref.src == "G:40:1:1:2")
+            first.offset = 0
+            first.length = 1
+            first.text = "A"
+            first.status = "draft"
+            second = next(ref for ref in loaded if ref.src == "G:40:1:2:3")
+            second.offset = 2
+            second.length = 1
+            second.text = "B"
+            second.status = "draft"
+            model.replace_refs(path, {(40, 1, 1), (40, 1, 2)}, loaded)
+            after = path.read_text(encoding="utf-8").splitlines(keepends=True)
+
+        diffs = [
+            index
+            for index, (before, now) in enumerate(zip(original, after))
+            if before != now
+        ]
+        self.assertEqual(diffs, [2, 6])
+        self.assertEqual(len(after), len(original))
+        self.assertEqual(after[7:], original[7:])
+
+    def test_replace_refs_appends_new_key_last(self) -> None:
+        refs = self._empty_refs(1, 1, range(1, 3))
+        new_refs = self._empty_refs(1, 9, range(1, 3))
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "nt.tsv"
+            model.write_refs(path, refs)
+            original = path.read_text(encoding="utf-8").splitlines(
+                keepends=True
+            )
+            model.replace_refs(path, {(40, 1, 9)}, new_refs)
+            after = path.read_text(encoding="utf-8").splitlines(keepends=True)
+
+        self.assertEqual(after[: len(original)], original)
+        self.assertEqual(len(after), len(original) + 2)
+        self.assertEqual(
+            [line.split("\t")[3] for line in after[-2:]],
+            ["G:40:1:9:1", "G:40:1:9:2"],
+        )
+
+    def test_invalid_src_sort_key_does_not_crash(self) -> None:
+        invalid = model.Reference(
+            book=40, chapter=1, verse=1, src="inte-ett-källords-id"
+        )
+        second = model.Reference(
+            book=40, chapter=1, verse=1, src="G:40:1:20:2"
+        )
+        tenth = model.Reference(
+            book=40, chapter=1, verse=1, src="G:40:1:20:10"
+        )
+        ordered = sorted([invalid, tenth, second], key=lambda ref: ref.sort_key())
+        self.assertEqual(
+            [ref.src for ref in ordered],
+            ["G:40:1:20:2", "G:40:1:20:10", "inte-ett-källords-id"],
+        )
+        self.assertEqual(invalid.src_sort_key(), (1, "inte-ett-källords-id"))
+
     def test_stream_writer_preserves_order(self) -> None:
         refs = [
             model.Reference(
@@ -161,6 +368,7 @@ class MappingIndexTests(unittest.TestCase):
         strongs_root: str = "976",
         lemma: str = "βίβλος",
         testament: str = "G",
+        morph: str = "",
     ) -> SimpleNamespace:
         return SimpleNamespace(
             id=src,
@@ -168,12 +376,25 @@ class MappingIndexTests(unittest.TestCase):
             strongs_root=strongs_root,
             strongs=strongs_root,
             lemma=lemma,
+            morph=morph,
         )
 
     def _entries(self) -> list[model.IndexEntry]:
         return [
-            model.IndexEntry("G", "976", "βίβλος", "boken", 2),
-            model.IndexEntry("G", "976", "βίβλος", "böcker", 1),
+            model.IndexEntry(
+                testament="G",
+                strongs_root="976",
+                lemma="βίβλος",
+                target="boken",
+                count=2,
+            ),
+            model.IndexEntry(
+                testament="G",
+                strongs_root="976",
+                lemma="βίβλος",
+                target="böcker",
+                count=1,
+            ),
         ]
 
     def test_build_aggregates_only_filled_rows(self) -> None:
@@ -236,6 +457,41 @@ class MappingIndexTests(unittest.TestCase):
             entry.examples, ("G:40:1:1:1", "G:40:1:2:1")
         )
 
+    def test_build_groups_by_morph(self) -> None:
+        refs = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:1",
+                offset=0,
+                length=5,
+                text="boken",
+                status="draft",
+            ),
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=2,
+                src="G:40:1:2:1",
+                offset=0,
+                length=6,
+                text="böcker",
+                status="reviewed",
+            ),
+        ]
+        words = {
+            (40, 1, 1): [self._word("G:40:1:1:1", morph="N-NSF")],
+            (40, 1, 2): [self._word("G:40:1:2:1", morph="N-NSM")],
+        }
+        entries = model.build_mapping_index(
+            refs, lambda book, chapter, verse: words[(book, chapter, verse)]
+        )
+        self.assertEqual(
+            {(entry.morph, entry.target) for entry in entries},
+            {("N-NSF", "boken"), ("N-NSM", "böcker")},
+        )
+
     def test_mapping_index_tsv_round_trip(self) -> None:
         entries = self._entries()
         with tempfile.TemporaryDirectory() as directory:
@@ -247,6 +503,82 @@ class MappingIndexTests(unittest.TestCase):
             [entry.to_row() for entry in sorted(entries, key=lambda e: e.sort_key())],
         )
 
+    def test_suggestions_prefer_morph_then_root_then_lemma(self) -> None:
+        entries = [
+            model.IndexEntry(
+                testament="G",
+                strongs_root="976",
+                lemma="βίβλος",
+                morph="N-NSF",
+                target="boken",
+                count=1,
+            ),
+            model.IndexEntry(
+                testament="G",
+                strongs_root="976",
+                lemma="βίβλος",
+                target="böcker",
+                count=99,
+            ),
+            model.IndexEntry(
+                testament="G",
+                strongs_root="3056",
+                lemma="λόγος",
+                morph="N-NSM",
+                target="ordet",
+                count=1,
+            ),
+            model.IndexEntry(
+                testament="G",
+                strongs_root="3056",
+                lemma="λόγος",
+                target="ord",
+                count=1,
+            ),
+        ]
+
+        exact = self._word("G:40:1:1:1", morph="N-NSF")
+        suggestions = model.suggest_targets(entries, exact, "boken")
+        self.assertEqual(suggestions[0]["text"], "boken")
+        self.assertEqual(suggestions[0]["matchedBy"], "strongs+morph")
+
+        root_only = self._word("G:40:1:1:1", morph="N-ASF")
+        suggestions = model.suggest_targets(entries, root_only, "böcker")
+        self.assertEqual(suggestions[0]["text"], "böcker")
+        self.assertEqual(suggestions[0]["matchedBy"], "strongs")
+
+        lemma_morph = self._word(
+            "G:40:1:1:1",
+            strongs_root="9999",
+            lemma="λόγος",
+            morph="N-NSM",
+        )
+        suggestions = model.suggest_targets(entries, lemma_morph, "ordet")
+        self.assertEqual(suggestions[0]["text"], "ordet")
+        self.assertEqual(suggestions[0]["matchedBy"], "lemma+morph")
+
+        lemma_only = self._word(
+            "G:40:1:1:1",
+            strongs_root="9999",
+            lemma="λόγος",
+        )
+        suggestions = model.suggest_targets(entries, lemma_only, "ord")
+        self.assertEqual(suggestions[0]["matchedBy"], "lemma")
+
+    def test_legacy_mapping_index_without_morph_loads(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "mapping-index.tsv"
+            path.write_text(
+                "testament\tstrongs_root\tlemma\ttarget\tcount\texamples\n"
+                "G\t976\tβίβλος\tboken\t2\tG:40:1:1:1\n",
+                encoding="utf-8",
+            )
+            loaded = model.load_mapping_index(path)
+        self.assertEqual(len(loaded), 1)
+        self.assertEqual(loaded[0].morph, "")
+        self.assertEqual(loaded[0].target, "boken")
+        self.assertEqual(loaded[0].count, 2)
+
     def test_suggestions_prefer_strongs_root_and_find_occurrences(self) -> None:
         word = self._word("G:40:1:1:1")
         suggestions = model.suggest_targets(
@@ -255,7 +587,7 @@ class MappingIndexTests(unittest.TestCase):
         self.assertEqual(
             suggestions[0]["text"], "boken"
         )
-        self.assertEqual(suggestions[0]["matchedBy"], "strongs_root")
+        self.assertEqual(suggestions[0]["matchedBy"], "strongs")
         self.assertEqual(
             suggestions[0]["occurrences"],
             [
@@ -406,7 +738,113 @@ class SyncPatternTests(unittest.TestCase):
         )
         self.assertEqual(len(patterns), 1)
         self.assertEqual(patterns[0].identities, ("G:3588", "G:2424"))
+        self.assertEqual(
+            patterns[0].morph_identities,
+            ("G:3588:T-NSM", "G:2424:N-NSM"),
+        )
         self.assertEqual(patterns[0].target, "Jesus")
+
+    def _loaded(
+        self, *words: SimpleNamespace
+    ) -> Callable[[int, int, int], list[SimpleNamespace]]:
+        return lambda book, chapter, verse: list(words)
+
+    def test_identity_is_function(self) -> None:
+        self.assertTrue(model.identity_is_function("G:3588:T-NSM"))
+        self.assertTrue(model.identity_is_function("G:1161:CONJ"))
+        self.assertTrue(model.identity_is_function("G:1722:P-ASN"))
+        self.assertFalse(model.identity_is_function("G:3588"))
+        self.assertFalse(model.identity_is_function("G:976:N-NSF"))
+        self.assertFalse(model.identity_is_function("H:7225"))
+        self.assertFalse(model.identity_is_function(None))
+
+    def test_build_excludes_single_greek_function_word_by_default(self) -> None:
+        conjunction = self._word("G:40:1:1:1", 1, "1161", "CONJ")
+        refs = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src=conjunction.id,
+                offset=0,
+                length=3,
+                text="och",
+                status="draft",
+            )
+        ]
+        patterns = model.build_sync_patterns(refs, self._loaded(conjunction))
+        self.assertEqual(patterns, [])
+
+    def test_build_keeps_function_word_that_shares_span(self) -> None:
+        article = self._word("G:40:1:1:1", 1, "3588", "T-NSM")
+        noun = self._word("G:40:1:1:2", 2, "2424")
+        refs = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src=article.id,
+                offset=0,
+                length=5,
+                text="Jesus",
+                status="draft",
+            ),
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src=noun.id,
+                offset=0,
+                length=5,
+                text="Jesus",
+                status="draft",
+            ),
+        ]
+        patterns = model.build_sync_patterns(refs, self._loaded(article, noun))
+        self.assertEqual(len(patterns), 1)
+        self.assertEqual(patterns[0].identities, ("G:3588", "G:2424"))
+
+    def test_build_keeps_single_hebrew_word(self) -> None:
+        hebrew = self._word(
+            "H:1:1:1:1", 1, "7225", morph="", testament="H"
+        )
+        refs = [
+            model.Reference(
+                book=1,
+                chapter=1,
+                verse=1,
+                src=hebrew.id,
+                offset=0,
+                length=3,
+                text="ord",
+                status="draft",
+            )
+        ]
+        patterns = model.build_sync_patterns(refs, self._loaded(hebrew))
+        self.assertEqual(len(patterns), 1)
+        self.assertEqual(patterns[0].identities, ("H:7225",))
+
+    def test_build_can_keep_single_function_word_when_disabled(self) -> None:
+        conjunction = self._word("G:40:1:1:1", 1, "1161", "CONJ")
+        refs = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src=conjunction.id,
+                offset=0,
+                length=3,
+                text="och",
+                status="draft",
+            )
+        ]
+        patterns = model.build_sync_patterns(
+            refs,
+            self._loaded(conjunction),
+            exclude_function_only=False,
+        )
+        self.assertEqual(len(patterns), 1)
+        self.assertEqual(patterns[0].identities, ("G:1161",))
 
     def test_build_keeps_wildcard_for_unlinked_word_between(self) -> None:
         article = self._word("G:40:1:1:1", 1, "3588", "T-NSM")
@@ -456,6 +894,61 @@ class SyncPatternTests(unittest.TestCase):
                 ("G:3588", None, "G:2424"),
             ),
             [[article, other, noun]],
+        )
+
+    def test_find_pattern_groups_prefers_morph_and_falls_back(self) -> None:
+        lexical = ("G:3588", "G:2424")
+        morphological = ("G:3588:T-NSM", "G:2424:N-NSM")
+
+        article = self._word("G:40:1:1:1", 1, "3588", "T-NSM")
+        noun = self._word("G:40:1:1:2", 2, "2424", "N-NSM")
+        self.assertEqual(
+            model.find_pattern_groups([article, noun], lexical, morphological),
+            [[article, noun]],
+        )
+
+        other_form = self._word("G:40:1:1:2", 2, "2424", "N-ASM")
+        self.assertEqual(
+            model.find_pattern_groups(
+                [article, other_form], lexical, morphological
+            ),
+            [[article, other_form]],
+        )
+
+    def test_pattern_for_span_fills_both_identities(self) -> None:
+        article = self._word("G:40:1:1:1", 1, "3588", "T-NSM")
+        noun = self._word("G:40:1:1:2", 2, "2424", "N-NSM")
+        rows = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src=article.id,
+                offset=0,
+                length=5,
+                text="Jesus",
+                status="draft",
+            ),
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src=noun.id,
+                offset=0,
+                length=5,
+                text="Jesus",
+                status="reviewed",
+            ),
+        ]
+        pattern = model.pattern_for_span(
+            rows, [article, noun], 0, 5, "Jesus"
+        )
+        self.assertIsNotNone(pattern)
+        assert pattern is not None
+        self.assertEqual(pattern.identities, ("G:3588", "G:2424"))
+        self.assertEqual(
+            pattern.morph_identities,
+            ("G:3588:T-NSM", "G:2424:N-NSM"),
         )
 
     def test_pattern_links_many_to_one_and_repetition(self) -> None:
@@ -550,6 +1043,145 @@ class SyncPatternTests(unittest.TestCase):
                 SimpleNamespace(testament="H", morph="")
             )
         )
+
+
+class FillRowsWithLinksTests(unittest.TestCase):
+    def _words(self, *ids: str) -> list[SimpleNamespace]:
+        return [SimpleNamespace(id=src) for src in ids]
+
+    def test_overwrite_suggested_replaces_link_but_keeps_manual_rows(self) -> None:
+        words = self._words(
+            "G:40:1:1:1", "G:40:1:1:2", "G:40:1:1:3", "G:40:1:1:4"
+        )
+        rows = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:1",
+                offset=0,
+                length=1,
+                text="X",
+                status="suggested",
+            ),
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:2",
+                offset=0,
+                length=1,
+                text="X",
+                status="draft",
+            ),
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:3",
+                offset=0,
+                length=1,
+                text="X",
+                status="reviewed",
+            ),
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:4",
+                offset=0,
+                length=1,
+                text="X",
+                status="stale",
+            ),
+        ]
+        links = {
+            word.id: {"offset": 5, "length": 1, "text": "Y"}
+            for word in words
+        }
+        output, applied = model.fill_rows_with_links(
+            40,
+            1,
+            1,
+            rows,
+            words,
+            links,
+            overwrite_suggested=True,
+        )
+        by_src = {ref.src: ref for ref in output}
+        self.assertEqual(len(output), 4)
+        self.assertEqual(
+            (by_src["G:40:1:1:1"].status, by_src["G:40:1:1:1"].text),
+            ("suggested", "Y"),
+        )
+        self.assertEqual(by_src["G:40:1:1:1"].offset, 5)
+        for src, status in (
+            ("G:40:1:1:2", "draft"),
+            ("G:40:1:1:3", "reviewed"),
+            ("G:40:1:1:4", "stale"),
+        ):
+            self.assertEqual(by_src[src].status, status)
+            self.assertEqual(by_src[src].text, "X")
+            self.assertEqual(by_src[src].offset, 0)
+        self.assertEqual(len(applied), 1)
+        self.assertEqual(applied[0]["src"], "G:40:1:1:1")
+        self.assertTrue(applied[0]["overwritten"])
+
+    def test_repeated_overwrite_of_same_span_converges(self) -> None:
+        words = self._words("G:40:1:1:1")
+        rows = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:1",
+                offset=0,
+                length=1,
+                text="X",
+                status="suggested",
+            )
+        ]
+        links = {"G:40:1:1:1": {"offset": 5, "length": 1, "text": "Y"}}
+        first, first_applied = model.fill_rows_with_links(
+            40, 1, 1, rows, words, links, overwrite_suggested=True
+        )
+        self.assertTrue(first_applied[0]["overwritten"])
+        second, second_applied = model.fill_rows_with_links(
+            40, 1, 1, first, words, links, overwrite_suggested=True
+        )
+        self.assertEqual(second_applied, [])
+        self.assertEqual(
+            [(ref.offset, ref.text) for ref in second], [(5, "Y")]
+        )
+
+    def test_missing_link_keeps_existing_suggestion(self) -> None:
+        words = self._words("G:40:1:1:1")
+        rows = [
+            model.Reference(
+                book=40,
+                chapter=1,
+                verse=1,
+                src="G:40:1:1:1",
+                offset=0,
+                length=1,
+                text="X",
+                status="suggested",
+            )
+        ]
+        output, applied = model.fill_rows_with_links(
+            40,
+            1,
+            1,
+            rows,
+            words,
+            {},
+            overwrite_suggested=True,
+        )
+        self.assertEqual(
+            [(ref.status, ref.offset, ref.text) for ref in output],
+            [("suggested", 0, "X")],
+        )
+        self.assertEqual(applied, [])
 
 
 class ValidationTests(unittest.TestCase):

@@ -146,6 +146,9 @@ def resolve_book(aliases: dict[str, int], raw: str) -> int:
 
 
 _VERSE_REFERENCE = re.compile(r"^(.*\S)\s+(\d+):(\d+)$")
+_VERSE_RANGE_REFERENCE = re.compile(
+    r"^(.*\S)\s+(\d+):(\d+)\s*[-\u2013]\s*(\d+)$"
+)
 _CHAPTER_REFERENCE = re.compile(r"^(.*\S)\s+(\d+)$")
 
 
@@ -157,6 +160,27 @@ def split_verse_reference(value: str) -> tuple[str, int, int]:
             f"kunde inte läsa versreferensen {value!r}; använd t.ex. 'Matt 1:1'"
         )
     return match.group(1).strip(), int(match.group(2)), int(match.group(3))
+
+
+def is_verse_range(value: str) -> bool:
+    """Return True when ``value`` uses the ``Matt 1:9-12`` range syntax."""
+    return _VERSE_RANGE_REFERENCE.match(value.strip()) is not None
+
+
+def split_verse_range(value: str) -> tuple[str, int, int, int]:
+    """Split ``Matt 1:9-12`` (or en-dash) into book, chapter, first, last."""
+    match = _VERSE_RANGE_REFERENCE.match(value.strip())
+    if not match:
+        raise ValueError(
+            f"kunde inte läsa versintervallet {value!r}; "
+            "använd t.ex. 'Matt 1:9-12'"
+        )
+    return (
+        match.group(1).strip(),
+        int(match.group(2)),
+        int(match.group(3)),
+        int(match.group(4)),
+    )
 
 
 def split_chapter_reference(value: str) -> tuple[str, int]:

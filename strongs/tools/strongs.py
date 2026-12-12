@@ -18,18 +18,21 @@ import argparse
 import difflib
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import asdict
 from pathlib import Path
 
 import model
 import sources
-from books import short_book_name
+from books import is_verse_range, short_book_name, split_verse_range
 from model import Reference
 from sources import SourceWord
 
 TOOL = "strongs"
 DEFAULT_DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+# Antal förslag som visas i textläget. JSON behåller fler.
+TEXT_SUGGESTION_LIMIT = 3
+BUILD_SUGGESTION_LIMIT = 20
 
 
 class ToolError(Exception):
@@ -76,6 +79,18 @@ def fail(tool: str, args: argparse.Namespace, message: str) -> int:
     return 1
 
 
+def sync_hint(refs: Sequence[str]) -> str:
+    """Return the reminder printed after a write without ``--sync``."""
+    options = " ".join(
+        f'--ref "{ref}"' for ref in refs if ref
+    )
+    return (
+        "Ingen synk körd. Kör: python3 strongs/tools/strongs.py "
+        f"sync {options}"
+    )
+
+
+
 def refs_paths(data_dir: Path) -> tuple[Path, Path]:
     return data_dir / "refs" / "ot.tsv", data_dir / "refs" / "nt.tsv"
 
@@ -118,19 +133,49 @@ def write_all_refs(data_dir: Path, refs: list[Reference]) -> None:
     model.write_refs(nt_path, nt)
 
 
+def resolve_range_keys(
+    fsb: sources.FsbData, spec: str
+) -> list[tuple[int, int, int]]:
+    """Resolve ``Matt 1:9-12`` into one key per verse, with clear errors."""
+    book_raw, chapter, start, end = split_verse_range(spec)
+    book, chapter_number = fsb.resolve_chapter_ref(f"{book_raw} {chapter}")
+    if start > end:
+        raise ValueError(
+            f"ogiltigt intervall {spec!r}: startvers {start} är större än "
+            f"slutvers {end}"
+        )
+    verses = fsb.chapter_verses(book, chapter_number)
+    for verse in range(start, end + 1):
+        if verse not in verses:
+            raise ValueError(
+                f"{fsb.chapter_label(book, chapter_number)} har ingen vers {verse}"
+            )
+    return [(book, chapter_number, verse) for verse in range(start, end + 1)]
+
+
+def resolve_ref_keys(
+    fsb: sources.FsbData, spec: str
+) -> list[tuple[int, int, int]]:
+    """Resolve a verse, range or chapter reference into verse keys."""
+    if is_verse_range(spec):
+        return resolve_range_keys(fsb, spec)
+    try:
+        book, chapter, verse = fsb.resolve_verse_ref(spec)
+    except ValueError:
+        book, chapter = fsb.resolve_chapter_ref(spec)
+        return [
+            (book, chapter, candidate)
+            for candidate in fsb.chapter_verses(book, chapter)
+        ]
+    return [(book, chapter, verse)]
+
+
 def resolve_specs(
     specs: list[str] | None, fsb: sources.FsbData
 ) -> set[tuple[int, int, int]]:
     keys: set[tuple[int, int, int]] = set()
     for spec in specs or []:
-        try:
-            book, chapter, verse = fsb.resolve_verse_ref(spec)
-            keys.add((book, chapter, verse))
-        except ValueError:
-            book, chapter = fsb.resolve_chapter_ref(spec)
-            keys.update(
-                (book, chapter, verse) for verse in fsb.chapter_verses(book, chapter)
-            )
+        keys.update(resolve_ref_keys(fsb, spec))
     return keys
 
 
@@ -166,21 +211,39 @@ def load_refs_for_specs(
     )
 
 
+def load_refs_for_keys(
+    data_dir: Path, keys: set[tuple[int, int, int]]
+) -> list[Reference]:
+    """Load the rows for explicit verse keys from the right testament files."""
+    ot_path, nt_path = refs_paths(data_dir)
+    ot_keys = {key for key in keys if key[0] <= 39}
+    nt_keys = {key for key in keys if key[0] >= 40}
+    return model.load_refs_for_keys(ot_path, ot_keys) + model.load_refs_for_keys(
+        nt_path, nt_keys
+    )
+
+
+def scope_ref_label(
+    fsb: sources.FsbData, specs: list[str], keys: set[tuple[int, int, int]]
+) -> str:
+    """Return a readable label for a batch scope (verse, chapter or list)."""
+    if len(keys) == 1:
+        return fsb.label(*next(iter(keys)))
+    if len(specs) == 1:
+        try:
+            book, chapter = fsb.resolve_chapter_ref(specs[0])
+            return fsb.chapter_label(book, chapter)
+        except ValueError:
+            pass
+    return ", ".join(specs)
+
+
 def filter_refs(
     refs: list[Reference], specs: list[str] | None, fsb: sources.FsbData
 ) -> list[Reference]:
     if not specs:
         return refs
-    keys: set[tuple[int, int, int]] = set()
-    for spec in specs:
-        try:
-            book, chapter, verse = fsb.resolve_verse_ref(spec)
-            keys.add((book, chapter, verse))
-        except ValueError:
-            book, chapter = fsb.resolve_chapter_ref(spec)
-            keys.update(
-                (book, chapter, verse) for verse in fsb.chapter_verses(book, chapter)
-            )
+    keys = resolve_specs(specs, fsb)
     return [ref for ref in refs if (ref.book, ref.chapter, ref.verse) in keys]
 
 
@@ -204,6 +267,33 @@ def missing_source_hint(src: str, source_by_id: dict[str, SourceWord]) -> str:
 def resolve_target_args(
     args: argparse.Namespace, verse_text: str
 ) -> tuple[int, int, str]:
+    occurrence = getattr(args, "occurrence", None)
+    if occurrence is not None:
+        if not args.text:
+            raise ToolError("--occurrence kräver --text")
+        if args.offset is not None or args.length is not None:
+            raise ToolError(
+                "--occurrence kan inte kombineras med --offset/--length"
+            )
+        occurrences = model.find_occurrences(verse_text, args.text)
+        if not occurrences:
+            raise ToolError(f"texten {args.text!r} finns inte i versen")
+        if occurrence < 1 or occurrence > len(occurrences):
+            raise ToolError(
+                f"--occurrence {occurrence} ligger utanför versen; "
+                f"texten {args.text!r} förekommer {len(occurrences)} gång(er)"
+            )
+        start, end = occurrences[occurrence - 1]
+        offset, length, text, warnings = model.resolve_target(
+            verse_text,
+            text=args.text,
+            offset=start,
+            length=end - start,
+        )
+        for warning in warnings:
+            print(f"Varning: {warning}", file=sys.stderr)
+        return offset, length, text
+
     if not args.text and args.offset is None:
         raise ToolError("ange --text eller --offset/--length")
     offset, length, text, warnings = model.resolve_target(
@@ -283,10 +373,425 @@ def build_reference(
             for ref in kept
         )
         if duplicate:
-            raise ToolError("en identisk referens finns redan; använd set för att ersätta")
+            raise ToolError("en identisk referens finns redan; använd link för att ersätta")
 
     kept.append(reference)
     return reference, kept
+
+
+def read_batch_items(value: str) -> list[object]:
+    """Read ``--items`` from inline JSON, ``-`` (stdin) or a file path.
+
+    Förutom en JSON-array accepteras ett planobjekt från
+    ``view --format plan``. Planen har antingen en ``items``-lista eller en
+    ``verses``-lista med ett ``items``-fält per vers.
+    """
+    if value.lstrip().startswith(("[", "{")):
+        raw = value
+    elif value == "-":
+        raw = sys.stdin.read()
+    else:
+        path = Path(value)
+        try:
+            raw = path.read_text(encoding="utf-8")
+        except OSError as exc:
+            raise ToolError(f"kunde inte läsa --items {path}: {exc}") from exc
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        raise ToolError(f"--items är inte giltig JSON: {exc}") from exc
+    if isinstance(data, dict) and isinstance(data.get("items"), list):
+        data = data["items"]
+    elif isinstance(data, dict) and isinstance(data.get("verses"), list):
+        collected: list[object] = []
+        for verse in data["verses"]:
+            if isinstance(verse, dict) and isinstance(verse.get("items"), list):
+                collected.extend(verse["items"])
+            else:
+                raise ToolError(
+                    "--items: varje post i 'verses' måste vara ett objekt "
+                    "med en 'items'-lista"
+                )
+        data = collected
+    if not isinstance(data, list):
+        raise ToolError(
+            "--items måste vara en JSON-array eller ett planobjekt med "
+            "'items'"
+        )
+    return data
+
+
+def parse_only_values(values: list[str] | None) -> set[str]:
+    """Flatten repeated ``--only SRC[,SRC...]`` values into a set."""
+    result: set[str] = set()
+    for value in values or []:
+        for part in value.split(","):
+            part = part.strip()
+            if part:
+                result.add(part)
+    return result
+
+
+def source_sort_key(src: str) -> tuple:
+    """Numeric sort key for a source id, independent of the row object."""
+    return Reference(book=0, chapter=0, verse=0, src=src).src_sort_key()
+
+
+def batch_ref_mode(
+    fsb: sources.FsbData, ref: str
+) -> tuple[int, int, int | None, str, set[int]]:
+    """Return ``(book, chapter, verse, kind, allowed_verses)``.
+
+    ``kind`` is ``"verse"``, ``"range"`` or ``"chapter"``. For a verse the
+    single verse is the only allowed one; for a range or chapter the caller
+    must supply a ``verse`` in every batch item.
+    """
+    try:
+        book, chapter, verse = fsb.resolve_verse_ref(ref)
+        return book, chapter, verse, "verse", {verse}
+    except ValueError:
+        pass
+    keys = resolve_ref_keys(fsb, ref)
+    book, chapter = keys[0][0], keys[0][1]
+    allowed = {key[2] for key in keys}
+    kind = "range" if is_verse_range(ref) else "chapter"
+    return book, chapter, None, kind, allowed
+
+
+def optional_item_int(
+    item: dict[str, object], key: str, where: str
+) -> int | None:
+    value = item.get(key)
+    if value is None:
+        return None
+    if isinstance(value, bool) or not isinstance(value, int):
+        raise ToolError(f"{where}: '{key}' måste vara ett heltal")
+    return value
+
+
+def parse_batch_items(
+    args: argparse.Namespace, fsb: sources.FsbData
+) -> list[dict[str, object]]:
+    """Validate a whole ``--items`` batch before anything is written."""
+    raw_items = read_batch_items(args.items)
+    if not raw_items:
+        raise ToolError("--items innehåller inga poster")
+
+    book, chapter, base_verse, kind, allowed_verses = batch_ref_mode(
+        fsb, args.ref
+    )
+    verse_mode = kind == "verse"
+    chapter_verses = set(fsb.chapter_verses(book, chapter))
+    chapter_label = fsb.chapter_label(book, chapter)
+    parsed: list[dict[str, object]] = []
+
+    for number, raw in enumerate(raw_items, start=1):
+        where = f"post {number}"
+        if not isinstance(raw, dict):
+            raise ToolError(f"{where}: måste vara ett JSON-objekt")
+
+        src = raw.get("src")
+        if not isinstance(src, str) or not src.strip():
+            raise ToolError(f"{where}: 'src' saknas eller är tomt")
+        src = src.strip()
+
+        verse_value = optional_item_int(raw, "verse", where)
+        if verse_value is None:
+            if not verse_mode:
+                raise ToolError(
+                    f"{where}: 'verse' krävs när --ref är ett kapitel eller "
+                    "intervall"
+                )
+            assert base_verse is not None
+            verse = base_verse
+        else:
+            verse = verse_value
+            if verse_mode and verse != base_verse:
+                raise ToolError(
+                    f"{where}: anger vers {verse}, men --ref pekar på "
+                    f"{fsb.label(book, chapter, base_verse)}"
+                )
+            if verse not in chapter_verses:
+                raise ToolError(
+                    f"{where}: {chapter_label} har ingen vers {verse}"
+                )
+            if verse not in allowed_verses:
+                raise ToolError(
+                    f"{where}: vers {verse} ligger utanför --ref {args.ref!r}"
+                )
+
+        verse_text = fsb.verse_text(book, chapter, verse)
+        source_by_id = sources.source_words_by_id(book, chapter, verse)
+        if src not in source_by_id:
+            raise ToolError(
+                f"{where}: källords-id {src!r} finns inte i "
+                f"{fsb.label(book, chapter, verse)}."
+                + missing_source_hint(src, source_by_id)
+            )
+
+        offset = optional_item_int(raw, "offset", where)
+        length = optional_item_int(raw, "length", where)
+        if "text" in raw and raw["text"] is None:
+            raise ToolError(f"{where}: 'text' saknas (fyll i planen)")
+        text = raw.get("text", "")
+        if text is None:
+            text = ""
+        if not isinstance(text, str):
+            raise ToolError(f"{where}: 'text' måste vara en sträng")
+
+        status = raw.get("status") or getattr(args, "status", "draft")
+        if status not in ("draft", "reviewed"):
+            raise ToolError(
+                f"{where}: 'status' måste vara 'draft' eller 'reviewed'"
+            )
+
+        add = raw.get("add", False)
+        if not isinstance(add, bool):
+            raise ToolError(
+                f"{where}: 'add' måste vara true eller false"
+            )
+
+        try:
+            offset, length, text, warnings = model.resolve_target(
+                verse_text, text=text, offset=offset, length=length
+            )
+        except ValueError as exc:
+            raise ToolError(f"{where}: {exc}") from exc
+        for warning in warnings:
+            print(f"Varning: {where}: {warning}", file=sys.stderr)
+
+        parsed.append(
+            {
+                "post": number,
+                "book": book,
+                "chapter": chapter,
+                "verse": verse,
+                "src": src,
+                "offset": offset,
+                "length": length,
+                "text": text,
+                "status": status,
+                "add": add,
+            }
+        )
+    return parsed
+
+
+def apply_batch(
+    args: argparse.Namespace,
+    fsb: sources.FsbData,
+    items: list[dict[str, object]],
+    mode: str,
+) -> tuple[list[dict[str, object]], int]:
+    """Apply a validated batch in memory, then write once per testament."""
+    grouped: dict[tuple[int, int, int], list[dict[str, object]]] = defaultdict(
+        list
+    )
+    for item in items:
+        key = (
+            int(item["book"]),
+            int(item["chapter"]),
+            int(item["verse"]),
+        )
+        grouped[key].append(item)
+
+    ot_path, nt_path = refs_paths(args.data_dir)
+    ot_keys = {key for key in grouped if key[0] <= 39}
+    nt_keys = {key for key in grouped if key[0] >= 40}
+    rows_by_key: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for path, keys in ((ot_path, ot_keys), (nt_path, nt_keys)):
+        if not keys:
+            continue
+        for ref in model.load_refs_for_keys(path, keys):
+            rows_by_key[(ref.book, ref.chapter, ref.verse)].append(ref)
+
+    working: dict[tuple[int, int, int], list[Reference]] = {}
+    summaries: list[dict[str, object]] = []
+    for key in sorted(grouped):
+        book, chapter, verse = key
+        label = fsb.label(book, chapter, verse)
+        verse_items = grouped[key]
+        rows = list(rows_by_key.get(key, []))
+
+        if mode == "set":
+            # The first post for a source word replaces its rows, like ``link``.
+            # Later posts for the same source need ``"add": true`` and add an
+            # extra span, like ``add``. A first post with ``"add": true`` adds
+            # to the existing rows instead of replacing them.
+            seen_src: set[str] = set()
+            for item in verse_items:
+                src = str(item["src"])
+                add = bool(item.get("add"))
+                if src in seen_src and not add:
+                    raise ToolError(
+                        f"post {item['post']}: {src} finns redan i versen; "
+                        'sätt "add": true för ett extra spann'
+                    )
+                if not add:
+                    rows = [ref for ref in rows if ref.src != src]
+                else:
+                    rows = [
+                        ref
+                        for ref in rows
+                        if not (ref.src == src and not ref.has_target)
+                    ]
+                    duplicate = any(
+                        ref.src == src
+                        and ref.offset == item["offset"]
+                        and ref.length == item["length"]
+                        and ref.text == item["text"]
+                        for ref in rows
+                    )
+                    if duplicate:
+                        raise ToolError(
+                            f"post {item['post']}: en identisk referens finns "
+                            f"redan för {src}"
+                        )
+                seen_src.add(src)
+                rows.append(
+                    Reference(
+                        book=book,
+                        chapter=chapter,
+                        verse=verse,
+                        src=src,
+                        offset=int(item["offset"]),
+                        length=int(item["length"]),
+                        text=str(item["text"]),
+                        status=str(item["status"]),
+                    )
+                )
+        else:
+            for item in verse_items:
+                src = str(item["src"])
+                rows = [
+                    ref
+                    for ref in rows
+                    if not (ref.src == src and not ref.has_target)
+                ]
+                duplicate = any(
+                    ref.src == src
+                    and ref.offset == item["offset"]
+                    and ref.length == item["length"]
+                    and ref.text == item["text"]
+                    for ref in rows
+                )
+                if duplicate:
+                    raise ToolError(
+                        f"{label}: en identisk referens finns redan för {src}; "
+                        "använd link för att ersätta"
+                    )
+                rows.append(
+                    Reference(
+                        book=book,
+                        chapter=chapter,
+                        verse=verse,
+                        src=src,
+                        offset=int(item["offset"]),
+                        length=int(item["length"]),
+                        text=str(item["text"]),
+                        status=str(item["status"]),
+                    )
+                )
+
+        working[key] = rows
+        span_sources: dict[tuple[int, int, str], set[str]] = defaultdict(set)
+        for item in verse_items:
+            span = (
+                int(item["offset"]),
+                int(item["length"]),
+                str(item["text"]),
+            )
+            span_sources[span].add(str(item["src"]))
+        summaries.append(
+            {
+                "ref": label,
+                "links": len(verse_items),
+                "sources": len({str(item["src"]) for item in verse_items}),
+                "shared": sum(
+                    1 for srcs in span_sources.values() if len(srcs) > 1
+                ),
+            }
+        )
+
+    if not args.dry_run:
+        for path, keys in ((ot_path, ot_keys), (nt_path, nt_keys)):
+            if not keys:
+                continue
+            subset: list[Reference] = []
+            for key in sorted(keys):
+                subset.extend(working.get(key, []))
+            model.replace_refs(path, keys, subset)
+
+    synced = 0
+    if not args.dry_run and args.sync:
+        affected_rows: list[Reference] = []
+        for key in sorted(working):
+            affected_rows.extend(working[key])
+        patterns = model.build_sync_patterns(
+            affected_rows, sources.source_words_for_ref
+        )
+        if patterns:
+            synced, _applied = sync_patterns_across_bible(
+                args.data_dir, fsb, patterns
+            )
+
+    return summaries, synced
+
+
+def cmd_batch(
+    args: argparse.Namespace, fsb: sources.FsbData, mode: str
+) -> int:
+    items = parse_batch_items(args, fsb)
+    summaries, synced = apply_batch(args, fsb, items, mode)
+
+    book, chapter, base_verse, kind, _allowed = batch_ref_mode(fsb, args.ref)
+    if kind == "verse":
+        ref_label = fsb.label(book, chapter, base_verse)
+    elif kind == "chapter":
+        ref_label = fsb.chapter_label(book, chapter)
+    else:
+        ref_label = args.ref
+    data = {
+        "ref": ref_label,
+        "verses": [
+            {
+                "ref": summary["ref"],
+                "links": summary["links"],
+                "sources": summary["sources"],
+            }
+            for summary in summaries
+        ],
+        "items": [
+            {
+                "ref": fsb.label(
+                    int(item["book"]),
+                    int(item["chapter"]),
+                    int(item["verse"]),
+                ),
+                "src": item["src"],
+                "offset": item["offset"],
+                "length": item["length"],
+                "text": item["text"],
+                "status": item["status"],
+            }
+            for item in items
+        ],
+        "syncedSuggestions": synced,
+        "dryRun": args.dry_run,
+    }
+    prefix = "Torrkörning: " if args.dry_run else ""
+    text = [
+        f"{prefix}{summary['ref']}: {summary['links']} länkar "
+        f"({summary['sources']} källord, {summary['shared']} delade spann)"
+        for summary in summaries
+    ]
+    if args.dry_run:
+        text.append("Torrkörning: inget skrevs och ingen synk kördes.")
+    elif args.sync:
+        text.append(f"Synkade {synced} suggested-förslag i hela bibeln.")
+    else:
+        text.append(sync_hint([args.ref]))
+    return finish("link" if mode == "set" else mode, args, data, text)
 
 
 def reference_text(reference: Reference) -> str:
@@ -432,125 +937,70 @@ def cmd_sources(args: argparse.Namespace) -> int:
     return finish("sources", args, data, text)
 
 
-def cmd_show(args: argparse.Namespace) -> int:
-    fsb = sources.load_fsb()
-    book, chapter, verse = fsb.resolve_verse_ref(args.ref)
-    verse_text = fsb.verse_text(book, chapter, verse)
-    path = refs_path_for_book(args.data_dir, book)
-    refs = model.load_refs_for_keys(path, {(book, chapter, verse)})
-    words = sources.source_words_for_ref(book, chapter, verse)
-    by_src: dict[str, list[Reference]] = defaultdict(list)
-    for ref in refs:
-        by_src[ref.src].append(ref)
-
-    data = {
-        "ref": fsb.label(book, chapter, verse),
-        "text": verse_text,
-        "textHash": model.text_hash(verse_text),
-        "source": [
-            {
-                **asdict(word),
-                "rows": [
-                    {
-                        "offset": ref.offset,
-                        "length": ref.length,
-                        "text": ref.text,
-                        "status": ref.status,
-                    }
-                    for ref in by_src.get(word.id, [])
-                ],
-            }
-            for word in words
-        ],
-    }
-
-    text = [
-        f"{fsb.label(book, chapter, verse)}  ·  {len(verse_text)} tecken (NFC)",
-        "Text:",
-    ]
-    text.extend(ruler_lines(verse_text))
-    text.append("")
-    text.append(f"Källord ({len(words)}):")
-    for word in words:
-        rows = by_src.get(word.id, [])
-        spans = [
-            reference_text(ref) for ref in rows if ref.has_target
-        ]
-        if not rows:
-            suffix = "  ->  (saknar rad)"
-        elif not spans:
-            suffix = "  ->  (tom)"
-        else:
-            suffix = "  ->  " + ", ".join(spans)
-        text.append("  " + word_description(word) + suffix)
-    return finish("show", args, data, text)
-
-
-def cmd_words(args: argparse.Namespace) -> int:
-    fsb = sources.load_fsb()
-    book, chapter, verse = fsb.resolve_verse_ref(args.ref)
-    verse_text = fsb.verse_text(book, chapter, verse)
-    path = refs_path_for_book(args.data_dir, book)
-    refs = model.load_refs_for_keys(path, {(book, chapter, verse)})
-    targets = [ref for ref in refs if ref.has_target]
-
-    rows = []
-    for start, end in model.target_word_spans(verse_text):
-        overlapping = [
-            ref
-            for ref in targets
-            if ref.offset is not None
-            and ref.length is not None
-            and start < ref.offset + ref.length
-            and ref.offset < end
-        ]
-        if args.missing and overlapping:
-            continue
-        rows.append(
-            {
-                "offset": start,
-                "length": end - start,
-                "text": verse_text[start:end],
-                "sources": [
-                    {
-                        "src": ref.src,
-                        "offset": ref.offset,
-                        "length": ref.length,
-                        "text": ref.text,
-                        "status": ref.status,
-                    }
-                    for ref in overlapping
-                ],
-            }
-        )
-
-    data = {
-        "ref": fsb.label(book, chapter, verse),
-        "text": verse_text,
-        "words": rows,
-    }
-    if args.format == "json":
-        return finish("words", args, data, "")
-
-    width = max((len(row["text"]) for row in rows), default=0)
-    text = [
-        f"{fsb.label(book, chapter, verse)}  ·  {len(verse_text)} tecken (NFC)"
-    ]
-    for row in rows:
-        source_text = ", ".join(
-            f"{source['src']} {source['status']}" for source in row["sources"]
-        )
-        if not source_text:
-            source_text = "(ingen)"
-        text.append(
-            f"  {row['offset']:>3}+{row['length']:<2}  "
-            f"{row['text']:<{width}}  {source_text}"
-        )
-    return finish("words", args, data, text)
-
-
 def mapping_index_path(data_dir: Path) -> Path:
     return data_dir / "mapping-index.tsv"
+
+
+def mapping_index_header(path: Path) -> tuple[str, ...] | None:
+    """Return the header row without trailing whitespace, or ``None``."""
+    if not path.exists():
+        return None
+    with path.open(encoding="utf-8", newline="") as handle:
+        line = handle.readline()
+    if not line:
+        return ()
+    return tuple(line.rstrip("\r\n").split("\t"))
+
+
+def has_approved_links(data_dir: Path) -> bool:
+    """True when at least one draft/reviewed row has a target span."""
+    for path in refs_paths(data_dir):
+        if not path.exists():
+            continue
+        with path.open(encoding="utf-8", newline="") as handle:
+            handle.readline()
+            for line in handle:
+                parts = line.rstrip("\r\n").split("\t")
+                if len(parts) < 8:
+                    continue
+                if parts[7].strip() not in ("draft", "reviewed"):
+                    continue
+                if parts[4].strip() and parts[5].strip() and parts[6]:
+                    return True
+    return False
+
+
+def ensure_mapping_index(
+    data_dir: Path,
+) -> tuple[list[model.IndexEntry], str, bool]:
+    """Load the mapping index, rebuilding it when needed.
+
+    A missing file, a wrong/legacy header, or an empty file with approved
+    links triggers a rebuild. An existing empty index with no approved links
+    is left alone so ``view`` does not rebuild it on every call.
+    """
+    path = mapping_index_path(data_dir)
+    header = mapping_index_header(path)
+    entries: list[model.IndexEntry] = []
+    if header == model.INDEX_COLUMNS:
+        entries = model.load_mapping_index(path)
+        if entries:
+            return entries, "", False
+        if not has_approved_links(data_dir):
+            return (
+                [],
+                "Mappningsindex är tomt (inga godkända kopplingar ännu).",
+                False,
+            )
+
+    refs = load_all_refs(data_dir)
+    entries = model.build_mapping_index(refs, sources.source_words_for_ref)
+    model.write_mapping_index(path, entries)
+    return (
+        entries,
+        f"Byggde mappningsindex automatiskt ({len(entries)} poster).",
+        True,
+    )
 
 
 def pattern_is_function_only(
@@ -571,22 +1021,41 @@ def sync_patterns_across_bible(
     data_dir: Path,
     fsb: sources.FsbData,
     patterns: Sequence[model.SyncPattern],
+    scope: set[tuple[int, int, int]] | None = None,
+    dry_run: bool = False,
+    rows_override: dict[tuple[int, int, int], list[Reference]] | None = None,
 ) -> tuple[int, list[dict[str, object]]]:
-    """Apply confirmed patterns to every matching verse in the Bible.
+    """Apply confirmed patterns to matching verses in ``scope``.
 
-    The scan only loads source words and reference rows for verses where the
-    Swedish target actually occurs. Only changed verses are written back.
+    ``scope`` is a set of verse keys or ``None`` for the whole Bible. The scan
+    only loads source words and reference rows for verses where the Swedish
+    target actually occurs. Verses and patterns are processed in sorted order
+    so repeated runs converge; only changed verses are written back. With
+    ``dry_run`` nothing is written, but the applied suggestions are returned.
+
+    Existing ``suggested`` rows are overwritten when a pattern points at a
+    different span, so a corrected manual link replaces an old suggestion.
+
+    ``rows_override`` replaces the rows read from disk for the given verse
+    keys. ``sync --reset-suggested`` uses it so a dry run can calculate the
+    result against the table *after* the suggested rows have been removed
+    without writing anything.
     """
     if not patterns:
         return 0, []
 
+    ordered_patterns = sorted(patterns, key=lambda pattern: pattern.sort_key())
     patterns_by_target: dict[str, list[model.SyncPattern]] = defaultdict(list)
-    for pattern in patterns:
+    for pattern in ordered_patterns:
         patterns_by_target[pattern.target].append(pattern)
 
+    verse_keys = sorted(fsb.verses if scope is None else scope)
     matches: dict[tuple[int, int, int], dict[str, dict[str, object]]] = {}
     words_by_key: dict[tuple[int, int, int], Sequence[SourceWord]] = {}
-    for key, verse_text in fsb.verses.items():
+    for key in verse_keys:
+        verse_text = fsb.verses.get(key)
+        if verse_text is None:
+            continue
         links: dict[str, dict[str, object]] = {}
         words: Sequence[SourceWord] | None = None
         for target, target_patterns in patterns_by_target.items():
@@ -610,16 +1079,20 @@ def sync_patterns_across_bible(
     ot_keys = {key for key in matches if key[0] <= 39}
     nt_keys = {key for key in matches if key[0] >= 40}
     rows_by_key: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    overridden = set(rows_override or ())
+    if rows_override:
+        for key, rows in rows_override.items():
+            rows_by_key[key] = list(rows)
     for path, keys in ((ot_path, ot_keys), (nt_path, nt_keys)):
         if not keys:
             continue
-        for ref in model.load_refs_for_keys(path, keys):
+        for ref in model.load_refs_for_keys(path, keys - overridden):
             rows_by_key[(ref.book, ref.chapter, ref.verse)].append(ref)
 
     new_rows_by_key: dict[tuple[int, int, int], list[Reference]] = {}
     changed_keys: set[tuple[int, int, int]] = set()
     applied: list[dict[str, object]] = []
-    for key, links in matches.items():
+    for key in sorted(matches):
         book, chapter, verse = key
         new_rows, verse_applied = model.fill_rows_with_links(
             book,
@@ -627,15 +1100,16 @@ def sync_patterns_across_bible(
             verse,
             rows_by_key.get(key, []),
             words_by_key.get(key, ()),
-            links,
+            matches[key],
             label=fsb.label(book, chapter, verse),
+            overwrite_suggested=True,
         )
         if verse_applied:
             new_rows_by_key[key] = new_rows
             changed_keys.add(key)
             applied.extend(verse_applied)
 
-    if changed_keys:
+    if changed_keys and not dry_run:
         for path, keys in (
             (ot_path, ot_keys & changed_keys),
             (nt_path, nt_keys & changed_keys),
@@ -643,7 +1117,7 @@ def sync_patterns_across_bible(
             if not keys:
                 continue
             subset: list[Reference] = []
-            for key in keys:
+            for key in sorted(keys):
                 subset.extend(new_rows_by_key.get(key, []))
             model.replace_refs(path, keys, subset)
 
@@ -684,13 +1158,7 @@ def auto_sync_reference(
 
 
 def cmd_index(args: argparse.Namespace) -> int:
-    fsb = sources.load_fsb()
-    refs = load_refs_for_specs(args.data_dir, args.ref, fsb)
-    if args.testament == "nt":
-        refs = [ref for ref in refs if 40 <= ref.book <= 66]
-    elif args.testament == "ot":
-        refs = [ref for ref in refs if 1 <= ref.book <= 39]
-
+    refs = load_all_refs(args.data_dir)
     entries = model.build_mapping_index(refs, sources.source_words_for_ref)
     out = args.out or mapping_index_path(args.data_dir)
     model.write_mapping_index(out, entries)
@@ -707,30 +1175,271 @@ def cmd_index(args: argparse.Namespace) -> int:
     return finish("index", args, data, text)
 
 
+def sync_scope(
+    args: argparse.Namespace, fsb: sources.FsbData
+) -> set[tuple[int, int, int]] | None:
+    """Return verse keys for a sync, or ``None`` for the whole Bible."""
+    if args.all:
+        return None
+    keys: set[tuple[int, int, int]] | None = None
+    if args.ref:
+        keys = resolve_specs(args.ref, fsb)
+    if args.testament:
+        if args.testament == "nt":
+            testament_keys = {
+                key for key in fsb.verses if 40 <= key[0] <= 66
+            }
+        else:
+            testament_keys = {
+                key for key in fsb.verses if 1 <= key[0] <= 39
+            }
+        keys = (
+            testament_keys if keys is None else keys & testament_keys
+        )
+    return keys
+
+
+def reset_suggested_in_scope(
+    refs: Sequence[Reference],
+) -> tuple[list[Reference], dict[tuple[int, int, int], list[Reference]], int]:
+    """Remove every ``suggested`` row in scope, keeping one empty row.
+
+    ``draft``, ``reviewed``, ``stale`` and ``empty`` are untouched. A source
+    word that only had suggested rows gets one empty row, the same rule as
+    ``remove --all``. Returns the updated rows, the changed verses and the
+    number of cleared suggested rows.
+    """
+    grouped: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for ref in refs:
+        grouped[(ref.book, ref.chapter, ref.verse)].append(ref)
+
+    updated: list[Reference] = []
+    changed: dict[tuple[int, int, int], list[Reference]] = {}
+    cleared = 0
+    for key in sorted(grouped):
+        rows = grouped[key]
+        suggested = [ref for ref in rows if ref.status == "suggested"]
+        if not suggested:
+            updated.extend(rows)
+            continue
+
+        cleared += len(suggested)
+        kept = [ref for ref in rows if ref.status != "suggested"]
+        srcs_with_rows = {ref.src for ref in kept}
+        for ref in suggested:
+            if ref.src not in srcs_with_rows:
+                kept.append(
+                    model.empty_reference(
+                        ref.book, ref.chapter, ref.verse, ref.src
+                    )
+                )
+                srcs_with_rows.add(ref.src)
+        kept.sort(key=lambda ref: ref.sort_key())
+        changed[key] = kept
+        updated.extend(kept)
+
+    updated.sort(key=lambda ref: ref.sort_key())
+    return updated, changed, cleared
+
+
+def write_changed_verses(
+    data_dir: Path, changed: dict[tuple[int, int, int], list[Reference]]
+) -> None:
+    """Write changed verses once per testament."""
+    if not changed:
+        return
+    ot_path, nt_path = refs_paths(data_dir)
+    for path, first_book, last_book in ((ot_path, 1, 39), (nt_path, 40, 66)):
+        keys = {
+            key for key in changed if first_book <= key[0] <= last_book
+        }
+        if not keys:
+            continue
+        subset: list[Reference] = []
+        for key in sorted(keys):
+            subset.extend(changed[key])
+        model.replace_refs(path, keys, subset)
+
+
+def cmd_sync(args: argparse.Namespace) -> int:
+    fsb = sources.load_fsb()
+    if not args.all and not args.ref and not args.testament:
+        raise ToolError("ange --ref, --testament eller --all")
+    scope = sync_scope(args, fsb)
+    if scope is None:
+        refs = load_all_refs(args.data_dir)
+        scope_label = "hela bibeln"
+    else:
+        ot_path, nt_path = refs_paths(args.data_dir)
+        ot_keys = {key for key in scope if key[0] <= 39}
+        nt_keys = {key for key in scope if key[0] >= 40}
+        refs = model.load_refs_for_keys(
+            ot_path, ot_keys
+        ) + model.load_refs_for_keys(nt_path, nt_keys)
+        if args.ref:
+            scope_label = ", ".join(args.ref)
+        else:
+            scope_label = "NT" if args.testament == "nt" else "GT"
+
+    cleared = 0
+    reset_changed: dict[tuple[int, int, int], list[Reference]] = {}
+    if args.reset_suggested:
+        refs, reset_changed, cleared = reset_suggested_in_scope(refs)
+        if not args.dry_run:
+            write_changed_verses(args.data_dir, reset_changed)
+
+    patterns = model.build_sync_patterns(refs, sources.source_words_for_ref)
+    synced, applied = sync_patterns_across_bible(
+        args.data_dir,
+        fsb,
+        patterns,
+        scope=scope,
+        dry_run=args.dry_run,
+        rows_override=reset_changed,
+    )
+    changed_verses = sorted({str(item["ref"]) for item in applied})
+    data = {
+        "ref": scope_label,
+        "scopeVerses": len(scope) if scope is not None else len(fsb.verses),
+        "resetSuggested": args.reset_suggested,
+        "clearedSuggestions": cleared,
+        "patterns": len(patterns),
+        "syncedSuggestions": synced,
+        "changedVerses": changed_verses,
+        "dryRun": args.dry_run,
+    }
+    prefix = "Torrkörning: " if args.dry_run else ""
+    if args.reset_suggested:
+        text = [
+            f"{prefix}Rensade {cleared} suggested-rader; synkade {synced} i "
+            f"{len(changed_verses)} verser ({len(patterns)} mönster)."
+        ]
+    elif args.dry_run:
+        text = [
+            f"Torrkörning: skulle synka {synced} suggested-förslag i "
+            f"{len(changed_verses)} verser ({len(patterns)} mönster)."
+        ]
+        text.extend(f"  {ref}" for ref in changed_verses)
+    else:
+        text = [
+            f"Synkade {synced} suggested-förslag i {len(changed_verses)} "
+            f"verser ({len(patterns)} mönster)."
+        ]
+    return finish("sync", args, data, text)
+
+
 def cmd_accept(args: argparse.Namespace) -> int:
     fsb = sources.load_fsb()
-    book, chapter, verse = fsb.resolve_verse_ref(args.ref)
-    path = refs_path_for_book(args.data_dir, book)
-    keys = {(book, chapter, verse)}
-    refs = model.load_refs_for_keys(path, keys)
+    keys = resolve_specs(args.ref, fsb)
+    refs = load_refs_for_keys(args.data_dir, keys)
+    only = parse_only_values(args.only)
+
+    if only:
+        suggested_srcs = {
+            ref.src
+            for ref in refs
+            if ref.status == "suggested" and ref.has_target
+        }
+        unknown = only - suggested_srcs
+        if unknown:
+            scope_label = ", ".join(args.ref)
+            raise ToolError(
+                "okänt src i --only: "
+                + ", ".join(sorted(unknown, key=source_sort_key))
+                + f"; finns inte bland förslagen i {scope_label}"
+            )
+        selected = [
+            ref
+            for ref in refs
+            if ref.status != "suggested" or ref.src in only
+        ]
+    else:
+        selected = refs
+
     new_refs, accepted, issues = model.accept_suggestions(
-        refs, fsb, status=args.status
+        selected, fsb, status=args.status
     )
-    label = fsb.label(book, chapter, verse)
+    if only:
+        new_refs.extend(
+            ref
+            for ref in refs
+            if ref.status == "suggested" and ref.src not in only
+        )
+    new_refs.sort(key=lambda ref: ref.sort_key())
+    accepted.sort(
+        key=lambda item: (
+            source_sort_key(str(item["src"])),
+            -1 if item["offset"] is None else item["offset"],
+            -1 if item["length"] is None else item["length"],
+        )
+    )
+    issues.sort(
+        key=lambda item: (
+            item["ref"],
+            source_sort_key(str(item["src"])),
+            item["message"],
+        )
+    )
+
+    changed_keys: set[tuple[int, int, int]] = set()
+    for item in accepted:
+        _testament, book, chapter, verse, _position = model.parse_source_id(
+            str(item["src"])
+        )
+        changed_keys.add((book, chapter, verse))
 
     synced = 0
     if accepted and not args.dry_run:
-        model.replace_refs(path, keys, new_refs)
-        patterns = model.build_sync_patterns(
-            new_refs, sources.source_words_for_ref
+        rows_by_key: dict[tuple[int, int, int], list[Reference]] = defaultdict(
+            list
         )
-        if patterns:
-            synced, _applied = sync_patterns_across_bible(
-                args.data_dir, fsb, patterns
+        for ref in new_refs:
+            rows_by_key[(ref.book, ref.chapter, ref.verse)].append(ref)
+        ot_path, nt_path = refs_paths(args.data_dir)
+        for path, first_book, last_book in (
+            (ot_path, 1, 39),
+            (nt_path, 40, 66),
+        ):
+            write_keys = {
+                key
+                for key in changed_keys
+                if first_book <= key[0] <= last_book
+            }
+            if not write_keys:
+                continue
+            subset: list[Reference] = []
+            for key in sorted(write_keys):
+                subset.extend(rows_by_key.get(key, []))
+            model.replace_refs(path, write_keys, subset)
+
+        if args.sync:
+            sync_rows = [
+                ref
+                for ref in new_refs
+                if (ref.book, ref.chapter, ref.verse) in changed_keys
+            ]
+            patterns = model.build_sync_patterns(
+                sync_rows, sources.source_words_for_ref
             )
+            if patterns:
+                synced, _applied = sync_patterns_across_bible(
+                    args.data_dir, fsb, patterns
+                )
+
+    accepted_by_key: dict[tuple[int, int, int], list[dict[str, object]]] = (
+        defaultdict(list)
+    )
+    for item in accepted:
+        _testament, book, chapter, verse, _position = model.parse_source_id(
+            str(item["src"])
+        )
+        accepted_by_key[(book, chapter, verse)].append(item)
+
+    ref_label = scope_ref_label(fsb, args.ref, keys)
 
     data = {
-        "ref": label,
+        "ref": ref_label,
+        "refs": [fsb.label(*key) for key in sorted(keys)],
         "dryRun": args.dry_run,
         "accepted": len(accepted),
         "status": args.status,
@@ -740,10 +1449,12 @@ def cmd_accept(args: argparse.Namespace) -> int:
     }
     prefix = "Torrkörning: " if args.dry_run else ""
     if accepted:
-        text = [
-            f"{prefix}{label}: accepterade {len(accepted)} förslag som "
-            f"{args.status}."
-        ]
+        text: list[str] = []
+        for key in sorted(accepted_by_key):
+            text.append(
+                f"{prefix}{fsb.label(*key)}: accepterade "
+                f"{len(accepted_by_key[key])} förslag som {args.status}."
+            )
         for item in accepted[:20]:
             text.append(
                 f"  {item['src']} -> "
@@ -752,34 +1463,73 @@ def cmd_accept(args: argparse.Namespace) -> int:
         if len(accepted) > 20:
             text.append(f"  ... och {len(accepted) - 20} fler")
     else:
-        text = [f"{prefix}{label}: inga suggested-rader att acceptera."]
+        text = [f"{prefix}{ref_label}: inga suggested-rader att acceptera."]
     for issue in issues:
         text.append(f"VARNING: {issue['ref']}: {issue['message']}")
-    if synced:
-        text.append(f"Synkade {synced} suggested-förslag i hela bibeln.")
+    if accepted and not args.dry_run:
+        if args.sync:
+            text.append(
+                f"Synkade {synced} suggested-förslag i hela bibeln."
+            )
+        else:
+            text.append(sync_hint(args.ref))
     return finish("accept", args, data, text)
 
 
-def cmd_view(args: argparse.Namespace) -> int:
-    fsb = sources.load_fsb()
-    book, chapter, verse = fsb.resolve_verse_ref(args.ref)
-    verse_text = fsb.verse_text(book, chapter, verse)
-    path = refs_path_for_book(args.data_dir, book)
-    index_path = mapping_index_path(args.data_dir)
-    entries = model.load_mapping_index(index_path)
-    refs = model.load_refs_for_keys(path, {(book, chapter, verse)})
-    source_words = sources.source_words_for_ref(book, chapter, verse)
+def payload_has_target(row: dict[str, object]) -> bool:
+    return (
+        row.get("offset") is not None
+        or row.get("length") is not None
+        or bool(row.get("text"))
+    )
 
+
+def payload_reference_text(row: dict[str, object]) -> str:
+    if not payload_has_target(row):
+        return "(tom)"
+    status = str(row.get("status") or "")
+    suffix = "" if status == "draft" else f" ({status})"
+    return (
+        f"{row.get('offset')}+{row.get('length')} "
+        f"{row.get('text')!r}{suffix}"
+    )
+
+
+def payload_word_description(word: dict[str, object]) -> str:
+    lemma = f" {word.get('lemma')}" if word.get("lemma") else ""
+    morph = f" [{word.get('morph')}]" if word.get("morph") else ""
+    display = (
+        word.get("disambiguated")
+        or word.get("strongs_root")
+        or word.get("strongs")
+        or ""
+    )
+    return f"{word.get('id')}  {word.get('form')}{lemma}{morph}  {display}"
+
+
+def build_verse_view(
+    fsb: sources.FsbData,
+    book: int,
+    chapter: int,
+    verse: int,
+    refs: Sequence[Reference],
+    source_words: Sequence[SourceWord],
+    suggestion_index: model.SuggestionIndex,
+    index_info: dict[str, object],
+    limit: int,
+) -> dict[str, object]:
+    """Build the same payload for one verse in single and chapter mode."""
+    verse_text = fsb.verse_text(book, chapter, verse)
     by_src: dict[str, list[Reference]] = defaultdict(list)
     for ref in refs:
         by_src[ref.src].append(ref)
 
-    suggestion_index = model.SuggestionIndex.from_entries(entries)
     candidate_by_word: dict[tuple[int, int], list[str]] = defaultdict(list)
     source_payload = []
+    word_spans = model.target_word_spans(verse_text)
     for word in source_words:
         suggestions = suggestion_index.suggest(
-            word, verse_text, limit=args.limit
+            word, verse_text, limit=limit
         )
         source_payload.append(
             {
@@ -800,7 +1550,7 @@ def cmd_view(args: argparse.Namespace) -> int:
             for occurrence in suggestion["occurrences"]:
                 start = occurrence["offset"]
                 end = start + occurrence["length"]
-                for word_start, word_end in model.target_word_spans(verse_text):
+                for word_start, word_end in word_spans:
                     if start < word_end and word_start < end:
                         candidates = candidate_by_word[(word_start, word_end)]
                         if word.id not in candidates:
@@ -808,7 +1558,7 @@ def cmd_view(args: argparse.Namespace) -> int:
 
     targets = [ref for ref in refs if ref.has_target]
     swedish_payload = []
-    for start, end in model.target_word_spans(verse_text):
+    for start, end in word_spans:
         overlapping = [
             ref
             for ref in targets
@@ -836,31 +1586,53 @@ def cmd_view(args: argparse.Namespace) -> int:
             }
         )
 
-    data = {
+    return {
         "ref": fsb.label(book, chapter, verse),
         "text": verse_text,
         "textHash": model.text_hash(verse_text),
         "swedish": swedish_payload,
         "source": source_payload,
-        "index": {
-            "path": str(index_path),
-            "available": index_path.exists(),
-            "entries": len(entries),
-        },
+        "index": index_info,
     }
-    if args.format == "json":
-        return finish("view", args, data, "")
 
-    label = fsb.label(book, chapter, verse)
-    text = [f"{label}  ·  {len(verse_text)} tecken (NFC)", "Text:"]
+
+def view_summary_line(payload: dict[str, object]) -> str:
+    counts: Counter[str] = Counter()
+    for word in payload["source"]:  # type: ignore[union-attr]
+        for row in word["rows"]:  # type: ignore[index]
+            counts[str(row["status"])] += 1
+    parts = [
+        f"{len(payload['source'])} källord",  # type: ignore[arg-type]
+        f"{counts.get('draft', 0)} draft",
+        f"{counts.get('empty', 0)} tomma",
+        f"{counts.get('suggested', 0)} förslag",
+    ]
+    if counts.get("reviewed"):
+        parts.append(f"{counts['reviewed']} reviewed")
+    if counts.get("stale"):
+        parts.append(f"{counts['stale']} stale")
+    return f"{payload['ref']}  " + ", ".join(parts)
+
+
+def verbose_view_lines(
+    payload: dict[str, object],
+    entries: Sequence[model.IndexEntry],
+    index_note: str,
+    index_path: Path,
+) -> list[str]:
+    verse_text = str(payload["text"])
+    text = [f"{payload['ref']}  ·  {len(verse_text)} tecken (NFC)", "Text:"]
     text.extend(ruler_lines(verse_text))
     text.append("")
 
+    swedish = payload["swedish"]
+    source_payload = payload["source"]
     width = max(
-        (len(row["text"]) for row in swedish_payload), default=0
+        (len(row["text"]) for row in swedish),  # type: ignore[union-attr]
+        default=0,
     )
-    text.append(f"Svenska ord ({len(swedish_payload)}):")
-    for row in swedish_payload:
+    text.append(f"Svenska ord ({len(swedish)}):")  # type: ignore[arg-type]
+    for row in swedish:  # type: ignore[union-attr]
         linked = ", ".join(
             f"{source['src']} ({source['status']})" for source in row["sources"]
         )
@@ -878,27 +1650,35 @@ def cmd_view(args: argparse.Namespace) -> int:
         )
     text.append("")
 
-    text.append(f"Källord ({len(source_words)}):")
-    for word, payload in zip(source_words, source_payload):
-        rows = payload["rows"]
-        spans = [reference_text(ref) for ref in by_src.get(word.id, []) if ref.has_target]
+    text.append(f"Källord ({len(source_payload)}):")  # type: ignore[arg-type]
+    for word in source_payload:  # type: ignore[union-attr]
+        rows = word["rows"]
+        spans = [
+            payload_reference_text(ref)
+            for ref in rows
+            if payload_has_target(ref)
+        ]
         if not rows:
             suffix = "  ->  (saknar rad)"
         elif not spans:
             suffix = "  ->  (tom)"
         else:
             suffix = "  ->  " + ", ".join(spans)
-        text.append("  " + word_description(word) + suffix)
-        suggestions = payload["suggestions"]
+        text.append("  " + payload_word_description(word) + suffix)
+        suggestions = word["suggestions"]
         if suggestions:
             formatted = []
-            for suggestion in suggestions:
+            for suggestion in suggestions[:TEXT_SUGGESTION_LIMIT]:
                 offsets = ", ".join(
                     str(occurrence["offset"])
                     for occurrence in suggestion["occurrences"]
                 )
                 where = f" @{offsets}" if offsets else ""
-                marker = " [lemma]" if suggestion["matchedBy"] == "lemma" else ""
+                marker = (
+                    " [lemma]"
+                    if suggestion["matchedBy"] in ("lemma", "lemma+morph")
+                    else ""
+                )
                 formatted.append(
                     f"{suggestion['text']} ({suggestion['count']})"
                     f"{where}{marker}"
@@ -909,74 +1689,568 @@ def cmd_view(args: argparse.Namespace) -> int:
         else:
             text.append("      förslag: (index saknas)")
 
+    if index_note:
+        text.append("")
+        text.append(index_note)
     if not index_path.exists():
         text.append("")
         text.append(
             "Bygg mappningsindex med: python3 strongs/tools/strongs.py index"
         )
+    return text
+
+
+def payload_word_is_function(word: dict[str, object]) -> bool:
+    if word.get("testament") != "G":
+        return False
+    morph = str(word.get("morph") or "").upper()
+    if not morph:
+        return False
+    if morph in sources.FUNCTION_MORPH_VALUES:
+        return True
+    return any(
+        morph.startswith(prefix) for prefix in sources.FUNCTION_MORPH_PREFIXES
+    )
+
+
+def plan_from_payloads(
+    payloads: Sequence[dict[str, object]],
+    ref_label: str,
+) -> dict[str, object]:
+    """Build a fill-in template that can be fed to ``link --items``.
+
+    Every source word that lacks a ``draft``/``reviewed``/``stale`` span becomes
+    an item. A content word with a safe suggestion (unique occurrence whose
+    slice still matches) gets ``offset``/``length``/``text``; the rest get
+    ``"text": null`` plus form, lemma, morph, Strong's number and suggestions so
+    an agent can fill them in. Lone function words are always left unfilled and
+    marked ``"functionWord": true``; their suggestions are still listed for the
+    agent to choose from. Already linked source words are listed under ``done``
+    instead of ``items``.
+
+    ``swedish`` is a word bank per verse (keyed by the verse number as a
+    string) with the same word spans that ``view`` uses. An agent can copy
+    ``offset``/``length`` straight from it when filling in ``"text": null``.
+    """
+    plan: dict[str, object] = {
+        "ref": ref_label,
+        "items": [],
+        "done": [],
+        "swedish": {},
+    }
+    items = plan["items"]
+    done = plan["done"]
+    swedish = plan["swedish"]
+    assert isinstance(items, list)
+    assert isinstance(done, list)
+    assert isinstance(swedish, dict)
+
+    for payload in payloads:
+        verse_text = str(payload["text"])
+        verse = int(str(payload["ref"]).rsplit(":", 1)[1])
+        swedish[str(verse)] = [
+            {
+                "text": row["text"],
+                "offset": row["offset"],
+                "length": row["length"],
+            }
+            for row in payload["swedish"]  # type: ignore[union-attr]
+        ]
+        for word in payload["source"]:  # type: ignore[union-attr]
+            rows = word["rows"]
+            done_rows = [
+                row
+                for row in rows
+                if row["status"] in ("draft", "reviewed", "stale")
+                and payload_has_target(row)
+            ]
+            if done_rows:
+                for row in done_rows:
+                    done.append(
+                        {
+                            "verse": verse,
+                            "src": word["id"],
+                            "offset": row["offset"],
+                            "length": row["length"],
+                            "text": row["text"],
+                            "status": row["status"],
+                        }
+                    )
+                continue
+
+            suggestions = word["suggestions"]
+            is_function = payload_word_is_function(word)
+            chosen: tuple[dict[str, object], dict[str, int]] | None = None
+            if not is_function:
+                for suggestion in suggestions:
+                    occurrences = suggestion.get("occurrences") or []
+                    if len(occurrences) != 1:
+                        continue
+                    occurrence = occurrences[0]
+                    start = int(occurrence["offset"])
+                    length = int(occurrence["length"])
+                    if verse_text[start : start + length] == suggestion["text"]:
+                        chosen = (suggestion, occurrence)
+                        break
+            if chosen is not None:
+                suggestion, occurrence = chosen
+                items.append(
+                    {
+                        "verse": verse,
+                        "src": word["id"],
+                        "offset": occurrence["offset"],
+                        "length": occurrence["length"],
+                        "text": suggestion["text"],
+                    }
+                )
+                continue
+
+            item: dict[str, object] = {
+                "verse": verse,
+                "src": word["id"],
+                "text": None,
+                "form": word.get("form"),
+                "lemma": word.get("lemma"),
+                "morph": word.get("morph"),
+                "strongs": word.get("strongs"),
+                "suggestions": suggestions,
+            }
+            if is_function:
+                item["functionWord"] = True
+            items.append(item)
+
+    return plan
+
+
+def cmd_view(args: argparse.Namespace) -> int:
+    fsb = sources.load_fsb()
+    index_path = mapping_index_path(args.data_dir)
+    entries, index_note, index_built = ensure_mapping_index(args.data_dir)
+    index_info = {
+        "path": str(index_path),
+        "available": index_path.exists(),
+        "entries": len(entries),
+        "built": index_built,
+        "message": index_note,
+    }
+    suggestion_index = model.SuggestionIndex.from_entries(entries)
+
+    specs: list[str] = args.ref
+    keys: list[tuple[int, int, int]] = []
+    seen: set[tuple[int, int, int]] = set()
+    for spec in specs:
+        for key in resolve_ref_keys(fsb, spec):
+            if key not in seen:
+                seen.add(key)
+                keys.append(key)
+    keys.sort()
+    if not keys:
+        raise ToolError("--ref gav inga verser")
+    ref_label = scope_ref_label(fsb, specs, set(keys))
+
+    refs = load_refs_for_keys(args.data_dir, set(keys))
+    refs_by_key: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for ref in refs:
+        refs_by_key[(ref.book, ref.chapter, ref.verse)].append(ref)
+
+    payloads: list[dict[str, object]] = []
+    for book, chapter, verse in keys:
+        source_words = sources.source_words_for_ref(book, chapter, verse)
+        payloads.append(
+            build_verse_view(
+                fsb,
+                book,
+                chapter,
+                verse,
+                refs_by_key.get((book, chapter, verse), []),
+                source_words,
+                suggestion_index,
+                index_info,
+                BUILD_SUGGESTION_LIMIT,
+            )
+        )
+
+    if args.format == "plan":
+        plan = plan_from_payloads(payloads, ref_label)
+        print(
+            json.dumps(
+                plan,
+                ensure_ascii=False,
+                indent=2 if args.pretty else None,
+                separators=None if args.pretty else (",", ":"),
+            )
+        )
+        return 0
+
+    data: dict[str, object]
+    if len(keys) == 1:
+        data = payloads[0]
+    elif len(specs) == 1:
+        try:
+            book, chapter = fsb.resolve_chapter_ref(specs[0])
+        except ValueError:
+            data = {"ref": ref_label, "verses": payloads}
+        else:
+            data = {"chapter": fsb.chapter_label(book, chapter), "verses": payloads}
+    else:
+        data = {"ref": ref_label, "verses": payloads}
+    if args.format == "json":
+        return finish("view", args, data, "")
+
+    full = args.full or (len(keys) == 1 and not args.compact)
+    text: list[str] = []
+    if full:
+        for payload in payloads:
+            text.extend(
+                verbose_view_lines(payload, entries, index_note, index_path)
+            )
+    else:
+        for payload in payloads:
+            text.append(view_summary_line(payload))
     return finish("view", args, data, text)
 
 
-def cmd_set(args: argparse.Namespace) -> int:
+def validate_items_arguments(args: argparse.Namespace) -> None:
+    """``--items`` owns the per-item span, so single-word flags must be absent."""
+    if args.items is None:
+        return
+    conflicts: list[str] = []
+    if args.src:
+        conflicts.append("--src")
+    if args.offset is not None:
+        conflicts.append("--offset")
+    if args.length is not None:
+        conflicts.append("--length")
+    if args.text:
+        conflicts.append("--text")
+    if args.occurrence is not None:
+        conflicts.append("--occurrence")
+    if conflicts:
+        raise ToolError(
+            "--items kan inte kombineras med " + ", ".join(conflicts)
+            + "; spannet anges i varje post"
+        )
+
+
+def cmd_link(args: argparse.Namespace) -> int:
+    validate_items_arguments(args)
     fsb = sources.load_fsb()
+    if args.items is not None:
+        return cmd_batch(args, fsb, "set")
+
     book, chapter, verse = fsb.resolve_verse_ref(args.ref)
     path = refs_path_for_book(args.data_dir, book)
     keys = {(book, chapter, verse)}
     verse_refs = model.load_refs_for_keys(path, keys)
     reference, kept = build_reference(args, fsb, verse_refs, replace=True)
-    model.replace_refs(path, keys, kept)
-    synced, _sync_items, _sync_skip = auto_sync_reference(
-        args, fsb, reference, kept
-    )
+    synced = 0
+    if not args.dry_run:
+        model.replace_refs(path, keys, kept)
+        if args.sync:
+            synced, _sync_items, _sync_skip = auto_sync_reference(
+                args, fsb, reference, kept
+            )
     label = fsb.label(reference.book, reference.chapter, reference.verse)
     data = {
         "ref": label,
         "reference": asdict(reference),
         "syncedSuggestions": synced,
+        "dryRun": args.dry_run,
     }
     status_suffix = (
         f" ({reference.status})" if reference.status == "draft" else ""
     )
+    prefix = "Torrkörning: " if args.dry_run else ""
     text = [
-        f"{label}: {reference.src} -> {reference_text(reference)}"
+        f"{prefix}{label}: {reference.src} -> {reference_text(reference)}"
         f"{status_suffix}"
     ]
-    if synced:
+    if args.dry_run:
+        text.append("Torrkörning: inget skrevs och ingen synk kördes.")
+    elif args.sync:
         text.append(f"Synkade {synced} suggested-förslag i hela bibeln.")
-    return finish("set", args, data, text)
+    else:
+        text.append(sync_hint([args.ref]))
+    return finish("link", args, data, text)
 
 
 def cmd_add(args: argparse.Namespace) -> int:
+    validate_items_arguments(args)
     fsb = sources.load_fsb()
+    if args.items is not None:
+        return cmd_batch(args, fsb, "add")
+
     book, chapter, verse = fsb.resolve_verse_ref(args.ref)
     path = refs_path_for_book(args.data_dir, book)
     keys = {(book, chapter, verse)}
     verse_refs = model.load_refs_for_keys(path, keys)
     reference, kept = build_reference(args, fsb, verse_refs, replace=False)
-    model.replace_refs(path, keys, kept)
-    synced, _sync_items, _sync_skip = auto_sync_reference(
-        args, fsb, reference, kept
-    )
+    synced = 0
+    if not args.dry_run:
+        model.replace_refs(path, keys, kept)
+        if args.sync:
+            synced, _sync_items, _sync_skip = auto_sync_reference(
+                args, fsb, reference, kept
+            )
     label = fsb.label(reference.book, reference.chapter, reference.verse)
     data = {
         "ref": label,
         "reference": asdict(reference),
         "syncedSuggestions": synced,
+        "dryRun": args.dry_run,
     }
     status_suffix = (
         f" ({reference.status})" if reference.status == "draft" else ""
     )
+    prefix = "Torrkörning: " if args.dry_run else ""
     text = [
-        f"{label}: lade till {reference.src} -> "
+        f"{prefix}{label}: lade till {reference.src} -> "
         f"{reference_text(reference)}{status_suffix}"
     ]
-    if synced:
+    if args.dry_run:
+        text.append("Torrkörning: inget skrevs och ingen synk kördes.")
+    elif args.sync:
         text.append(f"Synkade {synced} suggested-förslag i hela bibeln.")
+    else:
+        text.append(sync_hint([args.ref]))
     return finish("add", args, data, text)
+
+
+def parse_remove_items(
+    args: argparse.Namespace, fsb: sources.FsbData
+) -> list[dict[str, object]]:
+    """Validate a whole ``remove --items`` batch before anything is written."""
+    raw_items = read_batch_items(args.items)
+    if not raw_items:
+        raise ToolError("--items innehåller inga poster")
+
+    book, chapter, base_verse, kind, allowed_verses = batch_ref_mode(
+        fsb, args.ref
+    )
+    verse_mode = kind == "verse"
+    chapter_verses = set(fsb.chapter_verses(book, chapter))
+    chapter_label = fsb.chapter_label(book, chapter)
+    parsed: list[dict[str, object]] = []
+
+    for number, raw in enumerate(raw_items, start=1):
+        where = f"post {number}"
+        if not isinstance(raw, dict):
+            raise ToolError(f"{where}: måste vara ett JSON-objekt")
+
+        src = raw.get("src")
+        if not isinstance(src, str) or not src.strip():
+            raise ToolError(f"{where}: 'src' saknas eller är tomt")
+        src = src.strip()
+
+        verse_value = optional_item_int(raw, "verse", where)
+        if verse_value is None:
+            if not verse_mode:
+                raise ToolError(
+                    f"{where}: 'verse' krävs när --ref är ett kapitel eller "
+                    "intervall"
+                )
+            assert base_verse is not None
+            verse = base_verse
+        else:
+            verse = verse_value
+            if verse_mode and verse != base_verse:
+                raise ToolError(
+                    f"{where}: anger vers {verse}, men --ref pekar på "
+                    f"{fsb.label(book, chapter, base_verse)}"
+                )
+            if verse not in chapter_verses:
+                raise ToolError(
+                    f"{where}: {chapter_label} har ingen vers {verse}"
+                )
+            if verse not in allowed_verses:
+                raise ToolError(
+                    f"{where}: vers {verse} ligger utanför --ref {args.ref!r}"
+                )
+
+        source_by_id = sources.source_words_by_id(book, chapter, verse)
+        if src not in source_by_id:
+            raise ToolError(
+                f"{where}: källords-id {src!r} finns inte i "
+                f"{fsb.label(book, chapter, verse)}."
+                + missing_source_hint(src, source_by_id)
+            )
+
+        offset = optional_item_int(raw, "offset", where)
+        length = optional_item_int(raw, "length", where)
+        text = raw.get("text", "")
+        if text is None:
+            text = ""
+        if not isinstance(text, str):
+            raise ToolError(f"{where}: 'text' måste vara en sträng")
+
+        mode = "src"
+        if offset is not None or length is not None or text:
+            verse_text = fsb.verse_text(book, chapter, verse)
+            try:
+                offset, length, text, warnings = model.resolve_target(
+                    verse_text, text=text, offset=offset, length=length
+                )
+            except ValueError as exc:
+                raise ToolError(f"{where}: {exc}") from exc
+            for warning in warnings:
+                print(f"Varning: {where}: {warning}", file=sys.stderr)
+            mode = "span"
+
+        parsed.append(
+            {
+                "book": book,
+                "chapter": chapter,
+                "verse": verse,
+                "src": src,
+                "offset": offset,
+                "length": length,
+                "text": text,
+                "mode": mode,
+            }
+        )
+    return parsed
+
+
+def remove_batch_items(
+    args: argparse.Namespace,
+    fsb: sources.FsbData,
+    items: list[dict[str, object]],
+) -> tuple[list[dict[str, object]], int]:
+    """Remove a validated batch atomically and write once per testament."""
+    grouped: dict[tuple[int, int, int], list[dict[str, object]]] = defaultdict(
+        list
+    )
+    for item in items:
+        key = (
+            int(item["book"]),
+            int(item["chapter"]),
+            int(item["verse"]),
+        )
+        grouped[key].append(item)
+
+    rows_by_key: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for ref in load_refs_for_keys(args.data_dir, set(grouped)):
+        rows_by_key[(ref.book, ref.chapter, ref.verse)].append(ref)
+
+    working: dict[tuple[int, int, int], list[Reference]] = {}
+    summaries: list[dict[str, object]] = []
+    total = 0
+    for key in sorted(grouped):
+        book, chapter, verse = key
+        label = fsb.label(book, chapter, verse)
+        rows = list(rows_by_key.get(key, []))
+        removed_here = 0
+        for item in grouped[key]:
+            src = str(item["src"])
+            if item["mode"] == "src":
+                matches = [
+                    ref for ref in rows if ref.src == src and ref.has_target
+                ]
+            else:
+                matches = [
+                    ref
+                    for ref in rows
+                    if ref.src == src
+                    and ref.offset == item["offset"]
+                    and ref.length == item["length"]
+                    and ref.has_target
+                ]
+            if not matches:
+                if not args.if_present:
+                    raise ToolError(
+                        f"{label}: hittade ingen target-referens att ta bort "
+                        f"för {src}"
+                    )
+                if not any(ref.src == src for ref in rows):
+                    rows.append(
+                        model.empty_reference(book, chapter, verse, src)
+                    )
+                continue
+            rows = [ref for ref in rows if ref not in matches]
+            removed_here += len(matches)
+            if not any(ref.src == src for ref in rows):
+                rows.append(model.empty_reference(book, chapter, verse, src))
+        working[key] = rows
+        total += removed_here
+        summaries.append(
+            {"ref": label, "removed": removed_here, "srcs": len(grouped[key])}
+        )
+
+    changed = {
+        key
+        for key, rows in working.items()
+        if [ref.to_row() for ref in rows]
+        != [ref.to_row() for ref in rows_by_key.get(key, [])]
+    }
+    ot_path, nt_path = refs_paths(args.data_dir)
+    for path, first_book, last_book in ((ot_path, 1, 39), (nt_path, 40, 66)):
+        write_keys = {
+            key for key in changed if first_book <= key[0] <= last_book
+        }
+        if not write_keys:
+            continue
+        subset: list[Reference] = []
+        for key in sorted(write_keys):
+            subset.extend(working[key])
+        model.replace_refs(path, write_keys, subset)
+
+    return summaries, total
 
 
 def cmd_remove(args: argparse.Namespace) -> int:
     fsb = sources.load_fsb()
+
+    if args.items is not None:
+        conflicts: list[str] = []
+        if args.all:
+            conflicts.append("--all")
+        if args.src:
+            conflicts.append("--src")
+        if args.offset is not None:
+            conflicts.append("--offset")
+        if args.length is not None:
+            conflicts.append("--length")
+        if args.text:
+            conflicts.append("--text")
+        if conflicts:
+            raise ToolError(
+                "--items kan inte kombineras med "
+                + ", ".join(conflicts)
+                + "; spannet anges i varje post"
+            )
+        items = parse_remove_items(args, fsb)
+        summaries, total = remove_batch_items(args, fsb, items)
+        book, chapter, base_verse, kind, _allowed = batch_ref_mode(
+            fsb, args.ref
+        )
+        if kind == "verse":
+            ref_label = fsb.label(book, chapter, base_verse)
+        elif kind == "chapter":
+            ref_label = fsb.chapter_label(book, chapter)
+        else:
+            ref_label = args.ref
+        data = {
+            "ref": ref_label,
+            "removed": total,
+            "status": "empty",
+            "verses": summaries,
+            "items": [
+                {
+                    "src": item["src"],
+                    "offset": item["offset"],
+                    "length": item["length"],
+                    "text": item["text"],
+                }
+                for item in items
+            ],
+        }
+        text = [
+            f"{summary['ref']}: tog bort {summary['removed']} target(s); "
+            "tomma rader behölls."
+            for summary in summaries
+        ]
+        return finish("remove", args, data, text)
+
     book, chapter, verse = fsb.resolve_verse_ref(args.ref)
     verse_text = fsb.verse_text(book, chapter, verse)
     path = refs_path_for_book(args.data_dir, book)
@@ -1017,26 +2291,115 @@ def cmd_remove(args: argparse.Namespace) -> int:
 
         matches = [ref for ref in matches if ref.has_target]
         if not matches:
-            raise ToolError("hittade ingen target-referens att ta bort")
-        removed = matches
-        kept = [ref for ref in verse_refs if ref not in removed]
-        affected_srcs = {ref.src for ref in removed}
-        for src in affected_srcs:
-            still_there = any(
-                ref.book == book
-                and ref.chapter == chapter
-                and ref.verse == verse
-                and ref.src == src
-                for ref in kept
-            )
-            if not still_there:
-                kept.append(model.empty_reference(book, chapter, verse, src))
+            if not args.if_present:
+                raise ToolError("hittade ingen target-referens att ta bort")
+            kept = list(verse_refs)
+            if args.src and not any(
+                ref.src == args.src for ref in kept
+            ):
+                kept.append(
+                    model.empty_reference(
+                        book, chapter, verse, args.src
+                    )
+                )
+            removed = []
+        else:
+            removed = matches
+            kept = [ref for ref in verse_refs if ref not in removed]
+            affected_srcs = {ref.src for ref in removed}
+            for src in affected_srcs:
+                still_there = any(
+                    ref.book == book
+                    and ref.chapter == chapter
+                    and ref.verse == verse
+                    and ref.src == src
+                    for ref in kept
+                )
+                if not still_there:
+                    kept.append(
+                        model.empty_reference(book, chapter, verse, src)
+                    )
 
-    model.replace_refs(path, keys, kept)
+    if [ref.to_row() for ref in kept] != [
+        ref.to_row() for ref in verse_refs
+    ]:
+        model.replace_refs(path, keys, kept)
     label = fsb.label(book, chapter, verse)
     data = {"ref": label, "removed": len(removed), "status": "empty"}
     text = [f"{label}: tog bort {len(removed)} target(s); tomma rader behölls."]
     return finish("remove", args, data, text)
+
+
+def validate_refs_per_verse(
+    refs: Sequence[Reference],
+    fsb: sources.FsbData,
+    strict: bool = False,
+) -> model.ValidationResult:
+    """Validate verse by verse so the warning cap applies per verse.
+
+    ``model.validate_refs`` limits the "svenskt ord utan referens" warnings to
+    five per call. Calling it for the whole Bible therefore hid warnings in
+    later verses. One call per verse keeps up to five warnings per verse and
+    lets the CLI report the true total.
+    """
+    grouped: dict[tuple[int, int, int], list[Reference]] = defaultdict(list)
+    for ref in refs:
+        grouped[(ref.book, ref.chapter, ref.verse)].append(ref)
+    if not grouped:
+        return model.validate_refs(
+            [], fsb, sources.source_words_for_ref, strict=strict
+        )
+
+    merged = model.ValidationResult()
+    totals: Counter[str] = Counter()
+    for key in sorted(grouped):
+        result = model.validate_refs(
+            grouped[key],
+            fsb,
+            sources.source_words_for_ref,
+            strict=strict,
+        )
+        merged.issues.extend(result.issues)
+        for name, value in result.stats.items():
+            totals[name] += value
+    totals["errors"] = len(merged.errors)
+    totals["warnings"] = len(merged.warnings)
+    merged.stats = dict(totals)
+    return merged
+
+
+def print_validate_text(result: model.ValidationResult) -> None:
+    for issue in result.errors:
+        print(f"FEL: {issue.ref}: {issue.message}")
+
+    warnings_by_ref: dict[str, list[model.Issue]] = defaultdict(list)
+    for issue in result.warnings:
+        warnings_by_ref[issue.ref].append(issue)
+    for ref, issues in warnings_by_ref.items():
+        for issue in issues[:5]:
+            print(f"VARNING: {ref}: {issue.message}")
+        hidden = len(issues) - 5
+        if hidden > 0:
+            print(
+                f"  ... ({hidden} fler varningar i versen döljs; "
+                "se --format json)"
+            )
+
+    print(
+        "Referenser: {refs}, verser: {verses}, källord: {source_words} "
+        "(med rad {source_words_with_row}, utan rad "
+        "{source_words_missing}), svenska ord: {target_words} "
+        "(täckta {target_words_covered}, utan {target_words_missing}).".format(
+            **result.stats
+        )
+    )
+    print(
+        "Status: empty {empty}, draft {draft}, reviewed {reviewed}, "
+        "suggested {suggested}, stale {stale}. Fel: {errors}, "
+        "varningar: {warnings}.".format(
+            **result.stats
+        )
+    )
 
 
 def cmd_validate(args: argparse.Namespace) -> int:
@@ -1065,12 +2428,13 @@ def cmd_validate(args: argparse.Namespace) -> int:
                 ref.status = "stale"
         write_all_refs(args.data_dir, all_refs)
 
-    result = model.validate_refs(
-        refs, fsb, sources.source_words_for_ref, strict=args.strict
-    )
+    result = validate_refs_per_verse(refs, fsb, strict=args.strict)
     data = {
         "valid": result.ok,
         "stats": result.stats,
+        "warningTotal": result.stats.get(
+            "warnings", len(result.warnings)
+        ),
         "issues": [issue.as_dict() for issue in result.issues],
     }
     if args.format == "json":
@@ -1088,25 +2452,7 @@ def cmd_validate(args: argparse.Namespace) -> int:
                 ok=False,
             )
     else:
-        for issue in result.errors:
-            print(f"FEL: {issue.ref}: {issue.message}")
-        for issue in result.warnings:
-            print(f"VARNING: {issue.ref}: {issue.message}")
-        print(
-            "Referenser: {refs}, verser: {verses}, källord: {source_words} "
-            "(med rad {source_words_with_row}, utan rad "
-            "{source_words_missing}), svenska ord: {target_words} "
-            "(täckta {target_words_covered}, utan {target_words_missing}).".format(
-                **result.stats
-            )
-        )
-        print(
-            "Status: empty {empty}, draft {draft}, reviewed {reviewed}, "
-            "suggested {suggested}, stale {stale}. Fel: {errors}, "
-            "varningar: {warnings}.".format(
-                **result.stats
-            )
-        )
+        print_validate_text(result)
     return 0 if result.ok else 1
 
 
@@ -1293,30 +2639,82 @@ def cmd_build(args: argparse.Namespace) -> int:
 # ---------------------------------------------------------------------------
 
 
-def add_common(parser: argparse.ArgumentParser) -> None:
+def add_common(
+    parser: argparse.ArgumentParser,
+    formats: tuple[str, ...] = ("text", "json"),
+) -> None:
     parser.add_argument(
         "--data-dir",
         type=Path,
         default=DEFAULT_DATA_DIR,
-        help=f"data directory (default: {DEFAULT_DATA_DIR})",
+        help=f"datakatalog (standard: {DEFAULT_DATA_DIR})",
     )
     parser.add_argument(
         "--format",
-        choices=("text", "json"),
+        choices=formats,
         default="text",
-        help="output format",
+        help="utdataformat",
     )
-    parser.add_argument("--pretty", action="store_true", help="indent JSON output")
+    parser.add_argument(
+        "--pretty", action="store_true", help="indentera JSON-utdata"
+    )
 
 
 def add_target_arguments(parser: argparse.ArgumentParser) -> None:
-    parser.add_argument("--ref", required=True)
-    parser.add_argument("--src", required=True)
-    parser.add_argument("--offset", type=int)
-    parser.add_argument("--length", type=int)
-    parser.add_argument("--text", default="")
     parser.add_argument(
-        "--status", choices=("draft", "reviewed"), default="draft"
+        "--ref",
+        required=True,
+        help="vers, intervall eller kapitel, t.ex. 'Matt 1:1', "
+        "'Matt 1:9-12' eller 'Matt 1'",
+    )
+    parser.add_argument(
+        "--src",
+        help="källords-id, t.ex. G:40:1:1:1 (krävs utan --items)",
+    )
+    parser.add_argument(
+        "--offset",
+        type=int,
+        help="startoffset i versen (0-baserat)",
+    )
+    parser.add_argument(
+        "--length",
+        type=int,
+        help="spannets längd i kodpunkter",
+    )
+    parser.add_argument(
+        "--text",
+        default="",
+        help="exakt svensk text; kan vara flera ord",
+    )
+    parser.add_argument(
+        "--occurrence",
+        type=int,
+        help="vilken förekomst av --text (1-baserad) när texten finns flera gånger",
+    )
+    parser.add_argument(
+        "--status",
+        choices=("draft", "reviewed"),
+        default="draft",
+        help="status för skrivna rader (standard: draft)",
+    )
+    parser.add_argument(
+        "--items",
+        help=(
+            "JSON-array med poster {verse, src, offset, length, text, status, "
+            "add} eller en plan från view --format plan; värdet kan vara en "
+            "sökväg, '-' för stdin eller inline JSON. Sätt \"add\": true för "
+            "ett extra spann när samma src redan finns i versen"
+        ),
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="validera och rapportera utan att skriva eller synka",
+    )
+    parser.add_argument(
+        "--sync",
+        action="store_true",
+        help="synka mönstret till hela bibeln efter skrivningen",
     )
 
 
@@ -1335,8 +2733,16 @@ def build_parser() -> argparse.ArgumentParser:
     init_group.add_argument(
         "--all", action="store_true", help="generera hela bibeln"
     )
-    init_parser.add_argument("--testament", choices=("nt", "ot"))
-    init_parser.add_argument("--force", action="store_true")
+    init_parser.add_argument(
+        "--testament",
+        choices=("nt", "ot"),
+        help="begränsa till Nya eller Gamla testamentet",
+    )
+    init_parser.add_argument(
+        "--force",
+        action="store_true",
+        help="skriv om befintliga rader",
+    )
     init_parser.set_defaults(func=cmd_init)
 
     sources_parser = subparsers.add_parser(
@@ -1346,45 +2752,55 @@ def build_parser() -> argparse.ArgumentParser:
     sources_parser.add_argument("--ref", required=True, help="t.ex. 'Matt 1:1'")
     sources_parser.set_defaults(func=cmd_sources)
 
-    show_parser = subparsers.add_parser(
-        "show", help="visa vers, källord och referenser"
-    )
-    add_common(show_parser)
-    show_parser.add_argument("--ref", required=True, help="t.ex. 'Matt 1:1'")
-    show_parser.set_defaults(func=cmd_show)
-
-    words_parser = subparsers.add_parser(
-        "words", help="visa svenska ord med offset och källor"
-    )
-    add_common(words_parser)
-    words_parser.add_argument("--ref", required=True, help="t.ex. 'Matt 1:1'")
-    words_parser.add_argument(
-        "--missing",
-        action="store_true",
-        help="visa bara svenska ord som saknar källa",
-    )
-    words_parser.set_defaults(func=cmd_words)
-
     view_parser = subparsers.add_parser(
         "view",
         help="visa en vers ur svensk och grekisk synvinkel med förslag",
     )
-    add_common(view_parser)
-    view_parser.add_argument("--ref", required=True, help="t.ex. 'Matt 1:1'")
+    add_common(view_parser, formats=("text", "json", "plan"))
     view_parser.add_argument(
-        "--limit",
-        type=int,
-        default=5,
-        help="max antal förslag per källord (default: 5)",
+        "--ref",
+        action="append",
+        required=True,
+        help=(
+            "vers, intervall eller kapitel, t.ex. 'Matt 1:1', 'Matt 1:9-12' "
+            "eller 'Matt 1'; kan upprepas"
+        ),
+    )
+    view_parser.add_argument(
+        "--full",
+        action="store_true",
+        help="visa den detaljerade vyn per vers även för flera verser",
+    )
+    view_parser.add_argument(
+        "--compact",
+        action="store_true",
+        help="kort textutskrift: en sammanfattningsrad per vers",
     )
     view_parser.set_defaults(func=cmd_view)
 
     accept_parser = subparsers.add_parser(
         "accept",
-        help="acceptera alla suggested-rader i en vers",
+        help="acceptera suggested-rader i en eller flera verser/kapitel",
     )
     add_common(accept_parser)
-    accept_parser.add_argument("--ref", required=True, help="t.ex. 'Matt 1:1'")
+    accept_parser.add_argument(
+        "--ref",
+        action="append",
+        required=True,
+        help=(
+            "vers, intervall eller kapitel, t.ex. 'Matt 1:5', 'Matt 1:5-9' "
+            "eller 'Matt 1'; kan upprepas"
+        ),
+    )
+    accept_parser.add_argument(
+        "--only",
+        action="append",
+        metavar="SRC[,SRC...]",
+        help=(
+            "acceptera bara dessa källords-id; kan upprepas. Ett okänt src "
+            "som inte finns bland förslagen ger fel"
+        ),
+    )
     accept_parser.add_argument(
         "--status",
         choices=("draft", "reviewed"),
@@ -1394,7 +2810,15 @@ def build_parser() -> argparse.ArgumentParser:
     accept_parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="visa vad som skulle accepteras utan att skriva",
+        help=(
+            "visa exakt vad som skulle accepteras utan att skriva eller "
+            "synka"
+        ),
+    )
+    accept_parser.add_argument(
+        "--sync",
+        action="store_true",
+        help="synka de accepterade mönstren till hela bibeln",
     )
     accept_parser.set_defaults(func=cmd_accept)
 
@@ -1403,31 +2827,56 @@ def build_parser() -> argparse.ArgumentParser:
     )
     add_common(index_parser)
     index_parser.add_argument(
-        "--ref",
-        action="append",
-        help="begränsa till vers eller kapitel; kan upprepas",
-    )
-    index_parser.add_argument("--testament", choices=("nt", "ot"))
-    index_parser.add_argument(
         "--out",
         type=Path,
         help="utdatafil (default: <data-dir>/mapping-index.tsv)",
     )
     index_parser.set_defaults(func=cmd_index)
 
-    set_parser = subparsers.add_parser(
-        "set", help="ersätt referenserna för ett källord"
+    sync_parser = subparsers.add_parser(
+        "sync",
+        help="synka bekräftade mönster som suggested-förslag",
     )
-    add_common(set_parser)
-    add_target_arguments(set_parser)
-    set_parser.set_defaults(func=cmd_set)
+    add_common(sync_parser)
+    sync_parser.add_argument(
+        "--ref",
+        action="append",
+        help=(
+            "vers, intervall eller kapitel, t.ex. 'Matt 1:5', 'Matt 1:5-9' "
+            "eller 'Matt 1'; kan upprepas"
+        ),
+    )
+    sync_parser.add_argument(
+        "--testament",
+        choices=("nt", "ot"),
+        help="begränsa till Nya eller Gamla testamentet",
+    )
+    sync_parser.add_argument(
+        "--all",
+        action="store_true",
+        help="synka hela bibeln (krävs om varken --ref eller --testament anges)",
+    )
+    sync_parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="beräkna och rapportera utan att skriva",
+    )
+    sync_parser.add_argument(
+        "--reset-suggested",
+        action="store_true",
+        help=(
+            "rensa alla suggested-rader i området och synka sedan om från "
+            "kvarvarande draft/reviewed-rader"
+        ),
+    )
+    sync_parser.set_defaults(func=cmd_sync)
 
     link_parser = subparsers.add_parser(
-        "link", help="skriv en referens (alias för set)"
+        "link", help="skriv eller ersätt en referens"
     )
     add_common(link_parser)
     add_target_arguments(link_parser)
-    link_parser.set_defaults(func=cmd_set)
+    link_parser.set_defaults(func=cmd_link)
 
     add_parser = subparsers.add_parser(
         "add", help="lägg till ett spann för ett källord"
@@ -1440,12 +2889,35 @@ def build_parser() -> argparse.ArgumentParser:
         "remove", help="ta bort target-spann"
     )
     add_common(remove_parser)
-    remove_parser.add_argument("--ref", required=True)
+    remove_parser.add_argument(
+        "--ref",
+        required=True,
+        help="vers eller kapitel, t.ex. 'Matt 1:1' eller 'Matt 1'",
+    )
     remove_parser.add_argument("--src", default="")
     remove_parser.add_argument("--offset", type=int)
     remove_parser.add_argument("--length", type=int)
     remove_parser.add_argument("--text", default="")
-    remove_parser.add_argument("--all", action="store_true")
+    remove_parser.add_argument(
+        "--all",
+        action="store_true",
+        help="nollställ alla target-spann i versen",
+    )
+    remove_parser.add_argument(
+        "--items",
+        help=(
+            "JSON-array med poster {verse, src, offset, length, text}; "
+            "värdet kan vara en sökväg, '-' för stdin eller inline JSON"
+        ),
+    )
+    remove_parser.add_argument(
+        "--if-present",
+        action="store_true",
+        help=(
+            "om ingen target-referens matchar: gör inget och behåll en tom "
+            "rad i stället för att felanropa"
+        ),
+    )
     remove_parser.set_defaults(func=cmd_remove)
 
     validate_parser = subparsers.add_parser(
