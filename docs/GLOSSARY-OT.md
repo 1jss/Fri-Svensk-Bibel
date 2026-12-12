@@ -7,17 +7,21 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 68.
+Antal poster: 77.
 
 ## Termer
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
+| cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). | Ester 2:15,17; 5:2,8 |
 | chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges 'nåd' när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det 'barmhärtighet' eftersom 'älska nåd' inte är naturlig svenska. Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20 |
+| forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges 'tomhet' konsekvent i Predikaren. Ordet betyder ordagrant 'vindpust, ånga' men 'tomhet' är bokens etablerade nyckelord, även i refrängen 'Tomhetens tomhet' (1:2; 12:8) och i frasen 'ett jagande efter vind'. | Pred 1:2,14; 12:8 |
+| irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25 |
@@ -59,7 +63,9 @@ Antal poster: 68.
 | hesron | חֶצְרוֹן | 2696 | Hesron | approved | OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3). | Rut 4:18–19 |
 | isai | יִשַׁי | 3448 | Isai | approved | Namn enligt hebreiskan; far till David. | Rut 4:17, 22 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
+| javan | יָוָן | 3120 | Grekland | proposed | יָוָן avser Grekland i Daniels syner och återges Grekland i Dan 8:21, 10:20 och 11:2. Namnet Javan behålls i släktregister och handelslistor. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
+| kittim | כִּתִּים | 3794 | Kittim | proposed | Namn på kustfolk och ö i väster; behålls som Kittim i Dan 11:30. | Dan 11:30 |
 | kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
 | lea | לֵאָה | 3812 | Lea | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
@@ -81,12 +87,15 @@ Antal poster: 68.
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
+| ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
 | vasti | וַשְׁתִּי | 2060 | Vasti | approved | Etablerad svensk form. FSB:s sidoform ’Västis’ normaliseras till Vasti. | Ester 1:9–19; 2:1,4,17 |
 
 ## Gudsbeteckningar
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
+| elyon | עֶלְיוֹן | 5946 | den Högste | proposed | Gudsbeteckning i Daniel; återges den Högste med versal som titel. | Dan 3:26; Dan 4:14; Dan 7:18 |
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; guide §5, §7 |
 
