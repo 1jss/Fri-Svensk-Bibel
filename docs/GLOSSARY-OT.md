@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 234.
+Antal poster: 235.
 
 ## Termer
 
@@ -120,6 +120,7 @@ Antal poster: 234.
 | bet-semes | בֵּית שֶׁמֶשׁ | 1053 | Bet-Semes | approved | Etablerad svensk form med bindestreck. | 1 Sam 6:9–20 |
 | betel | בֵּית אֵל | 1008 | Betel | approved | Etablerad svensk form. | 1 Sam 7:16; 10:3 |
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22; Nehemja 7:26 |
+| bezek | בָּזֶק | 966 | Bezek | approved | Ortnamnet återges 'Bezek' enligt hebreiskan. Avser platsen där Saul mönstrade hären. | 1 Sam 11:8 |
 | bigtan | בִּגְתָן / בִּגְתָנָא | 904 | Bigtan | approved | En av de två hovmännen som ville lägga hand på kungen. FSB:s ’Bigetan’ normaliseras till Bigtan. | Ester 2:21; 6:2 |
 | bildad | בִּלְדַּד |  | Bildad | approved | Behåll etablerad svensk form Bildad. Gentiliciet הַשּׁוּחִי återges ”från Sua” enligt bruket i Job. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
 | bus | בּוּז |  | Bus | approved | Behåll Bus som namn enligt Gen 22:21. Gentiliket återges ”från Bus”. | Job 32:2,6; Gen 22:21 |
