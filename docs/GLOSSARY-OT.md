@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 279.
+Antal poster: 284.
 
 ## Termer
 
@@ -180,6 +180,7 @@ Antal poster: 279.
 | hanna | חַנָּה | 2584 | Hanna | approved | Etablerad svensk form. Elkanas hustru och Samuels mor. | 1 Sam 1:2–22; 2:1–21 |
 | harbona | חַרְבוֹנָא | 2726 | Harbona | approved | En av kungens hovmän. FSB:s ’Harebona’ normaliseras till Harbona. | Ester 1:10; 7:9 |
 | hasor | חָצוֹר | 2674 | Hasor | approved | Etablerad svensk form. | 1 Sam 12:9; Jos 11; Dom 4 |
+| havila | חֲוִילָה | 2341 | Havila | approved | Platsnamn som återges 'Havila' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 2:11; 10:7,29; 25:18 |
 | hebre | עִבְרִי | 5680 | hebré | approved | Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'. | Jona 1:9 |
 | hegai | הֵגַי / הֵגֶא | 1896 | Hegai | approved | Kungens hovman och kvinnovaktare. FSB växlade mellan Hege och Hegai; Hegai används konsekvent. | Ester 2:3,8,15 |
 | hesron | חֶצְרוֹן | 2696 | Hesron | approved | OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3). | Rut 4:18–19 |
@@ -202,6 +203,7 @@ Antal poster: 279.
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
 | keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila' enligt etablerat svenskt bruk. FSB-formen 'Kegila' normaliseras till 'Keila' i 1 Sam 23. | 1 Sam 23:1–13 |
 | kenaseen | קְנִזִּי | 7074 | kenaséen | approved | Släktbeteckningen återges 'kenaséen' (plural 'kenaséerna'), knuten till Kenas. Kaleb kallas kenaséen även i Numeri 32:12. | Gen 15:19; Num 32:12; Jos 14:6,14; 15:17 |
+| kenit | קֵינִי | 7017 | kainé / kainéer | approved | Folket קֵינִי återges 'kainé' i singular och 'kainéer' i plural enligt etablerat bruk i FSB. | 1 Sam 15:6; Dom 1:16; 4:11,17; Num 24:21 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kirjat-jearim | קִרְיַת יְעָרִים | 7157 | Kirjat-Jearim | approved | Etablerad svensk form. | 1 Sam 6:21; 7:1–2 |
 | kis | קִישׁ | 7027 | Kis | approved | Etablerad svensk form. Sauls far. | 1 Sam 9:1–3; 10:11,21; 14:51 |
@@ -262,6 +264,7 @@ Antal poster: 279.
 | seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
 | serubbabel | זְרֻבָּבֶל | 2216 | Serubbabel | approved | Ledare för återvändarna; etablerad svensk form. | Esra 2:2; 3:2,8; 4:2–3; 5:2 |
 | sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
+| shur | שׁוּר | 7793 | Sur | approved | Platsnamn som återges 'Sur' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 16:7; 20:1; 25:18; Ex 15:22 |
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sisera | סִיסְרָא | 5516 | Sisera | approved | Etablerad svensk form. Hasors härförare. | 1 Sam 12:9; Dom 4 |
@@ -273,6 +276,7 @@ Antal poster: 279.
 | tabor | תָּבוֹר | 8396 | Tabor | approved | Namnet återges 'Tabor'. I 1 Sam 10:3 avses terebinten vid Tabor. | 1 Sam 10:3; Dom 4:6 |
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
+| telaim | טְלָאִים | 2923 | Telaim | approved | Platsnamn i 1 Sam 15:4. Formen 'Telaim' följer FSB. | 1 Sam 15:4 |
 | terebintdalen | עֵמֶק הָאֵלָה | 6010,425 | Terebintdalen | approved | עֵמֶק הָאֵלָה, 'Elahdalen', återges med etablerat svenskt namn 'Terebintdalen'. | 1 Sam 17:2,19 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
@@ -289,6 +293,7 @@ Antal poster: 279.
 |---|---|---|---|---|---|---|
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
 | elyon | עֶלְיוֹן | 5946 | den Högste | proposed | Gudsbeteckning i Daniel; återges den Högste med versal som titel. | Dan 3:26; Dan 4:14; Dan 7:18 |
+| netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; guide §5, §7 |
 
