@@ -64,6 +64,8 @@ filerna.
 - [`docs/VERSIFIERING.md`](docs/VERSIFIERING.md) – versifiering jämförd med
   Svenska Folkbibeln (SFB15/SFB98) och åtgärder för att följa SFB15.
 - [`data/translation/README.md`](data/translation/README.md) – datafilerna.
+- [`strongs/README.md`](strongs/README.md) – fristående Strongs-referensindex:
+  källord → svenska ordspann, med egna datafiler och verktyg.
 - [`data/greek/README.md`](data/greek/README.md) – källa och format för
   Nestle 1904.
 - [`data/hebrew/README.md`](data/hebrew/README.md) – källa och format för
