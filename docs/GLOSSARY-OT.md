@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 306.
+Antal poster: 308.
 
 ## Termer
 
@@ -249,6 +249,7 @@ Antal poster: 306.
 | nabal | נָבָל | 5037 | Nabal | approved | Etablerad svensk form. Namnet betyder 'dåre' och används i ordleken i 1 Sam 25:25; behåll namnet i texten. | 1 Sam 25:2–39 |
 | nahash | נָחָשׁ | 5176 | Nahas | approved | Etablerad svensk form. Ammoniternas kung. | 1 Sam 11:1–2; 12:12 |
 | naheson | נַחְשׁוֹן | 5177 | Naheson | approved | OT-form enligt hebreiskan. NT har Naasson efter grekiskan (Matt 1:4). | Rut 4:20 |
+| najot | נָיוֹת | 5121 | Najot | approved | Etablerad svensk form. Ort/plats i Rama där Samuel och profeterna höll till. | 1 Sam 19:18–23; 20:1 |
 | nehemja | נְחֶמְיָה | 5166 | Nehemja | approved | Huvudpersonen i boken; etablerad svensk form. | Nehemja 1:1; 3:16; 7:7; 8:9; 10:1; 12:26 |
 | ner | נֵר | 5369 | Ner | approved | Namnet återges 'Ner' enligt etablerad svensk form. | 1 Sam 14:50-51 |
 | nineve | נִינְוֵה | 5210 | Nineve | approved | Ortnamn enligt hebreiskan. Svensk form 'Nineve' i både GT och NT. Folket kallas nineviter (jfr NT-posten ninevit). | Jona 1:2; 3:2–7; 4:11 |
@@ -278,6 +279,7 @@ Antal poster: 306.
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
+| seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
 | selsa | צֶלְצַח | 6766 | Selsa | approved | Ort vid Rakels grav i Benjamins område. FSB-formen 'Selsa' behålls. | 1 Sam 10:2 |
 | sene | סֶנֶּה | 5573 | Sene | approved | Klippan vid Mikmas återges 'Sene' enligt etablerad svensk form. | 1 Sam 14:4 |
 | seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
