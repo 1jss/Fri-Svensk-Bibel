@@ -7,34 +7,55 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 40.
+Antal poster: 68.
 
 ## Termer
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
+| chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). | Ester 2:15,17; 5:2,8 |
 | chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges 'nåd' när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det 'barmhärtighet' eftersom 'älska nåd' inte är naturlig svenska. Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20 |
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges 'tomhet' konsekvent i Predikaren. Ordet betyder ordagrant 'vindpust, ånga' men 'tomhet' är bokens etablerade nyckelord, även i refrängen 'Tomhetens tomhet' (1:2; 12:8) och i frasen 'ett jagande efter vind'. | Pred 1:2,14; 12:8 |
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
+| mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
+| pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25 |
+| partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
+| pilegesh | פִּילֶגֶשׁ | 6370 | bihustru | approved | Återges ’bihustru’ i Ester 2:14, enligt FSB-bruk. | Ester 2:14 |
+| provins | מְדִינָה | 4082 | provins | approved | מְדִינָה återges ’provins’ genomgående i Ester. FSB:s växlande ’hövdingdöme’, ’högdomäne’, ’högdom’, ’område’ och ’län’ undviks. | Ester 1:1,3,16,22; 2:3,18; 3:8,12–14; 4:3,11; 8:5,9,12–13,17; 9:2–4,12,16,20,28,30 |
+| pur | פּוּר | 6332 | pur | approved | Lånord som betyder ’lott’. Återges ’pur’ och förklaras i 3:7 och 9:24–26; festnamnet purim bygger på ordet. | Ester 3:7; 9:24,26 |
+| purim | פּוּרִים |  | purim | approved | Festens namn. Återges ’purim’ med gemen begynnelsebokstav enligt svenskt bruk; formen ’purimsdagarna’ används i 9:28. | Ester 9:26,28,31,32 |
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
 | sacktyg | שַׂק | 8242 | säcktyg | approved | שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'. | Jona 3:5–8 |
+| saris | סָרִיס | 5631 | hovman | approved | סָרִיס återges ’hovman’ i Ester, eftersom orden avser kungliga hovtjänare. ’Eunuck’ används inte i löptexten där hebreiskan inte kräver det. | Ester 1:10,12,15; 2:3,14–15,21; 4:4–5; 6:14; 7:9 |
+| satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
+| sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
+| stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3 |
 | tsemach | צֶמַח | 6780 | Skottet | approved | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt. | Sakarja 3:8; 6:12 |
 
 ## Namn
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| abihail | אֲבִיחַיִל | 32 | Abihail | approved | Ester far; Mordokais farbror. | Ester 2:15; 9:29 |
+| agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
+| ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22 |
+| bigtan | בִּגְתָן / בִּגְתָנָא | 904 | Bigtan | approved | En av de två hovmännen som ville lägga hand på kungen. FSB:s ’Bigetan’ normaliseras till Bigtan. | Ester 2:21; 6:2 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | proposed | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter | approved | Demonym för invånare i Efrata/Betlehem; plural אֶפְרָתִים i Rut 1:2. | Rut 1:2 |
 | elimelek | אֱלִימֶלֶךְ |  | Elimelek | approved | Etablerad svensk form. | Rut 1:2–3 |
+| ester | אֶסְתֵּר | 635 | Ester | approved | Etablerad svensk form för bokens huvudperson; Hadassa kallas Ester. | Ester 2:7–17; 4–9 |
+| haman | הָמָן | 2001 | Haman | approved | Etablerad svensk form. | Ester 3–9 |
+| hammedata | הַמְּדָתָא | 4099 | Hammedata | approved | Haman kallas Hammedatas son. Formen hålls enhetlig i Ester. | Ester 3:1,10; 8:5; 9:10,24 |
+| harbona | חַרְבוֹנָא | 2726 | Harbona | approved | En av kungens hovmän. FSB:s ’Harebona’ normaliseras till Harbona. | Ester 1:10; 7:9 |
 | hebre | עִבְרִי | 5680 | hebré | approved | Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'. | Jona 1:9 |
+| hegai | הֵגַי / הֵגֶא | 1896 | Hegai | approved | Kungens hovman och kvinnovaktare. FSB växlade mellan Hege och Hegai; Hegai används konsekvent. | Ester 2:3,8,15 |
 | hesron | חֶצְרוֹן | 2696 | Hesron | approved | OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3). | Rut 4:18–19 |
 | isai | יִשַׁי | 3448 | Isai | approved | Namn enligt hebreiskan; far till David. | Rut 4:17, 22 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
@@ -44,6 +65,7 @@ Antal poster: 40.
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | mara | מָרָא |  | Mara | approved | Namnet betyder 'bitter' och används av Noomi i ordleken i Rut 1:20. | Rut 1:20 |
 | moab | מוֹאָב |  | Moab | approved | Etablerad svensk form. Folket kallas moabiter och språket/landet Moab. | Rut 1:1,2,6,22 |
+| mordokai | מָרְדֳּכַי | 4782 | Mordokai | approved | Etablerad svensk form. Sidoformen ’Mordokaj’ normaliseras till Mordokai. | Ester 2:5–23; 3:2–6; 4–10 |
 | naheson | נַחְשׁוֹן | 5177 | Naheson | approved | OT-form enligt hebreiskan. NT har Naasson efter grekiskan (Matt 1:4). | Rut 4:20 |
 | nineve | נִינְוֵה | 5210 | Nineve | approved | Ortnamn enligt hebreiskan. Svensk form 'Nineve' i både GT och NT. Folket kallas nineviter (jfr NT-posten ninevit). | Jona 1:2; 3:2–7; 4:11 |
 | noomi | נָעֳמִי |  | Noomi | approved | Etablerad svensk form. Namnet förknippas med no'am, 'ljuvlighet', i ordleken i Rut 1:20. | Rut 1:2–22 |
@@ -54,8 +76,12 @@ Antal poster: 40.
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
 | rut | רוּת |  | Rut | approved | Etablerad svensk form. | Rut 1:4–22 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
+| seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
+| susans-borg | שׁוּשַׁן הַבִּירָה | 7800,1002 | Susans borg | approved | Platsen återges ’Susans borg’ genomgående. FSB:s växlande ’Susanborg’ och ’Susans fästning’ undviks. | Ester 1:2,5; 2:3,5,8; 3:15; 8:15; 9:6,11–12 |
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
+| teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
+| vasti | וַשְׁתִּי | 2060 | Vasti | approved | Etablerad svensk form. FSB:s sidoform ’Västis’ normaliseras till Vasti. | Ester 1:9–19; 2:1,4,17 |
 
 ## Gudsbeteckningar
 
@@ -63,3 +89,15 @@ Antal poster: 40.
 |---|---|---|---|---|---|---|
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; guide §5, §7 |
+
+## Mått
+
+| ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
+|---|---|---|---|---|---|---|
+| amah | אַמָּה | 520 | aln | approved | Antikt längdmått, omkring 45 cm. Behålls som ’aln’ i texten och förklaras i not. | Ester 5:14; 7:9 |
+
+## Mynt
+
+| ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
+|---|---|---|---|---|---|---|
+| kikkar | כִּכָּר | 3603 | talent | approved | Viktmått för silver, omkring 30–34 kg. Behålls som ’talent’ i texten och förklaras i not. | Ester 3:9 |
