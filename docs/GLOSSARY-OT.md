@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 248.
+Antal poster: 249.
 
 ## Termer
 
@@ -270,6 +270,7 @@ Antal poster: 248.
 | amah | אַמָּה | 520 | aln | approved | Antikt längdmått, omkring 45 cm. Behålls som ’aln’ i texten och förklaras i not. | Ester 5:14; 7:9; Nehemja 3:13; Esra 6:3 |
 | efah | אֵיפָה | 374 | efa | proposed | אֵיפָה återges ’efa’ som mått för torra varor. I Ordspr 20:10 står två efa-mått för oärliga dubbla mått. | Ordspr 20:10 |
 | mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72; Esra 2:69; 8:26 |
+| pim | פִּים |  | pim | approved | Viktmått som används om slipavgiften i 1 Sam 13:21, omkring två tredjedelar av en sikel. | 1 Sam 13:21 |
 | sikel | שֶׁקֶל | 8255 | sikel | approved | Antikt viktmått för silver, omkring 11–12 gram. Behålls som sikel. | Nehemja 5:15; 10:32 |
 
 ## Mynt
