@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 308.
+Antal poster: 312.
 
 ## Termer
 
@@ -116,6 +116,7 @@ Antal poster: 308.
 | ahia | אֲחִיָּה | 281 | Ahia | approved | Namnet återges 'Ahia' enligt etablerad svensk form, i linje med 1 Kungaboken. | 1 Sam 14:3,18 |
 | ahimaas | אֲחִימָעַץ | 290 | Ahimaas | approved | Namnet återges 'Ahimaas' enligt etablerad svensk form. | 1 Sam 14:50 |
 | ahimelek | אֲחִימֶלֶךְ | 288 | Ahimelek | approved | Etablerad svensk form. Prästen i Nob. | 1 Sam 21:1–8; 22:9–20 |
+| ahimelek-hetiten | אֲחִימֶלֶךְ הַחִתִּי | 288 | hetiten Ahimelek | approved | Hetiten Ahimelek i 1 Sam 26:6 skiljs från prästen Ahimelek i Nob. | 1 Sam 26:6 |
 | ahinoam | אֲחִינֹעַם | 293 | Ahinoam | approved | Namnet återges 'Ahinoam' enligt etablerad svensk form. | 1 Sam 14:50 |
 | ahitub | אֲחִיטוּב | 285 | Ahitub | approved | Namnet återges 'Ahitub' enligt etablerad svensk form. | 1 Sam 14:3 |
 | ajalon | אַיָּלוֹן | 357 | Ajalon | approved | Ortnamnet återges 'Ajalon' enligt etablerad svensk form. | 1 Sam 14:31 |
@@ -186,6 +187,7 @@ Antal poster: 308.
 | girzi | גִּזְרִי | 1511 | girsiter | approved | Folket återges 'girsiter' (singular 'girsit'). | 1 Sam 27:8 |
 | goljat | גָּלְיָת | 1555 | Goljat | approved | Etablerad svensk form (inte 'Goliath'). Filistéen från Gat. | 1 Sam 17:4–23; 21:9; 22:10 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
+| hakila | חֲכִילָה | 2444 | Hakilahöjden | approved | גִּבְעַת הַחֲכִילָה återges 'Hakilahöjden'. | 1 Sam 23:19; 26:1,3 |
 | haman | הָמָן | 2001 | Haman | approved | Etablerad svensk form. | Ester 3–9 |
 | hammedata | הַמְּדָתָא | 4099 | Hammedata | approved | Haman kallas Hammedatas son. Formen hålls enhetlig i Ester. | Ester 3:1,10; 8:5; 9:10,24 |
 | hananeltornet | מִגְדַּל חֲנַנְאֵל | 4026,2606 | Hananeltornet | approved | Tornnamn; behålls som Hananeltornet. | Nehemja 3:1; 12:39 |
@@ -197,6 +199,7 @@ Antal poster: 308.
 | hebre | עִבְרִי | 5680 | hebré | approved | Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'. | Jona 1:9 |
 | hegai | הֵגַי / הֵגֶא | 1896 | Hegai | approved | Kungens hovman och kvinnovaktare. FSB växlade mellan Hege och Hegai; Hegai används konsekvent. | Ester 2:3,8,15 |
 | hesron | חֶצְרוֹן | 2696 | Hesron | approved | OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3). | Rut 4:18–19 |
+| hetit | חִתִּי | 2850 | hetit | approved | Folket återges 'hetit' (plural 'hetiter') enligt FSB. | 1 Mos 23:10; 2 Sam 11:3; 1 Sam 26:6 |
 | hofni | חָפְנִי | 2652 | Hofni | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
 | i-kabod | אִי־כָבוֹד | 350 | I-Kabod | approved | Namnet återges 'I-Kabod'. Det förklaras i 4:21 som 'Härligheten är borta från Israel' och anspelar på kavod, 'härlighet'. | 1 Sam 4:21 |
@@ -209,6 +212,7 @@ Antal poster: 308.
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jerubbaal | יְרֻבַּעַל | 3378 | Jerubbaal | approved | Namnet återges 'Jerubbaal'; samma person som Gideon. | 1 Sam 12:11; Dom 6–9 |
+| jeshimon | הַיְשִׁימֹן | 3452 | Jeshimon | approved | Områdesnamnet הַיְשִׁימֹן återges 'Jeshimon'. | 1 Sam 23:19,24; 26:1,3 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
 | jezreel | יִזְרְעֶאל | 3157 | Jisreel | approved | Ortnamnet återges 'Jisreel' enligt FSB. | 1 Sam 25:43; 27:3; 29:1,11; 30:5 |
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
