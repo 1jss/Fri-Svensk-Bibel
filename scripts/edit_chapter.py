@@ -23,22 +23,35 @@ Patch format (list)::
       ]
     }
 
+Verify mode compares the chapter in the working tree with a git revision
+without writing to FSB.xml::
+
+    python3 scripts/edit_chapter.py "Matt 1" --verify
+    python3 scripts/edit_chapter.py "Matt 1" --verify --diff-from HEAD~1
+    python3 scripts/edit_chapter.py "Matt 1" --verify --expect "7,8,11"
+
+``--expect`` fails with exit code 1 unless exactly those verses changed.
+
 Examples:
     python3 scripts/edit_chapter.py "Matt 1" --patch patch.json --dry-run
     python3 scripts/edit_chapter.py "Matt 1" --patch patch.json
     cat patch.json | python3 scripts/edit_chapter.py "Matt 1" --patch -
+    python3 scripts/edit_chapter.py "Matt 1" --verify --format text
 """
 
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
 
 from biblelib import (
+    FSB_PATH,
     ROOT,
     chapter_hashes,
     chapter_verse_map,
@@ -70,6 +83,7 @@ from fsb_edit import (
 
 VALIDATE_SCRIPT = ROOT / "scripts" / "validate.py"
 NOTES_SCRIPT = ROOT / "scripts" / "notes.py"
+FSB_REL = FSB_PATH.relative_to(ROOT).as_posix()
 
 
 def parse_patch(raw: Any) -> tuple[dict[int, str], str | None]:
@@ -102,6 +116,23 @@ def parse_patch(raw: Any) -> tuple[dict[int, str], str | None]:
             "patchen saknar base_fsb_sha256; läs kapitlet med chapter.py först"
         )
     return parsed, str(base_hash)
+
+
+def parse_expect(value: str) -> list[int]:
+    """Parse a comma- or space-separated list of verse numbers."""
+    parts = [part for part in re.split(r"[,\s]+", value.strip()) if part]
+    if not parts:
+        raise ValueError("--expect innehåller inga versnummer")
+    verses = []
+    for part in parts:
+        try:
+            verse = int(part)
+        except ValueError:
+            raise ValueError(f"ogiltigt versnummer i --expect: {part!r}") from None
+        if verse < 1:
+            raise ValueError(f"ogiltigt versnummer i --expect: {part!r}")
+        verses.append(verse)
+    return sorted(set(verses))
 
 
 def run_json_command(command: list[str]) -> tuple[int, dict | None, str]:
@@ -341,6 +372,223 @@ def render_diff(data: dict, max_verses: int = 6) -> str:
     return "\n".join(lines)
 
 
+def _verse_number_list(verses: list[int]) -> str:
+    return ", ".join(str(verse) for verse in verses) or "–"
+
+
+def render_verify_text(data: dict) -> str:
+    lines = [
+        f"{data['reference']} (jämfört med {data['revision']})",
+        f"Ändrade verser: {len(data['changed'])} "
+        f"({_verse_number_list(data['changed'])})",
+    ]
+    for item in data["diff"]:
+        lines.append("")
+        lines.append(f"{item['verse']}: -{item['old']}")
+        lines.append(f"{item['verse']}: +{item['new']}")
+    return "\n".join(lines)
+
+
+def render_verify_summary(data: dict) -> str:
+    return "\n".join(
+        [
+            f"{data['reference']} (jämfört med {data['revision']})",
+            f"Ändrade verser: {len(data['changed'])} "
+            f"({_verse_number_list(data['changed'])})",
+            f"Oförändrade verser: {len(data['unchanged'])}",
+        ]
+    )
+
+
+def emit_verify(data: dict, args: argparse.Namespace) -> None:
+    if args.quiet:
+        return
+    if args.summary:
+        print(render_verify_summary(data))
+    elif args.format == "text":
+        print(render_verify_text(data))
+    else:
+        print_json(success("edit_chapter", data), pretty=args.pretty)
+
+
+def _chapter_map_from_verses(
+    verses: dict[tuple[int, int, int], str], book_number: int, chapter: int
+) -> dict[int, str]:
+    return {
+        verse: text
+        for (book, chapter_number, verse), text in verses.items()
+        if book == book_number and chapter_number == chapter
+    }
+
+
+def read_revision_text(
+    revision: str,
+) -> tuple[str | None, str | None, str | None]:
+    """Return FSB.xml at a git revision, or an error type and message."""
+    try:
+        check = subprocess.run(
+            [
+                "git",
+                "-C",
+                str(ROOT),
+                "rev-parse",
+                "--verify",
+                "--quiet",
+                f"{revision}^{{commit}}",
+            ],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+    except FileNotFoundError:
+        return None, "git_unavailable", "git finns inte; --verify kräver git"
+    if check.returncode != 0:
+        return (
+            None,
+            "revision_not_found",
+            f"git-revisionen {revision!r} finns inte",
+        )
+    try:
+        completed = subprocess.run(
+            ["git", "-C", str(ROOT), "show", f"{revision}:{FSB_REL}"],
+            capture_output=True,
+            check=False,
+        )
+    except FileNotFoundError:
+        return None, "git_unavailable", "git finns inte; --verify kräver git"
+    if completed.returncode != 0:
+        detail = completed.stderr.decode("utf-8", errors="replace").strip()
+        return (
+            None,
+            "revision_unreadable",
+            f"kunde inte läsa {FSB_REL} från revisionen {revision!r}: "
+            f"{detail or f'git avslutades med kod {completed.returncode}'}",
+        )
+    return completed.stdout.decode("utf-8-sig"), None, None
+
+
+def verify_chapter(
+    args: argparse.Namespace,
+    book,
+    chapter: int,
+    expect: list[int] | None,
+) -> int:
+    revision = args.diff_from or "HEAD"
+
+    revision_text, error_type, error = read_revision_text(revision)
+    if error is not None:
+        return emit_failure(
+            "edit_chapter", error_type or "revision_error", error or ""
+        )
+
+    try:
+        revision_verses = full_verse_map(revision_text or "")
+    except (ET.ParseError, ValueError) as exc:
+        return emit_failure(
+            "edit_chapter",
+            "revision_unreadable",
+            f"kunde inte tolka {FSB_REL} från revisionen {revision!r}: {exc}",
+            {"revision": revision},
+        )
+
+    try:
+        current_text = read_fsb_text()
+        current_verses = full_verse_map(current_text)
+    except (OSError, ET.ParseError, ValueError) as exc:
+        return emit_failure(
+            "edit_chapter",
+            "fsb_unreadable",
+            f"kunde inte läsa {FSB_REL}: {exc}",
+            {"file": FSB_REL},
+        )
+
+    old_map = _chapter_map_from_verses(revision_verses, book.number, chapter)
+    if not old_map:
+        available = sorted(
+            {
+                chapter_number
+                for (book_number, chapter_number, _), _text in revision_verses.items()
+                if book_number == book.number
+            }
+        )
+        return emit_failure(
+            "edit_chapter",
+            "chapter_not_found_in_revision",
+            f"{book.swedish_name} {chapter} finns inte i revisionen {revision!r}",
+            {"revision": revision, "available_chapters": available},
+        )
+
+    new_map = _chapter_map_from_verses(current_verses, book.number, chapter)
+    if not new_map:
+        available = sorted(book.chapters)
+        return emit_failure(
+            "edit_chapter",
+            "chapter_not_found",
+            f"{book.swedish_name} {chapter} finns inte i {FSB_REL}",
+            {"file": FSB_REL, "available_chapters": available},
+        )
+
+    diff: list[dict[str, Any]] = []
+    changed: list[int] = []
+    unchanged: list[int] = []
+    for verse in sorted(set(old_map) | set(new_map)):
+        old_text = old_map.get(verse)
+        new_text = new_map.get(verse)
+        if old_text is not None and old_text == new_text:
+            unchanged.append(verse)
+        else:
+            changed.append(verse)
+            diff.append(
+                {
+                    "verse": verse,
+                    "old": old_text if old_text is not None else "",
+                    "new": new_text if new_text is not None else "",
+                }
+            )
+
+    data: dict[str, Any] = {
+        "book": {
+            "number": book.number,
+            "swedish_name": book.swedish_name,
+        },
+        "chapter": chapter,
+        "reference": f"{book.swedish_name} {chapter}",
+        "revision": revision,
+        "changed": changed,
+        "unchanged": unchanged,
+        "verse_count": len(set(old_map) | set(new_map)),
+        "diff": diff,
+    }
+    if expect is not None:
+        data["expect"] = expect
+        data["expect_ok"] = expect == changed
+
+    if expect is not None and expect != changed:
+        missing = sorted(set(expect) - set(changed))
+        unexpected = sorted(set(changed) - set(expect))
+        return emit_failure(
+            "edit_chapter",
+            "expect_mismatch",
+            (
+                "ändrade verser matchar inte --expect: "
+                f"förväntade {len(expect)} ({_verse_number_list(expect)}), "
+                f"fick {len(changed)} ({_verse_number_list(changed)})"
+            ),
+            {
+                "revision": revision,
+                "expect": expect,
+                "expect_ok": False,
+                "changed": changed,
+                "missing": missing,
+                "unexpected": unexpected,
+                "diff": diff,
+            },
+        )
+
+    emit_verify(data, args)
+    return 0
+
+
 def emit_success(data: dict, args: argparse.Namespace) -> None:
     if args.quiet:
         return
@@ -390,7 +638,8 @@ def main() -> int:
         description="Tillämpa en JSON-patch på en FSB-verssamling.",
         epilog=(
             "JSON är standard. Använd --dry-run för att granska utan att skriva, "
-            "--summary för kompakt text och --quiet för att tysta lyckad utdata. "
+            "--verify för att jämföra med en git-revision, --summary för kompakt "
+            "text och --quiet för att tysta lyckad utdata. "
             "Exempel: python3 scripts/edit_chapter.py 'Matt 1' --patch patch.json"
         ),
     )
@@ -398,8 +647,25 @@ def main() -> int:
     parser.add_argument("chapter", nargs="?", type=int)
     parser.add_argument(
         "--patch",
-        required=True,
-        help="JSON-fil med ändringar, eller - för stdin",
+        help="JSON-fil med ändringar, eller - för stdin (krävs utan --verify)",
+    )
+    parser.add_argument(
+        "--verify",
+        action="store_true",
+        help="jämför kapitlet i arbetskatalogen med en git-revision, utan att skriva",
+    )
+    parser.add_argument(
+        "--diff-from",
+        metavar="REV",
+        help="revision att jämföra med i --verify-läget (standard: HEAD)",
+    )
+    parser.add_argument(
+        "--expect",
+        metavar="VERSER",
+        help=(
+            "kommaseparerade versnummer som förväntas vara ändrade i "
+            "--verify-läget; avvikelse ger exitkod 1"
+        ),
     )
     parser.add_argument(
         "--dry-run",
@@ -422,6 +688,24 @@ def main() -> int:
     add_output_options(parser)
     args = parser.parse_args()
 
+    if args.verify:
+        if args.patch is not None:
+            parser.error("--patch kan inte kombineras med --verify")
+    else:
+        if args.patch is None:
+            parser.error("--patch krävs om inte --verify används")
+        if args.diff_from is not None:
+            parser.error("--diff-from kräver --verify")
+        if args.expect is not None:
+            parser.error("--expect kräver --verify")
+
+    expect: list[int] | None = None
+    if args.expect is not None:
+        try:
+            expect = parse_expect(args.expect)
+        except ValueError as exc:
+            parser.error(str(exc))
+
     try:
         if args.chapter is None:
             book_raw, chapter = split_reference(args.reference)
@@ -429,8 +713,8 @@ def main() -> int:
             book_raw, chapter = args.reference, args.chapter
         dataset = load_dataset()
         book = resolve_book(dataset, book_raw)
-        notes_rows = load_notes()
-    except (ValueError, OSError) as exc:
+        notes_rows = [] if args.verify else load_notes()
+    except (ValueError, OSError, ET.ParseError) as exc:
         return emit_failure("edit_chapter", "data_error", str(exc))
 
     if chapter not in book.chapters:
@@ -440,6 +724,9 @@ def main() -> int:
             f"{book.swedish_name} har inget kapitel {chapter}",
             {"available_chapters": sorted(book.chapters)},
         )
+
+    if args.verify:
+        return verify_chapter(args, book, chapter, expect)
 
     try:
         raw_patch = read_json_input(args.patch)
