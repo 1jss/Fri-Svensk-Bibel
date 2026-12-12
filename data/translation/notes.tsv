@@ -444,3 +444,6 @@ n09-009-008-01	9	9	8	measure	en fjärdedels sikel silver	En sikel var ett viktm�
 n09-013-001-01	9	13	1	comment	ett år gammal	Den hebreiska texten är svår och sannolikt skadad här. Ordagrant står det 'Saul var ett år när han blev kung', men ett sådant ålderstal är orimligt och har troligen fallit bort ur texten. Även regeringslängden två år är osäker.	UXLC 2.6		proposed
 n09-013-005-01	9	13	5	variant	trettio tusen vagnar	Den masoretiska texten har trettio tusen vagnar. Septuaginta och några andra vittnen har tre tusen. Översättningen följer UXLC.	UXLC 2.6; Septuaginta	שְׁלֹשִׁים אֶלֶף רֶכֶב (30 000 vagnar)	proposed
 n09-013-021-01	9	13	21	measure	en pim	En pim var ett viktmått på omkring 7,6 gram, ungefär två tredjedelar av en sikel.	UXLC 2.6; historiska mått		proposed
+n09-017-004-01	9	17	4	measure	sex alnar och en span	En aln var ett antikt längdmått på omkring 45 cm och en span ungefär 22 cm. Sex alnar och en span motsvarar alltså omkring 2,9 meter.	UXLC 2.6; BDB		proposed
+n09-017-005-01	9	17	5	measure	5 000 siklar	En sikel var ett viktmått på omkring 11,4 gram. 5 000 siklar motsvarar alltså omkring 57 kilo.	UXLC 2.6; BDB		proposed
+n09-017-018-01	9	17	18	comment	ett tecken	Grundtexten har עֲרֻבָּתָם, 'deras pant' eller 'deras tecken'. Troligen avses ett tecken från bröderna som bevis på att de mår bra.	UXLC 2.6; BDB		proposed
