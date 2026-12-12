@@ -16,11 +16,44 @@ Examples:
     python3 scripts/wordstats.py report --scope nt --format text
     python3 scripts/wordstats.py chapters --format text
     python3 scripts/wordstats.py chapters --book "Matteus" --all --format text
+    python3 scripts/wordstats.py chapters --book "Esra" --scope ot --all --changed-only --format text
     python3 scripts/wordstats.py chapter "Matt 5" --format text
     python3 scripts/wordstats.py chapter "Matt 5" --changes-only --format text
+    python3 scripts/wordstats.py chapter "Esra 1" --sort delta --all-words --format text
+    python3 scripts/wordstats.py chapter "Esra 1" --max-frequency 5 --format text
     python3 scripts/wordstats.py watch --format text
     python3 scripts/wordstats.py compare --limit 30 --format text
     python3 scripts/wordstats.py compare --scope nt --min-delta 5 --format text
+    python3 scripts/wordstats.py compare --baseline-rev HEAD~1 --format text
+    python3 scripts/wordstats.py report --baseline-file /tmp/FSB.xml --format text
+    python3 scripts/wordstats.py chapter "Matt 5" --format json --pretty
+
+``chapter --changes-only`` visar alla ändrade ord som standard. Utan
+``--changes-only`` visas högst 40 ord. Ett uttryckligt ``--limit`` gäller i
+båda fallen (``--limit 0`` betyder alla).
+
+JSON-schema för ``chapter`` (övriga kommandon har motsvarande fält):
+    data.book                  objekt: number, swedish_name
+    data.chapter               int
+    data.scope, data.scope_label
+    data.baseline              revision, path, label, commit_date, description
+    data.chapter_profile       tokens, unique_words, hapax (aktuellt kapitel)
+    data.baseline_chapter_profile  samma fält för baslinjens kapitel
+    data.corpus                tokens, unique_words för hela scopet
+    data.summary.shown         antal ord i data.words
+    data.summary.matching      antal ord som matchar filtren före --limit
+    data.summary.new_words     antal nya ord bland de ord som filtren
+                               släpper igenom
+    data.summary.removed_words antal borttagna ord bland de ord som filtren
+                               släpper igenom
+    data.summary.filters       content_only, changes_only, max_frequency,
+                               sort, limit (0 = alla)
+    data.words                 lista: word, chapter_count, corpus_count,
+                               corpus_rank, percentile, baseline_chapter_count,
+                               baseline_corpus_count, delta, status, stopword
+    data.removed               lista: word, baseline_chapter_count,
+                               baseline_corpus_count, current_corpus_count
+    data.removed_truncated     true om data.removed kapats av --limit
 
 The tool only reports. It never changes the biblical text.
 """
@@ -609,11 +642,14 @@ def build_chapter(
             continue
         if not include_all_words and word in STOPWORDS:
             continue
+        baseline_corpus_count = baseline_counts.get(word, 0)
+        if max_frequency is not None and baseline_corpus_count > max_frequency:
+            continue
         removed.append(
             {
                 "word": word,
                 "baseline_chapter_count": count,
-                "baseline_corpus_count": baseline_counts.get(word, 0),
+                "baseline_corpus_count": baseline_corpus_count,
                 "current_corpus_count": current_counts.get(word, 0),
             }
         )
@@ -653,6 +689,7 @@ def build_chapter(
                 "changes_only": changes_only,
                 "max_frequency": max_frequency,
                 "sort": sort_mode,
+                "limit": limit,
             },
         },
         "words": selected_items,
@@ -827,12 +864,19 @@ def render_chapter(data: dict) -> str:
     filters = summary["filters"]
     shown = summary["shown"]
     matching = summary["matching"]
-    lines.append(
-        f"  Visar {format_int(shown)} av {format_int(matching)} ord"
-        + (" (ändrade sedan baslinjen)" if filters["changes_only"] else "")
+    qualifiers = (
+        (" (ändrade sedan baslinjen)" if filters["changes_only"] else "")
         + ("" if filters["content_only"] else " (inklusive funktionsord)")
-        + "."
     )
+    if matching == 0:
+        lines.append("  Inga ord matchar filtren.")
+    elif shown == matching:
+        lines.append(f"  Visar alla {format_int(matching)} ord{qualifiers}.")
+    else:
+        lines.append(
+            f"  Visar {format_int(shown)} av {format_int(matching)} ord"
+            f"{qualifiers}. Använd --limit 0 för att visa alla."
+        )
     if filters["max_frequency"] is not None:
         lines.append(
             f"  Endast ord som förekommer högst {filters['max_frequency']} "
@@ -1117,12 +1161,18 @@ def render_watch(data: dict) -> str:
 def add_baseline_options(parser: argparse.ArgumentParser) -> None:
     parser.add_argument(
         "--baseline-rev",
-        help="git-revision att använda i stället för data/translation/baseline.json",
+        help=(
+            "git-revision att använda i stället för baslinjefilen "
+            "(t.ex. HEAD~1)"
+        ),
     )
     parser.add_argument(
         "--baseline-file",
         type=Path,
-        help="läs baslinjen från en XML-fil i stället för git",
+        help=(
+            "läs baslinjen från en XML-fil i stället för git; har företräde "
+            "framför --baseline-rev"
+        ),
     )
 
 
@@ -1144,10 +1194,49 @@ def main() -> int:
     parser = JsonArgumentParser(
         tool="wordstats",
         description="Ordstatistik och jämförelse mot FSB-baslinjen.",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=(
-            "Baslinjerna är FSB.xml före NT-revisionen respektive GT-arbetets "
-            "början. Revisionerna anges i data/translation/baseline.json och "
-            "data/translation/baseline-ot.json."
+            "Baslinjerna är FSB.xml före NT-revisionen respektive GT-arbetets\n"
+            "början. Revisionerna anges i data/translation/baseline.json och\n"
+            "data/translation/baseline-ot.json.\n"
+            "\n"
+            "--baseline-rev läser en annan git-revision, t.ex.\n"
+            "    --baseline-rev HEAD~1\n"
+            "--baseline-file läser en sparad XML-fil i stället för git och har\n"
+            "företräde framför --baseline-rev, t.ex.\n"
+            "    --baseline-file /tmp/FSB.xml\n"
+            "--pretty gör JSON-utdata läsbar (endast tillsammans med\n"
+            "standardformatet json):\n"
+            "    python3 scripts/wordstats.py chapter \"Matt 5\" --pretty\n"
+            "\n"
+            "JSON-schema för chapter (data-fältet i svaret):\n"
+            "    words                    lista med word, chapter_count,\n"
+            "                             corpus_count, corpus_rank, percentile,\n"
+            "                             baseline_chapter_count,\n"
+            "                             baseline_corpus_count, delta, status,\n"
+            "                             stopword. status: ny, ändrad eller\n"
+            "                             oförändrad.\n"
+            "    removed                  lista med word,\n"
+            "                             baseline_chapter_count,\n"
+            "                             baseline_corpus_count,\n"
+            "                             current_corpus_count.\n"
+            "    removed_truncated        true om removed kapats av --limit.\n"
+            "    summary.shown            antal ord i words.\n"
+            "    summary.matching         antal matchande ord före --limit.\n"
+            "    summary.new_words        nya ord bland de filtrerade orden.\n"
+            "    summary.removed_words    borttagna ord bland de filtrerade\n"
+            "                             orden.\n"
+            "    summary.filters          content_only, changes_only,\n"
+            "                             max_frequency, sort, limit (0 = alla).\n"
+            "    chapter_profile          tokens, unique_words, hapax.\n"
+            "    baseline_chapter_profile samma fält för baslinjen.\n"
+            "    corpus                   tokens, unique_words för hela scopet.\n"
+            "    baseline                 revision, path, label, commit_date,\n"
+            "                             description.\n"
+            "\n"
+            "chapter --changes-only visar alla ändrade ord som standard.\n"
+            "Utan --changes-only visas högst 40 ord. Ett uttryckligt --limit\n"
+            "gäller i båda fallen (--limit 0 = alla)."
         ),
     )
     subparsers = parser.add_subparsers(dest="command")
@@ -1171,7 +1260,11 @@ def main() -> int:
         "--min-delta",
         type=int,
         default=1,
-        help="minsta ändring för ändrade ord (standard: 1)",
+        help=(
+            "minsta ändring för att ett ord som finns i både nuvarande text "
+            "och baslinje ska listas som ändrat (standard: 1); nya och "
+            "borttagna ord påverkas inte"
+        ),
     )
     add_output_options(compare_parser)
 
@@ -1194,14 +1287,34 @@ def main() -> int:
     add_output_options(watch_parser)
 
     chapter_parser = subparsers.add_parser(
-        "chapter", help="ordstatistik för ett kapitel"
+        "chapter",
+        help="ordstatistik för ett kapitel",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=(
+            "JSON (data-fältet): words, removed, removed_truncated,\n"
+            "summary.shown/matching/new_words/removed_words/filters,\n"
+            "chapter_profile, baseline_chapter_profile, corpus, baseline.\n"
+            "Se python3 scripts/wordstats.py --help för fältdetaljer.\n"
+            "\n"
+            "Exempel:\n"
+            "    chapter \"Matt 5\" --changes-only --format text\n"
+            "    chapter \"Esra 1\" --scope ot --sort delta --all-words\n"
+            "    chapter \"Esra 1\" --max-frequency 5 --format text\n"
+            "    chapter \"Matt 5\" --format json --pretty"
+        ),
     )
     chapter_parser.add_argument("reference", help="t.ex. 'Matt 5'")
     chapter_parser.add_argument("chapter", nargs="?", type=int)
     add_baseline_options(chapter_parser)
     add_scope_option(chapter_parser)
     chapter_parser.add_argument(
-        "--limit", type=int, default=40, help="max antal ord (0 = alla)"
+        "--limit",
+        type=int,
+        default=None,
+        help=(
+            "max antal ord (0 = alla). Standard: 40, men alla ord när "
+            "--changes-only används. Ett uttryckligt värde gäller alltid"
+        ),
     )
     chapter_parser.add_argument(
         "--all-words",
@@ -1211,20 +1324,30 @@ def main() -> int:
     chapter_parser.add_argument(
         "--changes-only",
         action="store_true",
-        help="visa bara ord vars antal ändrats sedan baslinjen",
+        help=(
+            "visa bara ord vars antal ändrats sedan baslinjen; visar alla "
+            "sådana ord om --limit inte anges"
+        ),
     )
     chapter_parser.add_argument(
         "--sort",
         choices=("rare", "frequent", "chapter", "word", "delta"),
         default="rare",
-        help="sortering (standard: ovanligast först)",
+        help=(
+            "sortering: rare (ovanligast först, standard), frequent "
+            "(vanligast), chapter (flest i kapitlet), word (alfabetiskt) "
+            "eller delta (störst ändring först)"
+        ),
     )
     chapter_parser.add_argument(
         "--max-frequency",
         type=int,
         default=None,
         metavar="N",
-        help="visa bara ord som förekommer högst N gånger i hela texten",
+        help=(
+            "visa bara ord som förekommer högst N gånger i hela texten; för "
+            "borttagna ord räknas baslinjen (t.ex. 5 för sällsynta ord)"
+        ),
     )
     add_output_options(chapter_parser)
 
@@ -1267,6 +1390,11 @@ def main() -> int:
         args.scope = "all"
         args.format = "json"
         args.pretty = False
+
+    # ``chapter`` visar alla ändrade ord som standard, men högst 40 ord i den
+    # vanliga vyn. Ett uttryckligt --limit vinner i båda fallen.
+    if args.command == "chapter" and args.limit is None:
+        args.limit = 0 if args.changes_only else 40
 
     if getattr(args, "limit", 0) is not None and getattr(args, "limit", 0) < 0:
         return emit_failure(
