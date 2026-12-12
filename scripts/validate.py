@@ -28,6 +28,10 @@ is filtered to that chapter. Double-quote warnings are reported at the chapter
 where an unclosed quotation starts, and may span chapter boundaries. Single
 quotes are checked per chapter.
 
+With ``--summary`` only the summary is printed: a compact text line (plus the
+baseline counts when ``--baseline`` is used), or a JSON object containing only
+``ok``, ``tool`` and ``data.summary``. The exit status is unchanged.
+
 Errors make the script exit with status 1. Warnings do not, unless ``--strict``
 is used.
 """
@@ -712,6 +716,30 @@ def print_baseline(report: dict, reference: str | None = None) -> None:
                 print(f"    ... and {len(messages) - 10} more")
 
 
+def print_summary(
+    summary: dict,
+    reference: str | None = None,
+    baseline: dict | None = None,
+    leading_blank: bool = False,
+) -> None:
+    """Print the compact summary, optionally with baseline counts."""
+    suffix = f" ({reference})" if reference else ""
+    if leading_blank:
+        print()
+    print(
+        f"Summary{suffix}: {summary['errors']} error(s), "
+        f"{summary['warnings']} warning(s)"
+    )
+    if baseline is not None:
+        print(
+            f"Baseline{suffix}: "
+            f"{summary['new_errors']} new error(s), "
+            f"{summary['new_warnings']} new warning(s), "
+            f"{summary['fixed_errors']} fixed error(s), "
+            f"{summary['fixed_warnings']} fixed warning(s)"
+        )
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -727,12 +755,20 @@ def main() -> int:
     parser.add_argument(
         "--pretty",
         action="store_true",
-        help="indent JSON output",
+        help="indent JSON output (effective with --json)",
     )
     parser.add_argument(
         "--details",
         action="store_true",
         help="include full warning/error lists and quote details in JSON output",
+    )
+    parser.add_argument(
+        "--summary",
+        action="store_true",
+        help=(
+            "visa bara en kompakt sammanfattning: en textrad, eller enbart "
+            "data.summary med --json (--details ignoreras)"
+        ),
     )
     parser.add_argument(
         "--include-1917",
@@ -839,35 +875,44 @@ def main() -> int:
     else:
         failed = bool(errors or (args.strict and warnings))
 
+    summary = {
+        "errors": errors,
+        "warnings": warnings,
+        "strict": bool(args.strict),
+    }
+    if reference is not None:
+        summary["reference"] = reference
+    if baseline_data is not None:
+        summary["new_errors"] = baseline_data["errors"]["new_count"]
+        summary["fixed_errors"] = baseline_data["errors"]["fixed_count"]
+        summary["new_warnings"] = baseline_data["warnings"]["new_count"]
+        summary["fixed_warnings"] = baseline_data["warnings"]["fixed_count"]
+
     if args.json:
-        summary = {
-            "errors": errors,
-            "warnings": warnings,
-            "strict": bool(args.strict),
-        }
-        if reference is not None:
-            summary["reference"] = reference
-        data = {
-            "fsb": result_payload(
-                fsb, details=args.details, reference=reference
-            ),
-        }
-        if ref is not None:
-            data["ref"] = result_payload(
-                ref, details=args.details, reference=reference
-            )
-        if baseline_data is not None:
-            summary["new_errors"] = baseline_data["errors"]["new_count"]
-            summary["fixed_errors"] = baseline_data["errors"]["fixed_count"]
-            summary["new_warnings"] = baseline_data["warnings"]["new_count"]
-            summary["fixed_warnings"] = baseline_data["warnings"]["fixed_count"]
-            data["baseline"] = baseline_data
-        data["summary"] = summary
-        payload = {
-            "ok": not failed,
-            "tool": "validate",
-            "data": data,
-        }
+        if args.summary:
+            payload = {
+                "ok": not failed,
+                "tool": "validate",
+                "data": {"summary": summary},
+            }
+        else:
+            data = {
+                "fsb": result_payload(
+                    fsb, details=args.details, reference=reference
+                ),
+            }
+            if ref is not None:
+                data["ref"] = result_payload(
+                    ref, details=args.details, reference=reference
+                )
+            if baseline_data is not None:
+                data["baseline"] = baseline_data
+            data["summary"] = summary
+            payload = {
+                "ok": not failed,
+                "tool": "validate",
+                "data": data,
+            }
         if args.pretty:
             print(json.dumps(payload, ensure_ascii=False, indent=2))
         else:
@@ -880,6 +925,10 @@ def main() -> int:
             )
         return 1 if failed else 0
 
+    if args.summary:
+        print_summary(summary, reference=reference, baseline=baseline_data)
+        return 1 if failed else 0
+
     show_current_warnings = baseline_data is None
     print_result(fsb, reference=reference, show_warnings=show_current_warnings)
     if ref is not None:
@@ -887,18 +936,9 @@ def main() -> int:
     if baseline_data is not None:
         print_baseline(baseline_data, reference=reference)
 
-    summary_suffix = f" ({reference})" if reference else ""
-    print(
-        f"\nSummary{summary_suffix}: {errors} error(s), {warnings} warning(s)"
+    print_summary(
+        summary, reference=reference, baseline=baseline_data, leading_blank=True
     )
-    if baseline_data is not None:
-        print(
-            f"Baseline{summary_suffix}: "
-            f"{baseline_data['errors']['new_count']} new error(s), "
-            f"{baseline_data['warnings']['new_count']} new warning(s), "
-            f"{baseline_data['errors']['fixed_count']} fixed error(s), "
-            f"{baseline_data['warnings']['fixed_count']} fixed warning(s)"
-        )
     if failed:
         return 1
     return 0
