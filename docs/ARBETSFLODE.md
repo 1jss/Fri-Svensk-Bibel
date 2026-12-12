@@ -26,6 +26,38 @@ python3 scripts/chapter.py "Lukas 2" --xml
 `--xml` skriver ut rätt `<CHAPTER>`-block utan att formatera om det. Öppna
 inte `data/bibles/FSB.xml` direkt och ändra den aldrig för hand.
 
+Behöver du bara den svenska texten, utan grundtext:
+
+```sh
+python3 scripts/chapter.py "Esra 1" --fsb-only --format text
+python3 scripts/chapter.py "Matt 1" --fsb-only --verses 1-3
+```
+
+`--fsb-only` skriver `vers: text` utan kapitelrubrik och utan HB/GR-rader.
+I JSON blir `data.verses` en lista med `{"verse": …, "text": …}`. Flaggan kan
+kombineras med `--verses` och `--format`, men inte med `--xml`, `--morph`,
+`--words` eller `--hebrew`.
+
+### Söka i texten
+
+Använd `search.py` i stället för att öppna `data/bibles/FSB.xml` med `grep`,
+`rg` eller `git show`:
+
+```sh
+python3 scripts/search.py "Kores" --scope ot --format text
+python3 scripts/search.py "tempelslav" --book Esra --format text
+python3 scripts/search.py "Artasasta" --scope ot --count --format text
+python3 scripts/search.py "Artasast(a|as)" --regex --scope ot --format text
+```
+
+Sökningen är skiftlägesokänslig och literal som standard. `--regex` tolkar
+frågan som ett reguljärt uttryck, `--case-sensitive` skiljer på skiftläge och
+`--whole-word` matchar bara hela ord. `--scope` väljer GT eller NT, `--book`
+begränsar till en bok och `--chapter` till ett kapitel (kräver `--book`).
+`--limit 0` visar alla träffar och `--count` skriver bara antalet. Textutdata
+är `Bok kapitel:vers<TAB>text` följt av antalet träffar; JSON är standard för
+maskinell användning. Verktyget söker bara i FSB-texten, inte i grundtexten.
+
 ### Läsa GT med hebreisk grundtext
 
 Gamla testamentet läses mot UXLC (Leningradcodex):
@@ -158,11 +190,17 @@ Som standard visas högst 40 ord. Använd `--limit 0` för att visa alla ord i
 listan och `--all-words` för att även ta med vanliga funktionsord.
 
 Kör samma vy med `--changes-only` efter ändringarna. Då syns vilka ord som
-faktiskt försvann och tillkom i kapitlet:
+faktiskt försvann och tillkom i kapitlet. `--changes-only` visar alla ändrade
+ord som standard, utan 40-ordstaket; ett uttryckligt `--limit N` gäller ändå:
 
 ```sh
 python3 scripts/wordstats.py chapter "Matt 5" --changes-only --format text
+python3 scripts/wordstats.py chapter "Matt 5" --changes-only --limit 10 --format text
 ```
+
+Använd `--sort delta` för att sätta störst ändring först, `--sort frequent`
+för vanligast ord, eller `--max-frequency 5` för att bara se ord som
+förekommer högst fem gånger i texten. För borttagna ord räknas baslinjen.
 
 Hela bibeln, Nya testamentet eller Gamla testamentet:
 
@@ -195,7 +233,17 @@ automatiska byten: nya ord kan vara korrekta facktermer, namn eller
 översättningsval och ska inte bytas bara för att de är ovanliga.
 
 Använd `--baseline-rev` eller `--baseline-file` om du tillfälligt vill jämföra
-mot en annan revision eller en sparad XML-fil.
+mot en annan revision eller en sparad XML-fil. `--baseline-file` har företräde
+framför `--baseline-rev`. Använd `--pretty` för läsbar JSON:
+
+```sh
+python3 scripts/wordstats.py chapter "Matt 5" --format json --pretty
+```
+
+JSON-svaret för `chapter` har fälten `words`, `removed`, `removed_truncated`,
+`summary.shown/matching/new_words/removed_words/filters`, `chapter_profile`,
+`baseline_chapter_profile`, `corpus` och `baseline`. Kör
+`python3 scripts/wordstats.py chapter --help` för fältbeskrivning.
 
 ## 3. Ordlistor
 
@@ -231,6 +279,14 @@ eller beslut:
 ```sh
 python3 scripts/glossary.py list --scope nt --search "förvaltare"
 python3 scripts/glossary.py list --scope all --search "förbund"
+```
+
+`chapter --all` visar även poster som inte matchar kapitlet. `list --status`
+filtrerar på `approved`, `proposed` eller `deprecated`:
+
+```sh
+python3 scripts/glossary.py chapter "Esra 1" --all --format text
+python3 scripts/glossary.py list --scope ot --status approved --search "Kores"
 ```
 
 Lägg bara till termer, namn, mått och mynt som behöver ett beslut, inte vanliga
@@ -279,7 +335,12 @@ Skriv utkastet i `draft.json`:
 
 `--input` tar även TSV med `versnummer<TAB>text`. Rubrikrad är valfri, och
 rader som börjar med `#` samt tomma rader ignoreras. Formatet detekteras
-automatiskt mellan JSON och TSV, och `--input-format` kan ange det explicit.
+automatiskt mellan JSON och TSV, och `--input-format` kan ange det explicit:
+
+```sh
+python3 scripts/make_patch.py "Lukas 2" --input draft.tsv \
+  --input-format tsv --output patch.json
+```
 
 Bygg en patch mot kapitlets nuvarande FSB-text:
 
@@ -302,6 +363,21 @@ python3 scripts/edit_chapter.py "Lukas 2" --patch patch.json
 hash, XML, att bara kapitlet ändras, notankare och validering. Det återställer
 FSB.xml om något misslyckas.
 
+Verifiera vilka verser som skiljer sig från en git-revision utan att skriva
+något till FSB.xml:
+
+```sh
+python3 scripts/edit_chapter.py "Lukas 2" --verify --format text
+python3 scripts/edit_chapter.py "Lukas 2" --verify --diff-from HEAD~1
+python3 scripts/edit_chapter.py "Lukas 2" --verify --expect "7,8,11"
+```
+
+`--verify` jämför med `HEAD` som standard. `--diff-from REV` väljer en annan
+revision. `--expect` tar en kommaseparerad lista med versnummer och ger exitkod
+1 om mängden ändrade verser inte är exakt den angivna. `--summary` ger kompakt
+text, `--quiet` tystar lyckad utdata och `--format json --pretty` ger
+maskinläsbar utdata.
+
 ## 5. Kontrollera
 
 Kapitelfiltrerad validering:
@@ -309,6 +385,20 @@ Kapitelfiltrerad validering:
 ```sh
 python3 scripts/validate.py --json --details --chapter "Lukas 2"
 ```
+
+För en snabb sammanfattning utan alla fel- och varningslistor:
+
+```sh
+python3 scripts/validate.py --summary
+python3 scripts/validate.py --summary --baseline
+python3 scripts/validate.py --summary --chapter "Lukas 2"
+```
+
+`--summary` skriver bara `Summary: …` (och `Baseline: …` med `--baseline`).
+Med `--json` returneras enbart `ok`, `tool` och `data.summary`, vilket gör det
+enkelt att läsa `new_errors`/`new_warnings`/`fixed_warnings` utan att parsa
+hela rapporten. `--pretty` fungerar med `--json`. `--strict` och `--chapter`
+fungerar som vanligt och exitkoden är oförändrad.
 
 Citatbalans rapporteras per kapitel med vers. Dubbla citattecken kontrolleras
 över hela boken, så att ett tal kan sträcka sig över både vers- och
@@ -378,8 +468,11 @@ python3 scripts/track.py show "Lukas 2"
 python3 scripts/track.py show "Gen 1"
 python3 scripts/track.py set "Lukas 2" in_progress
 python3 scripts/track.py set "Gen 1" in_progress
+python3 scripts/track.py set "Lukas 2" in_progress --note "Språkliga val: ..."
 python3 scripts/track.py set "Lukas 2" self_checked
 ```
+
+`--note` sparar en kort anteckning tillsammans med statusen.
 
 Utan `--scope` visar `status` hela bibeln. Självkontrollerade GT-kapitel
 haschas mot UXLC i stället för Nestle 1904. Hashen använder den mappade
@@ -416,10 +509,13 @@ varnar om det saknas. För `culture`, `comment`, `omitted` och `other` får
 
 ```sh
 python3 scripts/notes.py list --book "Lukasevangeliet" --chapter 2
+python3 scripts/notes.py list --type comment --status approved
 python3 scripts/notes.py add "Luk 2:14" --type comment --text "..." \
   --source "Nestle 1904"
 python3 scripts/notes.py edit n42-002-014-01 --status approved
 ```
+
+`list` kan filtreras med `--type` och `--status`.
 
 `add` och `edit` uppdaterar `notes.xml` automatiskt. `export` behövs bara om
 TSV-filen har redigerats för hand. Nya noter är `proposed` tills de granskats.

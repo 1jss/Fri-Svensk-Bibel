@@ -19,9 +19,11 @@ Läs ett kapitel och kontrollera projektet:
 ```sh
 python3 scripts/chapter.py "Matt 1"
 python3 scripts/chapter.py "Gen 1" --words
+python3 scripts/chapter.py "Esra 1" --fsb-only --format text
+python3 scripts/search.py "Kores" --scope ot --format text
 python3 scripts/wordstats.py chapter "Matt 1" --format text
 python3 scripts/wordstats.py chapter "Gen 1" --format text
-python3 scripts/validate.py --json
+python3 scripts/validate.py --summary --baseline
 ```
 
 Arbeta kapitel för kapitel. Fullständig genomgång av läsning, patch,
