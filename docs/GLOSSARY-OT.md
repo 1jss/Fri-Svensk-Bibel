@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 224.
+Antal poster: 226.
 
 ## Termer
 
@@ -70,6 +70,7 @@ Antal poster: 224.
 | saris | סָרִיס | 5631 | hovman | approved | סָרִיס återges ’hovman’ i Ester, eftersom orden avser kungliga hovtjänare. ’Eunuck’ används inte i löptexten där hebreiskan inte kräver det. | Ester 1:10,12,15; 2:3,14–15,21; 4:4–5; 6:14; 7:9 |
 | satan-ot | שָׂטָן |  | Åklagaren | approved | הַשָּׂטָן med artikel återges som beteckningen Åklagaren med versal i Job 1–2 och Sakarja 3. Gemen form används inte som namn i löptexten. | Job 1:6–12; 2:1–7; Sakarja 3:1–2 |
 | satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
+| seren | סֶרֶן / סַרְנֵי | 5633 | hövding | approved | Filistéernas ledare (סַרְנֵי פְלִשְׁתִּים) återges 'hövdingar'. Termen är en filistéisk titel för de fem stadsledarna och hålls åtskild från israelitiska 'furstar' och 'stamhövdingar'. | 1 Sam 5:8,11; 6:12,16,18; 7:7; 29:2,6 |
 | shachad | שֹׁחַד | 7810 | muta | proposed | שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang. | Ordspr 6:35; 17:8,23; 21:14 |
 | shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | approved | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
@@ -78,6 +79,7 @@ Antal poster: 224.
 | skadebrod | לֶחֶם הַפָּנִים | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33 |
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
 | tannin | תַּנִּין |  | havsvidunder | approved | I Job 7:12 återges תַּנִּין som ”havsvidunder”, det mytiska havsodjuret. På andra ställen kan ”drake” eller ”orm” passa bättre efter kontexten. | Job 7:12 |
+| tehorim | טְחֹרִים | 2914 | bölder | approved | טְחֹרִים (ketiv עֳפָלִים) återges 'bölder' i 1 Sam 5:6,9,12. Samma återgivning används i 1 Sam 6:5 och bör hållas enhetlig när 1 Sam 6 revideras. | 1 Sam 5:6,9,12; 6:4–5,11,17 |
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
