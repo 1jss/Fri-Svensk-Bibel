@@ -88,6 +88,14 @@
   <TEXT>Grundtexten är otydlig: 'hans söner förbannade dem' kan också förstås som 'förbannade sig själva'.</TEXT>
   <SOURCE>UXLC 2.6</SOURCE>
  </NOTE>
+ <NOTE id="n09-006-018-01" book="9" chapter="6" verse="18" type="comment" status="proposed" anchor="den stora stenen">
+  <TEXT>Grundtexten läser ’den stora Abel’, ett oklart uttryck som möjligen är en skrivvariant till ’den stora stenen’ (jfr 6:14–15). Översättningen följer den senare förståelsen.</TEXT>
+  <SOURCE>UXLC 2.6</SOURCE>
+ </NOTE>
+ <NOTE id="n09-006-019-01" book="9" chapter="6" verse="19" type="comment" status="proposed" anchor="femtiotusen">
+  <TEXT>Grundtexten anger ’sjuttio man, femtiotusen man’, en känd textkritisk svårighet. Siffrorna återges här som de står.</TEXT>
+  <SOURCE>UXLC 2.6</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
