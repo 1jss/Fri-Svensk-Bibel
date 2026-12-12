@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 202.
+Antal poster: 204.
 
 ## Termer
 
@@ -89,6 +89,7 @@ Antal poster: 202.
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| abia | אֲבִיָּה | 29 | Abia | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 3:10; 6:28 |
 | abihail | אֲבִיחַיִל | 32 | Abihail | approved | Ester far; Mordokais farbror. | Ester 2:15; 9:29 |
 | agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
 | agur | אָגוּר | 94 | Agur | proposed | Namnet återges ’Agur’. | Ordspr 30:1 |
@@ -151,6 +152,7 @@ Antal poster: 202.
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
+| joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | kenaseen | קְנִזִּי | 7074 | kenaséen | approved | Släktbeteckningen återges 'kenaséen' (plural 'kenaséerna'), knuten till Kenas. Kaleb kallas kenaséen även i Numeri 32:12. | Gen 15:19; Num 32:12; Jos 14:6,14; 15:17 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kirjat-jearim | קִרְיַת יְעָרִים | 7157 | Kirjat-Jearim | approved | Etablerad svensk form. | 1 Sam 6:21; 7:1–2 |
