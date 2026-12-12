@@ -209,6 +209,112 @@
   <TEXT>Grundtexten är kort och svår: ’fastornas och deras klagorops ord’. Det kan syfta på de fastor och klagorop som hörde samman med purimfirandet.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n20-001-022-01" book="20" chapter="1" verse="22" type="wordplay" status="proposed" anchor="naivitet">
+  <TEXT>Hebreiskan använder samma rot för ’de naiva’ (פְּתָיִם) och ’naivitet’ (פֶּתִי). Ordleken är bevarad i svenskan.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-003-034-01" book="20" chapter="3" verse="34" type="variant" status="proposed" anchor="de ödmjuka">
+  <TEXT>Ketiv läser ’de fattiga’ (עניים), qere ’de ödmjuka’ (עֲנָוִים). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>עֲנָוִים (qere); עניים (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n20-004-016-01" book="20" chapter="4" verse="16" type="variant" status="proposed" anchor="någon på fall">
+  <TEXT>Qere läser יַכְשִׁילוּ, ’de får någon på fall’. Ketiv är יכשולו, ’de snubblar’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>יַכְשִׁילוּ (qere); יכשולו (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n20-005-019-01" book="20" chapter="5" verse="19" type="wordplay" status="proposed" anchor="berusas">
+  <TEXT>Samma hebreiska verb (שָׁגָה) står i 5:19, 5:20 och 5:23. Här betyder det ’berusas’ av kärlek, i 5:20 att berusas av en främmande kvinna och i 5:23 att ragla eller fara vilse.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-006-026-01" book="20" chapter="6" verse="26" type="comment" status="proposed" anchor="brödlimpa">
+  <TEXT>Frasen kan också förstås så att en prostituerad kan göra en man så fattig att han inte har mer än en brödlimpa kvar. Här är den återgiven som ett pris: en brödlimpa.</TEXT>
+  <SOURCE>UXLC; HALOT/BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n20-007-020-01" book="20" chapter="7" verse="20" type="culture" status="proposed" anchor="fullmåne">
+  <TEXT>Fullmånen (hebr. כֶּסֶא) förknippas med festtid i kalendern. Mannen väntas därför inte hem förrän då.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-008-022-01" book="20" chapter="8" verse="22" type="comment" status="proposed" anchor="skapade">
+  <TEXT>Det hebreiska verbet קָנָנִי kan också förstås som ’förvärvade’ eller ’fostrade’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-008-030-01" book="20" chapter="8" verse="30" type="comment" status="proposed" anchor="barn">
+  <TEXT>Det hebreiska ordet אָמוֹן kan också betyda ’hantverkare’ eller ’mästare’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-011-007-01" book="20" chapter="11" verse="7" type="comment" status="proposed" anchor="de starkas förväntan">
+  <TEXT>Det hebreiska ordet אוֹנִים kan betyda både ’styrka’ och ’rikedom’. Meningen kan därför också förstås som att hoppet om rikedom går om intet.</TEXT>
+  <SOURCE>UXLC; BDB, אוֹן</SOURCE>
+ </NOTE>
+ <NOTE id="n20-012-026-01" book="20" chapter="12" verse="26" type="comment" status="proposed" anchor="väljer sin vän">
+  <TEXT>Grundtextens יָתֵר är svårtolkad. Den kan återges ’är en vägvisare för’ eller, som här, ’väljer … med omsorg’ (jfr verbet תור, ’söka ut’).</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-013-020-01" book="20" chapter="13" verse="20" type="wordplay" status="proposed" anchor="tar skada">
+  <TEXT>Hebreiskan har en ordlek mellan רֹעֶה, ’umgås med’ (ordagrant ’herdar’), och יֵרוֹעַ, ’tar skada’. Det finns också ljudlikhet mellan חֲכָמִים, ’visa’, och יֶחְכָּם, ’blir vis’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-014-032-01" book="20" chapter="14" verse="32" type="comment" status="proposed" anchor="i sin död">
+  <TEXT>Hebreiskans בְמוֹתוֹ, ’i sin död’, är en omdebatterad formulering. Alternativ läsning: ’är trygg ända till döden’ eller ’i sin oskuld’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-016-026-01" book="20" chapter="16" verse="26" type="wordplay" status="proposed" anchor="aptit">
+  <TEXT>Hebreiskan har en ordlek mellan עָמֵל, ’arbetare’, och עָמְלָה, ’arbetar’ eller ’har möda’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-018-024-01" book="20" chapter="18" verse="24" type="comment" status="proposed" anchor="gå under">
+  <TEXT>Grundtextens לְהִתְרֹעֵעַ är tvetydigt: antingen ’att brytas’ eller ’att gå under’ (från רעע) eller ’att umgås’ eller ’skaffa vänner’ (från רעה). Här följs den första läsningen; alternativet är ’den som vill ha vänner måste vara vänlig’.</TEXT>
+  <SOURCE>UXLC; BHS</SOURCE>
+ </NOTE>
+ <NOTE id="n20-019-007-01" book="20" chapter="19" verse="7" type="variant" status="proposed" anchor="de är hans">
+  <TEXT>Ketiv har לֹא־הֵמָּה, ’de är inte’. Qere har לוֹ־הֵמָּה, ’de är hans’. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>לוֹ־הֵמָּה (qere); לֹא־הֵמָּה (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n20-020-010-01" book="20" chapter="20" verse="10" type="measure" status="proposed" anchor="två sorters mått">
+  <TEXT>Hebreiskan upprepar ’sten och sten, efa och efa’, det vill säga två uppsättningar vikter och mått, en för inköp och en för försäljning. Efa var ett mått för torra varor.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-020-016-01" book="20" chapter="20" verse="16" type="variant" status="proposed" anchor="främmande kvinna">
+  <TEXT>Ketiv har נכרים, ’främlingar’ (plural). Qere har נָכְרִיָּה, ’främmande kvinna’. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>נָכְרִיָּה (qere); נכרים (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n20-021-029-01" book="20" chapter="21" verse="29" type="variant" status="proposed" anchor="förstår sin väg">
+  <TEXT>Qere läser יָבִין דַּרְכּוֹ, ’förstår sin väg’. Ketiv har יכין דרכיו, ’gör sina vägar fasta’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>יָבִין דַּרְכּוֹ (qere); יכין דרכיו (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n20-025-020-01" book="20" chapter="25" verse="20" type="culture" status="proposed" anchor="soda">
+  <TEXT>Soda (hebr. נֶתֶר) användes som rengöringsmedel. Ättika på soda fräste och skadade, en bild av något malplacerat.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-026-002-01" book="20" chapter="26" verse="2" type="variant" status="proposed" anchor="över honom">
+  <TEXT>Ketiv har לֹא, ’inte’: förbannelsen drabbar honom inte. Qere har לוֹ, ’till honom’: den kommer över honom. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>לוֹ (qere); לא (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n20-027-016-01" book="20" chapter="27" verse="16" type="comment" status="proposed" anchor="dölja henne">
+  <TEXT>Hebreiskan är svår. Bilden är att den som försöker dölja eller hindra den grälsjuka kvinnan lika gärna försöker hålla kvar vinden, och handen slinter på oljan.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-029-021-01" book="20" chapter="29" verse="21" type="comment" status="proposed" anchor="arrogant">
+  <TEXT>Det sista hebreiska ordet מָנוֹן förekommer bara här och betydelsen är osäker. Här återges det som ’arrogant’, men det kan också förstås som ’arvinge’ eller ’son’ eller ’till sorg’.</TEXT>
+  <SOURCE>UXLC; BDB H4497</SOURCE>
+ </NOTE>
+ <NOTE id="n20-030-031-01" book="20" chapter="30" verse="31" type="comment" status="proposed" anchor="stridshäst">
+  <TEXT>זַרְזִיר מָתְנַיִם och אַלְקוּם är oklara. ’Stridshäst’ är en möjlig tolkning, men ’vinthund’ eller ’tupp’ har också föreslagits. ’En kung med sin här omkring sig’ återger אַלְקוּם עִמּוֹ.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-030-033-01" book="20" chapter="30" verse="33" type="wordplay" status="proposed" anchor="Kärnar">
+  <TEXT>Samma hebreiska ord för ’pressa’ (מִיץ) används tre gånger: mjölk pressas till smör, näsan pressas till blod och vrede pressas till strid. Svenskan måste variera verben.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n20-031-021-01" book="20" chapter="31" verse="21" type="culture" status="proposed" anchor="scharlakan">
+  <TEXT>Scharlakan (hebr. שָׁנִים) var ett dyrbart rött tyg och markerar hushållets välstånd.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n21-001-002-01" book="21" chapter="1" verse="2" type="comment" status="proposed" anchor="Tomhetens tomhet">
   <TEXT>Hebreiskan hevel betyder ordagrant 'vindpust' eller 'ånga'. Här och i resten av boken återges det med 'tomhet', som är bokens nyckelord.</TEXT>
   <SOURCE>UXLC</SOURCE>

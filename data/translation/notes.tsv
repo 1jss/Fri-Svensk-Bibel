@@ -373,3 +373,28 @@ n15-007-022-02	15	7	22	measure	hundra fat vin	Ett fat, bat, var ett antikt rymdm
 n15-008-014-01	15	8	14	variant	Sackur	Ketiv har Zabbud och qere Zakkur. Löptexten följer qere.	UXLC	ketiv זַבּוּד; qere זַכּוּר	proposed
 n15-008-026-01	15	8	26	coin	sexhundrafemtio talenter	En talent var ett viktmått för silver, omkring 30–34 kg. Sexhundrafemtio talenter motsvarar ungefär 20 ton silver.	UXLC; historiska mått		proposed
 n15-008-027-01	15	8	27	coin	tusen dariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. Tusen dariker motsvarar ungefär 8,4 kg guld.	UXLC; historiska mynt		proposed
+n20-003-034-01	20	3	34	variant	de ödmjuka	Ketiv läser ’de fattiga’ (עניים), qere ’de ödmjuka’ (עֲנָוִים). Översättningen följer qere.	UXLC	עֲנָוִים (qere); עניים (ketiv)	proposed
+n20-004-016-01	20	4	16	variant	någon på fall	Qere läser יַכְשִׁילוּ, ’de får någon på fall’. Ketiv är יכשולו, ’de snubblar’.	UXLC	יַכְשִׁילוּ (qere); יכשולו (ketiv)	proposed
+n20-019-007-01	20	19	7	variant	de är hans	Ketiv har לֹא־הֵמָּה, ’de är inte’. Qere har לוֹ־הֵמָּה, ’de är hans’. Översättningen följer qere.	UXLC	לוֹ־הֵמָּה (qere); לֹא־הֵמָּה (ketiv)	proposed
+n20-020-016-01	20	20	16	variant	främmande kvinna	Ketiv har נכרים, ’främlingar’ (plural). Qere har נָכְרִיָּה, ’främmande kvinna’. Översättningen följer qere.	UXLC	נָכְרִיָּה (qere); נכרים (ketiv)	proposed
+n20-021-029-01	20	21	29	variant	förstår sin väg	Qere läser יָבִין דַּרְכּוֹ, ’förstår sin väg’. Ketiv har יכין דרכיו, ’gör sina vägar fasta’.	UXLC	יָבִין דַּרְכּוֹ (qere); יכין דרכיו (ketiv)	proposed
+n20-026-002-01	20	26	2	variant	över honom	Ketiv har לֹא, ’inte’: förbannelsen drabbar honom inte. Qere har לוֹ, ’till honom’: den kommer över honom. Översättningen följer qere.	UXLC	לוֹ (qere); לא (ketiv)	proposed
+n20-001-022-01	20	1	22	wordplay	naivitet	Hebreiskan använder samma rot för ’de naiva’ (פְּתָיִם) och ’naivitet’ (פֶּתִי). Ordleken är bevarad i svenskan.	UXLC		proposed
+n20-005-019-01	20	5	19	wordplay	berusas	Samma hebreiska verb (שָׁגָה) står i 5:19, 5:20 och 5:23. Här betyder det ’berusas’ av kärlek, i 5:20 att berusas av en främmande kvinna och i 5:23 att ragla eller fara vilse.	UXLC		proposed
+n20-013-020-01	20	13	20	wordplay	tar skada	Hebreiskan har en ordlek mellan רֹעֶה, ’umgås med’ (ordagrant ’herdar’), och יֵרוֹעַ, ’tar skada’. Det finns också ljudlikhet mellan חֲכָמִים, ’visa’, och יֶחְכָּם, ’blir vis’.	UXLC		proposed
+n20-016-026-01	20	16	26	wordplay	aptit	Hebreiskan har en ordlek mellan עָמֵל, ’arbetare’, och עָמְלָה, ’arbetar’ eller ’har möda’.	UXLC		proposed
+n20-030-033-01	20	30	33	wordplay	Kärnar	Samma hebreiska ord för ’pressa’ (מִיץ) används tre gånger: mjölk pressas till smör, näsan pressas till blod och vrede pressas till strid. Svenskan måste variera verben.	UXLC		proposed
+n20-020-010-01	20	20	10	measure	två sorters mått	Hebreiskan upprepar ’sten och sten, efa och efa’, det vill säga två uppsättningar vikter och mått, en för inköp och en för försäljning. Efa var ett mått för torra varor.	UXLC		proposed
+n20-025-020-01	20	25	20	culture	soda	Soda (hebr. נֶתֶר) användes som rengöringsmedel. Ättika på soda fräste och skadade, en bild av något malplacerat.	UXLC		proposed
+n20-031-021-01	20	31	21	culture	scharlakan	Scharlakan (hebr. שָׁנִים) var ett dyrbart rött tyg och markerar hushållets välstånd.	UXLC		proposed
+n20-007-020-01	20	7	20	culture	fullmåne	Fullmånen (hebr. כֶּסֶא) förknippas med festtid i kalendern. Mannen väntas därför inte hem förrän då.	UXLC		proposed
+n20-006-026-01	20	6	26	comment	brödlimpa	Frasen kan också förstås så att en prostituerad kan göra en man så fattig att han inte har mer än en brödlimpa kvar. Här är den återgiven som ett pris: en brödlimpa.	UXLC; HALOT/BDB		proposed
+n20-008-022-01	20	8	22	comment	skapade	Det hebreiska verbet קָנָנִי kan också förstås som ’förvärvade’ eller ’fostrade’.	UXLC		proposed
+n20-008-030-01	20	8	30	comment	barn	Det hebreiska ordet אָמוֹן kan också betyda ’hantverkare’ eller ’mästare’.	UXLC		proposed
+n20-011-007-01	20	11	7	comment	de starkas förväntan	Det hebreiska ordet אוֹנִים kan betyda både ’styrka’ och ’rikedom’. Meningen kan därför också förstås som att hoppet om rikedom går om intet.	UXLC; BDB, אוֹן		proposed
+n20-012-026-01	20	12	26	comment	väljer sin vän	Grundtextens יָתֵר är svårtolkad. Den kan återges ’är en vägvisare för’ eller, som här, ’väljer … med omsorg’ (jfr verbet תור, ’söka ut’).	UXLC		proposed
+n20-014-032-01	20	14	32	comment	i sin död	Hebreiskans בְמוֹתוֹ, ’i sin död’, är en omdebatterad formulering. Alternativ läsning: ’är trygg ända till döden’ eller ’i sin oskuld’.	UXLC		proposed
+n20-018-024-01	20	18	24	comment	gå under	Grundtextens לְהִתְרֹעֵעַ är tvetydigt: antingen ’att brytas’ eller ’att gå under’ (från רעע) eller ’att umgås’ eller ’skaffa vänner’ (från רעה). Här följs den första läsningen; alternativet är ’den som vill ha vänner måste vara vänlig’.	UXLC; BHS		proposed
+n20-027-016-01	20	27	16	comment	dölja henne	Hebreiskan är svår. Bilden är att den som försöker dölja eller hindra den grälsjuka kvinnan lika gärna försöker hålla kvar vinden, och handen slinter på oljan.	UXLC		proposed
+n20-029-021-01	20	29	21	comment	arrogant	Det sista hebreiska ordet מָנוֹן förekommer bara här och betydelsen är osäker. Här återges det som ’arrogant’, men det kan också förstås som ’arvinge’ eller ’son’ eller ’till sorg’.	UXLC; BDB H4497		proposed
+n20-030-031-01	20	30	31	comment	stridshäst	זַרְזִיר מָתְנַיִם och אַלְקוּם är oklara. ’Stridshäst’ är en möjlig tolkning, men ’vinthund’ eller ’tupp’ har också föreslagits. ’En kung med sin här omkring sig’ återger אַלְקוּם עִמּוֹ.	UXLC		proposed
