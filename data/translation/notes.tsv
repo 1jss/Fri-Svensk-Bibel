@@ -271,7 +271,7 @@ n58-002-011-01	58	2	11	comment	samma ursprung	Grundtextens ord för ”av en” 
 n58-005-007-01	58	5	7	comment	sin gudsfruktan	Grundtextens εὐλάβεια kan också förstås som 'rädsla', alltså: 'och blev bönhörd och räddad ur sin rädsla'.	Nestle 1904		proposed
 n58-009-016-01	58	9	16	comment	testamente	Samma grekiska ord (διαθήκη) kan betyda både ”förbund” och ”testamente”. I vers 16–17 återges det som ”testamente” för att bevara ordleken om den som upprättar ett testamente och måste dö.	Nestle 1904		proposed
 n40-016-023-01	40	16	23	comment	Gå bakom mig	Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.	Nestle 1904		proposed
-n16-007-068-01	16	7	68	comment		Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.	UXLC; jfr Esra 2:66		proposed
+n16-007-068-01	16	7	68	comment		Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.	UXLC; jfr Esra 2:66		approved
 n08-001-020-01	8	1	20	wordplay	Mara	Noomi förknippas med hebreiskans no'am, 'ljuvlighet', och Mara med mar, 'bitter'. Hon säger att den Allsmäktige har gjort tillvaron bitter för henne.	BDB (Brown-Driver-Briggs)		proposed
 n08-001-013-01	8	1	13	comment	mer bittert	Grundtextens מִכֶּם kan också förstås som 'för er skull'. Här återges det som en jämförelse: Noomi beskriver sin sorg som större än deras.	UXLC 2.6; BDB		proposed
 n08-002-017-01	8	2	17	measure	en efa	En efa (אֵיפָה) var ett antikt rymdmått för torra varor, omkring 22 liter.	UXLC		proposed
@@ -339,3 +339,24 @@ n17-009-031-01	17	9	31	comment	fastorna och deras klagorop	Grundtexten är kort 
 n27-002-004-01	27	2	4	culture	arameiska	Från och med här och till 7:28 är Daniels bok skriven på arameiska.	UXLC		proposed
 n27-005-025-01	27	5	25	wordplay	Mene, mene, tekel u-farsin	De arameiska orden mene, tekel och peres betyder räknad, vägd och delad. Peres låter också som perser.	UXLC, Dan 5:25–28		proposed
 n27-006-018-01	27	6	18	comment	förströelser	Grundtextens ord för det som inte fördes fram till kungen är ovisst. Det kan avse mat, musik, dans eller kvinnor.	BDB/HALOT (H1761)		proposed
+n16-003-013-01	16	3	13	measure	1 000 alnar	En aln var ett antikt längdmått på omkring 45 cm. 1 000 alnar motsvarar ungefär 450 meter.	UXLC; historiska mått		proposed
+n16-003-015-01	16	3	15	culture	dammen Shela	Dammen Shela förbinds traditionellt med Siloadammen i Jerusalem (jfr Joh 9:7).	UXLC; jfr Joh 9:7		proposed
+n16-004-002-01	16	4	2	comment	Ska de kunna bygga upp det igen	Grundtextens הֲיַעַזְבוּ לָהֶם är svår och kan också förstås som ’ska de lämna det åt sig?’ eller ’ska de överge det?’.	UXLC		proposed
+n16-004-008-01	16	4	8	comment	ställa till oreda	Grundtextens לַעֲשׂוֹת לוֹ תּוֹעָה är oklar. תּוֹעָה kan betyda ’förvirring’ eller ’skada’.	UXLC		proposed
+n16-004-012-01	16	4	12	comment	Ni måste vända tillbaka till oss	Grundtexten är dunkel och kan också förstås som att fienderna uppmanade varandra att samlas mot arbetarna.	UXLC		proposed
+n16-004-023-01	16	4	23	comment	även när han hämtade vatten	Den hebreiska slutfrasen אִישׁ שִׁלְחוֹ הַמָּיִם är textkritiskt oklar. Här återges den idiomatiskt som att var och en hade sitt vapen nära även vid vattenhämtning.	UXLC		proposed
+n16-005-011-01	16	5	11	comment	räntan	Hebreiskan har מְאַת, ’hundradelen’, vilket sannolikt avser räntan, omkring 1 procent per månad.	UXLC		proposed
+n16-005-013-01	16	5	13	culture	vecket i min mantel	Att skaka ut vecket i manteln var en symbolisk handling som visade att den som bröt löftet skulle skakas bort från sitt hem och sin egendom.	UXLC		proposed
+n16-005-015-01	16	5	15	measure	fyrtio siklar	En sikel var ett viktmått på omkring 11–12 gram silver. Fyrtio siklar motsvarar ungefär ett halvt kilo silver.	UXLC; historiska mått		proposed
+n16-006-006-01	16	6	6	comment	Så går ryktet	Grundtextens כַּדְּבָרִים הָאֵלֶּה betyder ordagrant ’enligt dessa ord’ och sammanfattar det som påstås i brevet.	UXLC		proposed
+n16-006-010-01	16	6	10	comment	Han höll sig inne	Hebreiskan עָצוּר betyder ’instängd’ eller ’hindrad’ och kan syfta på rituell orenhet eller på att han höll sig inomhus.	UXLC		proposed
+n16-007-070-01	16	7	70	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
+n16-007-071-01	16	7	71	measure	minor i silver	En mina var ett viktmått på omkring 500 gram. 2 200 minor motsvarar ungefär 1,1 ton silver.	UXLC; historiska mått		proposed
+n16-008-015-01	16	8	15	comment	oljeträd	Hebreiskan עֵץ שֶׁמֶן betyder ordagrant ’oljeträd’ och kan avse vildoliv eller oleaster.	UXLC		proposed
+n16-009-004-01	16	9	4	culture	leviternas trappa	Hebreiskan מַעֲלֵה הַלְוִיִּם kan avse en trappa eller en upphöjd plattform som leviterna stod på.	UXLC		proposed
+n16-010-032-01	16	10	32	measure	tredjedels sikel	En sikel var ett viktmått på omkring 11–12 gram silver. En tredjedels sikel motsvarar ungefär 4 gram.	UXLC; historiska mått		proposed
+n16-010-033-01	16	10	33	culture	skådebrödet	Skådebrödet, ’brödet inför Gud’, låg på bordet i helgedomen och byttes ut varje sabbat (jfr 3 Mos 24:5–9).	UXLC; 3 Mos 24:5–9		proposed
+n16-012-017-01	16	12	17	comment	för Minjamin	Den hebreiska listan är kortfattad och kan förstås som att Piltai var huvudman för både Minjamin och Moadja.	UXLC		proposed
+n16-012-039-01	16	12	39	culture	Hundratornet	Namnet betyder ordagrant ’de hundras torn’.	UXLC		proposed
+n16-013-014-01	16	13	14	comment	goda gärningar	Hebreiskan חֲסָדַי betyder här ’mina trofasta gärningar’ eller ’mina välgärningar’, inte ’nåd’ i abstrakt betydelse.	UXLC		proposed
+n16-013-024-01	16	13	24	comment	judiska	Hebreiskan יְהוּדִית avser judarnas språk, det vill säga hebreiska eller den lokala judiska dialekten.	UXLC		proposed

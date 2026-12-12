@@ -28,9 +28,93 @@
   <TEXT>Hebreiskan har Salma i 4:20 och Salmon i 4:21, troligen samma person. Här används Salmon i båda verserna, samma form som i Matteus 1:5.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
- <NOTE id="n16-007-068-01" book="16" chapter="7" verse="68" type="comment" status="proposed">
+ <NOTE id="n16-003-013-01" book="16" chapter="3" verse="13" type="measure" status="proposed" anchor="1 000 alnar">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 cm. 1 000 alnar motsvarar ungefär 450 meter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n16-003-015-01" book="16" chapter="3" verse="15" type="culture" status="proposed" anchor="dammen Shela">
+  <TEXT>Dammen Shela förbinds traditionellt med Siloadammen i Jerusalem (jfr Joh 9:7).</TEXT>
+  <SOURCE>UXLC; jfr Joh 9:7</SOURCE>
+ </NOTE>
+ <NOTE id="n16-004-002-01" book="16" chapter="4" verse="2" type="comment" status="proposed" anchor="Ska de kunna bygga upp det igen">
+  <TEXT>Grundtextens הֲיַעַזְבוּ לָהֶם är svår och kan också förstås som ’ska de lämna det åt sig?’ eller ’ska de överge det?’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-004-008-01" book="16" chapter="4" verse="8" type="comment" status="proposed" anchor="ställa till oreda">
+  <TEXT>Grundtextens לַעֲשׂוֹת לוֹ תּוֹעָה är oklar. תּוֹעָה kan betyda ’förvirring’ eller ’skada’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-004-012-01" book="16" chapter="4" verse="12" type="comment" status="proposed" anchor="Ni måste vända tillbaka till oss">
+  <TEXT>Grundtexten är dunkel och kan också förstås som att fienderna uppmanade varandra att samlas mot arbetarna.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-004-023-01" book="16" chapter="4" verse="23" type="comment" status="proposed" anchor="även när han hämtade vatten">
+  <TEXT>Den hebreiska slutfrasen אִישׁ שִׁלְחוֹ הַמָּיִם är textkritiskt oklar. Här återges den idiomatiskt som att var och en hade sitt vapen nära även vid vattenhämtning.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-005-011-01" book="16" chapter="5" verse="11" type="comment" status="proposed" anchor="räntan">
+  <TEXT>Hebreiskan har מְאַת, ’hundradelen’, vilket sannolikt avser räntan, omkring 1 procent per månad.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-005-013-01" book="16" chapter="5" verse="13" type="culture" status="proposed" anchor="vecket i min mantel">
+  <TEXT>Att skaka ut vecket i manteln var en symbolisk handling som visade att den som bröt löftet skulle skakas bort från sitt hem och sin egendom.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-005-015-01" book="16" chapter="5" verse="15" type="measure" status="proposed" anchor="fyrtio siklar">
+  <TEXT>En sikel var ett viktmått på omkring 11–12 gram silver. Fyrtio siklar motsvarar ungefär ett halvt kilo silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n16-006-006-01" book="16" chapter="6" verse="6" type="comment" status="proposed" anchor="Så går ryktet">
+  <TEXT>Grundtextens כַּדְּבָרִים הָאֵלֶּה betyder ordagrant ’enligt dessa ord’ och sammanfattar det som påstås i brevet.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-006-010-01" book="16" chapter="6" verse="10" type="comment" status="proposed" anchor="Han höll sig inne">
+  <TEXT>Hebreiskan עָצוּר betyder ’instängd’ eller ’hindrad’ och kan syfta på rituell orenhet eller på att han höll sig inomhus.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-007-068-01" book="16" chapter="7" verse="68" type="comment" status="approved">
   <TEXT>Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.</TEXT>
   <SOURCE>UXLC; jfr Esra 2:66</SOURCE>
+ </NOTE>
+ <NOTE id="n16-007-070-01" book="16" chapter="7" verse="70" type="coin" status="proposed" anchor="gulddariker">
+  <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
+  <SOURCE>UXLC; historiska mynt</SOURCE>
+ </NOTE>
+ <NOTE id="n16-007-071-01" book="16" chapter="7" verse="71" type="measure" status="proposed" anchor="minor i silver">
+  <TEXT>En mina var ett viktmått på omkring 500 gram. 2 200 minor motsvarar ungefär 1,1 ton silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n16-008-015-01" book="16" chapter="8" verse="15" type="comment" status="proposed" anchor="oljeträd">
+  <TEXT>Hebreiskan עֵץ שֶׁמֶן betyder ordagrant ’oljeträd’ och kan avse vildoliv eller oleaster.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-009-004-01" book="16" chapter="9" verse="4" type="culture" status="proposed" anchor="leviternas trappa">
+  <TEXT>Hebreiskan מַעֲלֵה הַלְוִיִּם kan avse en trappa eller en upphöjd plattform som leviterna stod på.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-010-032-01" book="16" chapter="10" verse="32" type="measure" status="proposed" anchor="tredjedels sikel">
+  <TEXT>En sikel var ett viktmått på omkring 11–12 gram silver. En tredjedels sikel motsvarar ungefär 4 gram.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n16-010-033-01" book="16" chapter="10" verse="33" type="culture" status="proposed" anchor="skådebrödet">
+  <TEXT>Skådebrödet, ’brödet inför Gud’, låg på bordet i helgedomen och byttes ut varje sabbat (jfr 3 Mos 24:5–9).</TEXT>
+  <SOURCE>UXLC; 3 Mos 24:5–9</SOURCE>
+ </NOTE>
+ <NOTE id="n16-012-017-01" book="16" chapter="12" verse="17" type="comment" status="proposed" anchor="för Minjamin">
+  <TEXT>Den hebreiska listan är kortfattad och kan förstås som att Piltai var huvudman för både Minjamin och Moadja.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-012-039-01" book="16" chapter="12" verse="39" type="culture" status="proposed" anchor="Hundratornet">
+  <TEXT>Namnet betyder ordagrant ’de hundras torn’.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-013-014-01" book="16" chapter="13" verse="14" type="comment" status="proposed" anchor="goda gärningar">
+  <TEXT>Hebreiskan חֲסָדַי betyder här ’mina trofasta gärningar’ eller ’mina välgärningar’, inte ’nåd’ i abstrakt betydelse.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n16-013-024-01" book="16" chapter="13" verse="24" type="comment" status="proposed" anchor="judiska">
+  <TEXT>Hebreiskan יְהוּדִית avser judarnas språk, det vill säga hebreiska eller den lokala judiska dialekten.</TEXT>
+  <SOURCE>UXLC</SOURCE>
  </NOTE>
  <NOTE id="n17-001-006-01" book="17" chapter="1" verse="6" type="comment" status="approved" anchor="porfyr">
   <TEXT>Namnen på golvets stenar är delvis osäkra. Här återges de som porfyr, vit marmor, pärlemor och svart sten.</TEXT>
