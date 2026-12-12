@@ -3667,6 +3667,254 @@
       "hebrew_sha256": "1be3eba5c36b7687221f83141dfc708b2f8cb848916a48119c0076fdbbc5f84c",
       "notes_sha256": "b0fe8cbe2ca9552d1234c438e78e5b2eeb5ad8dcab5284f9d8bed3d2e0099b8e",
       "status": "self_checked"
+    },
+    "9:1": {
+      "date": "2026-12-12",
+      "fsb_sha256": "681790188432dadca85144011e8204519961c8614ef13a199693c78a6d3e6cfc",
+      "hebrew_sha256": "17f9eb24d690fecee8ff2588f5bc5a1c366a5963c5678224a1b2a4fafc503c27",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "994e8da53a791368ff4b1cca29c7bfc3836fc8dc94daf0f8cf06b3b06340a415",
+      "status": "self_checked"
+    },
+    "9:10": {
+      "date": "2026-12-12",
+      "fsb_sha256": "f1e38c86b0577fc9330139c9bf981a6ac6f6de7cbb397d9258031bff980de18c",
+      "hebrew_sha256": "d6a11bd89b3e06800c4d2e0bb2403d6fbb9009e298a326853d1aa3d7efe8756b",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:11": {
+      "date": "2026-12-12",
+      "fsb_sha256": "3e24219979db86f9fa2f10a9047870ea20212c231877fc40e88116e269432690",
+      "hebrew_sha256": "d3c3da5025c7a178b051a8e5702274ea698b2fbb666b99598d6fb621f684e897",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:12": {
+      "date": "2026-12-12",
+      "fsb_sha256": "0d3a4c952aefc923d2c6e7d4bf5228e1c73cd3d109fcf6eabcf19f90fa95530c",
+      "hebrew_sha256": "9c856afbaec4bfd6fe6afd2a3200b6f92a29777d68ee7765d6e132f70a553e0f",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "5d7a415c55e5da1e43b8145c1c259b1c8e7f3197956f6c42ed88a220fc03a94f",
+      "status": "self_checked"
+    },
+    "9:13": {
+      "date": "2026-12-12",
+      "fsb_sha256": "757e3c6ba5e5454d921d54e538365673387e3a06f6fefabc7419c11d4af79b6d",
+      "hebrew_sha256": "b3c15a49b890a6b18a8774cd08c64c6926c47065b3726ae2d2465fdd2b3b0a19",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "d5c7d2e8b5bd572905d2cd040c83926fc99425ea35eed359b10a31d36fb02903",
+      "status": "self_checked"
+    },
+    "9:14": {
+      "date": "2026-12-12",
+      "fsb_sha256": "dc806797e6589a6289c3fa226de90b5b3e95918a84f2ee4f181707cba035ff07",
+      "hebrew_sha256": "6baf73ff1e028ca54d4001ecf3bc4ed8bd2dfaee1425ae7301452a76aa892df8",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "4edd5a95c50cf813c3a56602a2cbd8bb2f6a56d32dd12394cd09b15693c99c3c",
+      "status": "self_checked"
+    },
+    "9:15": {
+      "date": "2026-12-12",
+      "fsb_sha256": "efc15d25eef603a212896ef805cb475c49f5323d7c2d92135d376f9b68fbaac0",
+      "hebrew_sha256": "180b0943490551f2e65a0fae07543905b74950082f2a9d71a34a868553743cd6",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "bfef32731b6ae3ad744d152df7a1bdf5c522f0fe5b46e8af4fa5eac5107b7a6d",
+      "status": "self_checked"
+    },
+    "9:16": {
+      "date": "2026-12-12",
+      "fsb_sha256": "643e6eda731d4618aff64742279e6a20483e24c1a46cc4108822e427f4770942",
+      "hebrew_sha256": "1394ead9cc2f1af0e59d03f6e7d19fd318e62860ffe9b776b01648b082fc80c7",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:17": {
+      "date": "2026-12-12",
+      "fsb_sha256": "a69bf1be19db7d382d8a9c6f7b32124eb00d0028d636e9147648f5b5c558b62d",
+      "hebrew_sha256": "91ce77c1345c0178d08fbe2a155c25ae2b6e55956f80f12fa992432a8c8e891a",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "37d1d574e0f3d6df03a506bd86a7f975aaf1fd47654b28e7345e538228eae4c4",
+      "status": "self_checked"
+    },
+    "9:18": {
+      "date": "2026-12-12",
+      "fsb_sha256": "0b617f6eec805407faeaff7a8ff65ab7f03a3b7d77e0dd0baaf9670b559507f0",
+      "hebrew_sha256": "9f88edbe7bd4a7631eb346b0113ea8f359ba8c5acddb34e1d6ddd0bfb4744185",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "dbc7dc58356030023dcb7db4eec4983d5b8ced5adf538183f875b5c42508c654",
+      "status": "self_checked"
+    },
+    "9:19": {
+      "date": "2026-12-12",
+      "fsb_sha256": "68461a5da385697c6f9588166cfaddfe9d16cae25eb94832523e4810da61b392",
+      "hebrew_sha256": "39a937aa58c0e29741db1e57d58a08f1fdaef0f942a62e216cc0f640f2f7b18d",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:2": {
+      "date": "2026-12-12",
+      "fsb_sha256": "6fbead52ac5dd66088e4e93424dddd0f3b6a31f10ef1b38e2a64d7948536bd80",
+      "hebrew_sha256": "3b9ca13f5252d61b83c9f047616ae894e3c6ba34531c0239ab2fd50bb68bfa39",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "61e5fe6f16c53abfa4b097b4d7a558f4de1966b07664e8bf04432a04bb674615",
+      "status": "self_checked"
+    },
+    "9:20": {
+      "date": "2026-12-12",
+      "fsb_sha256": "9dd26ab7cebec13b87a6bf2567e2facb685fe2eb24c388d08681726b4f13db94",
+      "hebrew_sha256": "ad80833473f92a0fd7762c497b3d33e785d92041f6a79d5eb65226311eb16708",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "f3e3c06c7c5c3afb370d33d63bd80b5a90fc3e3c2cfc97cbf4c1fd1e1e3dbcd2",
+      "status": "self_checked"
+    },
+    "9:21": {
+      "date": "2026-12-12",
+      "fsb_sha256": "59833f91970615152d8dc819bf4f77bc2d1a1dcc29241f8df789c3a38fad6d76",
+      "hebrew_sha256": "9a5033feee4039cc506e35187938faa6705b2a58e1965451972b6d8d56d606fa",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:22": {
+      "date": "2026-12-12",
+      "fsb_sha256": "87c338fbd48d2072c0cfea010f2a129122accbfa81940e02b5bcc4ae3f878a1d",
+      "hebrew_sha256": "ccd7d90449d5a95097cfe6639ca2e95c04f0418ba316e17579fea6191cb0d997",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:23": {
+      "date": "2026-12-12",
+      "fsb_sha256": "fa91da8c712691f17ece12625cb12678e52fbe96f2836dd4eba830d7d3fd4038",
+      "hebrew_sha256": "24eb1bd98a66efda26c14d5e303b6c6358360d6210bd039ea6162e71c6985780",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "f171c8a26011319fb0a07a5975fdcbbd5c6b5aa5ab527e96943a544393f11c9f",
+      "status": "self_checked"
+    },
+    "9:24": {
+      "date": "2026-12-12",
+      "fsb_sha256": "302bb6a88f5f9072c6fa05df93a4af3a78049b3cec6b75084ee341d078a8138d",
+      "hebrew_sha256": "e5f1ca7d3ab961ca571fb578fe806f2b2333352922e853f50fff3cdb76bb8039",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:25": {
+      "date": "2026-12-12",
+      "fsb_sha256": "73795ed1b08584c106a257676252517261588834b4958115566ae0067cce1459",
+      "hebrew_sha256": "db02dddda91211f35a6f84e3fa31264551a57892280d6d69236502271b175781",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "aea2bde6210a28ba4e1599052c135af5fcd2f284c5e4c1f835cbc436e0e525c4",
+      "status": "self_checked"
+    },
+    "9:26": {
+      "date": "2026-12-12",
+      "fsb_sha256": "0f24f828012f1f9dc3eb03b23a17639f10a94e67afbdbddb2c56c953db3d6417",
+      "hebrew_sha256": "ddd11e899ed38d952c0ad98e9488f4e08db75af5e84e5e22ef3455f5f79c2c54",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "2e85f63ca3628062ac1b8a159cc8d57d6ed1546df4ff3a8088186a5a7027a402",
+      "status": "self_checked"
+    },
+    "9:27": {
+      "date": "2026-12-12",
+      "fsb_sha256": "832531ddef7d6b2d628fe5176e433d04c1b3199abea5ccdd7ce5bf148feb74c3",
+      "hebrew_sha256": "b22c10de8200105bbe96bb1405fbf2bea1a96ebad4f16ceaa9d846ceecb7ff3c",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:28": {
+      "date": "2026-12-12",
+      "fsb_sha256": "f8e49e4d988942d36817b715ab9738269c665d99c2a4b0d57da7e8ecad0a717a",
+      "hebrew_sha256": "966ba97a1109cafe542af05b9d852f72722debd829697a2ba9851477d6c54e96",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "14be39db839d57a04da81a79d7f8990d5bb01a5c1142ea19e357a7cc76656e47",
+      "status": "self_checked"
+    },
+    "9:29": {
+      "date": "2026-12-12",
+      "fsb_sha256": "276e781fe5cd46650c7cc34aba6b915fba4aaa82be96ea453b667f3b4fe0ad40",
+      "hebrew_sha256": "f7cee58e0f73eb6cc88b4528dfb8361dfe804c6d21fb8b27e02f5c6969d64a47",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:3": {
+      "date": "2026-12-12",
+      "fsb_sha256": "7bf30f5f1979a6f6e7f283d4479fae5ee431418fded195fb314e2a6759172358",
+      "hebrew_sha256": "5c4725ed8628db9d1695e0704f054b65ad6463330dcc1a06ae0c705e75ffde74",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "f6fbd507115c69cbc9710f4e1fe48f07ea4aa79312b8ea854f5c4c58749712bd",
+      "status": "self_checked"
+    },
+    "9:30": {
+      "date": "2026-12-12",
+      "fsb_sha256": "91027a99bc0a1e7813e046435b39979f966bfc7fcb767d14937f9e833ae90b6b",
+      "hebrew_sha256": "a0b918a5fd6c23cb664ca7719f6b9ac401b7ab0dce1296d06090a2d218337ed4",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "8ecd962c416ece64ab84f6029bb12eafd96cc455e5ed69ea915627a99c91ea93",
+      "status": "self_checked"
+    },
+    "9:31": {
+      "date": "2026-12-12",
+      "fsb_sha256": "36ad533932569b387e186a2e965e39dd00f0a2d72dff5005c2c2961718c229b5",
+      "hebrew_sha256": "b6e72aebc5756ba7d9a6122aab65c2c5d29c2838ac0cfde7b6da9c999082c504",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:4": {
+      "date": "2026-12-12",
+      "fsb_sha256": "0fe34903faaf3abfd28145fb21e874103ec88dd94055e5b3b5777cd40670496e",
+      "hebrew_sha256": "17c51a4857b9cef5d48d847385c047bf2341e7872e2cb95ef98ffd105247cd79",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "231770c9b0b3ee32306a19dd4e023afdbe6f4cce05cd3c1f190e1830a126bc7c",
+      "status": "self_checked"
+    },
+    "9:5": {
+      "date": "2026-12-12",
+      "fsb_sha256": "8717e2cd75903c7cf9c4d7953f6e85902b4581415343339d8cc3017c71c166e1",
+      "hebrew_sha256": "426650eced71b38e9e70591f1f578a960b5ddd285e17df0843485d91f4461b98",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "7fba42fb20c576150ee0ae65884590e9a575bdb8f20fc9c29eb4efa77be67e50",
+      "status": "self_checked"
+    },
+    "9:6": {
+      "date": "2026-12-12",
+      "fsb_sha256": "fb5c8b015a8b61f703d0d16d2e277f0d25210d09a4a8e4f46886aaf8c9eef666",
+      "hebrew_sha256": "bcf63315807e42fa9d2412d88fa86f14dbd9e95d951b318b0dcae446c4a01e12",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "0f9a809459edba7bd0def16acfd245d2e75558706f72f9e6d33c5106b9b33871",
+      "status": "self_checked"
+    },
+    "9:7": {
+      "date": "2026-12-12",
+      "fsb_sha256": "6b7c0e6689281b070838e43a41e7e79582854f767e95d5520a741f640cf33262",
+      "hebrew_sha256": "1c4de9ddcc333735f3ac2a9002a8e89b4b4283d62d093d18c24ec5f28c31616c",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:8": {
+      "date": "2026-12-12",
+      "fsb_sha256": "c3642984283c9bb39e4fbe719d8ceab51b2a95c9b59eb07924aa6d5424c1d1eb",
+      "hebrew_sha256": "c6a7f12d3666806391b27c3830a904e78f8b0e3b996ed6dd22f90234eafd3279",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "9:9": {
+      "date": "2026-12-12",
+      "fsb_sha256": "0aa63b65a1148394e38a06cbbe6d20b49d6f625893278124c4f19170182a7209",
+      "hebrew_sha256": "e5aaabef8649e3c012bde50944988cd467e8891e302fc5bd66b61091a59de55a",
+      "note": "Översatt mot UXLC, validerad och ordstatskontrollerad",
+      "notes_sha256": "e364c10a84778a5d808a9a8cdef6d4e59028b74497a7d8133c5106a898cdcbe3",
+      "status": "self_checked"
     }
   },
   "scope": "Bible",
