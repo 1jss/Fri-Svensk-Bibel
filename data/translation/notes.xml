@@ -79,6 +79,11 @@
   <TEXT>I v. 24 står det ”tre tjurar” på hebreiska, men här i v. 25 ”tjuren”.</TEXT>
   <SOURCE>UXLC 2.6</SOURCE>
  </NOTE>
+ <NOTE id="n09-002-003-01" book="9" chapter="2" verse="3" type="variant" status="proposed" anchor="vägs handlingarna">
+  <TEXT>Ketiv har לֹא, ’och inte’. Qere har וְלוֹ, ’och för honom’. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>וְלוֹ (qere); וְלֹא (ketiv)</READING>
+ </NOTE>
  <NOTE id="n09-003-013-01" book="9" chapter="3" verse="13" type="comment" status="proposed" anchor="drog förbannelser över sig">
   <TEXT>Grundtexten är otydlig: 'hans söner förbannade dem' kan också förstås som 'förbannade sig själva'.</TEXT>
   <SOURCE>UXLC 2.6</SOURCE>
