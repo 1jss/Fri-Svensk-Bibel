@@ -201,20 +201,25 @@ amoreer	name	אֱמֹרִי	567	amoréer	approved	Folket återges 'amoréer' (si
 gibea	name	גִּבְעָה	1390	Gibea	approved	Staden återges 'Gibea' (Sauls Gibea) och skiljs vid behov från 'Gibeat' i andra sammanhang.	1 Sam 10:5,26; 11:4; 13:2,15; 14:2,16; 15:34; 22:6; 23:19; 26:1
 beer-seba	name	בְּאֵר שֶׁבַע	884	Beer-Seba	approved	Etablerad svensk form med bindestreck.	1 Sam 3:20; 8:2
 israelit	style			israelit	approved	I löptext används 'israelit'/'israeliterna' i stället för det ålderdomliga 'Israels barn'. 'Israels barn' behålls bara där det är en fast formel eller behövs för rytmen.	1 Sam 1–31; jfr guide §3
-jonatan	name	יוֹנָתָן	3129	Jonatan	approved	Etablerad svensk form. Sauls son.	1 Sam 13–14; 18–20; 23; 31
-goljat	name	גָּלְיָת	1555	Goljat	approved	Etablerad svensk form (inte 'Goliath'). Filistéen från Gat.	1 Sam 17:4–23; 21:9; 22:10
-mikmas	name	מִכְמָשׂ	4363	Mikmas	approved	Etablerad svensk form.	1 Sam 13:2–23; 14:5,31
-geba	name	גֶּבַע	1387	Geba	approved	Etablerad svensk form; skiljs från Gibea.	1 Sam 13:3,16; 14:5
-nahash	name	נָחָשׁ	5176	Nahas	approved	Etablerad svensk form. Ammoniternas kung.	1 Sam 11:1–2; 12:12
-jabes-gilead	name	יָבֵישׁ גִּלְעָד	3003,1568	Jabes i Gilead	approved	Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs).	1 Sam 11:1–11; 31:11–13
-ammoniter	name	עַמּוֹנִי	5984	ammoniter	approved	Folket återges 'ammoniter' (singular 'ammonit').	1 Sam 11:1–11; 12:12; 14:47
-amalek	name	עֲמָלֵק	6002	Amalek	approved	Folket återges 'amalekiter'; landet/personen 'Amalek'.	1 Sam 15:1–32; 27:8; 30:1–18
-agag	name	אֲגָג	90	Agag	approved	Etablerad svensk form. Amaleks kung.	1 Sam 15:8–33
-abner	name	אַבְנֵר	74	Abner	approved	Etablerad svensk form. Sauls härhövitsman.	1 Sam 14:50–51; 17:55; 20:25; 26:5–15
-mikal	name	מִיכַל	4324	Mikal	approved	Etablerad svensk form. Sauls dotter.	1 Sam 14:49; 18:20–28; 19:11–17; 25:44
-eliab	name	אֱלִיאָב	446	Eliab	approved	Etablerad svensk form. Isais äldste son.	1 Sam 16:6; 17:13,28
-abinadab	name	אֲבִינָדָב	41	Abinadab	approved	Etablerad svensk form. Isais son.	1 Sam 16:8; 17:13
-samma	name	שַׁמָּה	8048	Samma	approved	Etablerad svensk form. Isais son.	1 Sam 16:9; 17:13
-karmel	name	כַּרְמֶל	3760	Karmel	approved	Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang).	1 Sam 15:12; 25:2–40
 abigail	name	אֲבִיגַיִל	26	Abigail	approved	Etablerad svensk form. Nabals hustru.	1 Sam 25:3–42; 27:3; 30:5
+abinadab	name	אֲבִינָדָב	41	Abinadab	approved	Etablerad svensk form. Isais son.	1 Sam 16:8; 17:13
+abner	name	אַבְנֵר	74	Abner	approved	Etablerad svensk form. Sauls härhövitsman.	1 Sam 14:50–51; 17:55; 20:25; 26:5–15
+afek	name	אֲפֵק	663	Afek	approved	Etablerad svensk form. Filistéisk stad där filistéerna slog läger inför slaget vid Eben-Haeser.	1 Sam 4:1; 29:1
+agag	name	אֲגָג	90	Agag	approved	Etablerad svensk form. Amaleks kung.	1 Sam 15:8–33
+amalek	name	עֲמָלֵק	6002	Amalek	approved	Folket återges 'amalekiter'; landet/personen 'Amalek'.	1 Sam 15:1–32; 27:8; 30:1–18
+ammoniter	name	עַמּוֹנִי	5984	ammoniter	approved	Folket återges 'ammoniter' (singular 'ammonit').	1 Sam 11:1–11; 12:12; 14:47
+benjamin	name	בִּנְיָמִין	1144	Benjamin	approved	Etablerad svensk form. Stam och område; invånaren återges 'benjaminit'.	1 Sam 4:12; 9:1–2,21; 10:20–21; 13:2,15–16
+eliab	name	אֱלִיאָב	446	Eliab	approved	Etablerad svensk form. Isais äldste son.	1 Sam 16:6; 17:13,28
+geba	name	גֶּבַע	1387	Geba	approved	Etablerad svensk form; skiljs från Gibea.	1 Sam 13:3,16; 14:5
+goljat	name	גָּלְיָת	1555	Goljat	approved	Etablerad svensk form (inte 'Goliath'). Filistéen från Gat.	1 Sam 17:4–23; 21:9; 22:10
+i-kabod	name	אִי־כָבוֹד	350	I-Kabod	approved	Namnet återges 'I-Kabod'. Det förklaras i 4:21 som 'Härligheten är borta från Israel' och anspelar på kavod, 'härlighet'.	1 Sam 4:21
+jabes-gilead	name	יָבֵישׁ גִּלְעָד	3003,1568	Jabes i Gilead	approved	Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs).	1 Sam 11:1–11; 31:11–13
+jonatan	name	יוֹנָתָן	3129	Jonatan	approved	Etablerad svensk form. Sauls son.	1 Sam 13–14; 18–20; 23; 31
+karmel	name	כַּרְמֶל	3760	Karmel	approved	Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang).	1 Sam 15:12; 25:2–40
+keruber	term	כְּרוּבִים	3742	keruber	approved	Väsendena på förbundsarkens lock återges 'keruber' (singular 'kerub').	1 Sam 4:4; 2 Sam 6:2; 22:11; Ps 80:2; 99:1
+mikal	name	מִיכַל	4324	Mikal	approved	Etablerad svensk form. Sauls dotter.	1 Sam 14:49; 18:20–28; 19:11–17; 25:44
+mikmas	name	מִכְמָשׂ	4363	Mikmas	approved	Etablerad svensk form.	1 Sam 13:2–23; 14:5,31
 nabal	name	נָבָל	5037	Nabal	approved	Etablerad svensk form. Namnet betyder 'dåre' och används i ordleken i 1 Sam 25:25; behåll namnet i texten.	1 Sam 25:2–39
+nahash	name	נָחָשׁ	5176	Nahas	approved	Etablerad svensk form. Ammoniternas kung.	1 Sam 11:1–2; 12:12
+samma	name	שַׁמָּה	8048	Samma	approved	Etablerad svensk form. Isais son.	1 Sam 16:9; 17:13
+silo	name	שִׁלֹה	7887	Silo	approved	Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade.	1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12
