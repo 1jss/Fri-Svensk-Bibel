@@ -108,6 +108,19 @@
   <TEXT>En sikel var ett viktmått på omkring 11–12 gram silver. En fjärdedels sikel motsvarar omkring 3 gram.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>
  </NOTE>
+ <NOTE id="n09-013-001-01" book="9" chapter="13" verse="1" type="comment" status="proposed" anchor="ett år gammal">
+  <TEXT>Den hebreiska texten är svår och sannolikt skadad här. Ordagrant står det 'Saul var ett år när han blev kung', men ett sådant ålderstal är orimligt och har troligen fallit bort ur texten. Även regeringslängden två år är osäker.</TEXT>
+  <SOURCE>UXLC 2.6</SOURCE>
+ </NOTE>
+ <NOTE id="n09-013-005-01" book="9" chapter="13" verse="5" type="variant" status="proposed" anchor="trettio tusen vagnar">
+  <TEXT>Den masoretiska texten har trettio tusen vagnar. Septuaginta och några andra vittnen har tre tusen. Översättningen följer UXLC.</TEXT>
+  <SOURCE>UXLC 2.6; Septuaginta</SOURCE>
+  <READING>שְׁלֹשִׁים אֶלֶף רֶכֶב (30 000 vagnar)</READING>
+ </NOTE>
+ <NOTE id="n09-013-021-01" book="9" chapter="13" verse="21" type="measure" status="proposed" anchor="en pim">
+  <TEXT>En pim var ett viktmått på omkring 7,6 gram, ungefär två tredjedelar av en sikel.</TEXT>
+  <SOURCE>UXLC 2.6; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
