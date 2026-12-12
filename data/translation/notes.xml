@@ -1,5 +1,52 @@
 <?xml version='1.0' encoding='utf-8'?>
 <NOTES>
+ <NOTE id="n06-005-001-01" book="6" chapter="5" verse="1" type="variant" status="proposed" anchor="gått över">
+  <TEXT>Ketiv läser 'tills vi hade gått över'; qere läser 'tills de hade gått över'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>עָבְרָם (qere); עברנו (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n06-005-009-01" book="6" chapter="5" verse="9" type="wordplay" status="proposed" anchor="Gilgal">
+  <TEXT>Namnet Gilgal förknippas med hebreiskans גלל (galal), 'rulla', och med att Herren rullade bort Egyptens förödmjukelse.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n06-007-021-01" book="6" chapter="7" verse="21" type="measure" status="proposed" anchor="två hundra siklar">
+  <TEXT>En sikel var ett viktmått på omkring 11–12 gram. Två hundra siklar silver motsvarar ungefär 2,3 kg, och de femtio siklarna guld ungefär 0,6 kg.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n06-007-025-01" book="6" chapter="7" verse="25" type="wordplay" status="proposed" anchor="olycka">
+  <TEXT>I grundtexten finns en ordlek mellan namnet Akan (עָכָן), verbet עכר, 'dra olycka över', och namnet Akors dal (עֵמֶק עָכוֹר).</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n06-009-014-01" book="6" chapter="9" verse="14" type="culture" status="proposed" anchor="Herrens mun">
+  <TEXT>Att rådfråga Herrens mun betyder att söka Herrens vilja, ofta genom prästen eller urim och tummim.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n06-010-013-01" book="6" chapter="10" verse="13" type="comment" status="proposed" anchor="Den rättrådiges bok">
+  <TEXT>Den rättrådiges bok är en förlorad samling som också nämns i 2 Sam 1:18.</TEXT>
+  <SOURCE>UXLC; jfr 2 Sam 1:18</SOURCE>
+ </NOTE>
+ <NOTE id="n06-010-024-01" book="6" chapter="10" verse="24" type="culture" status="proposed" anchor="halsar">
+  <TEXT>Att sätta sin fot på en besegrad fiendes hals var ett tecken på fullständig underkastelse.</TEXT>
+ </NOTE>
+ <NOTE id="n06-011-006-01" book="6" chapter="11" verse="6" type="culture" status="proposed" anchor="fotsenorna">
+  <TEXT>Att skära av fotsenorna på hästar gjorde dem odugliga för strid.</TEXT>
+ </NOTE>
+ <NOTE id="n06-015-036-01" book="6" chapter="15" verse="36" type="comment" status="proposed" anchor="fjorton städer">
+  <TEXT>Grundtexten anger fjorton städer, men namnlistan i 15:33–36 innehåller femton namn.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n06-019-019-01" book="6" chapter="19" verse="19" type="comment" status="proposed" anchor="Sion">
+  <TEXT>Sion här är en stad i Isaskar, inte berget Sion i Jerusalem.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n06-022-034-01" book="6" chapter="22" verse="34" type="comment" status="proposed" anchor="Vittne">
+  <TEXT>Den hebreiska texten är här kortfattad och svårtolkad. Namnet kan förstås som 'Vittne'.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n06-024-032-01" book="6" chapter="24" verse="32" type="coin" status="proposed" anchor="kesitor">
+  <TEXT>Kesita är en gammal vikt eller mynt; värdet är okänt.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n08-001-013-01" book="8" chapter="1" verse="13" type="comment" status="proposed" anchor="mer bittert">
   <TEXT>Grundtextens מִכֶּם kan också förstås som 'för er skull'. Här återges det som en jämförelse: Noomi beskriver sin sorg som större än deras.</TEXT>
   <SOURCE>UXLC 2.6; BDB</SOURCE>

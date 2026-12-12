@@ -421,3 +421,15 @@ n18-039-016-01	18	39	16	wordplay	storkens	Det hebreiska ordet för stork (חֲס
 n18-040-010-01	18	40	10	culture	Behemot	Behemot är ett namn på ett mäktigt urdjur i Jobs bok. Vad namnet syftar på är omdiskuterat.	UXLC		proposed
 n18-040-020-01	18	40	20	culture	Leviatan	Leviatan är ett namn på ett mäktigt havs- eller flododjur i Jobs bok. Vad namnet syftar på är omdiskuterat.	UXLC		proposed
 n18-042-011-01	18	42	11	coin	kesita	Kesita är en gammal vikt eller mynt; värdet är okänt.	UXLC		proposed
+n06-005-001-01	6	5	1	variant	gått över	Ketiv läser 'tills vi hade gått över'; qere läser 'tills de hade gått över'. Översättningen följer qere.	UXLC (Leningradcodex)	עָבְרָם (qere); עברנו (ketiv)	proposed
+n06-005-009-01	6	5	9	wordplay	Gilgal	Namnet Gilgal förknippas med hebreiskans גלל (galal), 'rulla', och med att Herren rullade bort Egyptens förödmjukelse.	UXLC		proposed
+n06-007-021-01	6	7	21	measure	två hundra siklar	En sikel var ett viktmått på omkring 11–12 gram. Två hundra siklar silver motsvarar ungefär 2,3 kg, och de femtio siklarna guld ungefär 0,6 kg.	UXLC; historiska mått		proposed
+n06-007-025-01	6	7	25	wordplay	olycka	I grundtexten finns en ordlek mellan namnet Akan (עָכָן), verbet עכר, 'dra olycka över', och namnet Akors dal (עֵמֶק עָכוֹר).	UXLC		proposed
+n06-009-014-01	6	9	14	culture	Herrens mun	Att rådfråga Herrens mun betyder att söka Herrens vilja, ofta genom prästen eller urim och tummim.	UXLC		proposed
+n06-010-013-01	6	10	13	comment	Den rättrådiges bok	Den rättrådiges bok är en förlorad samling som också nämns i 2 Sam 1:18.	UXLC; jfr 2 Sam 1:18		proposed
+n06-010-024-01	6	10	24	culture	halsar	Att sätta sin fot på en besegrad fiendes hals var ett tecken på fullständig underkastelse.			proposed
+n06-011-006-01	6	11	6	culture	fotsenorna	Att skära av fotsenorna på hästar gjorde dem odugliga för strid.			proposed
+n06-015-036-01	6	15	36	comment	fjorton städer	Grundtexten anger fjorton städer, men namnlistan i 15:33–36 innehåller femton namn.	UXLC		proposed
+n06-019-019-01	6	19	19	comment	Sion	Sion här är en stad i Isaskar, inte berget Sion i Jerusalem.	UXLC		proposed
+n06-022-034-01	6	22	34	comment	Vittne	Den hebreiska texten är här kortfattad och svårtolkad. Namnet kan förstås som 'Vittne'.	UXLC		proposed
+n06-024-032-01	6	24	32	coin	kesitor	Kesita är en gammal vikt eller mynt; värdet är okänt.	UXLC		proposed
