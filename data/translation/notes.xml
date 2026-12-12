@@ -104,6 +104,10 @@
   <TEXT>Grundtexten anger ’sjuttio man, femtiotusen man’, en känd textkritisk svårighet. Siffrorna återges här som de står.</TEXT>
   <SOURCE>UXLC 2.6</SOURCE>
  </NOTE>
+ <NOTE id="n09-009-008-01" book="9" chapter="9" verse="8" type="measure" status="proposed" anchor="en fjärdedels sikel silver">
+  <TEXT>En sikel var ett viktmått på omkring 11–12 gram silver. En fjärdedels sikel motsvarar omkring 3 gram.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
