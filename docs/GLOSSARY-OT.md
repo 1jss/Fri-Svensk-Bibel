@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 310.
+Antal poster: 308.
 
 ## Termer
 
@@ -185,7 +185,6 @@ Antal poster: 310.
 | gilgal | גִּלְגָּל | 1537 | Gilgal | approved | Etablerad svensk form. | 1 Sam 7:16; 10:8; 11:14–15; 13:4–15; 15:12–33 |
 | girzi | גִּזְרִי | 1511 | girsiter | approved | Folket återges 'girsiter' (singular 'girsit'). | 1 Sam 27:8 |
 | goljat | גָּלְיָת | 1555 | Goljat | approved | Etablerad svensk form (inte 'Goliath'). Filistéen från Gat. | 1 Sam 17:4–23; 21:9; 22:10 |
-| hachila | הַחֲכִילָה | 2444 | Hachila | approved | Höjden återges 'Hakilahöjden' (Hachila). | 1 Sam 23:19; 26:1–3 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
 | haman | הָמָן | 2001 | Haman | approved | Etablerad svensk form. | Ester 3–9 |
 | hammedata | הַמְּדָתָא | 4099 | Hammedata | approved | Haman kallas Hammedatas son. Formen hålls enhetlig i Ester. | Ester 3:1,10; 8:5; 9:10,24 |
@@ -210,7 +209,6 @@ Antal poster: 310.
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jerubbaal | יְרֻבַּעַל | 3378 | Jerubbaal | approved | Namnet återges 'Jerubbaal'; samma person som Gideon. | 1 Sam 12:11; Dom 6–9 |
-| jeshimon | הַיְשִׁימוֹן | 3452 | ödemarken | approved | הַיְשִׁימֹן återges 'ödemarken' som beskrivande ortterm. | 1 Sam 23:19,24; 26:1,3 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
 | jezreel | יִזְרְעֶאל | 3157 | Jisreel | approved | Ortnamnet återges 'Jisreel' enligt FSB. | 1 Sam 25:43; 27:3; 29:1,11; 30:5 |
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
