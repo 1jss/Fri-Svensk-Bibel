@@ -439,6 +439,12 @@ Valideringen varnar också för gamla namn-genitiver (`Jesu`, `Kristi`, `Pauli`,
 `Petri`, `Johannis`). Skriv om enligt guide §4, till exempel `Jesus Kristus`
 eller en omskrivning med `av`/`från`.
 
+Samma kontroll varnar för ålderdomliga eller stela ord enligt guide §3:
+`skedde`, `utgjuts`, `bestänkelse`, `förökas`, `ostraffliga`, `ögontjänst`,
+`själiska`, `lemmar`, `sannerligen`, `såsom`, `hylla`, `tillika`, `likväl`,
+`ty`, `förvisso`, `varmed` och `icke`. `sades` och substantivet `eder` är
+medvetet undantagna eftersom de är normal svenska i sina sammanhang.
+
 Valideringen omfattar som standard bara FSB. 1917 ingår inte. Använd
 `--include-1917` bara när referensen uttryckligen behövs.
 

@@ -14,6 +14,8 @@ structural invariants that the project relies on:
   a period (warning); the specific lowercase ``och`` check has an automatic fix
 - old name genitives such as ``Jesu`` and ``Kristi`` are reported (warning);
   guide §4 requires ``Jesus Kristus`` or a rewrite with ``av``/``från``
+- archaic or stilted words from guide §3 are reported (warning), for example
+  ``skedde``, ``såsom``, ``tillika`` and ``ögontjänst``
 
 By default only ``data/bibles/FSB.xml`` is validated. With ``--include-1917``
 the fixed 1917 reference is parsed as before, its verse keys are compared with
@@ -75,6 +77,33 @@ OLD_NAME_GENITIVES = {
 }
 OLD_NAME_GENITIVE_RE = re.compile(
     r"\b(" + "|".join(OLD_NAME_GENITIVES) + r")\b"
+)
+
+# Guide §3: archaic, stilted or unclear words that should be reviewed.
+# Words with legitimate theological or quotational use (köttslig, tuktar) and
+# words that would give false positives (sades, eder) are deliberately absent.
+ARCHAIC_WORDS = {
+    "skedde": "använd hände",
+    "utgjuts": "överväg utgöts eller offras",
+    "bestänkelse": "förklara i not eller skriv om",
+    "förökas": "överväg ges i rikt mått",
+    "ostraffliga": "använd oklandervärda eller oförvitliga",
+    "ögontjänst": "skriv om, t.ex. för att synas",
+    "själiska": "överväg naturliga eller jordiska",
+    "lemmar": "överväg kroppsdelar där bilden inte kräver lemmar",
+    "sannerligen": "använd verkligen eller Jag säger er sanningen",
+    "såsom": "använd som",
+    "hylla": "använd tillbe eller prisa",
+    "tillika": "använd också eller tillsammans med",
+    "likväl": "använd ändå eller dock",
+    "ty": "använd för eller eftersom",
+    "förvisso": "använd visserligen",
+    "varmed": "skriv om, t.ex. vad ska man ... med",
+    "icke": "använd inte",
+}
+ARCHAIC_RE = re.compile(
+    r"\b(" + "|".join(sorted(ARCHAIC_WORDS, key=len, reverse=True)) + r")\b",
+    re.IGNORECASE,
 )
 
 # FSB follows SFB15. These differences from the 1917 reference are intentional.
@@ -277,6 +306,7 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
 
     if result.label.startswith("FSB"):
         name_genitive_warnings(result)
+        archaic_word_warnings(result)
 
     return result
 
@@ -326,6 +356,19 @@ def name_genitive_warnings(result: Result) -> None:
                 f'{label} {chapter}:{verse}: old name genitive "{word}"; '
                 f'use "{OLD_NAME_GENITIVES[word]}" or rephrase with av/från '
                 f"(guide §4)"
+            )
+
+
+def archaic_word_warnings(result: Result) -> None:
+    """Warn about archaic or stilted words (guide §3)."""
+    names = _book_names(result)
+    for number, chapter, verse, text in result.verses:
+        for match in ARCHAIC_RE.finditer(text):
+            word = match.group(1)
+            label = names.get(number, str(number))
+            result.warn(
+                f'{label} {chapter}:{verse}: archaic word "{word}"; '
+                f"{ARCHAIC_WORDS[word.lower()]} (guide §3)"
             )
 
 
@@ -445,6 +488,10 @@ def _is_name_genitive_warning(message: str) -> bool:
     return ': old name genitive "' in message
 
 
+def _is_archaic_word_warning(message: str) -> bool:
+    return ': archaic word "' in message
+
+
 def _matches_reference(
     message: str,
     book_number: int,
@@ -506,6 +553,8 @@ def filter_result(result: Result, book_number: int, chapter: int) -> Result:
         if _matches_reference(message, book_number, chapter, names):
             return True
         if _is_name_genitive_warning(message):
+            return False
+        if _is_archaic_word_warning(message):
             return False
         if _is_other_book_quote(message, names):
             return False
