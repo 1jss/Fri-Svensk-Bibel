@@ -12,6 +12,8 @@ structural invariants that the project relies on:
   balanced per chapter (warning)
 - a verse that starts with lowercase text does not follow a verse ending with
   a period (warning); the specific lowercase ``och`` check has an automatic fix
+- old name genitives such as ``Jesu`` and ``Kristi`` are reported (warning);
+  guide §4 requires ``Jesus Kristus`` or a rewrite with ``av``/``från``
 
 By default only ``data/bibles/FSB.xml`` is validated. With ``--include-1917``
 the fixed 1917 reference is parsed as before, its verse keys are compared with
@@ -62,6 +64,18 @@ ROOT = Path(__file__).resolve().parents[1]
 FSB_PATH = ROOT / "data" / "bibles" / "FSB.xml"
 REF_PATH = ROOT / "data" / "bibles" / "1917.xml"
 BASELINE_SOURCE = f"HEAD:{FSB_PATH.relative_to(ROOT).as_posix()}"
+
+# Guide §4: no old Latin-style name genitives.
+OLD_NAME_GENITIVES = {
+    "Jesu": "Jesus",
+    "Kristi": "Kristus",
+    "Pauli": "Paulus",
+    "Petri": "Petrus",
+    "Johannis": "Johannes",
+}
+OLD_NAME_GENITIVE_RE = re.compile(
+    r"\b(" + "|".join(OLD_NAME_GENITIVES) + r")\b"
+)
 
 # FSB follows SFB15. These differences from the 1917 reference are intentional.
 KNOWN_FSB_ONLY_KEYS: set[tuple[int, int, int]] = {
@@ -261,6 +275,9 @@ def _validate_root(result: Result, root: ET.Element) -> Result:
     if duplicates:
         result.error(f"{len(duplicates)} duplicate verse keys, first: {duplicates[:10]}")
 
+    if result.label.startswith("FSB"):
+        name_genitive_warnings(result)
+
     return result
 
 
@@ -296,6 +313,20 @@ def _book_names(result: Result) -> dict[int, str]:
             continue
         names[number] = (book.get("bname") or "").strip() or str(number)
     return names
+
+
+def name_genitive_warnings(result: Result) -> None:
+    """Warn about old Latin-style name genitives (guide §4)."""
+    names = _book_names(result)
+    for number, chapter, verse, text in result.verses:
+        for match in OLD_NAME_GENITIVE_RE.finditer(text):
+            word = match.group(1)
+            label = names.get(number, str(number))
+            result.warn(
+                f'{label} {chapter}:{verse}: old name genitive "{word}"; '
+                f'use "{OLD_NAME_GENITIVES[word]}" or rephrase with av/från '
+                f"(guide §4)"
+            )
 
 
 def _quote_warning(
@@ -410,6 +441,10 @@ def _is_quote_warning(message: str) -> bool:
     return ": unbalanced " in message and " quotes (" in message
 
 
+def _is_name_genitive_warning(message: str) -> bool:
+    return ': old name genitive "' in message
+
+
 def _matches_reference(
     message: str,
     book_number: int,
@@ -424,7 +459,7 @@ def _matches_reference(
         if (int(match.group(1)), int(match.group(2))) == (book_number, chapter):
             return True
     for name in book_names:
-        if name and message.startswith(f"{name} {chapter}: unbalanced "):
+        if name and message.startswith(f"{name} {chapter}:"):
             return True
     return False
 
@@ -470,6 +505,8 @@ def filter_result(result: Result, book_number: int, chapter: int) -> Result:
     def keep(message: str) -> bool:
         if _matches_reference(message, book_number, chapter, names):
             return True
+        if _is_name_genitive_warning(message):
+            return False
         if _is_other_book_quote(message, names):
             return False
         if _is_other_book_quote(message, other_names):

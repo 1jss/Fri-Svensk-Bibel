@@ -435,6 +435,10 @@ Använd `--strict` om varningarna ska ge exitkod 1. Rättelsen är oftast att by
 slutpunkten mot komma, men varje träff behöver bedömas: nästa vers kan också
 vara en ny mening som ska börja med versal.
 
+Valideringen varnar också för gamla namn-genitiver (`Jesu`, `Kristi`, `Pauli`,
+`Petri`, `Johannis`). Skriv om enligt guide §4, till exempel `Jesus Kristus`
+eller en omskrivning med `av`/`från`.
+
 Valideringen omfattar som standard bara FSB. 1917 ingår inte. Använd
 `--include-1917` bara när referensen uttryckligen behövs.
 
