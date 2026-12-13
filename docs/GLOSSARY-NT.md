@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope nt
 ```
 
-Antal poster: 397.
+Antal poster: 399.
 
 ## Termer
 
@@ -56,7 +56,7 @@ Antal poster: 397.
 | bdelugma | βδέλυγμα | 946 | förödelsens styggelse | approved | Fast återgivning av βδέλυγμα τῆς ἐρημώσεως, en anspelning på Dan 9:27; 11:31; 12:11. Frasen behålls oförändrad. I Luk 16:15 används βδέλυγμα fristående och återges ’styggelse’. | Mark 13:14; Dan 9:27; Luk 16:15 |
 | biazomai | βιάζω | 971 | tränga sig in | proposed | βιάζω i Luk 16:16 återges ”tränger sig in”. Grundtexten kan också förstås som att riket utsätts för våld; se not. | Luk 16:16 |
 | bouleutes | βουλευτής | 1010 | rådsherre | approved | Βουλευτής avser medlem av rådet och återges 'rådsherre'. Skiljs från ἄρχων, 'ledare'. | Mark 15:43; Luk 23:50 |
-| charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. I 2 Kor 8:6,7,19, där χάρις syftar på insamlingen, återges 'nådegåva'. | guide §6; Luk 17:9; 2 Kor 8:6,7,19 |
+| charis | χάρις | 5485 | nåd | approved | Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. I 2 Kor 8:1,4,6,7,19, där χάρις syftar på insamlingen, återges 'nådegåva'. | guide §6; Luk 17:9; 2 Kor 8:1,4,6,7,19 |
 | charisma | χάρισμα | 5486 | nådegåva | approved | Χάρισμα återges 'nådegåva' i 1 Kor 1:7, i linje med χάρις → nåd. Termen behålls där sammanhanget avser en andlig gåva. | 1 Kor 1:7 |
 | cholos | χωλός | 5560 | halt | approved | χωλός återges 'halt' i Luk 14:13,21. FSB växlade mellan halta och lama; här används halt genomgående. | Luk 14:13,21 |
 | chreopheiletes | χρεοφειλέτης | 5533 | gäldenär | approved | Χρεοφειλέτης återges gäldenär i liknelsen i Luk 7:41 och i Luk 16:5. | Luk 7:41; Luk 16:5 |
@@ -72,7 +72,7 @@ Antal poster: 397.
 | diaspora | διασπορά | 1290 | Diaspora | approved | Behålls som term för den judiska förskingringen; i 1 Pet 1:1 om kristna som lever som främlingar. Förklaras i not. | guide §7; 1 Pet 1:1 |
 | diatheke | διαθήκη | 1242 | förbund | approved | Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som "testamente" för att bevara bilden av ett stadfäst testamente som inte kan ändras. | guide §6; Luk 22:20; Gal 3:15–17 |
 | didaskalos | διδάσκαλος | 1320 | lärare | approved | διδάσκαλος återges ’lärare’ som tilltal till Jesus i Luk 9:38 och skiljs från ἐπιστάτης → Mästare. | Luk 9:38; Luk 19:39; Luk 21:7; Luk 22:11 |
-| dikaioo | δικαιόω | 1344 | rättfärdig (göra rättfärdig) | approved | δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom. | Luk 18:14 |
+| dikaioo | δικαιόω | 1344 | rättfärdiggöra / bli rättfärdig | approved | δικαιόω återges 'rättfärdiggöra' när Guds frikännande handling står i fokus (Rom 2:13; 3:26,30; 8:30,33; Gal 3:8,24; 1 Kor 6:11; Tit 3:7) och 'bli rättfärdig' som normal passiv eller resultat (Rom 3:24,28; 4:2,5; 5:1,9; Gal 2:16–17; 3:11; 5:4; Jak 2:21,24,25). 'Förklara rättfärdig' används inte. | guide §6; Rom 2:13; 3:26,30; 8:30,33; Gal 2:16–17; 3:8,24; Jak 2:21,24,25 |
 | dikaiosis | δικαίωσις | 1347 | rättfärdiggörelse | proposed | δικαίωσις återges rättfärdiggörelse i Rom 4:25, i linje med δικαιόω (rättfärdig, göra rättfärdig) och δικαιοσύνη (rättfärdighet). Termen betecknar Guds frikännande dom, inte en moralisk förbättring. | Rom 4:25; Rom 5:18 |
 | dikaiosyne | δικαιοσύνη | 1343 | rättfärdighet | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | doche | δοχή | 1403 | fest | approved | δοχή avser ett gästabud eller en festmåltid. Återges 'fest' i Luk 14:13. | Luk 14:13 |
@@ -123,6 +123,7 @@ Antal poster: 397.
 | hupsoo | ὑψόω | 5312 | upphöja | approved | ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14). | Luk 18:14 |
 | hydropsikos | ὑδρωπικός | 5203 | ödem | approved | ὑδρωπικός betyder 'som har ödem' (vattusot). Återges 'ödem' i Luk 14:2; den äldre termen vattusot används inte i texten. | Luk 14:2 |
 | hyperlian-apostoloi | ὑπερλίαν ἀπόστολοι |  | överapostlar | proposed | Ironisk beteckning på Paulus motståndare. ὑπερλίαν är en förstärkning ('övermåttan', 'i högsta grad') och återges med det medvetet överdrivna 'överapostlar' inom citattecken, så att ironin framgår utan att någon tolkning läggs till. Används konsekvent i 2 Kor 11:5 och 12:11. | 2 Kor 11:5; 2 Kor 12:11 |
+| hypomone | ὑπομονή | 5281 | uthållighet | approved | Återges uthållighet och skiljs från μακροθυμία → tålamod. Gäller även Rom 8:25, 2 Thess 3:5, Tit 2:2, 2 Pet 1:6 och Upp 3:10. | guide §6; Rom 5:3–4; 8:25; 2 Thess 1:4; 3:5; Jak 1:3–4; 5:11; Upp 14:12 |
 | hypsistos | ὕψιστος | 5310 | den Högste | approved | Gudsbeteckning; υἱοὶ Ὑψίστου återges den Högstes söner. | Luk 6:35; Luk 19:38 |
 | katallage | καταλλαγή | 2643 | försoning | approved | Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov. | guide §6 |
 | katalyma | κατάλυμα | 2646 | gästrum | approved | κατάλυμα återges gästrum, i linje med Mark 14:14. | Luk 22:11 |
@@ -151,6 +152,7 @@ Antal poster: 397.
 | lytron | λύτρον | 3083 | lösen | proposed | Kärnterm för Jesu död. λύτρον återges ’lösen’ i Mark 10:45; bilden av ett lösenpris behålls i texten. | Mark 10:45 |
 | makarios | μακάριος | 3107 | lycklig / salig | proposed | Lycklig återger μακάριος i saligprisningarna. Salig är en möjlig traditionell återgivning, men lycklig är klarare och mer naturlig svenska. När μακάριος är en beteckning på Gud (1 Tim 1:11) återges det salig. | Matt 5:3–11; Luk 23:29; 1 Tim 1:11; 1 Tim 6:15 |
 | makrothumeo | μακροθυμέω | 3114 | dröja / ha tålamod | proposed | μακροθυμέω kan betyda ’ha tålamod’ men också ’dröja’. I Luk 18:7 återges det som ’låta vänta länge’ eftersom liknelsens poäng är Guds dröjsmål; alternativet dokumenteras i not. | Luk 18:7 |
+| makrothymia | μακροθυμία | 3115 | tålamod | approved | Återges tålamod och skiljs från ὑπομονή → uthållighet. | Rom 2:4; 9:22; Gal 5:22; Ef 4:2; Kol 1:11; 3:12; 1 Tim 1:16; Heb 6:12; Jak 5:10; 1 Pet 3:20; 2 Pet 3:15 |
 | malakos | μαλακός | 3120 | de som låter sig brukas som kvinnor | proposed | I listor över sexuella synder avser ordet den passive parten i sexuellt umgänge mellan män. Återges i 1 Kor 6:9 med 'de som låter sig brukas som kvinnor'. | 1 Kor 6:9 |
 | mammon | μαμωνᾶς | 3126 | Mammon | approved | Arameiskt lånord för rikedom eller egendom, här personifierat som en herre vid sidan av Gud. I Luk 16:9,11 används bestämd form ”den orättfärdige Mammon”; i 16:13 står ”Gud och Mammon”. | Matt 6:24; Luk 16:9,11,13 |
 | manniskosonen | υἱὸς τοῦ ἀνθρώπου | 5207,444 | Människosonen | approved | Kristologisk titel. Versal M enligt guide §4.1 och §7; ingen omskrivning. | guide §4.1, §7; Mark 8:31,8:38; Luk 9:22,26,44,58; Luk 17:22,24,26,30; Luk 19:10; Luk 22:22,48,69 |

@@ -1,5 +1,5 @@
 id	category	greek	strongs	swedish	status	decision	references
-charis	term	χάρις	5485	nåd	approved	Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. I 2 Kor 8:6,7,19, där χάρις syftar på insamlingen, återges 'nådegåva'.	guide §6; Luk 17:9; 2 Kor 8:6,7,19
+charis	term	χάρις	5485	nåd	approved	Kärnterm enligt språkguiden. I Luk 17:9 ingår χάριν ἔχειν i betydelsen 'vara tacksam'. I 2 Kor 8:1,4,6,7,19, där χάρις syftar på insamlingen, återges 'nådegåva'.	guide §6; Luk 17:9; 2 Kor 8:1,4,6,7,19
 dikaiosyne	term	δικαιοσύνη	1343	rättfärdighet	approved	Kärnterm enligt språkguiden. Fler grekiska lemman kan mappas hit; komplettera vid behov.	guide §6
 diatheke	term	διαθήκη	1242	förbund	approved	"Kärnterm enligt språkguiden. I Gal 3:15–17 återges διαθήκη som ""testamente"" för att bevara bilden av ett stadfäst testamente som inte kan ändras."	guide §6; Luk 22:20; Gal 3:15–17
 metanoia	term	μετάνοια	3341	omvändelse	approved	Kärnterm enligt språkguiden.	guide §6
@@ -293,7 +293,7 @@ antidikos	term	ἀντίδικος	476	motpart	proposed	ἀντίδικος åte
 parabole	term	παραβολή	3850	liknelse	approved	παραβολή återges ’liknelse’, inte det vagare ’jämförelse’ (jfr Luk 18:9).	Luk 18:1,9; Luk 19:11
 ekdikeo	term	ἐκδικέω	1556	ge rätt	approved	I liknelsen om änkan återges ἐκδικέω ’ge rätt’ (skipa rätt), inte ’hämnas’. Rättvisa, inte hämnd, är avsikten.	Luk 18:3,5
 ekdikesis	term	ἐκδίκησις	1557	rätt (ge rätt)	approved	ἐκδίκησις återges ’rätt’ i förbindelsen ’ge rätt’ (Luk 18:7–8), i linje med ἐκδικέω. ἐκδίκησις återges 'rätt' i förbindelsen 'ge rätt' (Luk 18:7–8), i linje med ἐκδικέω. I Luk 21:22 återges ἡμέραι ἐκδικήσεως som 'hämndens dagar'.	Luk 18:7,8; Luk 21:22
-dikaioo	term	δικαιόω	1344	rättfärdig (göra rättfärdig)	approved	δικαιόω återges ’rättfärdig’ i Luk 18:14; perfektparticip δεδικαιωμένος anger ett rättfärdigt tillstånd efter Guds dom.	Luk 18:14
+dikaioo	term	δικαιόω	1344	rättfärdiggöra / bli rättfärdig	approved	δικαιόω återges 'rättfärdiggöra' när Guds frikännande handling står i fokus (Rom 2:13; 3:26,30; 8:30,33; Gal 3:8,24; 1 Kor 6:11; Tit 3:7) och 'bli rättfärdig' som normal passiv eller resultat (Rom 3:24,28; 4:2,5; 5:1,9; Gal 2:16–17; 3:11; 5:4; Jak 2:21,24,25). 'Förklara rättfärdig' används inte.	guide §6; Rom 2:13; 3:26,30; 8:30,33; Gal 2:16–17; 3:8,24; Jak 2:21,24,25
 tapeinoo	term	ταπεινόω	5013	förödmjuka	approved	ταπεινόω återges ’förödmjuka’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14).	Luk 18:14
 hupsoo	term	ὑψόω	5312	upphöja	approved	ὑψόω återges ’upphöja’ i den fasta formeln om att upphöja och förödmjuka sig (Luk 18:14).	Luk 18:14
 harpax	term	ἅρπαξ	727	rövare	proposed	ἅρπαξ återges ’rövare’ (girig, rovlysten) i fariséens uppräkning, i stället för det snävare ’tjuv’.	Luk 18:11
@@ -396,3 +396,5 @@ phiale	term	φιάλη	5357	skål	approved	φιάλη återges skål, inte bäga
 daimonizomai	term	δαιμονίζομαι	1139	demoniserad	approved	Δαιμονίζομαι (passivt/mellansyntaktiskt) återges 'demoniserad', inte 'besatt av ond ande'. Participformer: demoniserad, demoniserade. Verbet beskriver tillståndet att stå under demonisk makt.	Matt 4:24; 8:16,28,33; 9:32; 12:22; 15:22; Mark 1:32; 5:15–16,18; Luk 8:36; Joh 10:21
 pneuma-poneron	term	πνεῦμα πονηρόν	4151,4190	ond ande	approved	Πνεῦμα πονηρόν återges 'ond ande' och skiljs från δαιμόνιον 'demon' och πνεῦμα ἀκάθαρτον 'oren ande'. Plural 'onda andar'. Komparativen πνεύματα πονηρότερα återges 'andar som är ondare' i Matt 12:45 och Luk 11:26.	Matt 12:45; Luk 7:21; 8:2; 11:26; Apg 19:12,13,15,16
 daimon	term	δαίμων	1142	demon	approved	Δαίμων förekommer bara i Matt 8:31 och återges 'demoner', i linje med δαιμόνιον. Termen skiljs från πνεῦμα πονηρόν 'ond ande' och πνεῦμα ἀκάθαρτον 'oren ande'.	Matt 8:31
+hypomone	term	ὑπομονή	5281	uthållighet	approved	Återges uthållighet och skiljs från μακροθυμία → tålamod. Gäller även Rom 8:25, 2 Thess 3:5, Tit 2:2, 2 Pet 1:6 och Upp 3:10.	guide §6; Rom 5:3–4; 8:25; 2 Thess 1:4; 3:5; Jak 1:3–4; 5:11; Upp 14:12
+makrothymia	term	μακροθυμία	3115	tålamod	approved	Återges tålamod och skiljs från ὑπομονή → uthållighet.	Rom 2:4; 9:22; Gal 5:22; Ef 4:2; Kol 1:11; 3:12; 1 Tim 1:16; Heb 6:12; Jak 5:10; 1 Pet 3:20; 2 Pet 3:15
