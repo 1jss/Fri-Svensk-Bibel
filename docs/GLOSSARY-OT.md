@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 545.
+Antal poster: 546.
 
 ## Termer
 
@@ -340,6 +340,7 @@ Antal poster: 545.
 | jisreeliten | יִּזְרְעֵאלִי / יִזְרְעֵאלִי | 3158 | jisreeliten | approved | Beteckningen för Nabot återges 'jisreeliten' med gemen enligt FSB, i linje med ortnamnet Jisreel. | 1 Kung 21:1,4,6,7,15,16; 2 Kung 9:21,25 |
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
 | joab | יוֹאָב | 3097 | Joab | approved | Etablerad svensk form. Serujas son och befälhavare. | 1 Kung 1:7,19,41; 2 Sam 2:13; 1 Kung 2:5,28,29,32,34 |
+| joaddan | יְהוֹעַדָּן | 3086 | Joaddan | approved | Namnet följer qere (יְהוֹעַדָּן) och normaliseras till Joaddan i linje med 2 Krön 25:1. FSB har Joaddin i 2 Kung 14:2 efter ketiv. | 2 Kung 14:2; 2 Krön 25:1 |
 | joas | יוֹאָשׁ | 3101 | Joas | approved | Namnform enligt hebreiskan; kungasonen i Samaria. | 1 Kung 22:26 |
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | jojada | יְהוֹיָדָע | 3077 | Jojada | approved | Etablerad svensk form. Benajas far. | 1 Kung 1:8,26,32,36,38,44; 1 Kung 4:4; 1 Kung 2:25,29,30,34,35,46 |
