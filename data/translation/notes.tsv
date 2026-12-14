@@ -505,3 +505,8 @@ n11-019-021-01	11	19	21	culture	oxarnas redskap	Oxarnas redskap av trä, till ex
 n11-006-001-01	11	6	1	culture	siv	Siv är den andra månaden i den babyloniska kalendern och motsvarar ungefär april–maj.	UXLC		proposed
 n11-006-002-01	11	6	2	measure	sextio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Huset var alltså omkring 27 meter långt, 9 meter brett och 13,5 meter högt.	UXLC; historiska mått		proposed
 n11-006-038-01	11	6	38	culture	bul	Bul är den åttonde månaden i den babyloniska kalendern och motsvarar ungefär oktober–november.	UXLC		proposed
+n11-009-008-01	11	9	8	comment	stå högt	Grundtexten lyder ordagrant 'och detta hus ska vara högt'. Ordet עֶלְיוֹן kan också förstås som 'upphöjt'.	UXLC		proposed
+n11-009-014-01	11	9	14	coin	etthundratjugo talenter	En talent var ett viktmått för guld på omkring 30–34 kg. Etthundratjugo talenter motsvarar ungefär 3,6–4,1 ton guld.	UXLC; historiska mått		proposed
+n11-009-015-01	11	9	15	culture	Millo	Millo var en befästningsanläggning i Jerusalem, möjligen en terrass eller ett torn.			proposed
+n11-009-018-01	11	9	18	variant	Tadmor	Ketiv läser Tamar och qere läser Tadmor. Översättningen följer qere.	UXLC	תַּדְמֹר	proposed
+n11-009-028-01	11	9	28	coin	fyrahundratjugo talenter	En talent var ett viktmått för guld på omkring 30–34 kg. Fyrahundratjugo talenter motsvarar ungefär 12,6–14,3 ton guld.	UXLC; historiska mått		proposed
