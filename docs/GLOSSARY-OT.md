@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 323.
+Antal poster: 327.
 
 ## Termer
 
@@ -209,6 +209,7 @@ Antal poster: 323.
 | is-boset | אִישׁ־בֹּשֶׁת |  | Is-Boset | approved | Konsekvent hyphenform enligt projektets namnlista. FSB växlar mellan Isboset och Is-Boset. |  |
 | isai | יִשַׁי | 3448 | Isai | approved | Namn enligt hebreiskan; far till David. | Rut 4:17, 22 |
 | itiel | אִיתִיאֵל | 384 | Itiel | proposed | Namnet återges ’Itiel’ konsekvent i 30:1. | Ordspr 30:1 |
+| jaare-oregim | יַעְרֵי אֹרְגִים | 3296 | Jaare-Oregim | approved | Namnet återges Jaare-Oregim enligt UXLC. I 1 Krön 20:5 står Jair och Lami, Goljats bror. | 2 Sam 21:19 |
 | jabes-gilead | יָבֵישׁ גִּלְעָד | 3003,1568 | Jabes i Gilead | approved | Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs). | 1 Sam 11:1–11; 31:11–13 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
@@ -220,6 +221,7 @@ Antal poster: 323.
 | jeshimon | הַיְשִׁימוֹן | 3452 | Jeshimon | approved | Ödemarksområde öster om Juda; återges som egennamnet 'Jeshimon'. | 1 Sam 23:19,24; 26:1,3 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
 | jezreel | יִזְרְעֶאל | 3157 | Jisreel | approved | Ortnamnet återges 'Jisreel' enligt FSB. | 1 Sam 25:43; 27:3; 29:1,11; 30:5 |
+| jisbi-benob | יִשְׁבִּי בְּנֹב | 3430 | Jisbi-Benob | approved | Namnet translittereras Jisbi-Benob efter hebreiskan. FSB hade formen Jisbo-Benob. | 2 Sam 21:16 |
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | jonatan | יוֹנָתָן | 3129 | Jonatan | approved | Etablerad svensk form. Sauls son. | 1 Sam 13–14; 18–20; 23; 31 |
@@ -277,6 +279,7 @@ Antal poster: 323.
 | peninna | פְּנִנָּה | 6444 | Peninna | approved | Etablerad svensk form. Elkanas andra hustru. | 1 Sam 1:2–7 |
 | peres | פֶּרֶץ | 6557 | Peres | approved | OT-form enligt hebreiskan; samma svenska form som i NT. | Rut 4:12, 18 |
 | pinehas | פִּינְחָס | 6372 | Pinehas | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17,19 |
+| rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
 | rahab-ot | רָהַב |  | Rahab | approved | Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab. | Job 9:13; 26:12 |
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
@@ -302,6 +305,7 @@ Antal poster: 323.
 | sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
 | shur | שׁוּר | 7793 | Sur | approved | Platsnamn som återges 'Sur' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 16:7; 20:1; 25:18; Ex 15:22 |
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
+| simea | שִׁמְעָה / שִׁמְעָא | 8093 | Simea | approved | Davids bror återges Simea konsekvent. FSB växlade mellan Simei och Simea. | 2 Sam 13:3,32; 21:21; 1 Krön 2:13 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sisera | סִיסְרָא | 5516 | Sisera | approved | Etablerad svensk form. Hasors härförare. | 1 Sam 12:9; Dom 4 |
 | soba | צוֹבָה | 6678 | Soba | approved | Rikets namn återges 'Soba'. | 1 Sam 14:47 |

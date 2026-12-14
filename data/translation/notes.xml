@@ -247,6 +247,14 @@
   <TEXT>I den hebreiska texten markeras inget talarbyte före orden om Mefiboset. De kan läsas som kungens ord eller som berättarens sammanfattning.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n10-021-008-01" book="10" chapter="21" verse="8" type="comment" status="proposed" anchor="Mikal">
+  <TEXT>Grundtexten har Mikal som mor till de fem sönerna. Enligt 1 Sam 18:19 gavs hennes syster Merab åt Adriel.</TEXT>
+  <SOURCE>UXLC; jfr 1 Sam 18:19</SOURCE>
+ </NOTE>
+ <NOTE id="n10-021-019-01" book="10" chapter="21" verse="19" type="comment" status="proposed" anchor="Goljat">
+  <TEXT>Grundtexten har Goljat. Enligt 1 Krön 20:5 slog Elhanan ner Lami, Goljats bror.</TEXT>
+  <SOURCE>UXLC; jfr 1 Krön 20:5</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
