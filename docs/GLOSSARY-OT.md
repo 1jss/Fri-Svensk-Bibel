@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 340.
+Antal poster: 346.
 
 ## Termer
 
@@ -70,6 +70,7 @@ Antal poster: 340.
 | refaim | רְפָאִים |  | skuggor | approved | I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang. | Job 26:5 |
 | sacktyg | שַׂק | 8242 | säcktyg | approved | שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'. | Jona 3:5–8 |
 | sakhir | שָׂכִיר |  | daglönare | approved | Använd modern formen daglönare för שָׂכִיר. Ersätt äldre dagakarl/dagskarl där samma term avses. | Job 7:1; 14:6; Jes 16:14; 21:16 |
+| sar-medinot | שָׂרֵי הַמְּדִינוֹת | 8269,4082 | provinsernas furstar | approved | Uttrycket återges 'provinsernas furstar' (jfr Ester 1:3), inte 'landshövdingar'. Det följer beslutet för מְדִינָה → provins och skiljs från פֶּחָה → ståthållare i 20:24. | 1 Kung 20:14,15,17,19 |
 | saris | סָרִיס | 5631 | hovman | approved | סָרִיס återges ’hovman’ i Ester, eftersom orden avser kungliga hovtjänare. ’Eunuck’ används inte i löptexten där hebreiskan inte kräver det. | Ester 1:10,12,15; 2:3,14–15,21; 4:4–5; 6:14; 7:9 |
 | satan-ot | שָׂטָן |  | Åklagaren | approved | הַשָּׂטָן med artikel återges som beteckningen Åklagaren med versal i Job 1–2 och Sakarja 3. Gemen form används inte som namn i löptexten. | Job 1:6–12; 2:1–7; Sakarja 3:1–2 |
 | satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
@@ -113,6 +114,7 @@ Antal poster: 340.
 | agag | אֲגָג | 90 | Agag | approved | Etablerad svensk form. Amaleks kung. | 1 Sam 15:8–33 |
 | agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
 | agur | אָגוּר | 94 | Agur | proposed | Namnet återges ’Agur’. | Ordspr 30:1 |
+| ahab | אַחְאָב | 256 | Ahab | approved | Etablerad svensk form för Omris son, kung över Israel. | 1 Kung 20:2,13,14,34 |
 | ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
 | ahia | אֲחִיָּה | 281 | Ahia | approved | Namnet återges 'Ahia' enligt etablerad svensk form, i linje med 1 Kungaboken. | 1 Sam 14:3,18 |
 | ahimaas | אֲחִימָעַץ | 290 | Ahimaas | approved | Namnet återges 'Ahimaas' enligt etablerad svensk form. | 1 Sam 14:50 |
@@ -127,6 +129,7 @@ Antal poster: 340.
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
 | ammoniter | עַמּוֹנִי | 5984 | ammoniter | approved | Folket återges 'ammoniter' (singular 'ammonit'). | 1 Sam 11:1–11; 12:12; 14:47 |
 | amoreer | אֱמֹרִי | 567 | amoréer | approved | Folket återges 'amoréer' (singular 'amoré'). | 1 Sam 7:14 |
+| aram | אֲרָם | 758 | Aram | approved | Rikets och folkets namn återges 'Aram'. Folket kallas 'araméerna' och adjektivet är 'arameisk'. | 1 Kung 20:1,20,21,23,26,27,28,29 |
 | aron | אַהֲרֹן | 175 | Aron | approved | Etablerad svensk form. | 1 Sam 12:6,8 |
 | artasasta | אַרְתַּחְשַׁסְתְּא | 783 | Artasasta | approved | Persisk kung; etablerad svensk form. Genitiv Artasastas. | Nehemja 2:1; 5:14; 13:6; Esra 4:7–23; 6:14; 7:1–21 |
 | asdod | אַשְׁדּוֹד | 795 | Asdod | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:1–7; 6:17 |
@@ -138,6 +141,7 @@ Antal poster: 340.
 | bedan | בְּדָן | 917 | Bedan | approved | Formen följer UXLC. Namnet är textkritiskt svårt; Septuaginta, syriskan och arabiskan läser 'Barak'. | 1 Sam 12:11; 1 Krön 7:17 |
 | beer-seba | בְּאֵר שֶׁבַע | 884 | Beer-Seba | approved | Etablerad svensk form med bindestreck. | 1 Sam 3:20; 8:2 |
 | behemot | בְּהֵמוֹת |  | Behemot | approved | Behåll translittereringen Behemot som egennamn för det stora urdjuret i Job 40. Översätt inte till ”vilddjur”; identiteten är omdiskuterad. | Job 40:10 (FSB; UXLC 40:15) |
+| ben-hadad | בֶּן־הֲדַד | 1130 | Ben-Hadad | approved | Etablerad svensk form med bindestreck för kungen i Aram. | 1 Kung 20:1,3,5,9,10,12,16,17,20,26,32,33,34 |
 | benjamin | בִּנְיָמִין | 1144 | Benjamin | approved | Etablerad svensk form. Stam och område; invånaren återges 'benjaminit'. | 1 Sam 4:12; 9:1–2,21; 10:20–21; 13:2,15–16 |
 | besor | נַחַל הַבְּשׂוֹר | 5158,1308 | Besor | approved | Bäcken återges 'bäcken Besor'. | 1 Sam 30:9,21 |
 | bet-aven | בֵּית אָוֶן | 1007 | Bet-Aven | approved | Ortnamnet återges 'Bet-Aven' med bindestreck. | 1 Sam 14:23 |
@@ -153,6 +157,7 @@ Antal poster: 340.
 | boses | בּוֹצֵץ | 949 | Boses | approved | Klippan vid Mikmas återges 'Boses' enligt etablerad svensk form. | 1 Sam 14:4 |
 | bus | בּוּז |  | Bus | approved | Behåll Bus som namn enligt Gen 22:21. Gentiliket återges ”från Bus”. | Job 32:2,6; Gen 22:21 |
 | dagon | דָּגוֹן | 1712 | Dagon | approved | Filistéernas gud i Asdod. Namnet behålls som 'Dagon'. | 1 Sam 5:2–7 |
+| damaskus | דַּמֶּשֶׂק | 1834 | Damaskus | approved | Etablerad svensk form för staden i Aram. | 1 Kung 20:34 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
 | doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
@@ -300,6 +305,7 @@ Antal poster: 340.
 | saaraim | שַׁעֲרַיִם | 8189 | Saaraim | approved | Ortnamn enligt hebreiskan; svensk form 'Saaraim'. | 1 Sam 17:52 |
 | salisa | שָׁלִשָׁה | 8031 | Salisa | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
+| samaria | שֹׁמְרוֹן | 8111 | Samaria | approved | Etablerad svensk form för staden i Israels rike. | 1 Kung 20:1,10,17,34,43 |
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
