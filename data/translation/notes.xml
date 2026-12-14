@@ -333,6 +333,18 @@
   <TEXT>Ett kor (כֹּר) var ett antikt rymdmått för torra och flytande varor, omkring 220 liter. 20 000 kor motsvarar ungefär 4 400 kubikmeter.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>
  </NOTE>
+ <NOTE id="n11-006-001-01" book="11" chapter="6" verse="1" type="culture" status="proposed" anchor="siv">
+  <TEXT>Siv är den andra månaden i den babyloniska kalendern och motsvarar ungefär april–maj.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n11-006-002-01" book="11" chapter="6" verse="2" type="measure" status="proposed" anchor="sextio alnar">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Huset var alltså omkring 27 meter långt, 9 meter brett och 13,5 meter högt.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n11-006-038-01" book="11" chapter="6" verse="38" type="culture" status="proposed" anchor="bul">
+  <TEXT>Bul är den åttonde månaden i den babyloniska kalendern och motsvarar ungefär oktober–november.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n11-013-002-01" book="11" chapter="13" verse="2" type="culture" status="proposed" anchor="offerhöjdarna">
   <TEXT>Offerhöjder var lokala offerplatser, ofta på förhöjd mark.</TEXT>
   <SOURCE>UXLC; BDB</SOURCE>
