@@ -573,6 +573,15 @@
   <TEXT>Det sista hebreiska ordet i versen förekommer bara här, och betydelsen är oklar. Här återges det som "till skydd".</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n12-016-006-01" book="12" chapter="16" verse="6" type="variant" status="proposed" anchor="Edoméerna">
+  <TEXT>Ketiv läser 'arameerna' (וארמים), qere läser 'edoméerna' (וַאֲדוֹמִים). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>וַאֲדוֹמִים (qere); וארמים (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n12-016-015-01" book="12" chapter="16" verse="15" type="comment" status="proposed" anchor="söka råd vid">
+  <TEXT>Det hebreiska uttrycket לְבַקֵּר är svårtolkat och kan också förstås som 'undersöka' eller 'ta ställning till'. Översättningen 'söka råd' följer den vanliga tolkningen att altaret var avsett för att söka Guds vilja.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
