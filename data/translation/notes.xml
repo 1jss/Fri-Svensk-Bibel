@@ -324,6 +324,15 @@
   <TEXT>Ordet ariel kan betyda 'Guds lejon' och kan här vara ett namn eller en beteckning på Moabs kämpar.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n11-015-006-01" book="11" chapter="15" verse="6" type="comment" status="proposed">
+  <TEXT>Grundtextens 'så länge han levde' anger inte vem pronomenet syftar på. Det kan avse Rehabeam eller Abiam.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n11-015-015-01" book="11" chapter="15" verse="15" type="variant" status="proposed" anchor="de heliga gåvorna">
+  <TEXT>Ketiv har 'och hans heliga ting', medan qere har 'och de heliga tingen som hör till Herrens hus'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>וְקָדְשֵׁי (qere); וקדשו (ketiv)</READING>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
