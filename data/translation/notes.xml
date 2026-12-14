@@ -498,6 +498,18 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>וְקָדְשֵׁי (qere); וקדשו (ketiv)</READING>
  </NOTE>
+ <NOTE id="n11-016-011-01" book="11" chapter="16" verse="11" type="culture" status="proposed" anchor="någon enda man">
+  <TEXT>I grundtexten står ordagrant ”en som urinerar mot en vägg”, ett uttryck för en man.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n11-016-024-01" book="11" chapter="16" verse="24" type="coin" status="proposed" anchor="två talenter silver">
+  <TEXT>En talent var ett viktmått för silver, omkring 30–34 kg. Två talenter motsvarar ungefär 60–68 kg silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n11-016-033-01" book="11" chapter="16" verse="33" type="culture" status="proposed" anchor="en Asera">
+  <TEXT>Asera var en kanaanelsk gudinna, och ordet kan också betyda en kultstod till hennes ära.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n11-018-026-01" book="11" chapter="18" verse="26" type="wordplay" status="proposed" anchor="haltade">
   <TEXT>Samma hebreiska verb (פָּסַח) används i 18:21 om att vackla mellan två vägar och här om att halta runt altaret. Ordet kan också betyda hoppa eller dansa.</TEXT>
   <SOURCE>UXLC; BDB</SOURCE>
