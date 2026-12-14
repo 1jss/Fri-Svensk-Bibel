@@ -495,3 +495,8 @@ n66-016-021-01	66	16	21	measure	ett talent	Ett talent (τάλαντον) var ett
 n66-018-013-01	66	18	13	culture	amomum	Amomum är en väldoftande krydda som importerades från Asien.			proposed
 n66-021-016-01	66	21	16	measure	tolv tusen stadier	Ett stadion (στάδιον) var ett antikt längdmått på omkring 185 meter. Tolv tusen stadier motsvarar ungefär 220 mil.	Nestle 1904		proposed
 n66-021-017-01	66	21	17	measure	etthundrafyrtiofyra alnar	En aln (πῆχυς) var ett antikt längdmått på omkring 45 centimeter. Etthundrafyrtiofyra alnar motsvarar ungefär 65 meter.	Nestle 1904		proposed
+n11-009-008-01	11	9	8	comment	stå högt	Grundtexten lyder ordagrant 'och detta hus ska vara högt'. Ordet עֶלְיוֹן kan också förstås som 'upphöjt'.	UXLC		proposed
+n11-009-014-01	11	9	14	coin	etthundratjugo talenter	En talent var ett viktmått för guld på omkring 30–34 kg. Etthundratjugo talenter motsvarar ungefär 3,6–4,1 ton guld.	UXLC; historiska mått		proposed
+n11-009-015-01	11	9	15	culture	Millo	Millo var en befästningsanläggning i Jerusalem, möjligen en terrass eller ett torn.			proposed
+n11-009-018-01	11	9	18	variant	Tadmor	Ketiv läser Tamar och qere läser Tadmor. Översättningen följer qere.	UXLC	תַּדְמֹר	proposed
+n11-009-028-01	11	9	28	coin	fyrahundratjugo talenter	En talent var ett viktmått för guld på omkring 30–34 kg. Fyrahundratjugo talenter motsvarar ungefär 12,6–14,3 ton guld.	UXLC; historiska mått		proposed
