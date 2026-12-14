@@ -1,4 +1,198 @@
 id	book	chapter	verse	type	anchor	text	source	reading	status
+n06-005-001-01	6	5	1	variant	gått över	Ketiv läser 'tills vi hade gått över'; qere läser 'tills de hade gått över'. Översättningen följer qere.	UXLC (Leningradcodex)	עָבְרָם (qere); עברנו (ketiv)	proposed
+n06-005-009-01	6	5	9	wordplay	Gilgal	Namnet Gilgal förknippas med hebreiskans גלל (galal), 'rulla', och med att Herren rullade bort Egyptens förödmjukelse.	UXLC		proposed
+n06-007-021-01	6	7	21	measure	två hundra siklar	En sikel var ett viktmått på omkring 11–12 gram. Två hundra siklar silver motsvarar ungefär 2,3 kg, och de femtio siklarna guld ungefär 0,6 kg.	UXLC; historiska mått		proposed
+n06-007-025-01	6	7	25	wordplay	olycka	I grundtexten finns en ordlek mellan namnet Akan (עָכָן), verbet עכר, 'dra olycka över', och namnet Akors dal (עֵמֶק עָכוֹר).	UXLC		proposed
+n06-009-014-01	6	9	14	culture	Herrens mun	Att rådfråga Herrens mun betyder att söka Herrens vilja, ofta genom prästen eller urim och tummim.	UXLC		proposed
+n06-010-013-01	6	10	13	comment	Den rättrådiges bok	Den rättrådiges bok är en förlorad samling som också nämns i 2 Sam 1:18.	UXLC; jfr 2 Sam 1:18		proposed
+n06-010-024-01	6	10	24	culture	halsar	Att sätta sin fot på en besegrad fiendes hals var ett tecken på fullständig underkastelse.			proposed
+n06-011-006-01	6	11	6	culture	fotsenorna	Att skära av fotsenorna på hästar gjorde dem odugliga för strid.			proposed
+n06-015-036-01	6	15	36	comment	fjorton städer	Grundtexten anger fjorton städer, men namnlistan i 15:33–36 innehåller femton namn.	UXLC		proposed
+n06-019-019-01	6	19	19	comment	Sion	Sion här är en stad i Isaskar, inte berget Sion i Jerusalem.	UXLC		proposed
+n06-022-034-01	6	22	34	comment	Vittne	Den hebreiska texten är här kortfattad och svårtolkad. Namnet kan förstås som 'Vittne'.	UXLC		proposed
+n06-024-032-01	6	24	32	coin	kesitor	Kesita är en gammal vikt eller mynt; värdet är okänt.	UXLC		proposed
+n08-001-013-01	8	1	13	comment	mer bittert	Grundtextens מִכֶּם kan också förstås som 'för er skull'. Här återges det som en jämförelse: Noomi beskriver sin sorg som större än deras.	UXLC 2.6; BDB		proposed
+n08-001-020-01	8	1	20	wordplay	Mara	Noomi förknippas med hebreiskans no'am, 'ljuvlighet', och Mara med mar, 'bitter'. Hon säger att den Allsmäktige har gjort tillvaron bitter för henne.	BDB (Brown-Driver-Briggs)		proposed
+n08-002-017-01	8	2	17	measure	en efa	En efa (אֵיפָה) var ett antikt rymdmått för torra varor, omkring 22 liter.	UXLC		proposed
+n08-003-009-01	8	3	9	wordplay	mantel	Ordet כָּנָף betyder både 'vinge' och 'mantelns flik'. När Rut ber Boas breda sin mantel över henne återknyter bilden till 2:12, där hon söker skydd under hans vingar.	UXLC 2.6; BDB		proposed
+n08-003-015-01	8	3	15	measure	sex mått	Grundtexten anger bara 'sex' utan måttenhet. Troligen motsvarar det omkring 40 liter korn.	UXLC 2.6; BDB		proposed
+n08-004-005-01	8	4	5	comment	förvärvar	Hebreiskan har en ketiv-läsning, 'jag har köpt', och en qere-läsning, 'du har köpt'. Här följs qere, där lösköparen förvärvar både åkern och Rut.	UXLC		proposed
+n08-004-020-01	8	4	20	comment	Salmon	Hebreiskan har Salma i 4:20 och Salmon i 4:21, troligen samma person. Här används Salmon i båda verserna, samma form som i Matteus 1:5.	UXLC		proposed
+n09-001-025-01	9	1	25	comment	tjuren	I v. 24 står det ”tre tjurar” på hebreiska, men här i v. 25 ”tjuren”.	UXLC 2.6		proposed
+n09-002-003-01	9	2	3	variant	vägs handlingarna	Ketiv har לֹא, ’och inte’. Qere har וְלוֹ, ’och för honom’. Översättningen följer qere.	UXLC	וְלוֹ (qere); וְלֹא (ketiv)	proposed
+n09-003-013-01	9	3	13	comment	drog förbannelser över sig	Grundtexten är otydlig: 'hans söner förbannade dem' kan också förstås som 'förbannade sig själva'.	UXLC 2.6		proposed
+n09-004-008-01	9	4	8	comment	dessa mäktiga gudars hand	På hebreiska står הָאֱלֹהִים הָאַדִּירִים הָאֵלֶּה, 'dessa mäktiga gudar', i plural. Filistéerna talar här som polyteister, men ordet kan också förstås som en pluralis majestatis om Israels Gud.	UXLC		proposed
+n09-005-004-01	9	5	4	comment	fiskdelen	Grundtexten lyder ordagrant: ”bara Dagon var kvar på honom”. Här återges det som att bara den fiskformade nedre delen av bilden fanns kvar.	UXLC		proposed
+n09-006-018-01	9	6	18	comment	den stora stenen	Grundtexten läser ’den stora Abel’, ett oklart uttryck som möjligen är en skrivvariant till ’den stora stenen’ (jfr 6:14–15). Översättningen följer den senare förståelsen.	UXLC 2.6		proposed
+n09-006-019-01	9	6	19	comment	femtiotusen	Grundtexten anger ’sjuttio man, femtiotusen man’, en känd textkritisk svårighet. Siffrorna återges här som de står.	UXLC 2.6		proposed
+n09-009-008-01	9	9	8	measure	en fjärdedels sikel silver	En sikel var ett viktmått på omkring 11–12 gram silver. En fjärdedels sikel motsvarar omkring 3 gram.	UXLC; historiska mått		proposed
+n09-012-011-01	9	12	11	comment	Bedan	Hebreiskan har här namnet Bedan. Namnet är svårt att identifiera, och Septuaginta, syriskan och arabiskan läser ’Barak’ (jfr Dom 4).	UXLC 2.6; Septuaginta; Peshitta		proposed
+n09-013-001-01	9	13	1	comment	ett år gammal	Den hebreiska texten är svår och sannolikt skadad här. Ordagrant står det 'Saul var ett år när han blev kung', men ett sådant ålderstal är orimligt och har troligen fallit bort ur texten. Även regeringslängden två år är osäker.	UXLC 2.6		proposed
+n09-013-005-01	9	13	5	variant	trettio tusen vagnar	Den masoretiska texten har trettio tusen vagnar. Septuaginta och några andra vittnen har tre tusen. Översättningen följer UXLC.	UXLC 2.6; Septuaginta	שְׁלֹשִׁים אֶלֶף רֶכֶב (30 000 vagnar)	proposed
+n09-013-021-01	9	13	21	measure	en pim	En pim var ett viktmått på omkring 7,6 gram, ungefär två tredjedelar av en sikel.	UXLC 2.6; historiska mått		proposed
+n09-014-014-01	9	14	14	measure	ett halvt plogland	Plogland var ett gammalt svenskt ytmått: den yta som ett par oxar kunde plöja på en dag. Grundtexten anger ungefär en halv sådan yta.	UXLC 2.6; historiska mått		proposed
+n09-014-041-01	9	14	41	comment	Ge ett avgörande svar	Grundtexten har här תָּמִים (’fullständig’), en förkortad anspelning på urim och tummim, som användes för att utröna Guds vilja. Uttrycket återges som en bön om ett avgörande svar.	UXLC 2.6		proposed
+n09-015-009-01	9	15	9	comment	de gödda djuren	Det hebreiska ordet som här återges 'de gödda djuren' är ovanligt och svårtolkat. Det kan också förstås som 'det näst bästa'.	UXLC 2.6		proposed
+n09-015-029-01	9	15	29	comment	Israels härlighet	Titeln 'Israels härlighet' återger hebreiskan nêtsach, ett ord som också kan betyda 'evighet' eller 'seger'.	UXLC 2.6		proposed
+n09-015-032-01	9	15	32	comment	med glatt mod	Det hebreiska ordet som här återges 'med glatt mod' är svårtolkat. Det kan också betyda 'tremlande' eller 'i kedjor'.	UXLC 2.6; Septuaginta		proposed
+n09-017-004-01	9	17	4	measure	sex alnar och en span	En aln var ett antikt längdmått på omkring 45 cm och en span ungefär 22 cm. Sex alnar och en span motsvarar alltså omkring 2,9 meter.	UXLC 2.6; BDB		proposed
+n09-017-005-01	9	17	5	measure	5 000 siklar	En sikel var ett viktmått på omkring 11,4 gram. 5 000 siklar motsvarar alltså omkring 57 kilo.	UXLC 2.6; BDB		proposed
+n09-017-018-01	9	17	18	comment	ett tecken	Grundtexten har עֲרֻבָּתָם, 'deras pant' eller 'deras tecken'. Troligen avses ett tecken från bröderna som bevis på att de mår bra.	UXLC 2.6; BDB		proposed
+n09-018-006-01	9	18	6	comment	trianglar	Det hebreiska ordet shalishim som här återges ”trianglar” är ovisst. Det kan avse ett tresträngat instrument eller ett annat slaginstrument.	UXLC; BDB		proposed
+n09-020-016-01	9	20	16	comment		Den hebreiska satsen är svår och kan också förstås som en önskan: 'Må Herren utkräva det av Davids fiender.'	UXLC 2.6		proposed
+n09-020-019-01	9	20	19	comment		Grundtexten har 'på gärningens dag', en oklar anspelning på en tidigare händelse.	UXLC 2.6		proposed
+n09-023-028-01	9	23	28	wordplay	Sela Hammahlekot	Namnet Sela Hammahlekot betyder 'delningarnas klippa' eller 'flyktklippan' och syftar på att Saul där skildes från David.	BDB, H5555		proposed
+n09-025-018-01	9	25	18	measure	5 seah-mått	Ett seah (סְאָה) var ett antikt rymdmått för torra varor, omkring 7 liter. Fem seah motsvarar alltså omkring 35 liter.	UXLC; BDB		proposed
+n09-026-020-01	9	26	20	wordplay	rapphöna	Det hebreiska ordet för rapphöna (קֹרֵא) låter som verbet 'ropa' (קָרָא) i vers 14.	UXLC 2.6		proposed
+n09-028-013-01	9	28	13	comment	gudaväsen	Hebreiskan har אֱלֹהִים, som kan betyda 'Gud' eller 'gudaväsen'. Verbet är pluralt ('stiga upp'). Återgivningen 'gudaväsen' vill bevara tvetydigheten.	UXLC		proposed
+n09-030-017-01	9	30	17	comment	skymningen	Hebreiskans נֶשֶׁף kan betyda både gryning och skymning. Här har ordet återgetts med ”skymningen”, men ”gryningen” är också möjligt.	BDB, נֶשֶׁף		proposed
+n10-001-009-01	10	1	9	comment	krampen	Det hebreiska ordet שָׁבָץ är ovanligt och kan betyda ’kramp’ eller ’vånda’. Här återges det som ’krampen’.	UXLC; BDB		proposed
+n10-001-018-01	10	1	18	comment	Bågen	Bågen kan vara namnet på den klagosång som följer, eller syfta på bågskytte.	UXLC		proposed
+n10-002-016-01	10	2	16	comment		Namnet Helkat-Hassurim kan betyda ”klippfältet” eller ”de skarpa klingornas fält”.			proposed
+n10-002-029-01	10	2	29	comment		Det hebreiska ordet bittron är ovisst. Det kan betyda ”förmiddag” eller vara ett ortnamn.			proposed
+n15-002-069-01	15	2	69	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
+n15-002-069-02	15	2	69	measure	5 000 minor i silver	En mina var ett viktmått på omkring 500 gram. 5 000 minor motsvarar ungefär 2,5 ton silver.	UXLC; historiska mått		proposed
+n15-004-008-01	15	4	8	culture		Från och med här och till 6:18 är detta parti av Esras bok skrivet på arameiska.	UXLC		proposed
+n15-004-014-01	15	4	14	culture	äter palatsets salt	Att äta någons salt var ett uttryck för att stå i den personens tjänst och leva av hans underhåll.	UXLC; historiska seder		proposed
+n15-006-003-01	15	6	3	measure	sextio alnar	En aln var ett antikt längdmått på omkring 45 cm. Sextio alnar motsvarar ungefär 27 meter.	UXLC; historiska mått		proposed
+n15-006-011-01	15	6	11	comment	resas upp och fästas	Grundtextens straff är omdiskuterat. Bilden kan avse att spetsas på en påle.	UXLC		proposed
+n15-006-015-01	15	6	15	culture	adar	Adar är den tolfte månaden i den babyloniska kalendern och motsvarar ungefär februari–mars.	UXLC		proposed
+n15-007-012-01	15	7	12	culture		Från och med här och till 7:26 är brevet skrivet på arameiska.	UXLC		proposed
+n15-007-022-01	15	7	22	measure	hundra kor	En kor var ett antikt rymdmått för torra varor, omkring 220 liter.	UXLC; historiska mått		proposed
+n15-007-022-02	15	7	22	measure	hundra fat vin	Ett fat, bat, var ett antikt rymdmått för vätskor, omkring 22 liter.	UXLC; historiska mått		proposed
+n15-008-014-01	15	8	14	variant	Sackur	Ketiv har Zabbud och qere Zakkur. Löptexten följer qere.	UXLC	ketiv זַבּוּד; qere זַכּוּר	proposed
+n15-008-026-01	15	8	26	coin	sexhundrafemtio talenter	En talent var ett viktmått för silver, omkring 30–34 kg. Sexhundrafemtio talenter motsvarar ungefär 20 ton silver.	UXLC; historiska mått		proposed
+n15-008-027-01	15	8	27	coin	tusen dariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. Tusen dariker motsvarar ungefär 8,4 kg guld.	UXLC; historiska mynt		proposed
+n16-003-013-01	16	3	13	measure	1 000 alnar	En aln var ett antikt längdmått på omkring 45 cm. 1 000 alnar motsvarar ungefär 450 meter.	UXLC; historiska mått		proposed
+n16-003-015-01	16	3	15	culture	dammen Shela	Dammen Shela förbinds traditionellt med Siloadammen i Jerusalem (jfr Joh 9:7).	UXLC; jfr Joh 9:7		proposed
+n16-004-002-01	16	4	2	comment	Ska de kunna bygga upp det igen	Grundtextens הֲיַעַזְבוּ לָהֶם är svår och kan också förstås som ’ska de lämna det åt sig?’ eller ’ska de överge det?’.	UXLC		proposed
+n16-004-008-01	16	4	8	comment	ställa till oreda	Grundtextens לַעֲשׂוֹת לוֹ תּוֹעָה är oklar. תּוֹעָה kan betyda ’förvirring’ eller ’skada’.	UXLC		proposed
+n16-004-012-01	16	4	12	comment	Ni måste vända tillbaka till oss	Grundtexten är dunkel och kan också förstås som att fienderna uppmanade varandra att samlas mot arbetarna.	UXLC		proposed
+n16-004-023-01	16	4	23	comment	även när han hämtade vatten	Den hebreiska slutfrasen אִישׁ שִׁלְחוֹ הַמָּיִם är textkritiskt oklar. Här återges den idiomatiskt som att var och en hade sitt vapen nära även vid vattenhämtning.	UXLC		proposed
+n16-005-011-01	16	5	11	comment	räntan	Hebreiskan har מְאַת, ’hundradelen’, vilket sannolikt avser räntan, omkring 1 procent per månad.	UXLC		proposed
+n16-005-013-01	16	5	13	culture	vecket i min mantel	Att skaka ut vecket i manteln var en symbolisk handling som visade att den som bröt löftet skulle skakas bort från sitt hem och sin egendom.	UXLC		proposed
+n16-005-015-01	16	5	15	measure	fyrtio siklar	En sikel var ett viktmått på omkring 11–12 gram silver. Fyrtio siklar motsvarar ungefär ett halvt kilo silver.	UXLC; historiska mått		proposed
+n16-006-006-01	16	6	6	comment	Så går ryktet	Grundtextens כַּדְּבָרִים הָאֵלֶּה betyder ordagrant ’enligt dessa ord’ och sammanfattar det som påstås i brevet.	UXLC		proposed
+n16-006-010-01	16	6	10	comment	Han höll sig inne	Hebreiskan עָצוּר betyder ’instängd’ eller ’hindrad’ och kan syfta på rituell orenhet eller på att han höll sig inomhus.	UXLC		proposed
+n16-007-068-01	16	7	68	comment		Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.	UXLC; jfr Esra 2:66		approved
+n16-007-070-01	16	7	70	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
+n16-007-071-01	16	7	71	measure	minor i silver	En mina var ett viktmått på omkring 500 gram. 2 200 minor motsvarar ungefär 1,1 ton silver.	UXLC; historiska mått		proposed
+n16-008-015-01	16	8	15	comment	oljeträd	Hebreiskan עֵץ שֶׁמֶן betyder ordagrant ’oljeträd’ och kan avse vildoliv eller oleaster.	UXLC		proposed
+n16-009-004-01	16	9	4	culture	leviternas trappa	Hebreiskan מַעֲלֵה הַלְוִיִּם kan avse en trappa eller en upphöjd plattform som leviterna stod på.	UXLC		proposed
+n16-010-032-01	16	10	32	measure	tredjedels sikel	En sikel var ett viktmått på omkring 11–12 gram silver. En tredjedels sikel motsvarar ungefär 4 gram.	UXLC; historiska mått		proposed
+n16-010-033-01	16	10	33	culture	skådebrödet	Skådebrödet, ’brödet inför Gud’, låg på bordet i helgedomen och byttes ut varje sabbat (jfr 3 Mos 24:5–9).	UXLC; 3 Mos 24:5–9		proposed
+n16-012-017-01	16	12	17	comment	för Minjamin	Den hebreiska listan är kortfattad och kan förstås som att Piltai var huvudman för både Minjamin och Moadja.	UXLC		proposed
+n16-012-039-01	16	12	39	culture	Hundratornet	Namnet betyder ordagrant ’de hundras torn’.	UXLC		proposed
+n16-013-014-01	16	13	14	comment	goda gärningar	Hebreiskan חֲסָדַי betyder här ’mina trofasta gärningar’ eller ’mina välgärningar’, inte ’nåd’ i abstrakt betydelse.	UXLC		proposed
+n16-013-024-01	16	13	24	comment	judiska	Hebreiskan יְהוּדִית avser judarnas språk, det vill säga hebreiska eller den lokala judiska dialekten.	UXLC		proposed
+n17-001-006-01	17	1	6	comment	porfyr	Namnen på golvets stenar är delvis osäkra. Här återges de som porfyr, vit marmor, pärlemor och svart sten.	UXLC		approved
+n17-001-013-01	17	1	13	comment	kände tiderna	Uttrycket kan syfta på män som var kunniga i att tyda tider och tecken, eller mer allmänt på erfarna rådgivare.	UXLC		approved
+n17-002-018-01	17	2	18	comment	lättnad	Hebreiskans hănāḥāh kan avse lättnad från skatter eller en tids ledighet för provinserna. Ordets exakta innebörd är osäker.	UXLC; HALOT		approved
+n17-003-007-01	17	3	7	wordplay	pur	Pur är ett lånord som betyder lott. På det ordet bygger festnamnet purim (jfr 9:24–26).	UXLC; Est 9:24–26		approved
+n17-003-009-01	17	3	9	coin	10 000 talenter	En talent var ett viktmått på omkring 30–34 kg. 10 000 talenter silver motsvarar alltså flera hundra ton.	UXLC; historiska mått		approved
+n17-003-010-01	17	3	10	culture	sigillringen	Kungens sigillring bestyrkte dokument. Den som fick ringen kunde utfärda bindande beslut i kungens namn (jfr 8:8).	UXLC		approved
+n17-005-014-01	17	5	14	measure	femtio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Femtio alnar motsvarar ungefär 22 meter.	UXLC		approved
+n17-007-009-01	17	7	9	measure	femtio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Femtio alnar motsvarar ungefär 22 meter.	UXLC		approved
+n17-008-001-01	17	8	1	comment	vad han var för henne	Hebreiskan kan också förstås som ’vilket släktskap han hade till henne’.	UXLC		approved
+n17-009-031-01	17	9	31	comment	fastorna och deras klagorop	Grundtexten är kort och svår: ’fastornas och deras klagorops ord’. Det kan syfta på de fastor och klagorop som hörde samman med purimfirandet.	UXLC		approved
+n18-001-005-01	18	1	5	comment	förbannat	I grundtexten står ordagrant ”välsignat Gud”, en omskrivning som undviker att säga förbanna. Samma uttryck finns i 1:11 och 2:5.	UXLC		proposed
+n18-003-014-01	18	3	14	comment	byggde sig ruiner	Grundtexten är svårtolkad. Uttrycket kan avse praktbyggnader eller gravmonument som sedan blev ruiner.	UXLC		proposed
+n18-005-024-01	18	5	24	comment	saknar du inget	Hebreiskans verb kan också betyda ”synda”. Här står det i sammanhanget om att se till sitt hem och betyder troligen ”inte sakna något”.	UXLC		proposed
+n18-006-014-01	18	6	14	comment	han överger	Grundtexten är tvetydig: ”han överger fruktan för den Allsmäktige” kan syfta på den förtvivlade eller på vännen som sviker honom.	UXLC		proposed
+n18-007-019-01	18	7	19	comment	ens ett ögonblick	På hebreiska står det ”tills jag hinner svälja mitt spott”, ett bildligt uttryck för en mycket kort stund.	UXLC		proposed
+n18-009-013-01	18	9	13	culture	Rahabs hjälpare	Rahab är i Gamla testamentet ett namn på ett urtidsvidunder som står för havets och kaosets makt. Rahabs hjälpare är de makter som stöder honom.	UXLC		proposed
+n18-013-015-01	18	13	15	variant	jag hoppas på honom	Den skrivna formen är לא, ”inte”. Den lästa formen är לוֹ, ”på honom”. Översättningen följer qere.	UXLC	לֹא (ketiv); לוֹ (qere)	proposed
+n18-014-014-01	18	14	14	comment	min förvandling	Hebreiska חֲלִיפָתִי kan också förstås som ”min befrielse” eller ”min förnyelse”.	UXLC	חֲלִיפָתִי	proposed
+n18-016-015-01	18	16	15	culture	horn	Hornet är en bild av styrka och värdighet. Att stöta sitt horn i dammet betyder att bli förnedrad och berövad sin kraft.	UXLC		proposed
+n18-019-020-01	18	19	20	comment	huden på tänderna	Ett bildligt uttryck för att någon med nöd och näppe har kommit undan med livet.	UXLC		proposed
+n18-019-026-01	18	19	26	comment	i mitt kött	Grundtexten är svår. Den kan också förstås som att Job ska se Gud utan sin kropp.	UXLC		proposed
+n18-023-017-01	18	23	17	comment	tystad av mörkret	Grundtexten är svår och kan också förstås som att Job inte är utplånad inför mörkret, eller att Gud har dolt mörkret för hans ansikte.	UXLC	כִּי־לֹא נִצְמַתִּי מִפְּנֵי־חֹשֶׁךְ וּמִפָּנַי כִּסָּה־אֹפֶל	proposed
+n18-024-012-01	18	24	12	comment	anser inte att det är orätt	Grundtextens uttryck är svårt och kan också förstås som att Gud inte bryr sig om ropet.	UXLC		proposed
+n18-029-024-01	18	29	24	comment	Ljuset i mitt ansikte	Grundtexten är otydlig. Det kan också betyda att de inte kunde få hans ansikte att mörkna.	UXLC		proposed
+n18-031-027-01	18	31	27	culture	min hand har kysst min mun	Att föra handen till munnen och kyssa den var en gest av vördnad. Här riktas den mot solen och månen.	UXLC		proposed
+n18-033-028-01	18	33	28	comment	hans själ	Den skrivna texten har första person (”min själ … mitt liv”), men den lästa texten (qere) har tredje person (”hans själ … hans liv”). Översättningen följer qere.	UXLC	qere: נַפְשׁוֹ, וְחַיָּתוֹ; ketiv: נַפְשִׁי, וְחַיָּתִי	proposed
+n18-034-006-01	18	34	6	comment	Mitt sår	I grundtexten står ordagrant ”min pil är obotlig”. Bilden kan förstås som ett obotligt sår eller som en dödlig pil.	UXLC		proposed
+n18-036-018-01	18	36	18	comment	hån	Grundtexten är svår. Ordet som återgetts med ”hån” kan också betyda ”överflöd”, och ”lösesumma” kan förstås som ”muta”.	UXLC		proposed
+n18-037-022-01	18	37	22	comment	guld	Guldet kan syfta på ett gyllene sken på himlen, inte på metall.	UXLC		proposed
+n18-039-016-01	18	39	16	wordplay	storkens	Det hebreiska ordet för stork (חֲסִידָה) hör ihop med ordet för omsorg eller fromhet. Storken ansågs ta hand om sina ungar, och kontrasten mot strutsens vårdslöshet i följande verser är avsiktlig.	UXLC	חֲסִידָה	proposed
+n18-040-010-01	18	40	10	culture	Behemot	Behemot är ett namn på ett mäktigt urdjur i Jobs bok. Vad namnet syftar på är omdiskuterat.	UXLC		proposed
+n18-040-020-01	18	40	20	culture	Leviatan	Leviatan är ett namn på ett mäktigt havs- eller flododjur i Jobs bok. Vad namnet syftar på är omdiskuterat.	UXLC		proposed
+n18-042-011-01	18	42	11	coin	kesita	Kesita är en gammal vikt eller mynt; värdet är okänt.	UXLC		proposed
+n20-001-022-01	20	1	22	wordplay	naivitet	Hebreiskan använder samma rot för ’de naiva’ (פְּתָיִם) och ’naivitet’ (פֶּתִי). Ordleken är bevarad i svenskan.	UXLC		proposed
+n20-003-034-01	20	3	34	variant	de ödmjuka	Ketiv läser ’de fattiga’ (עניים), qere ’de ödmjuka’ (עֲנָוִים). Översättningen följer qere.	UXLC	עֲנָוִים (qere); עניים (ketiv)	proposed
+n20-004-016-01	20	4	16	variant	någon på fall	Qere läser יַכְשִׁילוּ, ’de får någon på fall’. Ketiv är יכשולו, ’de snubblar’.	UXLC	יַכְשִׁילוּ (qere); יכשולו (ketiv)	proposed
+n20-005-019-01	20	5	19	wordplay	berusas	Samma hebreiska verb (שָׁגָה) står i 5:19, 5:20 och 5:23. Här betyder det ’berusas’ av kärlek, i 5:20 att berusas av en främmande kvinna och i 5:23 att ragla eller fara vilse.	UXLC		proposed
+n20-006-026-01	20	6	26	comment	brödlimpa	Frasen kan också förstås så att en prostituerad kan göra en man så fattig att han inte har mer än en brödlimpa kvar. Här är den återgiven som ett pris: en brödlimpa.	UXLC; HALOT/BDB		proposed
+n20-007-020-01	20	7	20	culture	fullmåne	Fullmånen (hebr. כֶּסֶא) förknippas med festtid i kalendern. Mannen väntas därför inte hem förrän då.	UXLC		proposed
+n20-008-022-01	20	8	22	comment	skapade	Det hebreiska verbet קָנָנִי kan också förstås som ’förvärvade’ eller ’fostrade’.	UXLC		proposed
+n20-008-030-01	20	8	30	comment	barn	Det hebreiska ordet אָמוֹן kan också betyda ’hantverkare’ eller ’mästare’.	UXLC		proposed
+n20-011-007-01	20	11	7	comment	de starkas förväntan	Det hebreiska ordet אוֹנִים kan betyda både ’styrka’ och ’rikedom’. Meningen kan därför också förstås som att hoppet om rikedom går om intet.	UXLC; BDB, אוֹן		proposed
+n20-012-026-01	20	12	26	comment	väljer sin vän	Grundtextens יָתֵר är svårtolkad. Den kan återges ’är en vägvisare för’ eller, som här, ’väljer … med omsorg’ (jfr verbet תור, ’söka ut’).	UXLC		proposed
+n20-013-020-01	20	13	20	wordplay	tar skada	Hebreiskan har en ordlek mellan רֹעֶה, ’umgås med’ (ordagrant ’herdar’), och יֵרוֹעַ, ’tar skada’. Det finns också ljudlikhet mellan חֲכָמִים, ’visa’, och יֶחְכָּם, ’blir vis’.	UXLC		proposed
+n20-014-032-01	20	14	32	comment	i sin död	Hebreiskans בְמוֹתוֹ, ’i sin död’, är en omdebatterad formulering. Alternativ läsning: ’är trygg ända till döden’ eller ’i sin oskuld’.	UXLC		proposed
+n20-016-026-01	20	16	26	wordplay	aptit	Hebreiskan har en ordlek mellan עָמֵל, ’arbetare’, och עָמְלָה, ’arbetar’ eller ’har möda’.	UXLC		proposed
+n20-018-024-01	20	18	24	comment	gå under	Grundtextens לְהִתְרֹעֵעַ är tvetydigt: antingen ’att brytas’ eller ’att gå under’ (från רעע) eller ’att umgås’ eller ’skaffa vänner’ (från רעה). Här följs den första läsningen; alternativet är ’den som vill ha vänner måste vara vänlig’.	UXLC; BHS		proposed
+n20-019-007-01	20	19	7	variant	de är hans	Ketiv har לֹא־הֵמָּה, ’de är inte’. Qere har לוֹ־הֵמָּה, ’de är hans’. Översättningen följer qere.	UXLC	לוֹ־הֵמָּה (qere); לֹא־הֵמָּה (ketiv)	proposed
+n20-020-010-01	20	20	10	measure	två sorters mått	Hebreiskan upprepar ’sten och sten, efa och efa’, det vill säga två uppsättningar vikter och mått, en för inköp och en för försäljning. Efa var ett mått för torra varor.	UXLC		proposed
+n20-020-016-01	20	20	16	variant	främmande kvinna	Ketiv har נכרים, ’främlingar’ (plural). Qere har נָכְרִיָּה, ’främmande kvinna’. Översättningen följer qere.	UXLC	נָכְרִיָּה (qere); נכרים (ketiv)	proposed
+n20-021-029-01	20	21	29	variant	förstår sin väg	Qere läser יָבִין דַּרְכּוֹ, ’förstår sin väg’. Ketiv har יכין דרכיו, ’gör sina vägar fasta’.	UXLC	יָבִין דַּרְכּוֹ (qere); יכין דרכיו (ketiv)	proposed
+n20-025-020-01	20	25	20	culture	soda	Soda (hebr. נֶתֶר) användes som rengöringsmedel. Ättika på soda fräste och skadade, en bild av något malplacerat.	UXLC		proposed
+n20-026-002-01	20	26	2	variant	över honom	Ketiv har לֹא, ’inte’: förbannelsen drabbar honom inte. Qere har לוֹ, ’till honom’: den kommer över honom. Översättningen följer qere.	UXLC	לוֹ (qere); לא (ketiv)	proposed
+n20-027-016-01	20	27	16	comment	dölja henne	Hebreiskan är svår. Bilden är att den som försöker dölja eller hindra den grälsjuka kvinnan lika gärna försöker hålla kvar vinden, och handen slinter på oljan.	UXLC		proposed
+n20-029-021-01	20	29	21	comment	arrogant	Det sista hebreiska ordet מָנוֹן förekommer bara här och betydelsen är osäker. Här återges det som ’arrogant’, men det kan också förstås som ’arvinge’ eller ’son’ eller ’till sorg’.	UXLC; BDB H4497		proposed
+n20-030-031-01	20	30	31	comment	stridshäst	זַרְזִיר מָתְנַיִם och אַלְקוּם är oklara. ’Stridshäst’ är en möjlig tolkning, men ’vinthund’ eller ’tupp’ har också föreslagits. ’En kung med sin här omkring sig’ återger אַלְקוּם עִמּוֹ.	UXLC		proposed
+n20-030-033-01	20	30	33	wordplay	Kärnar	Samma hebreiska ord för ’pressa’ (מִיץ) används tre gånger: mjölk pressas till smör, näsan pressas till blod och vrede pressas till strid. Svenskan måste variera verben.	UXLC		proposed
+n20-031-021-01	20	31	21	culture	scharlakan	Scharlakan (hebr. שָׁנִים) var ett dyrbart rött tyg och markerar hushållets välstånd.	UXLC		proposed
+n21-001-002-01	21	1	2	comment	Tomhetens tomhet	Hebreiskan hevel betyder ordagrant 'vindpust' eller 'ånga'. Här och i resten av boken återges det med 'tomhet', som är bokens nyckelord.	UXLC		proposed
+n21-002-008-01	21	2	8	comment	det ena efter det andra	Det hebreiska uttrycket i slutet av versen är oklart. Det har tolkats som konkubiner, musikinstrument eller som en upprepning av njutningar.	UXLC		proposed
+n21-003-015-01	21	3	15	comment	drivits bort	Hebreiskan är svår. 'Gud söker det som har drivits bort' kan också förstås som att Gud söker det förflutna.	UXLC		proposed
+n21-005-008-01	21	5	8	comment	åkern tjänar kungen	Grundtexten är svår. Den kan också förstås så att kungen är beroende av jordbruket.	UXLC		proposed
+n21-005-019-01	21	5	19	comment	fyller hans hjärta med glädje	Grundtextens ord är svårtolkat. Det kan också betyda att Gud håller honom sysselsatt med glädje.	UXLC		proposed
+n21-007-030-01	21	7	30	wordplay	påhitt	Hebreiskans חִשְּׁבֹנוֹת, 'påhitt', har samma rot som חֶשְׁבּוֹן, som återges med 'förnuft' i 7:26 och 'summa' i 7:28. Ordleken går inte att återge fullt ut på svenska.	UXLC	חִשְּׁבֹנוֹת	proposed
+n21-009-004-01	21	9	4	comment	hör till de levande	Hebreiskan har en ketiv-läsning, 'väljs', och en qere-läsning, 'förs samman med' eller 'hör till'. Här följs qere: den som hör till de levande har hopp.	UXLC		proposed
+n21-012-011-01	21	12	11	comment	de samlade orden	Grundtextens בַּעֲלֵי אֲסֻפּוֹת är svår och kan förstås som ’samlingarnas mästare’ eller som ’de samlade orden’. Här återges det som ’de samlade orden’.	UXLC; BDB		proposed
+n22-006-011-01	22	6	11	comment	en furstes vagnar	Grundtexten är svårläst: עַמִּי־נָדִיב kan förstås som ’mitt ädla folk’, ’en furste’ eller som namnet Amminadab.	UXLC		proposed
+n22-006-012-01	22	6	12	wordplay	Mahanaim	Namnet Mahanaim betyder ’två läger’.	UXLC		proposed
+n22-007-013-01	22	7	13	culture	Alrunorna	Alrunor (mandragora) är en växt som i gamla kulturer förknippades med fruktsamhet och kärlek.			proposed
+n25-001-012-01	25	1	12	comment		Den hebreiska formuleringen är svår och kan också förstås som en fråga: ”Är det ingenting för er?”	UXLC		proposed
+n25-002-006-01	25	2	6	wordplay	mötesplats	Hebreiska מוֹעֵד betyder både 'mötesplats' och 'högtid'. Samma ord förekommer två gånger i versen och återkommer i 2:7 och 2:22, där det återges med 'högtid'.	UXLC 2.6; BDB	מוֹעֵד	proposed
+n25-005-022-01	25	5	22	comment		Grundtextens כִּי אִם kan också förstås som ett påstående: ’För du har helt förkastat oss och är så vred på oss.’ Här återges den som ett villkor som hör samman med bönen i vers 21.	UXLC		proposed
+n27-002-004-01	27	2	4	culture	arameiska	Från och med här och till 7:28 är Daniels bok skriven på arameiska.	UXLC		proposed
+n27-005-025-01	27	5	25	wordplay	Mene, mene, tekel u-farsin	De arameiska orden mene, tekel och peres betyder räknad, vägd och delad. Peres låter också som perser.	UXLC, Dan 5:25–28		proposed
+n27-006-018-01	27	6	18	comment	förströelser	Grundtextens ord för det som inte fördes fram till kungen är ovisst. Det kan avse mat, musik, dans eller kvinnor.	BDB/HALOT (H1761)		proposed
+n28-003-002-01	28	3	2	measure	en homer korn och en letek korn	En homer (חֹמֶר) var ett rymdmått för torra varor, omkring 220 liter. En letek (לֵתֶךְ) var ett halvt homer, alltså omkring 110 liter.	UXLC; BDB		proposed
+n28-003-003-01	28	3	3	comment	jag ska också vara så mot dig	Den hebreiska satsen är elliptisk och kan också förstås som ett löfte: ’jag ska också vara för dig’.	UXLC		proposed
+n28-006-007-01	28	6	7	comment	som Adam	I grundtexten står ’som Adam’. Det kan också förstås som ’som människor’ eller syfta på platsen Adam (jfr Josua 3:16).	UXLC		proposed
+n28-009-008-01	28	9	8	comment	Efraims väktare	Grundtexten i 9:8 är svårtydd. Här återges den som att profeten är Efraims väktare hos Gud, men att det ligger snaror på hans vägar. En annan möjlig läsning är att Efraim är väktaren och att profeten är snaran.	UXLC; BDB		proposed
+n30-001-015-01	30	1	15	comment	Deras kung	Hebreiskans מַלְכָּם kan läsas både som ’deras kung’ och som namnet på guden Milkom. Sammanhanget med ammoniterna gör båda läsningarna möjliga; texten följer den första.	UXLC; BDB		proposed
+n30-004-003-01	30	4	3	comment	Harmon	Harmon är en okänd plats. Hebreiskan är svår och kan också förstås som ’palatset’ eller ’berget’. Texten följer den masoretiska läsningen.	UXLC; BDB		proposed
+n30-004-006-01	30	4	6	comment	blanka tänder	’Blanka tänder’ återger ett hebreiskt uttryck för hunger och brist på mat. Bilden står kvar i texten och förklaras här.	UXLC; BDB		proposed
+n30-005-005-01	30	5	5	wordplay	Betel ska bli till intet	Betel betyder ’Guds hus’, men här kontrasteras namnet mot אָוֶן, ’intet’ eller ’ondska’. Ordleken går inte att återge fullt ut på svenska.	UXLC 2.6; BDB		proposed
+n30-005-026-01	30	5	26	culture	Sickut	Sickut och Kiun var främmande gudomligheter som folket bar med sig. De hebreiska namnen är delvis osäkra och förekommer bara här.	UXLC; BDB		proposed
+n30-006-010-01	30	6	10	comment	den som ska bränna honom	Hebreiskans וּמְסָרְפוֹ, ’den som ska bränna honom’, är textuellt svår. Det kan syfta på släktingen som sköter begravningen eller på en särskild förbrännare. Texten följer den förra läsningen.	UXLC; BDB		proposed
+n30-006-013-01	30	6	13	wordplay	ingenting	Ordleken anspelar på ortnamnen Lo-Debar och Karnaim: ’ingenting’ (לֹא דָבָר) och ’hornen’ (קַרְנַיִם).	UXLC 2.6; BDB		proposed
+n30-008-002-01	30	8	2	wordplay	sommarens frukt	Ordet för ’sommarens frukt’ (קַיִץ, qayits) låter nästan som ’ände’ (קֵץ, qets). Ordleken förklarar varför synen av fruktkorgen följs av budskapet att änden har kommit.	UXLC 2.6; BDB		proposed
+n30-008-003-01	30	8	3	comment	templet	Hebreiskans הֵיכָל kan betyda både ’tempel’ och ’palats’. Här återges det ’templet’ eftersom sammanhanget är helgedomen.	UXLC; BDB		proposed
+n30-008-005-01	30	8	5	measure	efa-måttet	Efa var ett judiskt rymdmått för torra varor, omkring 22 liter.	UXLC; BDB		proposed
+n30-008-005-02	30	8	5	measure	sikeln	Sikeln var ett judiskt viktmått, omkring 11,4 gram. Här avses vikten som användes vid vägning av silver.	UXLC; BDB		proposed
+n30-008-014-01	30	8	14	comment	vägen till Beer-Seba	Hebreiskan har den svårtydda formeln ’vägen till Beer-Seba lever’. Den kan förstås som en ed vid guden eller kulten i Beer-Seba. Texten behåller den bokstavliga formuleringen och därmed ambiguiteten.	UXLC; BDB		proposed
+n30-009-012-01	30	9	12	variant	Edom	Hebreiskan har ’Edom’. Septuaginta och Apostlagärningarna 15:17 har ’människorna’ (hebr. אָדָם, adam). Texten följer den masoretiska läsningen.	UXLC; Nestle 1904; Apg 15:17	אֱדוֹם (Edom); LXX/Apg 15:17: ἄνθρωποι	proposed
+n33-001-010-01	33	1	10	wordplay	Bet-Leafra	Bet-Leafra betyder ’dusthuset’ och bildar en ordlek med עָפָר, ’stoft’, i samma vers. Ordleken går inte att återge fullt ut på svenska.	UXLC 2.6; BDB		proposed
+n33-001-014-01	33	1	14	wordplay	Aksib	Namnet Aksib låter som אַכְזָב, ’svek’ eller ’besvikelse’, vilket förstärker att husen ska svika Israels kungar.	UXLC 2.6; BDB		proposed
+n33-001-015-01	33	1	15	wordplay	Maresas	Namnet Maresa förknippas med יוֹרֵשׁ, ’erövrare’ eller ’arvtagare’, samma rot som ’erövraren’ i versen. Ordleken går inte att återge fullt ut på svenska.	UXLC 2.6; BDB		proposed
+n33-001-016-01	33	1	16	comment	gamens	Hebreiskans נֶשֶׁר kan avse griffonnarrgam eller örn. Här återges det ’gam’ för att bevara bilden av den skalliga fågeln.	UXLC; BDB		proposed
+n33-003-005-01	33	3	5	comment	biter med tänderna	Bilden ’biter med tänderna’ beskriver profeter som talar fred så länge de får mat, men utlyser krig mot dem som inte ger dem något. Den konkreta bilden står kvar i texten.	UXLC; BDB		proposed
+n33-003-007-01	33	3	7	culture	täcka över sina läppar	Att täcka över läpparna var ett tecken på skam och sorg i den antika främreorientiska kulturen.	UXLC; BDB		proposed
+n38-002-008-01	38	2	8	comment	Efter härligheten	Den hebreiska formuleringen אַחַר כָּבוֹד är svårtydd. Den kan förstås som ’efter härligheten’ eller ’till sin härlighet’. Texten behåller den bokstavliga formuleringen.	UXLC; BDB		proposed
+n38-005-006-01	38	5	6	measure	en efa	En efa (אֵיפָה) var ett antikt rymdmått för torra varor, omkring 22 liter.	UXLC; BDB		proposed
+n38-005-006-02	38	5	6	comment	deras öga	Grundtexten har ordagrant ’detta är deras öga i hela landet’. Uttrycket är svårt och kan avse deras blick eller deras framträdande. En annan vokalisering ger ’deras skuld’.	UXLC; BDB		proposed
+n38-009-001-01	38	9	1	comment	Hadraks	Hadrak är en annars okänd plats. Namnet förekommer bara här i Bibeln.	UXLC; BDB		proposed
+n38-009-007-01	38	9	7	comment	blodet ur hans mun	Bilden av blod i munnen och vidrigheter mellan tänderna syftar på hedniska offermåltider och kött som inte var tillåtet enligt lagen.	UXLC; BDB		proposed
+n38-009-015-01	38	9	15	culture	offerskålarna	Offerskålarna och altarets hörn hörde till templets offertjänst. Bilden beskriver hur folket fylls som de kärl som användes vid offren.	UXLC; BDB		proposed
+n38-011-013-01	38	11	13	comment	krukmakaren	Grundtexten har יוֹצֵר ('krukmakaren'). En del gamla översättningar och forskare läser אוֹצָר ('skattkammaren').	UXLC		proposed
+n38-014-021-01	38	14	21	comment	köpman	Det hebreiska ordet kan också betyda ’kanaané’. Här avses sannolikt en handelsman i templet.	UXLC		proposed
+n39-002-012-01	39	2	12	comment	den som är vaken och den som svarar	Den hebreiska formuleringen är svårtydd. Den kan betyda ’var och en’ eller syfta på varje vittne och försvarare.	UXLC		proposed
+n39-002-015-01	39	2	15	comment	hade ande kvar	Grundtexten är svårtydd: ’och en rest av ande var hans’. Det kan syfta på att Gud hade ande kvar att skapa fler människor men ville ha ett gudfruktigt släkte.	UXLC		proposed
 n40-002-002-01	40	2	2	comment	i öster	Grundtextens ἐν τῇ ἀνατολῇ kan också förstås som ’vid sin uppgång’, det vill säga när stjärnan steg upp.	Nestle 1904		proposed
 n40-004-005-01	40	4	5	comment	avsats	Grundtextens ord betyder egentligen ’liten vinge’ och avser en hög, utskjutande del av templet.	Nestle 1904		proposed
 n40-005-022-01	40	5	22	comment	Du dumbom	Grundtextens första skällsord, ῥακά, är arameiskt och betyder ungefär ’dumbom’. Det andra, μωρέ, betyder ’dåre’.	Nestle 1904		proposed
@@ -18,6 +212,7 @@ n40-015-005-01	40	15	5	culture	en gåva	En gåva (δῶρον) kunde vara något
 n40-016-017-01	40	16	17	comment	Barjona	Barjona är ett arameiskt patronymikon som betyder ’Jonas son’.	Nestle 1904		proposed
 n40-016-018-01	40	16	18	wordplay	klippa	Namnet Petrus (Πέτρος) och ordet klippa (πέτρα) hör ihop i grundtexten.	Nestle 1904		proposed
 n40-016-019-01	40	16	19	culture	binder	Att binda och lösa var ett judiskt uttryck för att förbjuda och tillåta.			proposed
+n40-016-023-01	40	16	23	comment	Gå bakom mig	Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.	Nestle 1904		proposed
 n40-016-026-01	40	16	26	comment	lösen för sin själ	Grundtextens ψυχή kan betyda både ’liv’ och ’själ’. I v. 25 återges det som ’liv’ och här som ’själ’.	Nestle 1904		proposed
 n40-018-024-01	40	18	24	coin	tiotusen talenter	En talent var en mycket stor summa. Tiotusen talenter var en enorm skuld. En denar motsvarade ungefär en dagslön, så de hundra denarerna i v. 28 var en liten summa i jämförelse.	Nestle 1904		proposed
 n40-019-009-01	40	19	9	variant	gifter sig med en annan	Nestle 1904 har den kortare läsningen. En del handskrifter tillägger: ’Och den som gifter sig med en frånskild kvinna begår äktenskapsbrott.’	Nestle 1904	καὶ ὁ ἀπολελυμένην γαμήσας μοιχᾶται	proposed
@@ -207,7 +402,49 @@ n44-026-014-01	44	26	14	culture	uddarna	Uddarna syftar på de spetsiga käppar s
 n44-027-009-01	44	27	9	culture	fastedagen	Fastedagen syftar på försoningsdagen, som firades i slutet av september eller början av oktober.			proposed
 n44-027-017-01	44	27	17	culture	Syrten	Syrten var namnet på farliga sandbankar utanför Nordafrikas kust.			proposed
 n44-027-028-01	44	27	28	measure	tjugo famnar	En famn var ett antikt längdmått på omkring 1,8 meter.	Nestle 1904		proposed
+n45-001-014-01	45	1	14	culture	barbarer	Barbarer var grekernas benämning på folk som inte talade grekiska.			proposed
+n45-003-025-01	45	3	25	comment	försoningsoffer	”Försoningsoffer” återger grekiskans ἱλαστήριον, som också kan syfta på nådastolen i templet.	Nestle 1904		proposed
+n45-005-001-01	45	5	1	variant	låt oss ha	Nestle 1904 läser ἔχωμεν, 'låt oss ha'. Andra handskrifter har ἔχομεν, 'vi har'.	Nestle 1904	ἔχομεν	proposed
+n45-007-025-01	45	7	25	variant	Jesus Kristus	Nestle 1904 läser χάρις τῷ Θεῷ, 'Gud vare tack'. Andra handskrifter har εὐχαριστῶ τῷ Θεῷ, 'jag tackar Gud'.	Nestle 1904	εὐχαριστῶ τῷ Θεῷ	proposed
+n45-008-002-01	45	8	2	variant	dig	Nestle 1904 läser σε, 'dig'. Andra handskrifter har με, 'mig'.	Nestle 1904	με	proposed
+n45-008-003-01	45	8	3	comment	för syndens skull	Grekiskans καὶ περὶ ἁμαρτίας kan också förstås som 'som ett offer för synd'.	Nestle 1904		proposed
+n45-008-028-01	45	8	28	variant	allt samverkar	Nestle 1904 läser πάντα συνεργεῖ, 'allt samverkar'. Andra handskrifter har ὁ θεὸς πάντα συνεργεῖ, 'Gud samverkar allt'.	Nestle 1904	ὁ θεὸς πάντα συνεργεῖ	proposed
+n45-009-005-01	45	9	5	comment	lovad i evighet	Grekiskan kan också läsas som en lovprisning av Kristus: 'Kristus, som är över allt, Gud, lovad i evighet.'	Nestle 1904		proposed
+n45-009-022-01	45	9	22	comment	tänk om	Grekiskan lämnar meningen oavslutad i v. 22 och fortsätter i v. 23. Här återges den som en fråga som sträcker sig över båda verserna.	Nestle 1904		proposed
+n45-009-028-01	45	9	28	variant	korta av det	Nestle 1904 har den korta formen av citatet. Andra handskrifter har ett längre citat med 'i rättfärdighet' och 'ett kortat ord'.	Nestle 1904	λόγον γὰρ συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον ποιήσει ὁ θεὸς ἐπὶ τῆς γῆς	proposed
+n45-011-006-01	45	11	6	variant	av gärningar	Nestle 1904 har den korta formen. Andra handskrifter tillägger: 'Men om det är av gärningar, är det inte längre nåd, för då är gärningen inte längre gärning.'	Nestle 1904	εἰ δὲ ἐξ ἔργων, οὐκέτι ἐστὶν χάρις, ἐπεὶ τὸ ἔργον οὐκέτι ἐστὶν ἔργον	proposed
+n45-011-016-01	45	11	16	culture	det första av degen	Bilden kommer från offerlagen: en första portion av degen gavs åt Gud och helgade därmed hela degen (4 Mos 15:20–21).	4 Mos 15:20–21		proposed
+n45-012-020-01	45	12	20	culture	kol som glöder	Bilden med glödande kol på fiendens huvud kommer från Ords 25:21–22. Den kan förstås som att fiendens samvete bränner så att han skäms och omvänder sig, eller som ett uttryck för Guds dom över honom.	Ords 25:21–22		proposed
+n45-013-009-01	45	13	9	variant	Du ska inte begära	Nestle 1904 har fyra bud: äktenskapsbrott, mord, stöld och begär. Andra handskrifter har också med 'Du ska inte vittna falskt' efter 'Du ska inte begära'.	Nestle 1904	Οὐ ψευδομαρτυρήσεις	proposed
+n45-014-009-01	45	14	9	variant	fick liv igen	Nestle 1904 läser καὶ ἔζησεν, 'och fick liv'. Andra handskrifter har καὶ ἀνέστη, 'och uppstod'.	Nestle 1904	καὶ ἀνέστη	proposed
+n45-014-020-01	45	14	20	comment	blir ett hinder	Grundtextens uttryck, ordagrant 'den som äter genom ett hinder', är kort och svårtolkat. Det kan avse den som äter trots att det blir en stötesten för andra.	Nestle 1904		proposed
+n45-014-021-01	45	14	21	variant	snubbla	Nestle 1904 avslutar meningen med 'snubblar'. Andra handskrifter tillägger 'eller blir stött eller svag'.	Nestle 1904	ἢ σκανδαλίζεται ἢ ἀσθενεῖ	proposed
+n45-015-007-01	45	15	7	variant	oss	Nestle 1904 läser ἡμᾶς, 'oss'. De flesta handskrifter, bland dem Sinaiticus och Vaticanus, har ὑμᾶς, 'er'.	Nestle 1904	ὑμᾶς	proposed
+n45-015-019-01	45	15	19	culture	Illyrien	Illyrien var ett romerskt område vid Adriatiska havet, nordväst om Makedonien.			proposed
+n45-015-028-01	45	15	28	comment	förseglat denna frukt	Med 'frukt' menas den insamlade gåvan. Att försegla den betyder att överlämna den på ett säkert och bestyrkt sätt.	Nestle 1904		proposed
+n45-016-002-01	45	16	2	culture	beskyddare	προστάτις betecknar en beskyddare eller gynnare, ofta en välbärgad person som stödde församlingen och enskilda med resurser och skydd.			proposed
+n45-016-007-01	45	16	7	comment	Junia	Grundtexten har Ἰουνίαν, en feminin form av namnet. En del utgåvor och översättningar läser Ἰουνιᾶν (Junias), en maskulin form.	Nestle 1904		proposed
+n45-016-024-01	45	16	23	omitted		Den traditionella versen 24 saknas i Nestle 1904. I en del handskrifter upprepas här välsignelsen från 16:20.	Nestle 1904		proposed
+n46-002-013-01	46	2	13	comment	tolkar andliga ting för andliga människor	Grundtexten är tvetydig. 'Andliga' kan syfta på andliga människor eller på andliga ord och ting.	Nestle 1904		proposed
+n46-007-036-01	46	7	36	comment	sin jungfru	Grundtextens παρθένος kan här syfta antingen på en dotter som står under hans ansvar eller på en kvinna som han är trolovad med.	Nestle 1904		proposed
+n46-010-009-01	46	10	9	variant	Herren	Nestle 1904 har 'Herren'. En del handskrifter har 'Kristus'.	Nestle 1904	Χριστόν	proposed
+n46-013-003-01	46	13	3	variant	brännas	Nestle 1904 har 'brännas'. En del handskrifter har 'berömma mig'.	Nestle 1904	καυχήσωμαι	proposed
+n47-002-014-01	47	2	14	culture	triumftåg	Bilden är hämtad från ett romerskt triumftåg, där segraren lät fångar och byte föras med i processionen.			proposed
+n47-003-018-01	47	3	18	comment	återspeglar	Det grekiska ordet kan också betyda 'betraktar' eller 'ser som i en spegel'. Här återges det med 'återspeglar'.	Nestle 1904		proposed
+n47-011-024-01	47	11	24	culture	fyrtio slag minus ett	Judisk lag tillät högst fyrtio slag (5 Mos 25:3). Därför gav man trettionio, så att gränsen inte skulle överskridas.			proposed
+n48-003-015-01	48	3	15	comment	testamente	"Samma grekiska ord (διαθήκη) kan betyda både ""förbund"" och ""testamente"". Här återges det som ""testamente"" för att bevara bilden av ett stadfäst testamente som inte kan ändras."	Nestle 1904		proposed
+n49-001-001-01	49	1	1	variant	i Efesos	Orden ”i Efesos” är osäkra i grundtexten och saknas i flera viktiga handskrifter.	Nestle 1904	[ἐν Ἐφέσῳ]	proposed
+n49-002-003-01	49	2	3	comment	vredens barn	Uttrycket ”vredens barn” är ett hebreiskt idiom som betyder att man är föremål för Guds vrede.	Nestle 1904		proposed
+n50-004-003-01	50	4	3	comment	sanna medarbetare	Grundtextens σύνζυγε kan också läsas som ett eget namn, Syzygos.	Nestle 1904		proposed
+n54-003-016-01	54	3	16	variant	Han som	Nestle 1904 har 'Han som'. En del handskrifter har 'Gud' i stället, vilket ger läsningen 'Gud uppenbarades i köttet'.	Nestle 1904	ὅς; en del handskrifter: θεός	proposed
+n56-002-013-01	56	2	13	comment	vår store Gud och Frälsare	Grundtexten kan också förstås så att 'den store Guden' och 'vår Frälsare Jesus Kristus' är två olika personer.	Nestle 1904		proposed
 n57-001-011-01	57	1	11	wordplay	nytta	Namnet Onesimus betyder 'nyttig', vilket ger en ordlek med orden för nytta i versen. Ordleken kan inte återges fullt ut på svenska.	Nestle 1904		proposed
+n58-002-011-01	58	2	11	comment	samma ursprung	Grundtextens ord för ”av en” (ἐξ ἑνός) kan syfta på en och samme Far eller på ett och samma ursprung.	Nestle 1904		proposed
+n58-005-007-01	58	5	7	comment	sin gudsfruktan	Grundtextens εὐλάβεια kan också förstås som 'rädsla', alltså: 'och blev bönhörd och räddad ur sin rädsla'.	Nestle 1904		proposed
+n58-009-016-01	58	9	16	comment	testamente	Samma grekiska ord (διαθήκη) kan betyda både ”förbund” och ”testamente”. I vers 16–17 återges det som ”testamente” för att bevara ordleken om den som upprättar ett testamente och måste dö.	Nestle 1904		proposed
+n59-001-001-01	59	1	1	culture	Diasporan	Diaspora betyder ’förskingringen’ och syftar på judar som levde utanför Israel.			proposed
+n59-003-006-01	59	3	6	culture	Gehenna	Gehenna var en dal utanför Jerusalem. Namnet används här som bild för förtappelsens plats.			proposed
+n59-004-005-01	59	4	5	comment	Den Ande som han har låtit bo i oss	Grekiskan är svår och kan också förstås så att Gud med svartsjukt nit längtar efter den Ande som han har låtit bo i oss.	Nestle 1904		proposed
 n60-001-001-01	60	1	1	culture	Diaspora	Diaspora betyder ’förskingringen’ och syftar på de judar som levde utanför Israel. Här används ordet bildligt om de kristna som lever som främlingar bland folken.			proposed
 n60-003-007-01	60	3	7	comment	det svagare kärlet	Kärl är här en bild för personen, närmare bestämt hustrun, inte en bokstavlig behållare.	Nestle 1904		proposed
 n60-003-018-01	60	3	18	comment	i anden	Grundtexten kan förstås som att Kristus gjordes levande i sin ande eller i den helige Ande.	Nestle 1904		proposed
@@ -221,45 +458,6 @@ n62-004-016-01	62	4	16	comment	den kärlek som Gud har i oss	Grundtextens ἐν 
 n62-005-003-01	62	5	3	comment	kärleken till Gud	Grekiskan kan också förstås som 'Guds kärlek' (genitivus subiectivus).	Nestle 1904		proposed
 n62-005-018-01	62	5	18	comment	bevarar honom	Grundtexten är tvetydig. 'Han som är född av Gud' kan syfta på den troende, som då bevarar sig själv, eller på Kristus, som bevarar den troende. 'Honom' syftar på den troende.	Nestle 1904		proposed
 n63-001-001-01	63	1	1	comment	den utvalda frun	Grundtextens κυρία kan vara ett egennamn (Kyria) eller en titel, ’fru’ eller ’dam’.	Nestle 1904		proposed
-n48-003-015-01	48	3	15	comment	testamente	"Samma grekiska ord (διαθήκη) kan betyda både ""förbund"" och ""testamente"". Här återges det som ""testamente"" för att bevara bilden av ett stadfäst testamente som inte kan ändras."	Nestle 1904		proposed
-n49-001-001-01	49	1	1	variant	i Efesos	Orden ”i Efesos” är osäkra i grundtexten och saknas i flera viktiga handskrifter.	Nestle 1904	[ἐν Ἐφέσῳ]	proposed
-n49-002-003-01	49	2	3	comment	vredens barn	Uttrycket ”vredens barn” är ett hebreiskt idiom som betyder att man är föremål för Guds vrede.	Nestle 1904		proposed
-n50-004-003-01	50	4	3	comment	sanna medarbetare	Grundtextens σύνζυγε kan också läsas som ett eget namn, Syzygos.	Nestle 1904		proposed
-n54-003-016-01	54	3	16	variant	Han som	Nestle 1904 har 'Han som'. En del handskrifter har 'Gud' i stället, vilket ger läsningen 'Gud uppenbarades i köttet'.	Nestle 1904	ὅς; en del handskrifter: θεός	proposed
-n56-002-013-01	56	2	13	comment	vår store Gud och Frälsare	Grundtexten kan också förstås så att 'den store Guden' och 'vår Frälsare Jesus Kristus' är två olika personer.	Nestle 1904		proposed
-n59-001-001-01	59	1	1	culture	Diasporan	Diaspora betyder ’förskingringen’ och syftar på judar som levde utanför Israel.			proposed
-n59-003-006-01	59	3	6	culture	Gehenna	Gehenna var en dal utanför Jerusalem. Namnet används här som bild för förtappelsens plats.			proposed
-n59-004-005-01	59	4	5	comment	Den Ande som han har låtit bo i oss	Grekiskan är svår och kan också förstås så att Gud med svartsjukt nit längtar efter den Ande som han har låtit bo i oss.	Nestle 1904		proposed
-n45-001-014-01	45	1	14	culture	barbarer	Barbarer var grekernas benämning på folk som inte talade grekiska.			proposed
-n45-003-025-01	45	3	25	comment	försoningsoffer	”Försoningsoffer” återger grekiskans ἱλαστήριον, som också kan syfta på nådastolen i templet.	Nestle 1904		proposed
-n45-005-001-01	45	5	1	variant	låt oss ha	Nestle 1904 läser ἔχωμεν, 'låt oss ha'. Andra handskrifter har ἔχομεν, 'vi har'.	Nestle 1904	ἔχομεν	proposed
-n45-007-025-01	45	7	25	variant	Jesus Kristus	Nestle 1904 läser χάρις τῷ Θεῷ, 'Gud vare tack'. Andra handskrifter har εὐχαριστῶ τῷ Θεῷ, 'jag tackar Gud'.	Nestle 1904	εὐχαριστῶ τῷ Θεῷ	proposed
-n45-008-002-01	45	8	2	variant	dig	Nestle 1904 läser σε, 'dig'. Andra handskrifter har με, 'mig'.	Nestle 1904	με	proposed
-n45-008-003-01	45	8	3	comment	för syndens skull	Grekiskans καὶ περὶ ἁμαρτίας kan också förstås som 'som ett offer för synd'.	Nestle 1904		proposed
-n45-008-028-01	45	8	28	variant	allt samverkar	Nestle 1904 läser πάντα συνεργεῖ, 'allt samverkar'. Andra handskrifter har ὁ θεὸς πάντα συνεργεῖ, 'Gud samverkar allt'.	Nestle 1904	ὁ θεὸς πάντα συνεργεῖ	proposed
-n45-009-022-01	45	9	22	comment	tänk om	Grekiskan lämnar meningen oavslutad i v. 22 och fortsätter i v. 23. Här återges den som en fråga som sträcker sig över båda verserna.	Nestle 1904		proposed
-n45-009-005-01	45	9	5	comment	lovad i evighet	Grekiskan kan också läsas som en lovprisning av Kristus: 'Kristus, som är över allt, Gud, lovad i evighet.'	Nestle 1904		proposed
-n45-009-028-01	45	9	28	variant	korta av det	Nestle 1904 har den korta formen av citatet. Andra handskrifter har ett längre citat med 'i rättfärdighet' och 'ett kortat ord'.	Nestle 1904	λόγον γὰρ συντελῶν καὶ συντέμνων ἐν δικαιοσύνῃ, ὅτι λόγον συντετμημένον ποιήσει ὁ θεὸς ἐπὶ τῆς γῆς	proposed
-n45-011-006-01	45	11	6	variant	av gärningar	Nestle 1904 har den korta formen. Andra handskrifter tillägger: 'Men om det är av gärningar, är det inte längre nåd, för då är gärningen inte längre gärning.'	Nestle 1904	εἰ δὲ ἐξ ἔργων, οὐκέτι ἐστὶν χάρις, ἐπεὶ τὸ ἔργον οὐκέτι ἐστὶν ἔργον	proposed
-n45-011-016-01	45	11	16	culture	det första av degen	Bilden kommer från offerlagen: en första portion av degen gavs åt Gud och helgade därmed hela degen (4 Mos 15:20–21).	4 Mos 15:20–21		proposed
-n45-012-020-01	45	12	20	culture	kol som glöder	Bilden med glödande kol på fiendens huvud kommer från Ords 25:21–22. Den kan förstås som att fiendens samvete bränner så att han skäms och omvänder sig, eller som ett uttryck för Guds dom över honom.	Ords 25:21–22		proposed
-n45-013-009-01	45	13	9	variant	Du ska inte begära	Nestle 1904 har fyra bud: äktenskapsbrott, mord, stöld och begär. Andra handskrifter har också med 'Du ska inte vittna falskt' efter 'Du ska inte begära'.	Nestle 1904	Οὐ ψευδομαρτυρήσεις	proposed
-n45-014-009-01	45	14	9	variant	fick liv igen	Nestle 1904 läser καὶ ἔζησεν, 'och fick liv'. Andra handskrifter har καὶ ἀνέστη, 'och uppstod'.	Nestle 1904	καὶ ἀνέστη	proposed
-n45-014-021-01	45	14	21	variant	snubbla	Nestle 1904 avslutar meningen med 'snubblar'. Andra handskrifter tillägger 'eller blir stött eller svag'.	Nestle 1904	ἢ σκανδαλίζεται ἢ ἀσθενεῖ	proposed
-n45-014-020-01	45	14	20	comment	blir ett hinder	Grundtextens uttryck, ordagrant 'den som äter genom ett hinder', är kort och svårtolkat. Det kan avse den som äter trots att det blir en stötesten för andra.	Nestle 1904		proposed
-n45-015-007-01	45	15	7	variant	oss	Nestle 1904 läser ἡμᾶς, 'oss'. De flesta handskrifter, bland dem Sinaiticus och Vaticanus, har ὑμᾶς, 'er'.	Nestle 1904	ὑμᾶς	proposed
-n45-015-019-01	45	15	19	culture	Illyrien	Illyrien var ett romerskt område vid Adriatiska havet, nordväst om Makedonien.			proposed
-n45-015-028-01	45	15	28	comment	förseglat denna frukt	Med 'frukt' menas den insamlade gåvan. Att försegla den betyder att överlämna den på ett säkert och bestyrkt sätt.	Nestle 1904		proposed
-n45-016-007-01	45	16	7	comment	Junia	Grundtexten har Ἰουνίαν, en feminin form av namnet. En del utgåvor och översättningar läser Ἰουνιᾶν (Junias), en maskulin form.	Nestle 1904		proposed
-n45-016-024-01	45	16	23	omitted		Den traditionella versen 24 saknas i Nestle 1904. I en del handskrifter upprepas här välsignelsen från 16:20.	Nestle 1904		proposed
-n45-016-002-01	45	16	2	culture	beskyddare	προστάτις betecknar en beskyddare eller gynnare, ofta en välbärgad person som stödde församlingen och enskilda med resurser och skydd.			proposed
-n46-002-013-01	46	2	13	comment	tolkar andliga ting för andliga människor	Grundtexten är tvetydig. 'Andliga' kan syfta på andliga människor eller på andliga ord och ting.	Nestle 1904		proposed
-n46-007-036-01	46	7	36	comment	sin jungfru	Grundtextens παρθένος kan här syfta antingen på en dotter som står under hans ansvar eller på en kvinna som han är trolovad med.	Nestle 1904		proposed
-n46-010-009-01	46	10	9	variant	Herren	Nestle 1904 har 'Herren'. En del handskrifter har 'Kristus'.	Nestle 1904	Χριστόν	proposed
-n46-013-003-01	46	13	3	variant	brännas	Nestle 1904 har 'brännas'. En del handskrifter har 'berömma mig'.	Nestle 1904	καυχήσωμαι	proposed
-n47-002-014-01	47	2	14	culture	triumftåg	Bilden är hämtad från ett romerskt triumftåg, där segraren lät fångar och byte föras med i processionen.			proposed
-n47-003-018-01	47	3	18	comment	återspeglar	Det grekiska ordet kan också betyda 'betraktar' eller 'ser som i en spegel'. Här återges det med 'återspeglar'.	Nestle 1904		proposed
-n47-011-024-01	47	11	24	culture	fyrtio slag minus ett	Judisk lag tillät högst fyrtio slag (5 Mos 25:3). Därför gav man trettionio, så att gränsen inte skulle överskridas.			proposed
 n66-006-006-01	66	6	6	measure	Ett mått vete	Ett mått (χοῖνιξ) var ett antikt rymdmått på omkring 1,1 liter. Tre mått korn var alltså omkring 3,3 liter.	Nestle 1904		proposed
 n66-006-006-02	66	6	6	coin	en denar	En denar var ett romerskt silvermynt som vanligen motsvarade en dagslön för en arbetare.	Nestle 1904		proposed
 n66-014-020-01	66	14	20	measure	ettusen sexhundra stadier	Ett stadion (στάδιον) var ett antikt längdmått på omkring 185 meter. Ettusen sexhundra stadier motsvarar ungefär 30 mil.	Nestle 1904		proposed
@@ -267,199 +465,3 @@ n66-016-021-01	66	16	21	measure	ett talent	Ett talent (τάλαντον) var ett
 n66-018-013-01	66	18	13	culture	amomum	Amomum är en väldoftande krydda som importerades från Asien.			proposed
 n66-021-016-01	66	21	16	measure	tolv tusen stadier	Ett stadion (στάδιον) var ett antikt längdmått på omkring 185 meter. Tolv tusen stadier motsvarar ungefär 220 mil.	Nestle 1904		proposed
 n66-021-017-01	66	21	17	measure	etthundrafyrtiofyra alnar	En aln (πῆχυς) var ett antikt längdmått på omkring 45 centimeter. Etthundrafyrtiofyra alnar motsvarar ungefär 65 meter.	Nestle 1904		proposed
-n58-002-011-01	58	2	11	comment	samma ursprung	Grundtextens ord för ”av en” (ἐξ ἑνός) kan syfta på en och samme Far eller på ett och samma ursprung.	Nestle 1904		proposed
-n58-005-007-01	58	5	7	comment	sin gudsfruktan	Grundtextens εὐλάβεια kan också förstås som 'rädsla', alltså: 'och blev bönhörd och räddad ur sin rädsla'.	Nestle 1904		proposed
-n58-009-016-01	58	9	16	comment	testamente	Samma grekiska ord (διαθήκη) kan betyda både ”förbund” och ”testamente”. I vers 16–17 återges det som ”testamente” för att bevara ordleken om den som upprättar ett testamente och måste dö.	Nestle 1904		proposed
-n40-016-023-01	40	16	23	comment	Gå bakom mig	Grundtextens ὀπίσω μου kan förstås både som 'gå undan från mig' och som 'följ efter mig'.	Nestle 1904		proposed
-n16-007-068-01	16	7	68	comment		Vers 68 saknas i UXLC. Den återges här enligt den bredare handskriftstraditionen och motsvarar Esra 2:66.	UXLC; jfr Esra 2:66		approved
-n08-001-020-01	8	1	20	wordplay	Mara	Noomi förknippas med hebreiskans no'am, 'ljuvlighet', och Mara med mar, 'bitter'. Hon säger att den Allsmäktige har gjort tillvaron bitter för henne.	BDB (Brown-Driver-Briggs)		proposed
-n08-001-013-01	8	1	13	comment	mer bittert	Grundtextens מִכֶּם kan också förstås som 'för er skull'. Här återges det som en jämförelse: Noomi beskriver sin sorg som större än deras.	UXLC 2.6; BDB		proposed
-n08-002-017-01	8	2	17	measure	en efa	En efa (אֵיפָה) var ett antikt rymdmått för torra varor, omkring 22 liter.	UXLC		proposed
-n08-003-009-01	8	3	9	wordplay	mantel	Ordet כָּנָף betyder både 'vinge' och 'mantelns flik'. När Rut ber Boas breda sin mantel över henne återknyter bilden till 2:12, där hon söker skydd under hans vingar.	UXLC 2.6; BDB		proposed
-n08-003-015-01	8	3	15	measure	sex mått	Grundtexten anger bara 'sex' utan måttenhet. Troligen motsvarar det omkring 40 liter korn.	UXLC 2.6; BDB		proposed
-n08-004-005-01	8	4	5	comment	förvärvar	Hebreiskan har en ketiv-läsning, 'jag har köpt', och en qere-läsning, 'du har köpt'. Här följs qere, där lösköparen förvärvar både åkern och Rut.	UXLC		proposed
-n08-004-020-01	8	4	20	comment	Salmon	Hebreiskan har Salma i 4:20 och Salmon i 4:21, troligen samma person. Här används Salmon i båda verserna, samma form som i Matteus 1:5.	UXLC		proposed
-n39-002-012-01	39	2	12	comment	den som är vaken och den som svarar	Den hebreiska formuleringen är svårtydd. Den kan betyda ’var och en’ eller syfta på varje vittne och försvarare.	UXLC		proposed
-n39-002-015-01	39	2	15	comment	hade ande kvar	Grundtexten är svårtydd: ’och en rest av ande var hans’. Det kan syfta på att Gud hade ande kvar att skapa fler människor men ville ha ett gudfruktigt släkte.	UXLC		proposed
-n33-001-010-01	33	1	10	wordplay	Bet-Leafra	Bet-Leafra betyder ’dusthuset’ och bildar en ordlek med עָפָר, ’stoft’, i samma vers. Ordleken går inte att återge fullt ut på svenska.	UXLC 2.6; BDB		proposed
-n33-001-014-01	33	1	14	wordplay	Aksib	Namnet Aksib låter som אַכְזָב, ’svek’ eller ’besvikelse’, vilket förstärker att husen ska svika Israels kungar.	UXLC 2.6; BDB		proposed
-n33-001-015-01	33	1	15	wordplay	Maresas	Namnet Maresa förknippas med יוֹרֵשׁ, ’erövrare’ eller ’arvtagare’, samma rot som ’erövraren’ i versen. Ordleken går inte att återge fullt ut på svenska.	UXLC 2.6; BDB		proposed
-n33-001-016-01	33	1	16	comment	gamens	Hebreiskans נֶשֶׁר kan avse griffonnarrgam eller örn. Här återges det ’gam’ för att bevara bilden av den skalliga fågeln.	UXLC; BDB		proposed
-n33-003-005-01	33	3	5	comment	biter med tänderna	Bilden ’biter med tänderna’ beskriver profeter som talar fred så länge de får mat, men utlyser krig mot dem som inte ger dem något. Den konkreta bilden står kvar i texten.	UXLC; BDB		proposed
-n33-003-007-01	33	3	7	culture	täcka över sina läppar	Att täcka över läpparna var ett tecken på skam och sorg i den antika främreorientiska kulturen.	UXLC; BDB		proposed
-n30-001-015-01	30	1	15	comment	Deras kung	Hebreiskans מַלְכָּם kan läsas både som ’deras kung’ och som namnet på guden Milkom. Sammanhanget med ammoniterna gör båda läsningarna möjliga; texten följer den första.	UXLC; BDB		proposed
-n30-004-003-01	30	4	3	comment	Harmon	Harmon är en okänd plats. Hebreiskan är svår och kan också förstås som ’palatset’ eller ’berget’. Texten följer den masoretiska läsningen.	UXLC; BDB		proposed
-n30-004-006-01	30	4	6	comment	blanka tänder	’Blanka tänder’ återger ett hebreiskt uttryck för hunger och brist på mat. Bilden står kvar i texten och förklaras här.	UXLC; BDB		proposed
-n30-005-005-01	30	5	5	wordplay	Betel ska bli till intet	Betel betyder ’Guds hus’, men här kontrasteras namnet mot אָוֶן, ’intet’ eller ’ondska’. Ordleken går inte att återge fullt ut på svenska.	UXLC 2.6; BDB		proposed
-n30-005-026-01	30	5	26	culture	Sickut	Sickut och Kiun var främmande gudomligheter som folket bar med sig. De hebreiska namnen är delvis osäkra och förekommer bara här.	UXLC; BDB		proposed
-n30-006-010-01	30	6	10	comment	den som ska bränna honom	Hebreiskans וּמְסָרְפוֹ, ’den som ska bränna honom’, är textuellt svår. Det kan syfta på släktingen som sköter begravningen eller på en särskild förbrännare. Texten följer den förra läsningen.	UXLC; BDB		proposed
-n30-006-013-01	30	6	13	wordplay	ingenting	Ordleken anspelar på ortnamnen Lo-Debar och Karnaim: ’ingenting’ (לֹא דָבָר) och ’hornen’ (קַרְנַיִם).	UXLC 2.6; BDB		proposed
-n30-008-002-01	30	8	2	wordplay	sommarens frukt	Ordet för ’sommarens frukt’ (קַיִץ, qayits) låter nästan som ’ände’ (קֵץ, qets). Ordleken förklarar varför synen av fruktkorgen följs av budskapet att änden har kommit.	UXLC 2.6; BDB		proposed
-n30-008-003-01	30	8	3	comment	templet	Hebreiskans הֵיכָל kan betyda både ’tempel’ och ’palats’. Här återges det ’templet’ eftersom sammanhanget är helgedomen.	UXLC; BDB		proposed
-n30-008-005-01	30	8	5	measure	efa-måttet	Efa var ett judiskt rymdmått för torra varor, omkring 22 liter.	UXLC; BDB		proposed
-n30-008-005-02	30	8	5	measure	sikeln	Sikeln var ett judiskt viktmått, omkring 11,4 gram. Här avses vikten som användes vid vägning av silver.	UXLC; BDB		proposed
-n30-008-014-01	30	8	14	comment	vägen till Beer-Seba	Hebreiskan har den svårtydda formeln ’vägen till Beer-Seba lever’. Den kan förstås som en ed vid guden eller kulten i Beer-Seba. Texten behåller den bokstavliga formuleringen och därmed ambiguiteten.	UXLC; BDB		proposed
-n30-009-012-01	30	9	12	variant	Edom	Hebreiskan har ’Edom’. Septuaginta och Apostlagärningarna 15:17 har ’människorna’ (hebr. אָדָם, adam). Texten följer den masoretiska läsningen.	UXLC; Nestle 1904; Apg 15:17	אֱדוֹם (Edom); LXX/Apg 15:17: ἄνθρωποι	proposed
-n28-003-002-01	28	3	2	measure	en homer korn och en letek korn	En homer (חֹמֶר) var ett rymdmått för torra varor, omkring 220 liter. En letek (לֵתֶךְ) var ett halvt homer, alltså omkring 110 liter.	UXLC; BDB		proposed
-n28-003-003-01	28	3	3	comment	jag ska också vara så mot dig	Den hebreiska satsen är elliptisk och kan också förstås som ett löfte: ’jag ska också vara för dig’.	UXLC		proposed
-n28-006-007-01	28	6	7	comment	som Adam	I grundtexten står ’som Adam’. Det kan också förstås som ’som människor’ eller syfta på platsen Adam (jfr Josua 3:16).	UXLC		proposed
-n28-009-008-01	28	9	8	comment	Efraims väktare	Grundtexten i 9:8 är svårtydd. Här återges den som att profeten är Efraims väktare hos Gud, men att det ligger snaror på hans vägar. En annan möjlig läsning är att Efraim är väktaren och att profeten är snaran.	UXLC; BDB		proposed
-n38-002-008-01	38	2	8	comment	Efter härligheten	Den hebreiska formuleringen אַחַר כָּבוֹד är svårtydd. Den kan förstås som ’efter härligheten’ eller ’till sin härlighet’. Texten behåller den bokstavliga formuleringen.	UXLC; BDB		proposed
-n38-005-006-01	38	5	6	measure	en efa	En efa (אֵיפָה) var ett antikt rymdmått för torra varor, omkring 22 liter.	UXLC; BDB		proposed
-n38-005-006-02	38	5	6	comment	deras öga	Grundtexten har ordagrant ’detta är deras öga i hela landet’. Uttrycket är svårt och kan avse deras blick eller deras framträdande. En annan vokalisering ger ’deras skuld’.	UXLC; BDB		proposed
-n38-009-001-01	38	9	1	comment	Hadraks	Hadrak är en annars okänd plats. Namnet förekommer bara här i Bibeln.	UXLC; BDB		proposed
-n38-009-007-01	38	9	7	comment	blodet ur hans mun	Bilden av blod i munnen och vidrigheter mellan tänderna syftar på hedniska offermåltider och kött som inte var tillåtet enligt lagen.	UXLC; BDB		proposed
-n38-009-015-01	38	9	15	culture	offerskålarna	Offerskålarna och altarets hörn hörde till templets offertjänst. Bilden beskriver hur folket fylls som de kärl som användes vid offren.	UXLC; BDB		proposed
-n38-011-013-01	38	11	13	comment	krukmakaren	Grundtexten har יוֹצֵר ('krukmakaren'). En del gamla översättningar och forskare läser אוֹצָר ('skattkammaren').	UXLC		proposed
-n38-014-021-01	38	14	21	comment	köpman	Det hebreiska ordet kan också betyda ’kanaané’. Här avses sannolikt en handelsman i templet.	UXLC		proposed
-n25-001-012-01	25	1	12	comment		Den hebreiska formuleringen är svår och kan också förstås som en fråga: ”Är det ingenting för er?”	UXLC		proposed
-n25-002-006-01	25	2	6	wordplay	mötesplats	Hebreiska מוֹעֵד betyder både 'mötesplats' och 'högtid'. Samma ord förekommer två gånger i versen och återkommer i 2:7 och 2:22, där det återges med 'högtid'.	UXLC 2.6; BDB	מוֹעֵד	proposed
-n25-005-022-01	25	5	22	comment		Grundtextens כִּי אִם kan också förstås som ett påstående: ’För du har helt förkastat oss och är så vred på oss.’ Här återges den som ett villkor som hör samman med bönen i vers 21.	UXLC		proposed
-n22-006-011-01	22	6	11	comment	en furstes vagnar	Grundtexten är svårläst: עַמִּי־נָדִיב kan förstås som ’mitt ädla folk’, ’en furste’ eller som namnet Amminadab.	UXLC		proposed
-n22-006-012-01	22	6	12	wordplay	Mahanaim	Namnet Mahanaim betyder ’två läger’.	UXLC		proposed
-n22-007-013-01	22	7	13	culture	Alrunorna	Alrunor (mandragora) är en växt som i gamla kulturer förknippades med fruktsamhet och kärlek.			proposed
-n21-001-002-01	21	1	2	comment	Tomhetens tomhet	Hebreiskan hevel betyder ordagrant 'vindpust' eller 'ånga'. Här och i resten av boken återges det med 'tomhet', som är bokens nyckelord.	UXLC		proposed
-n21-002-008-01	21	2	8	comment	det ena efter det andra	Det hebreiska uttrycket i slutet av versen är oklart. Det har tolkats som konkubiner, musikinstrument eller som en upprepning av njutningar.	UXLC		proposed
-n21-003-015-01	21	3	15	comment	drivits bort	Hebreiskan är svår. 'Gud söker det som har drivits bort' kan också förstås som att Gud söker det förflutna.	UXLC		proposed
-n21-005-019-01	21	5	19	comment	fyller hans hjärta med glädje	Grundtextens ord är svårtolkat. Det kan också betyda att Gud håller honom sysselsatt med glädje.	UXLC		proposed
-n21-005-008-01	21	5	8	comment	åkern tjänar kungen	Grundtexten är svår. Den kan också förstås så att kungen är beroende av jordbruket.	UXLC		proposed
-n21-007-030-01	21	7	30	wordplay	påhitt	Hebreiskans חִשְּׁבֹנוֹת, 'påhitt', har samma rot som חֶשְׁבּוֹן, som återges med 'förnuft' i 7:26 och 'summa' i 7:28. Ordleken går inte att återge fullt ut på svenska.	UXLC	חִשְּׁבֹנוֹת	proposed
-n21-009-004-01	21	9	4	comment	hör till de levande	Hebreiskan har en ketiv-läsning, 'väljs', och en qere-läsning, 'förs samman med' eller 'hör till'. Här följs qere: den som hör till de levande har hopp.	UXLC		proposed
-n21-012-011-01	21	12	11	comment	de samlade orden	Grundtextens בַּעֲלֵי אֲסֻפּוֹת är svår och kan förstås som ’samlingarnas mästare’ eller som ’de samlade orden’. Här återges det som ’de samlade orden’.	UXLC; BDB		proposed
-n17-001-006-01	17	1	6	comment	porfyr	Namnen på golvets stenar är delvis osäkra. Här återges de som porfyr, vit marmor, pärlemor och svart sten.	UXLC		approved
-n17-001-013-01	17	1	13	comment	kände tiderna	Uttrycket kan syfta på män som var kunniga i att tyda tider och tecken, eller mer allmänt på erfarna rådgivare.	UXLC		approved
-n17-002-018-01	17	2	18	comment	lättnad	Hebreiskans hănāḥāh kan avse lättnad från skatter eller en tids ledighet för provinserna. Ordets exakta innebörd är osäker.	UXLC; HALOT		approved
-n17-003-007-01	17	3	7	wordplay	pur	Pur är ett lånord som betyder lott. På det ordet bygger festnamnet purim (jfr 9:24–26).	UXLC; Est 9:24–26		approved
-n17-003-009-01	17	3	9	coin	10 000 talenter	En talent var ett viktmått på omkring 30–34 kg. 10 000 talenter silver motsvarar alltså flera hundra ton.	UXLC; historiska mått		approved
-n17-003-010-01	17	3	10	culture	sigillringen	Kungens sigillring bestyrkte dokument. Den som fick ringen kunde utfärda bindande beslut i kungens namn (jfr 8:8).	UXLC		approved
-n17-005-014-01	17	5	14	measure	femtio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Femtio alnar motsvarar ungefär 22 meter.	UXLC		approved
-n17-007-009-01	17	7	9	measure	femtio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Femtio alnar motsvarar ungefär 22 meter.	UXLC		approved
-n17-008-001-01	17	8	1	comment	vad han var för henne	Hebreiskan kan också förstås som ’vilket släktskap han hade till henne’.	UXLC		approved
-n17-009-031-01	17	9	31	comment	fastorna och deras klagorop	Grundtexten är kort och svår: ’fastornas och deras klagorops ord’. Det kan syfta på de fastor och klagorop som hörde samman med purimfirandet.	UXLC		approved
-n27-002-004-01	27	2	4	culture	arameiska	Från och med här och till 7:28 är Daniels bok skriven på arameiska.	UXLC		proposed
-n27-005-025-01	27	5	25	wordplay	Mene, mene, tekel u-farsin	De arameiska orden mene, tekel och peres betyder räknad, vägd och delad. Peres låter också som perser.	UXLC, Dan 5:25–28		proposed
-n27-006-018-01	27	6	18	comment	förströelser	Grundtextens ord för det som inte fördes fram till kungen är ovisst. Det kan avse mat, musik, dans eller kvinnor.	BDB/HALOT (H1761)		proposed
-n16-003-013-01	16	3	13	measure	1 000 alnar	En aln var ett antikt längdmått på omkring 45 cm. 1 000 alnar motsvarar ungefär 450 meter.	UXLC; historiska mått		proposed
-n16-003-015-01	16	3	15	culture	dammen Shela	Dammen Shela förbinds traditionellt med Siloadammen i Jerusalem (jfr Joh 9:7).	UXLC; jfr Joh 9:7		proposed
-n16-004-002-01	16	4	2	comment	Ska de kunna bygga upp det igen	Grundtextens הֲיַעַזְבוּ לָהֶם är svår och kan också förstås som ’ska de lämna det åt sig?’ eller ’ska de överge det?’.	UXLC		proposed
-n16-004-008-01	16	4	8	comment	ställa till oreda	Grundtextens לַעֲשׂוֹת לוֹ תּוֹעָה är oklar. תּוֹעָה kan betyda ’förvirring’ eller ’skada’.	UXLC		proposed
-n16-004-012-01	16	4	12	comment	Ni måste vända tillbaka till oss	Grundtexten är dunkel och kan också förstås som att fienderna uppmanade varandra att samlas mot arbetarna.	UXLC		proposed
-n16-004-023-01	16	4	23	comment	även när han hämtade vatten	Den hebreiska slutfrasen אִישׁ שִׁלְחוֹ הַמָּיִם är textkritiskt oklar. Här återges den idiomatiskt som att var och en hade sitt vapen nära även vid vattenhämtning.	UXLC		proposed
-n16-005-011-01	16	5	11	comment	räntan	Hebreiskan har מְאַת, ’hundradelen’, vilket sannolikt avser räntan, omkring 1 procent per månad.	UXLC		proposed
-n16-005-013-01	16	5	13	culture	vecket i min mantel	Att skaka ut vecket i manteln var en symbolisk handling som visade att den som bröt löftet skulle skakas bort från sitt hem och sin egendom.	UXLC		proposed
-n16-005-015-01	16	5	15	measure	fyrtio siklar	En sikel var ett viktmått på omkring 11–12 gram silver. Fyrtio siklar motsvarar ungefär ett halvt kilo silver.	UXLC; historiska mått		proposed
-n16-006-006-01	16	6	6	comment	Så går ryktet	Grundtextens כַּדְּבָרִים הָאֵלֶּה betyder ordagrant ’enligt dessa ord’ och sammanfattar det som påstås i brevet.	UXLC		proposed
-n16-006-010-01	16	6	10	comment	Han höll sig inne	Hebreiskan עָצוּר betyder ’instängd’ eller ’hindrad’ och kan syfta på rituell orenhet eller på att han höll sig inomhus.	UXLC		proposed
-n16-007-070-01	16	7	70	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
-n16-007-071-01	16	7	71	measure	minor i silver	En mina var ett viktmått på omkring 500 gram. 2 200 minor motsvarar ungefär 1,1 ton silver.	UXLC; historiska mått		proposed
-n16-008-015-01	16	8	15	comment	oljeträd	Hebreiskan עֵץ שֶׁמֶן betyder ordagrant ’oljeträd’ och kan avse vildoliv eller oleaster.	UXLC		proposed
-n16-009-004-01	16	9	4	culture	leviternas trappa	Hebreiskan מַעֲלֵה הַלְוִיִּם kan avse en trappa eller en upphöjd plattform som leviterna stod på.	UXLC		proposed
-n16-010-032-01	16	10	32	measure	tredjedels sikel	En sikel var ett viktmått på omkring 11–12 gram silver. En tredjedels sikel motsvarar ungefär 4 gram.	UXLC; historiska mått		proposed
-n16-010-033-01	16	10	33	culture	skådebrödet	Skådebrödet, ’brödet inför Gud’, låg på bordet i helgedomen och byttes ut varje sabbat (jfr 3 Mos 24:5–9).	UXLC; 3 Mos 24:5–9		proposed
-n16-012-017-01	16	12	17	comment	för Minjamin	Den hebreiska listan är kortfattad och kan förstås som att Piltai var huvudman för både Minjamin och Moadja.	UXLC		proposed
-n16-012-039-01	16	12	39	culture	Hundratornet	Namnet betyder ordagrant ’de hundras torn’.	UXLC		proposed
-n16-013-014-01	16	13	14	comment	goda gärningar	Hebreiskan חֲסָדַי betyder här ’mina trofasta gärningar’ eller ’mina välgärningar’, inte ’nåd’ i abstrakt betydelse.	UXLC		proposed
-n16-013-024-01	16	13	24	comment	judiska	Hebreiskan יְהוּדִית avser judarnas språk, det vill säga hebreiska eller den lokala judiska dialekten.	UXLC		proposed
-n15-002-069-01	15	2	69	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
-n15-002-069-02	15	2	69	measure	5 000 minor i silver	En mina var ett viktmått på omkring 500 gram. 5 000 minor motsvarar ungefär 2,5 ton silver.	UXLC; historiska mått		proposed
-n15-004-008-01	15	4	8	culture		Från och med här och till 6:18 är detta parti av Esras bok skrivet på arameiska.	UXLC		proposed
-n15-004-014-01	15	4	14	culture	äter palatsets salt	Att äta någons salt var ett uttryck för att stå i den personens tjänst och leva av hans underhåll.	UXLC; historiska seder		proposed
-n15-006-003-01	15	6	3	measure	sextio alnar	En aln var ett antikt längdmått på omkring 45 cm. Sextio alnar motsvarar ungefär 27 meter.	UXLC; historiska mått		proposed
-n15-006-011-01	15	6	11	comment	resas upp och fästas	Grundtextens straff är omdiskuterat. Bilden kan avse att spetsas på en påle.	UXLC		proposed
-n15-006-015-01	15	6	15	culture	adar	Adar är den tolfte månaden i den babyloniska kalendern och motsvarar ungefär februari–mars.	UXLC		proposed
-n15-007-012-01	15	7	12	culture		Från och med här och till 7:26 är brevet skrivet på arameiska.	UXLC		proposed
-n15-007-022-01	15	7	22	measure	hundra kor	En kor var ett antikt rymdmått för torra varor, omkring 220 liter.	UXLC; historiska mått		proposed
-n15-007-022-02	15	7	22	measure	hundra fat vin	Ett fat, bat, var ett antikt rymdmått för vätskor, omkring 22 liter.	UXLC; historiska mått		proposed
-n15-008-014-01	15	8	14	variant	Sackur	Ketiv har Zabbud och qere Zakkur. Löptexten följer qere.	UXLC	ketiv זַבּוּד; qere זַכּוּר	proposed
-n15-008-026-01	15	8	26	coin	sexhundrafemtio talenter	En talent var ett viktmått för silver, omkring 30–34 kg. Sexhundrafemtio talenter motsvarar ungefär 20 ton silver.	UXLC; historiska mått		proposed
-n15-008-027-01	15	8	27	coin	tusen dariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. Tusen dariker motsvarar ungefär 8,4 kg guld.	UXLC; historiska mynt		proposed
-n20-003-034-01	20	3	34	variant	de ödmjuka	Ketiv läser ’de fattiga’ (עניים), qere ’de ödmjuka’ (עֲנָוִים). Översättningen följer qere.	UXLC	עֲנָוִים (qere); עניים (ketiv)	proposed
-n20-004-016-01	20	4	16	variant	någon på fall	Qere läser יַכְשִׁילוּ, ’de får någon på fall’. Ketiv är יכשולו, ’de snubblar’.	UXLC	יַכְשִׁילוּ (qere); יכשולו (ketiv)	proposed
-n20-019-007-01	20	19	7	variant	de är hans	Ketiv har לֹא־הֵמָּה, ’de är inte’. Qere har לוֹ־הֵמָּה, ’de är hans’. Översättningen följer qere.	UXLC	לוֹ־הֵמָּה (qere); לֹא־הֵמָּה (ketiv)	proposed
-n20-020-016-01	20	20	16	variant	främmande kvinna	Ketiv har נכרים, ’främlingar’ (plural). Qere har נָכְרִיָּה, ’främmande kvinna’. Översättningen följer qere.	UXLC	נָכְרִיָּה (qere); נכרים (ketiv)	proposed
-n20-021-029-01	20	21	29	variant	förstår sin väg	Qere läser יָבִין דַּרְכּוֹ, ’förstår sin väg’. Ketiv har יכין דרכיו, ’gör sina vägar fasta’.	UXLC	יָבִין דַּרְכּוֹ (qere); יכין דרכיו (ketiv)	proposed
-n20-026-002-01	20	26	2	variant	över honom	Ketiv har לֹא, ’inte’: förbannelsen drabbar honom inte. Qere har לוֹ, ’till honom’: den kommer över honom. Översättningen följer qere.	UXLC	לוֹ (qere); לא (ketiv)	proposed
-n20-001-022-01	20	1	22	wordplay	naivitet	Hebreiskan använder samma rot för ’de naiva’ (פְּתָיִם) och ’naivitet’ (פֶּתִי). Ordleken är bevarad i svenskan.	UXLC		proposed
-n20-005-019-01	20	5	19	wordplay	berusas	Samma hebreiska verb (שָׁגָה) står i 5:19, 5:20 och 5:23. Här betyder det ’berusas’ av kärlek, i 5:20 att berusas av en främmande kvinna och i 5:23 att ragla eller fara vilse.	UXLC		proposed
-n20-013-020-01	20	13	20	wordplay	tar skada	Hebreiskan har en ordlek mellan רֹעֶה, ’umgås med’ (ordagrant ’herdar’), och יֵרוֹעַ, ’tar skada’. Det finns också ljudlikhet mellan חֲכָמִים, ’visa’, och יֶחְכָּם, ’blir vis’.	UXLC		proposed
-n20-016-026-01	20	16	26	wordplay	aptit	Hebreiskan har en ordlek mellan עָמֵל, ’arbetare’, och עָמְלָה, ’arbetar’ eller ’har möda’.	UXLC		proposed
-n20-030-033-01	20	30	33	wordplay	Kärnar	Samma hebreiska ord för ’pressa’ (מִיץ) används tre gånger: mjölk pressas till smör, näsan pressas till blod och vrede pressas till strid. Svenskan måste variera verben.	UXLC		proposed
-n20-020-010-01	20	20	10	measure	två sorters mått	Hebreiskan upprepar ’sten och sten, efa och efa’, det vill säga två uppsättningar vikter och mått, en för inköp och en för försäljning. Efa var ett mått för torra varor.	UXLC		proposed
-n20-025-020-01	20	25	20	culture	soda	Soda (hebr. נֶתֶר) användes som rengöringsmedel. Ättika på soda fräste och skadade, en bild av något malplacerat.	UXLC		proposed
-n20-031-021-01	20	31	21	culture	scharlakan	Scharlakan (hebr. שָׁנִים) var ett dyrbart rött tyg och markerar hushållets välstånd.	UXLC		proposed
-n20-007-020-01	20	7	20	culture	fullmåne	Fullmånen (hebr. כֶּסֶא) förknippas med festtid i kalendern. Mannen väntas därför inte hem förrän då.	UXLC		proposed
-n20-006-026-01	20	6	26	comment	brödlimpa	Frasen kan också förstås så att en prostituerad kan göra en man så fattig att han inte har mer än en brödlimpa kvar. Här är den återgiven som ett pris: en brödlimpa.	UXLC; HALOT/BDB		proposed
-n20-008-022-01	20	8	22	comment	skapade	Det hebreiska verbet קָנָנִי kan också förstås som ’förvärvade’ eller ’fostrade’.	UXLC		proposed
-n20-008-030-01	20	8	30	comment	barn	Det hebreiska ordet אָמוֹן kan också betyda ’hantverkare’ eller ’mästare’.	UXLC		proposed
-n20-011-007-01	20	11	7	comment	de starkas förväntan	Det hebreiska ordet אוֹנִים kan betyda både ’styrka’ och ’rikedom’. Meningen kan därför också förstås som att hoppet om rikedom går om intet.	UXLC; BDB, אוֹן		proposed
-n20-012-026-01	20	12	26	comment	väljer sin vän	Grundtextens יָתֵר är svårtolkad. Den kan återges ’är en vägvisare för’ eller, som här, ’väljer … med omsorg’ (jfr verbet תור, ’söka ut’).	UXLC		proposed
-n20-014-032-01	20	14	32	comment	i sin död	Hebreiskans בְמוֹתוֹ, ’i sin död’, är en omdebatterad formulering. Alternativ läsning: ’är trygg ända till döden’ eller ’i sin oskuld’.	UXLC		proposed
-n20-018-024-01	20	18	24	comment	gå under	Grundtextens לְהִתְרֹעֵעַ är tvetydigt: antingen ’att brytas’ eller ’att gå under’ (från רעע) eller ’att umgås’ eller ’skaffa vänner’ (från רעה). Här följs den första läsningen; alternativet är ’den som vill ha vänner måste vara vänlig’.	UXLC; BHS		proposed
-n20-027-016-01	20	27	16	comment	dölja henne	Hebreiskan är svår. Bilden är att den som försöker dölja eller hindra den grälsjuka kvinnan lika gärna försöker hålla kvar vinden, och handen slinter på oljan.	UXLC		proposed
-n20-029-021-01	20	29	21	comment	arrogant	Det sista hebreiska ordet מָנוֹן förekommer bara här och betydelsen är osäker. Här återges det som ’arrogant’, men det kan också förstås som ’arvinge’ eller ’son’ eller ’till sorg’.	UXLC; BDB H4497		proposed
-n20-030-031-01	20	30	31	comment	stridshäst	זַרְזִיר מָתְנַיִם och אַלְקוּם är oklara. ’Stridshäst’ är en möjlig tolkning, men ’vinthund’ eller ’tupp’ har också föreslagits. ’En kung med sin här omkring sig’ återger אַלְקוּם עִמּוֹ.	UXLC		proposed
-n18-001-005-01	18	1	5	comment	förbannat	I grundtexten står ordagrant ”välsignat Gud”, en omskrivning som undviker att säga förbanna. Samma uttryck finns i 1:11 och 2:5.	UXLC		proposed
-n18-003-014-01	18	3	14	comment	byggde sig ruiner	Grundtexten är svårtolkad. Uttrycket kan avse praktbyggnader eller gravmonument som sedan blev ruiner.	UXLC		proposed
-n18-005-024-01	18	5	24	comment	saknar du inget	Hebreiskans verb kan också betyda ”synda”. Här står det i sammanhanget om att se till sitt hem och betyder troligen ”inte sakna något”.	UXLC		proposed
-n18-006-014-01	18	6	14	comment	han överger	Grundtexten är tvetydig: ”han överger fruktan för den Allsmäktige” kan syfta på den förtvivlade eller på vännen som sviker honom.	UXLC		proposed
-n18-007-019-01	18	7	19	comment	ens ett ögonblick	På hebreiska står det ”tills jag hinner svälja mitt spott”, ett bildligt uttryck för en mycket kort stund.	UXLC		proposed
-n18-009-013-01	18	9	13	culture	Rahabs hjälpare	Rahab är i Gamla testamentet ett namn på ett urtidsvidunder som står för havets och kaosets makt. Rahabs hjälpare är de makter som stöder honom.	UXLC		proposed
-n18-013-015-01	18	13	15	variant	jag hoppas på honom	Den skrivna formen är לא, ”inte”. Den lästa formen är לוֹ, ”på honom”. Översättningen följer qere.	UXLC	לֹא (ketiv); לוֹ (qere)	proposed
-n18-014-014-01	18	14	14	comment	min förvandling	Hebreiska חֲלִיפָתִי kan också förstås som ”min befrielse” eller ”min förnyelse”.	UXLC	חֲלִיפָתִי	proposed
-n18-016-015-01	18	16	15	culture	horn	Hornet är en bild av styrka och värdighet. Att stöta sitt horn i dammet betyder att bli förnedrad och berövad sin kraft.	UXLC		proposed
-n18-019-020-01	18	19	20	comment	huden på tänderna	Ett bildligt uttryck för att någon med nöd och näppe har kommit undan med livet.	UXLC		proposed
-n18-019-026-01	18	19	26	comment	i mitt kött	Grundtexten är svår. Den kan också förstås som att Job ska se Gud utan sin kropp.	UXLC		proposed
-n18-023-017-01	18	23	17	comment	tystad av mörkret	Grundtexten är svår och kan också förstås som att Job inte är utplånad inför mörkret, eller att Gud har dolt mörkret för hans ansikte.	UXLC	כִּי־לֹא נִצְמַתִּי מִפְּנֵי־חֹשֶׁךְ וּמִפָּנַי כִּסָּה־אֹפֶל	proposed
-n18-024-012-01	18	24	12	comment	anser inte att det är orätt	Grundtextens uttryck är svårt och kan också förstås som att Gud inte bryr sig om ropet.	UXLC		proposed
-n18-029-024-01	18	29	24	comment	Ljuset i mitt ansikte	Grundtexten är otydlig. Det kan också betyda att de inte kunde få hans ansikte att mörkna.	UXLC		proposed
-n18-031-027-01	18	31	27	culture	min hand har kysst min mun	Att föra handen till munnen och kyssa den var en gest av vördnad. Här riktas den mot solen och månen.	UXLC		proposed
-n18-033-028-01	18	33	28	comment	hans själ	Den skrivna texten har första person (”min själ … mitt liv”), men den lästa texten (qere) har tredje person (”hans själ … hans liv”). Översättningen följer qere.	UXLC	qere: נַפְשׁוֹ, וְחַיָּתוֹ; ketiv: נַפְשִׁי, וְחַיָּתִי	proposed
-n18-034-006-01	18	34	6	comment	Mitt sår	I grundtexten står ordagrant ”min pil är obotlig”. Bilden kan förstås som ett obotligt sår eller som en dödlig pil.	UXLC		proposed
-n18-036-018-01	18	36	18	comment	hån	Grundtexten är svår. Ordet som återgetts med ”hån” kan också betyda ”överflöd”, och ”lösesumma” kan förstås som ”muta”.	UXLC		proposed
-n18-037-022-01	18	37	22	comment	guld	Guldet kan syfta på ett gyllene sken på himlen, inte på metall.	UXLC		proposed
-n18-039-016-01	18	39	16	wordplay	storkens	Det hebreiska ordet för stork (חֲסִידָה) hör ihop med ordet för omsorg eller fromhet. Storken ansågs ta hand om sina ungar, och kontrasten mot strutsens vårdslöshet i följande verser är avsiktlig.	UXLC	חֲסִידָה	proposed
-n18-040-010-01	18	40	10	culture	Behemot	Behemot är ett namn på ett mäktigt urdjur i Jobs bok. Vad namnet syftar på är omdiskuterat.	UXLC		proposed
-n18-040-020-01	18	40	20	culture	Leviatan	Leviatan är ett namn på ett mäktigt havs- eller flododjur i Jobs bok. Vad namnet syftar på är omdiskuterat.	UXLC		proposed
-n18-042-011-01	18	42	11	coin	kesita	Kesita är en gammal vikt eller mynt; värdet är okänt.	UXLC		proposed
-n06-005-001-01	6	5	1	variant	gått över	Ketiv läser 'tills vi hade gått över'; qere läser 'tills de hade gått över'. Översättningen följer qere.	UXLC (Leningradcodex)	עָבְרָם (qere); עברנו (ketiv)	proposed
-n06-005-009-01	6	5	9	wordplay	Gilgal	Namnet Gilgal förknippas med hebreiskans גלל (galal), 'rulla', och med att Herren rullade bort Egyptens förödmjukelse.	UXLC		proposed
-n06-007-021-01	6	7	21	measure	två hundra siklar	En sikel var ett viktmått på omkring 11–12 gram. Två hundra siklar silver motsvarar ungefär 2,3 kg, och de femtio siklarna guld ungefär 0,6 kg.	UXLC; historiska mått		proposed
-n06-007-025-01	6	7	25	wordplay	olycka	I grundtexten finns en ordlek mellan namnet Akan (עָכָן), verbet עכר, 'dra olycka över', och namnet Akors dal (עֵמֶק עָכוֹר).	UXLC		proposed
-n06-009-014-01	6	9	14	culture	Herrens mun	Att rådfråga Herrens mun betyder att söka Herrens vilja, ofta genom prästen eller urim och tummim.	UXLC		proposed
-n06-010-013-01	6	10	13	comment	Den rättrådiges bok	Den rättrådiges bok är en förlorad samling som också nämns i 2 Sam 1:18.	UXLC; jfr 2 Sam 1:18		proposed
-n06-010-024-01	6	10	24	culture	halsar	Att sätta sin fot på en besegrad fiendes hals var ett tecken på fullständig underkastelse.			proposed
-n06-011-006-01	6	11	6	culture	fotsenorna	Att skära av fotsenorna på hästar gjorde dem odugliga för strid.			proposed
-n06-015-036-01	6	15	36	comment	fjorton städer	Grundtexten anger fjorton städer, men namnlistan i 15:33–36 innehåller femton namn.	UXLC		proposed
-n06-019-019-01	6	19	19	comment	Sion	Sion här är en stad i Isaskar, inte berget Sion i Jerusalem.	UXLC		proposed
-n06-022-034-01	6	22	34	comment	Vittne	Den hebreiska texten är här kortfattad och svårtolkad. Namnet kan förstås som 'Vittne'.	UXLC		proposed
-n06-024-032-01	6	24	32	coin	kesitor	Kesita är en gammal vikt eller mynt; värdet är okänt.	UXLC		proposed
-n09-001-025-01	9	1	25	comment	tjuren	I v. 24 står det ”tre tjurar” på hebreiska, men här i v. 25 ”tjuren”.	UXLC 2.6		proposed
-n09-002-003-01	9	2	3	variant	vägs handlingarna	Ketiv har לֹא, ’och inte’. Qere har וְלוֹ, ’och för honom’. Översättningen följer qere.	UXLC	וְלוֹ (qere); וְלֹא (ketiv)	proposed
-n09-003-013-01	9	3	13	comment	drog förbannelser över sig	Grundtexten är otydlig: 'hans söner förbannade dem' kan också förstås som 'förbannade sig själva'.	UXLC 2.6		proposed
-n09-004-008-01	9	4	8	comment	dessa mäktiga gudars hand	På hebreiska står הָאֱלֹהִים הָאַדִּירִים הָאֵלֶּה, 'dessa mäktiga gudar', i plural. Filistéerna talar här som polyteister, men ordet kan också förstås som en pluralis majestatis om Israels Gud.	UXLC		proposed
-n09-005-004-01	9	5	4	comment	fiskdelen	Grundtexten lyder ordagrant: ”bara Dagon var kvar på honom”. Här återges det som att bara den fiskformade nedre delen av bilden fanns kvar.	UXLC		proposed
-n09-006-018-01	9	6	18	comment	den stora stenen	Grundtexten läser ’den stora Abel’, ett oklart uttryck som möjligen är en skrivvariant till ’den stora stenen’ (jfr 6:14–15). Översättningen följer den senare förståelsen.	UXLC 2.6		proposed
-n09-006-019-01	9	6	19	comment	femtiotusen	Grundtexten anger ’sjuttio man, femtiotusen man’, en känd textkritisk svårighet. Siffrorna återges här som de står.	UXLC 2.6		proposed
-n09-009-008-01	9	9	8	measure	en fjärdedels sikel silver	En sikel var ett viktmått på omkring 11–12 gram silver. En fjärdedels sikel motsvarar omkring 3 gram.	UXLC; historiska mått		proposed
-n09-012-011-01	9	12	11	comment	Bedan	Hebreiskan har här namnet Bedan. Namnet är svårt att identifiera, och Septuaginta, syriskan och arabiskan läser ’Barak’ (jfr Dom 4).	UXLC 2.6; Septuaginta; Peshitta		proposed
-n09-013-001-01	9	13	1	comment	ett år gammal	Den hebreiska texten är svår och sannolikt skadad här. Ordagrant står det 'Saul var ett år när han blev kung', men ett sådant ålderstal är orimligt och har troligen fallit bort ur texten. Även regeringslängden två år är osäker.	UXLC 2.6		proposed
-n09-013-005-01	9	13	5	variant	trettio tusen vagnar	Den masoretiska texten har trettio tusen vagnar. Septuaginta och några andra vittnen har tre tusen. Översättningen följer UXLC.	UXLC 2.6; Septuaginta	שְׁלֹשִׁים אֶלֶף רֶכֶב (30 000 vagnar)	proposed
-n09-013-021-01	9	13	21	measure	en pim	En pim var ett viktmått på omkring 7,6 gram, ungefär två tredjedelar av en sikel.	UXLC 2.6; historiska mått		proposed
-n09-014-014-01	9	14	14	measure	ett halvt plogland	Plogland var ett gammalt svenskt ytmått: den yta som ett par oxar kunde plöja på en dag. Grundtexten anger ungefär en halv sådan yta.	UXLC 2.6; historiska mått		proposed
-n09-014-041-01	9	14	41	comment	Ge ett avgörande svar	Grundtexten har här תָּמִים (’fullständig’), en förkortad anspelning på urim och tummim, som användes för att utröna Guds vilja. Uttrycket återges som en bön om ett avgörande svar.	UXLC 2.6		proposed
-n09-015-029-01	9	15	29	comment	Israels härlighet	Titeln 'Israels härlighet' återger hebreiskan nêtsach, ett ord som också kan betyda 'evighet' eller 'seger'.	UXLC 2.6		proposed
-n09-015-032-01	9	15	32	comment	med glatt mod	Det hebreiska ordet som här återges 'med glatt mod' är svårtolkat. Det kan också betyda 'tremlande' eller 'i kedjor'.	UXLC 2.6; Septuaginta		proposed
-n09-015-009-01	9	15	9	comment	de gödda djuren	Det hebreiska ordet som här återges 'de gödda djuren' är ovanligt och svårtolkat. Det kan också förstås som 'det näst bästa'.	UXLC 2.6		proposed
-n09-017-004-01	9	17	4	measure	sex alnar och en span	En aln var ett antikt längdmått på omkring 45 cm och en span ungefär 22 cm. Sex alnar och en span motsvarar alltså omkring 2,9 meter.	UXLC 2.6; BDB		proposed
-n09-017-005-01	9	17	5	measure	5 000 siklar	En sikel var ett viktmått på omkring 11,4 gram. 5 000 siklar motsvarar alltså omkring 57 kilo.	UXLC 2.6; BDB		proposed
-n09-017-018-01	9	17	18	comment	ett tecken	Grundtexten har עֲרֻבָּתָם, 'deras pant' eller 'deras tecken'. Troligen avses ett tecken från bröderna som bevis på att de mår bra.	UXLC 2.6; BDB		proposed
-n09-018-006-01	9	18	6	comment	trianglar	Det hebreiska ordet shalishim som här återges ”trianglar” är ovisst. Det kan avse ett tresträngat instrument eller ett annat slaginstrument.	UXLC; BDB		proposed
-n09-020-016-01	9	20	16	comment		Den hebreiska satsen är svår och kan också förstås som en önskan: 'Må Herren utkräva det av Davids fiender.'	UXLC 2.6		proposed
-n09-020-019-01	9	20	19	comment		Grundtexten har 'på gärningens dag', en oklar anspelning på en tidigare händelse.	UXLC 2.6		proposed
-n09-023-028-01	9	23	28	wordplay	Sela Hammahlekot	Namnet Sela Hammahlekot betyder 'delningarnas klippa' eller 'flyktklippan' och syftar på att Saul där skildes från David.	BDB, H5555		proposed
-n09-025-018-01	9	25	18	measure	5 seah-mått	Ett seah (סְאָה) var ett antikt rymdmått för torra varor, omkring 7 liter. Fem seah motsvarar alltså omkring 35 liter.	UXLC; BDB		proposed
-n09-026-020-01	9	26	20	wordplay	rapphöna	Det hebreiska ordet för rapphöna (קֹרֵא) låter som verbet 'ropa' (קָרָא) i vers 14.	UXLC 2.6		proposed
-n09-028-013-01	9	28	13	comment	gudaväsen	Hebreiskan har אֱלֹהִים, som kan betyda 'Gud' eller 'gudaväsen'. Verbet är pluralt ('stiga upp'). Återgivningen 'gudaväsen' vill bevara tvetydigheten.	UXLC		proposed
-n09-030-017-01	9	30	17	comment	skymningen	Hebreiskans נֶשֶׁף kan betyda både gryning och skymning. Här har ordet återgetts med ”skymningen”, men ”gryningen” är också möjligt.	BDB, נֶשֶׁף		proposed
-n10-001-009-01	10	1	9	comment	krampen	Det hebreiska ordet שָׁבָץ är ovanligt och kan betyda ’kramp’ eller ’vånda’. Här återges det som ’krampen’.	UXLC; BDB		proposed
-n10-001-018-01	10	1	18	comment	Bågen	Bågen kan vara namnet på den klagosång som följer, eller syfta på bågskytte.	UXLC		proposed
