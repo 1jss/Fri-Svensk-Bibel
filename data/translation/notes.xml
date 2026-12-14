@@ -189,6 +189,14 @@
   <TEXT>Hebreiskans נֶשֶׁף kan betyda både gryning och skymning. Här har ordet återgetts med ”skymningen”, men ”gryningen” är också möjligt.</TEXT>
   <SOURCE>BDB, נֶשֶׁף</SOURCE>
  </NOTE>
+ <NOTE id="n10-016-012-01" book="10" chapter="16" verse="12" type="variant" status="proposed" anchor="mina tårar">
+  <TEXT>Ketiv har 'min nöd' (בעוני). Qere har 'mitt öga' (בְּעֵינִי), som traditionellt förstås som Davids tårar. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>בְּעֵינִי (qere); בעוני (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n10-016-022-01" book="10" chapter="16" verse="22" type="culture" status="proposed" anchor="sin fars bihustrur">
+  <TEXT>Att ta över en tidigare kungs bihustrur var ett sätt att göra anspråk på hans ställning.</TEXT>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
