@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 507.
+Antal poster: 509.
 
 ## Termer
 
@@ -109,7 +109,7 @@ Antal poster: 507.
 | abel-bet-maaka | אָבֵל בֵּית־מַעֲכָה | 62 | Abel-Bet-Maaka | approved | Ortnamn; återges Abel-Bet-Maaka enligt etablerad svensk form. | 2 Sam 20:14–15; 1 Kung 15:20; 2 Kung 15:29 |
 | abel-mehola | אָבֵל מְחוֹלָה | 65 | Abel-Mehola | approved | Etablerad svensk form med bindestreck. | 1 Kung 19:16; 1 Kung 4:12 |
 | abia | אֲבִיָּה | 29 | Abia | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 3:10; 6:28 |
-| abiam | אֲבִיָּם | 38 | Abiam | approved | Namnet återges Abiam enligt hebreiskan. I Krönikeboken förekommer formen Abia. | 1 Kung 14:31; 15:1,7,8 |
+| abiam | אֲבִיָּם | 38 | Abiam | approved | Rehabeams son och efterträdare i Juda. Formen Abiam följer hebreiskan אֲבִיָּם och skiljs från Abia (אֲבִיָּה) i 14:1. | 1 Kung 14:31; 15:1,7,8 |
 | abiel | אֲבִיאֵל | 22 | Abiel | approved | Namnet återges 'Abiel' enligt etablerad svensk form. | 1 Sam 14:51 |
 | abigail | אֲבִיגַיִל | 26 | Abigail | approved | Etablerad svensk form. Nabals hustru. | 1 Sam 25:3–42; 27:3; 30:5 |
 | abihail | אֲבִיחַיִל | 32 | Abihail | approved | Ester far; Mordokais farbror. | Ester 2:15; 9:29 |
@@ -157,7 +157,7 @@ Antal poster: 507.
 | asdod | אַשְׁדּוֹד | 795 | Asdod | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:1–7; 6:17 |
 | aseka | עֲזֵקָה | 5825 | Aseka | approved | Ortnamn enligt hebreiskan; etablerad svensk form 'Aseka' (eng. Azekah). | 1 Sam 17:1 |
 | aser | אָשֵׁר | 836 | Aser | approved | Etablerad svensk form för stammen och området. | 1 Kung 4:16 |
-| asera | אֲשֵׁרָה | 842 | Asera | approved | Gudinnan Asera återges 'Asera'. När ordet betecknar kultföremålet används 'Aseran' enligt FSB. | 1 Kung 15:13; 16:33; 18:19; 2 Kung 23:6; Dom 6:25–30 |
+| asera | אֲשֵׁרָה | 842 | Asera | approved | אֲשֵׁרִים återges 'Aseror' (singular 'Asera'). Avser kultföremål, ofta stoder eller pålar, tillägnade gudinnan Asera. Termen behålls som etablerat svenskt bibelord. | 1 Kung 15:13; 16:33; 18:19; 2 Kung 23:6; Dom 6:25–30; 1 Kung 14:15,23 |
 | askelon | אַשְׁקְלוֹן | 831 | Askelon | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 6:17 |
 | astarte | עַשְׁתֹּרֶת | 6252 | Astarte | approved | Gudinnan återges 'Astarte'; plural 'Astarterna'. | 1 Sam 7:3–4; 12:10; 31:10 |
 | baal | בַּעַל | 1168 | Baal | approved | Guden återges 'Baal'; plural 'Baalerna'. | 1 Sam 7:4; 12:10 |
@@ -382,9 +382,10 @@ Antal poster: 507.
 | mordokai | מָרְדֳּכַי | 4782 | Mordokai | approved | Etablerad svensk form. Sidoformen ’Mordokaj’ normaliseras till Mordokai. | Ester 2:5–23; 3:2–6; 4–10 |
 | mose | מֹשֶׁה | 4872 | Mose | approved | Etablerad svensk form. | 1 Sam 12:6,8 |
 | naama | נַעֲמָתִי |  | Naama | approved | Sofar kallas naamatit, det vill säga från Naama. Behåll Naama som ortnamn. | Job 2:11; 11:1; 20:1; 42:9 |
+| naama-ammon | נַעֲמָה הָעַמֹּנִית | 5279,5984 | Naama | approved | Rehabeams mor, kallad ammonitiskan. Skiljs från Naama från Teman i Job (naama). I 14:21 och 14:31 återges הָעַמֹּנִית som 'från Ammon'. | 1 Kung 14:21,31 |
 | nabal | נָבָל | 5037 | Nabal | approved | Etablerad svensk form. Namnet betyder 'dåre' och används i ordleken i 1 Sam 25:25; behåll namnet i texten. | 1 Sam 25:2–39 |
 | nabot | נָבוֹת | 5022 | Nabot | approved | Etablerad svensk form 'Nabot' enligt FSB. | 1 Kung 21 |
-| nadab | נָדָב | 5070 | Nadab | approved | Etablerad svensk form. Israels kung, Jerobeams son; skiljs från Arons son Nadab. | 1 Kung 15:25–31 |
+| nadab | נָדָב | 5070 | Nadab | approved | Etablerad svensk form. Israels kung, Jerobeams son; skiljs från Arons son Nadab. | 1 Kung 15:25–31; 1 Kung 14:20 |
 | nafat-dor | נָפַת דֹּאר | 5316,1756 | Nafat-Dor | approved | FSB-formen 'Nafat-Dor' behålls. | 1 Kung 4:11 |
 | naftali | נַפְתָּלִי | 5321 | Naftali | approved | Etablerad svensk form. | 1 Kung 4:15 |
 | nahash | נָחָשׁ | 5176 | Nahas | approved | Etablerad svensk form. Ammoniternas kung. | 1 Sam 11:1–2; 12:12 |
@@ -420,7 +421,7 @@ Antal poster: 507.
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
 | rama | הָרָמָה | 7414 | Rama | approved | Etablerad svensk form. Samuels hemort. | 1 Sam 1:19; 2:11; 7:17; 8:4; 15:34; 16:13; 19:18–23; 22:1; 25:1; 28:3 |
 | ramot | רָמֹת | 7418 | Ramot | approved | I 1 Kung 4:13 återges רָמֹת גִּלְעָד 'Ramot i Gilead'. | 1 Kung 4:13 |
-| rehabeam | רְחַבְעָם | 7346 | Rehabeam | approved | Etablerad svensk form. Salomos son och efterträdare. | 1 Kung 11:43–15:6; 2 Krön 10–12; 1 Kung 11:43; 1 Kung 12:1,6,12,17,18,21,23 |
+| rehabeam | רְחַבְעָם | 7346 | Rehabeam | approved | Etablerad svensk form. Salomos son och efterträdare. | 1 Kung 11:43–15:6; 2 Krön 10–12; 1 Kung 11:43; 1 Kung 12:1,6,12,17,18,21,23; 1 Kung 14:21,30,31 |
 | rehob | רְחוֹב | 7340 | Rehob | approved | Platsnamnet רְחוֹב återges 'Rehob'; בֵּית־רְחוֹב återges 'Bet-Rehob'. | 2 Sam 10:6,8 |
 | rei | רֵעִי |  | Rei | approved | Namnform enligt hebreiskan; behålls som Rei. | 1 Kung 1:8 |
 | reson | רְזוֹן | 7331 | Reson | approved | Namnet återges 'Reson' enligt FSB. Eljadas son, motståndare till Salomo. | 1 Kung 11:23 |
@@ -475,6 +476,7 @@ Antal poster: 507.
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | soheletstenen | אֶבֶן הַזֹּחֶלֶת |  | Soheletstenen | approved | Stenen vid Rogelskällan; återges Soheletstenen. | 1 Kung 1:9 |
 | soko | שֹׂכֹה / שׂוֹכֹה | 7755 | Soko | approved | Ortnamn enligt hebreiskan; svensk form 'Soko'. | 1 Sam 17:1 |
+| sosak | שִׁישַׁק / שׁוֹשֵׁק | 7895 | Sosak | approved | Egyptens kung. Löptexten följer qere שִׁישַׁק; etablerad svensk form är Sosak. | 1 Kung 14:25 |
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
 | suckot | סֻכּוֹת | 5523 | Suckot | approved | Ortnamnet återges 'Suckot' enligt etablerad svensk form. | 1 Kung 7:46 |
 | sunem | שׁוּנֵם | 7766 | Sunem | approved | Ortnamn; återges 'Sunem'. | 1 Sam 28:4 |
