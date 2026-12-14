@@ -324,6 +324,20 @@
   <TEXT>Ordet ariel kan betyda 'Guds lejon' och kan här vara ett namn eller en beteckning på Moabs kämpar.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n11-001-027-01" book="11" chapter="1" verse="27" type="variant" status="proposed" anchor="din tjänare">
+  <TEXT>Ketiv har pluralformen עבדיך, 'dina tjänare'. Qere läser עַבְדְּךָ, 'din tjänare'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>עַבְדְּךָ (qere); עבדיך (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n11-001-047-01" book="11" chapter="1" verse="47" type="variant" status="proposed" anchor="Gud">
+  <TEXT>Ketiv läser אלהיך, 'din Gud'. Qere läser אֱלֹהִים, 'Gud'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>אֱלֹהִים (qere); אלהיך (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n11-001-050-01" book="11" chapter="1" verse="50" type="culture" status="proposed" anchor="altarets horn">
+  <TEXT>Att ta tag i altarets horn var ett sätt att söka skydd och tillflykt.</TEXT>
+  <SOURCE>UXLC; jfr 2 Mos 21:14</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
