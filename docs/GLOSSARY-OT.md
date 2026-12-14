@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 362.
+Antal poster: 365.
 
 ## Termer
 
@@ -17,6 +17,7 @@ Antal poster: 362.
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
 | andebesvarjare | יִדְּעֹנִי | 3049 | andebesvärjare | approved | יִדְּעֹנִי återges 'andebesvärjare' tillsammans med אוֹב ('spåkvinna'). | 1 Sam 28:3,9 |
 | ash | עָשׁ / עַיִשׁ |  | Karlavagnen | approved | Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild. | Job 9:9; 38:32 |
+| bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om kultplatser på höjder. | 1 Kung 3:2,3,4 |
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
@@ -178,6 +179,7 @@ Antal poster: 362.
 | engedi | עֵין גֶּדִי | 5872 | En-Gedi | approved | Ortnamn; återges 'En-Gedi'. | 1 Sam 23:29; 24:1 |
 | ester | אֶסְתֵּר | 635 | Ester | approved | Etablerad svensk form för bokens huvudperson; Hadassa kallas Ester. | Ester 2:7–17; 4–9 |
 | fangelseporten | שַׁעַר הַמַּטָּרָה | 8179,4307 | Fängelseporten | approved | Portnamn; återges Fängelseporten. | Nehemja 12:39 |
+| farao | פַּרְעֹה | 6547 | Farao | approved | Egyptisk kungatitel; återges Farao med versal enligt etablerat svenskt bruk. | 1 Kung 3:1 |
 | farporten | שַׁעַר הַצֹּאן | 8179,6629 | Fårporten | approved | Portnamn; återges Fårporten. | Nehemja 3:1,32; 12:39 |
 | filisteer | פְּלִשְׁתִּים | 6430 | filistéer | approved | Folket återges 'filistéer' (singular 'filisté') i hela Första Samuelsboken. Formen följer FSB och undviker varianten 'filisteer'. | 1 Sam 4–7; 13–14; 17–18; 21; 23; 27–31 |
 | gai | גַּיְא | 1516 | Gai | approved | Ortnamn i 1 Sam 17:52. Hebreiskan גַּיְא kan också betyda 'dal'; här återges det som ortnamnet Gai. | 1 Sam 17:52 |
@@ -191,6 +193,7 @@ Antal poster: 362.
 | geshuri | גְּשׁוּרִי | 1651 | gesuréer | approved | Folket återges 'gesuréer' (singular 'gesuré'). | 1 Sam 27:8 |
 | gibea | גִּבְעָה | 1390 | Gibea | approved | Staden återges 'Gibea' (Sauls Gibea) och skiljs vid behov från 'Gibeat' i andra sammanhang. | 1 Sam 10:5,26; 11:4; 13:2,15; 14:2,16; 15:34; 22:6; 23:19; 26:1 |
 | gibeat-haaralot | גִּבְעַת הָעֲרָלוֹת |  | Förhudshöjden | approved | Det beskrivande ortnamnet återges 'Förhudshöjden' enligt FSB; betyder 'förhudarnas höjd'. | Jos 5:3 |
+| gibeon | גִּבְעֹן / גִּבְעֹנָה | 1391 | Gibeon | approved | Ortnamn; återges Gibeon enligt etablerad svensk form. | 1 Kung 3:4,5 |
 | gilboa | גִּלְבֹּעַ | 1533 | Gilboa | approved | Berget återges 'Gilboa'. | 1 Sam 28:4; 31:1,8 |
 | gilead | גִלְעָד | 1568 | Gilead | approved | Områdesnamnet återges 'Gilead' enligt etablerat svenskt bruk. | 1 Kung 17:1 |
 | gilgal | גִּלְגָּל | 1537 | Gilgal | approved | Etablerad svensk form. | 1 Sam 7:16; 10:8; 11:14–15; 13:4–15; 15:12–33 |
@@ -314,7 +317,7 @@ Antal poster: 362.
 | saaraim | שַׁעֲרַיִם | 8189 | Saaraim | approved | Ortnamn enligt hebreiskan; svensk form 'Saaraim'. | 1 Sam 17:52 |
 | salisa | שָׁלִשָׁה | 8031 | Salisa | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
-| salomo | שְׁלֹמֹה | 8010 | Salomo | approved | Kung i Israel, Davids son. Följer etablerad svensk form. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18 |
+| salomo | שְׁלֹמֹה | 8010 | Salomo | approved | Etablerad svensk form för Davids son och Israels kung; återges Salomo konsekvent i Första Kungaboken. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18; 1 Kung 3:1,3,4,5,6,10,15 |
 | samaria | שֹׁמְרוֹן | 8111 | Samaria | approved | Etablerad svensk form för staden och området. | 1 Kung 13:32 |
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
