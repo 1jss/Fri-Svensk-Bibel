@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 533.
+Antal poster: 535.
 
 ## Termer
 
@@ -238,6 +238,7 @@ Antal poster: 533.
 | esrait | הָאֶזְרָחִי | 250 | esrait | approved | Demonym för Etan, samma svenska form som i Ps 88:1 och 89:1. | 1 Kung 4:31; Ps 88:1; 89:1 |
 | ester | אֶסְתֵּר | 635 | Ester | approved | Etablerad svensk form för bokens huvudperson; Hadassa kallas Ester. | Ester 2:7–17; 4–9 |
 | etan | אֵיתָן | 387 | Etan | approved | Etablerad svensk form. | 1 Kung 4:31 |
+| etanim | אֵתָנִים | 388 | etanim | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav enligt samma princip som kisleu, nisan och elul. | 1 Kung 8:2 |
 | etbaal | אֶתְבַּעַל | 856 | Etbaal | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:31 |
 | fangelseporten | שַׁעַר הַמַּטָּרָה | 8179,4307 | Fängelseporten | approved | Portnamn; återges Fängelseporten. | Nehemja 12:39 |
 | farao | פַּרְעֹה | 6547 | Farao | approved | Egyptisk kungatitel; återges Farao med versal enligt etablerat svenskt bruk. | 1 Kung 3:1; 1 Kung 9:16,24 |
@@ -273,6 +274,7 @@ Antal poster: 533.
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
 | hakila | הַחֲכִילָה | 2444 | Hakilahöjden | approved | Höjd vid Sif; återges 'Hakilahöjden' enligt FSB. | 1 Sam 23:19; 26:1,3 |
 | haman | הָמָן | 2001 | Haman | approved | Etablerad svensk form. | Ester 3–9 |
+| hamat | חֲמָת | 2574 | Hamat | approved | Stad och område i Syrien; etablerad svensk form Hamat. | 1 Kung 8:65; 2 Sam 8:9; 2 Kung 14:25 |
 | hammedata | הַמְּדָתָא | 4099 | Hammedata | approved | Haman kallas Hammedatas son. Formen hålls enhetlig i Ester. | Ester 3:1,10; 8:5; 9:10,24 |
 | hananeltornet | מִגְדַּל חֲנַנְאֵל | 4026,2606 | Hananeltornet | approved | Tornnamn; behålls som Hananeltornet. | Nehemja 3:1; 12:39 |
 | hanani | חֲנָנִי | 2607 | Hanani | approved | Nehemjas bror; etablerad svensk form. | Nehemja 1:2; 7:2 |
