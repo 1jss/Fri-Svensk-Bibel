@@ -531,3 +531,6 @@ n11-007-026-01	11	7	26	measure	en handsbredd	En handsbredd var ett antikt längd
 n11-007-026-02	11	7	26	measure	två tusen bat	Ett bat var ett antikt rymdmått för vätska på omkring 22 liter. Två tusen bat motsvarar ungefär 44 000 liter.	UXLC		proposed
 n11-021-010-01	11	21	10	comment	förbannat	På hebreiska står ordagrant 'välsignat', en förskönande omskrivning för 'förbannat'. Samma uttryck återkommer i v. 13.	UXLC		proposed
 n11-021-021-01	11	21	21	comment	varje man	Det hebreiska uttrycket för 'varje man' är ordagrant 'den som urinerar mot en vägg'. 'Bunden och fri' betyder alla utan undantag.	UXLC		proposed
+n11-001-027-01	11	1	27	variant	din tjänare	Ketiv har pluralformen עבדיך, 'dina tjänare'. Qere läser עַבְדְּךָ, 'din tjänare'. Översättningen följer qere.	UXLC (Leningradcodex)	עַבְדְּךָ (qere); עבדיך (ketiv)	proposed
+n11-001-047-01	11	1	47	variant	Gud	Ketiv läser אלהיך, 'din Gud'. Qere läser אֱלֹהִים, 'Gud'. Översättningen följer qere.	UXLC (Leningradcodex)	אֱלֹהִים (qere); אלהיך (ketiv)	proposed
+n11-001-050-01	11	1	50	culture	altarets horn	Att ta tag i altarets horn var ett sätt att söka skydd och tillflykt.	UXLC; jfr 2 Mos 21:14		proposed

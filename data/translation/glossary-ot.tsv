@@ -349,7 +349,7 @@ sarefat	name	צָרְפַת	6886	Sarefat	approved	Platsnamnet återges 'Sarefat'
 kerit	name	כְּרִית	3747	Kerit	approved	Bäckens namn återges 'Kerit' enligt FSB.	1 Kung 17:3,5
 jordan	name	יַרְדֵּן	3383	Jordan	approved	Flodnamnet återges 'Jordan' enligt etablerat svenskt bruk.	1 Kung 17:3,5
 hiram	name	חִירָם / חִירוֹם	2438	Hiram	approved	Namnet på kopparsmeden från Tyrus återges 'Hiram' konsekvent, även där UXLC har חִירוֹם (1 Kung 7:40).	1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:12; 1 Kung 9:11–14,27; 1 Kung 10:11,22; 1 Kung 7:13,14,40,45
-salomo	name	שְׁלֹמֹה	8010	Salomo	approved	Etablerad svensk form för Davids son och Israels kung; återges Salomo konsekvent i Första Kungaboken.	1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18; 1 Kung 3:1,3,4,5,6,10,15; 1 Kung 9:1–28; 1 Kung 10:1–3,13,21,23; 1 Kung 12:2,6,11,21,23
+salomo	name	שְׁלֹמֹה	8010	Salomo	approved	Etablerad svensk form för Davids son och Israels kung; återges Salomo konsekvent i Första Kungaboken.	1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18; 1 Kung 3:1,3,4,5,6,10,15; 1 Kung 9:1–28; 1 Kung 10:1–3,13,21,23; 1 Kung 12:2,6,11,21,23; 1 Kung 1:10–13,17,19,21,26,30,32–35,38–39,43–46,50–53
 tyrus	name	צוֹר / צֹר	6865	Tyrus	approved	Fenikisk stad. Följer etablerad svensk form.	1 Kung 5:1; 1 Kung 9:11–12
 libanon	name	לְבָנוֹן	3844	Libanon	approved	Bergsområde norr om Israel. Följer etablerad svensk form.	1 Kung 5:6, 5:9, 5:14; 1 Kung 9:19
 sidonier	name	צִידֹנִי / צִדֹנִים	6722	sidonier	approved	Invånare i Sidon. Skrivs sidonier med gemen initial.	1 Kung 5:6
@@ -435,3 +435,19 @@ suckot	name	סֻכּוֹת	5523	Suckot	approved	Ortnamnet återges 'Suckot' enli
 saretan	name	צָרְתָן	6891	Saretan	approved	Ortnamnet återges 'Saretan' enligt etablerad svensk form.	1 Kung 7:46
 nabot	name	נָבוֹת	5022	Nabot	approved	Etablerad svensk form 'Nabot' enligt FSB.	1 Kung 21
 jisreeliten	name	יִּזְרְעֵאלִי / יִזְרְעֵאלִי	3158	jisreeliten	approved	Beteckningen för Nabot återges 'jisreeliten' med gemen enligt FSB, i linje med ortnamnet Jisreel.	1 Kung 21:1,4,6,7,15,16; 2 Kung 9:21,25
+adonia	name	אֲדֹנִיָּה / אֲדֹנִיָּהוּ		Adonia	approved	Etablerad svensk form. Davids son och motkandidat till tronen.	1 Kung 1:5,7,9–11,13,18,24–25,42–43,49–51; 2 Sam 3:4
+haggit	name	חַגִּית		Haggit	approved	Etablerad svensk form. Adonias mor.	1 Kung 1:5,11; 2 Sam 3:4
+abisag	name	אֲבִישַׁג		Abisag	approved	Etablerad svensk form. Kallas Abisag från Sunem.	1 Kung 1:3,15; 2:13–22
+batsheba	name	בַּת־שֶׁבַע		Bat-Seba	approved	Etablerad svensk form med bindestreck. Salomos mor.	1 Kung 1:11,15–16,28,31; 2 Sam 11:3; 12:24
+natan	name	נָתָן		Natan	approved	Etablerad svensk form. Profet vid Davids hov.	1 Kung 1:8,10–11,22–24,32,34,38–39,44–45; 2 Sam 7:2
+sadok	name	צָדוֹק		Sadok	approved	Etablerad svensk form. Präst.	1 Kung 1:8,26,32,34,38–39,44–45
+benaja	name	בְּנָיָהוּ		Benaja	approved	Etablerad svensk form. Jojadas son.	1 Kung 1:8,10,26,32,36,38,44
+jojada	name	יְהוֹיָדָע		Jojada	approved	Etablerad svensk form. Benajas far.	1 Kung 1:8,26,32,36,38,44
+joab	name	יוֹאָב		Joab	approved	Etablerad svensk form. Serujas son och härförare.	1 Kung 1:7,19,41; 2 Sam 2:13
+gihon	name	גִּחוֹן		Gihon	approved	Namn på källan nära Jerusalem i 1 Kung 1; behålls som Gihon.	1 Kung 1:33,38,45; 2 Krön 32:30
+soheletstenen	name	אֶבֶן הַזֹּחֶלֶת		Soheletstenen	approved	Stenen vid Rogelskällan; återges Soheletstenen.	1 Kung 1:9
+rogelskallan	name	עֵין רֹגֵל		Rogelskällan	approved	Etablerad svensk form för källan söder om Jerusalem.	1 Kung 1:9; Jos 15:7; 18:16
+peleti	name	פְּלֵתִי		peletéer	approved	Folket återges peletéer (singular peleté), parallellt med keretéer.	1 Kung 1:38,44; 2 Sam 8:18; 20:23
+pirdah	term	פִּרְדָּה		mulåsna	approved	פִּרְדָּה betecknar en mulåsna; återges mulåsna.	1 Kung 1:33,38,44
+simei	name	שִׁמְעִי		Simei	approved	Etablerad svensk form.	1 Kung 1:8
+rei	name	רֵעִי		Rei	approved	Namnform enligt hebreiskan; behålls som Rei.	1 Kung 1:8
