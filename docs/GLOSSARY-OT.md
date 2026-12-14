@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 428.
+Antal poster: 434.
 
 ## Termer
 
@@ -169,6 +169,7 @@ Antal poster: 428.
 | bezek | בָּזֶק | 966 | Bezek | approved | Ortnamnet återges 'Bezek' i 1 Sam 11:8 enligt hebreiskan. I Dom 1:4–5 behålls FSB-formen 'Besek'; sannolikt avses samma plats, men formen följer respektive texts vokalisering. | 1 Sam 11:8; jfr Dom 1:4–5 |
 | bigtan | בִּגְתָן / בִּגְתָנָא | 904 | Bigtan | approved | En av de två hovmännen som ville lägga hand på kungen. FSB:s ’Bigetan’ normaliseras till Bigtan. | Ester 2:21; 6:2 |
 | bildad | בִּלְדַּד |  | Bildad | approved | Behåll etablerad svensk form Bildad. Gentiliciet הַשּׁוּחִי återges ”från Sua” enligt bruket i Job. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
+| boas | בֹּעַז | 1162 | Boas | approved | Namnet på den vänstra tempelpilaren återges 'Boas' enligt etablerad svensk form. | 1 Kung 7:21 |
 | boses | בּוֹצֵץ | 949 | Boses | approved | Klippan vid Mikmas återges 'Boses' enligt etablerad svensk form. | 1 Sam 14:4 |
 | bul | בּוּל | 945 | bul | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | 1 Kung 6:38 |
 | bus | בּוּז |  | Bus | approved | Behåll Bus som namn enligt Gen 22:21. Gentiliket återges ”från Bus”. | Job 32:2,6; Gen 22:21 |
@@ -248,7 +249,7 @@ Antal poster: 428.
 | hesrai | חֶצְרַי | 2695 | Hesrai | approved | Qere-läsningen חֶצְרַי återges Hesrai. FSB hade 'Hesro' efter ketiv. | 2 Sam 23:35 |
 | hesron | חֶצְרוֹן | 2696 | Hesron | approved | OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3). | Rut 4:18–19 |
 | hetit | חִתִּי | 2850 | hetit | approved | Folket återges 'hetit' (plural 'hetiter') enligt FSB. | 1 Mos 23:10; 2 Sam 11:3; 1 Sam 26:6 |
-| hiram | חִירָם / חִירוֹם | 2438 | Hiram | approved | Kungen i Tyrus. FSB växlar mellan Hiram och Hirom; här normaliseras namnet till Hiram. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:12; 1 Kung 9:11–14,27; 1 Kung 10:11,22 |
+| hiram | חִירָם / חִירוֹם | 2438 | Hiram | approved | Namnet på kopparsmeden från Tyrus återges 'Hiram' konsekvent, även där UXLC har חִירוֹם (1 Kung 7:40). | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:12; 1 Kung 9:11–14,27; 1 Kung 10:11,22; 1 Kung 7:13,14,40,45 |
 | hofni | חָפְנִי | 2652 | Hofni | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17 |
 | horeb | חֹרֵב | 2722 | Horeb | approved | Etablerad svensk form för Guds berg. | 1 Kung 19:8 |
 | hores | חֹרְשָׁה | 2793 | Hores | approved | Ort/område i Sifs öken; återges 'Hores' enligt FSB. | 1 Sam 23:15,16,18,19 |
@@ -264,6 +265,7 @@ Antal poster: 428.
 | jabes-gilead | יָבֵישׁ גִּלְעָד | 3003,1568 | Jabes i Gilead | approved | Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs). | 1 Sam 11:1–11; 31:11–13 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
+| jakin | יָכִין | 3199 | Jakin | approved | Namnet på den högra tempelpilaren återges 'Jakin' enligt hebreiskan. | 1 Kung 7:21 |
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
@@ -376,6 +378,7 @@ Antal poster: 428.
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
 | sarefat | צָרְפַת | 6886 | Sarefat | approved | Platsnamnet återges 'Sarefat' enligt FSB och etablerat svenskt bruk. | 1 Kung 17:9,10; Ob 1:20 |
+| saretan | צָרְתָן | 6891 | Saretan | approved | Ortnamnet återges 'Saretan' enligt etablerad svensk form. | 1 Kung 7:46 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
 | seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
@@ -405,6 +408,7 @@ Antal poster: 428.
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | soko | שֹׂכֹה / שׂוֹכֹה | 7755 | Soko | approved | Ortnamn enligt hebreiskan; svensk form 'Soko'. | 1 Sam 17:1 |
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
+| suckot | סֻכּוֹת | 5523 | Suckot | approved | Ortnamnet återges 'Suckot' enligt etablerad svensk form. | 1 Kung 7:46 |
 | sunem | שׁוּנֵם | 7766 | Sunem | approved | Ortnamn; återges 'Sunem'. | 1 Sam 28:4 |
 | susans-borg | שׁוּשַׁן הַבִּירָה | 7800,1002 | Susans borg | approved | Platsen återges ’Susans borg’ genomgående. FSB:s växlande ’Susanborg’ och ’Susans fästning’ undviks. | Ester 1:2,5; 2:3,5,8; 3:15; 8:15; 9:6,11–12; Nehemja 1:1 |
 | tabor | תָּבוֹר | 8396 | Tabor | approved | Namnet återges 'Tabor'. I 1 Sam 10:3 avses terebinten vid Tabor. | 1 Sam 10:3; Dom 4:6 |
@@ -445,12 +449,14 @@ Antal poster: 428.
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | amah | אַמָּה | 520 | aln | approved | Antikt längdmått, omkring 45 cm. Behålls som ’aln’ i texten och förklaras i not. | Ester 5:14; 7:9; Nehemja 3:13; Esra 6:3 |
+| bat | בַּת | 1324 | bat | approved | Antikt rymdmått för vätska, omkring 22 liter. Behålls som 'bat' i texten och förklaras i not. | 1 Kung 7:26,38 |
 | efah | אֵיפָה | 374 | efa | proposed | אֵיפָה återges ’efa’ som mått för torra varor. I Ordspr 20:10 står två efa-mått för oärliga dubbla mått. | Ordspr 20:10 |
 | kor | כֹּר | 3734 | kor | approved | Antikt rymdmått, omkring 220 liter. Behålls som 'kor' i texten och förklaras i not. | 1 Kung 5:11 |
 | mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72; Esra 2:69; 8:26 |
 | pim | פִּים |  | pim | approved | Viktmått som används om slipavgiften i 1 Sam 13:21, omkring två tredjedelar av en sikel. | 1 Sam 13:21 |
 | sikel | שֶׁקֶל | 8255 | sikel | approved | Antikt viktmått för silver, omkring 11–12 gram. Behålls som sikel. | Nehemja 5:15; 10:32 |
 | span | זֶרֶת | 2239 | span | approved | Antikt längdmått, en span (זֶרֶת), omkring 22 cm eller en halv aln. Behålls som 'span' i texten och förklaras i not. | 1 Sam 17:4 |
+| tefach | טֶפַח | 2947 | handsbredd | approved | Antikt längdmått motsvarande bredden av en hand, omkring 7–8 cm. Återges 'handsbredd' i 1 Kung 7:26. | 1 Kung 7:26 |
 
 ## Mynt
 

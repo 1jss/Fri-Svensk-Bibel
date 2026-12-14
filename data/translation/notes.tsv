@@ -526,3 +526,6 @@ n11-011-027-01	11	11	27	culture	Millo	Millo var en befästningsanläggning i Jer
 n11-012-011-01	11	12	11	culture	skorpionpiskor	I grundtexten står ordagrant 'med skorpioner'. Här avses troligen piskor med vassa metallspetsar.	UXLC; BDB (עַקְרָב)		proposed
 n11-012-028-01	11	12	28	comment	dina gudar	Grundtexten har plural, 'dina gudar', och verbet står i plural ('de som förde dig upp'). Samma ordalydelse återkommer i 2 Mos 32:4.	UXLC; jfr 2 Mos 32:4		proposed
 n11-012-033-01	11	12	33	variant	hittat på	Ketiv läser מִלְּבַד, 'skilt från', medan qere läser מִלִּבּוֹ, 'av hans eget hjärta'. Översättningen följer qere.	UXLC (Leningradcodex)	מִלִּבּוֹ (qere); מלבד (ketiv)	proposed
+n11-007-002-01	11	7	2	measure	hundra alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Hundra alnar motsvarar ungefär 45 meter.	UXLC		proposed
+n11-007-026-01	11	7	26	measure	en handsbredd	En handsbredd var ett antikt längdmått på omkring 7–8 centimeter.	UXLC		proposed
+n11-007-026-02	11	7	26	measure	två tusen bat	Ett bat var ett antikt rymdmått för vätska på omkring 22 liter. Två tusen bat motsvarar ungefär 44 000 liter.	UXLC		proposed
