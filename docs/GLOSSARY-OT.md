@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 321.
+Antal poster: 323.
 
 ## Termer
 
@@ -143,6 +143,7 @@ Antal poster: 321.
 | bet-hajesimot | בֵּית הַיְשִׁמוֹת | 1020 | Bet-Hajesimot | approved | Platsnamnet återges 'Bet-Hajesimot' med pluraländelse, i linje med Numeri 33:49 och Josua 13:20. | Num 33:49; Jos 12:3; 13:20; 18:21 |
 | bet-san | בֵּית שָׁן | 1052 | Bet-San | approved | Ortnamn; återges 'Bet-San' enligt FSB. | 1 Sam 31:10,12 |
 | bet-semes | בֵּית שֶׁמֶשׁ | 1053 | Bet-Semes | approved | Etablerad svensk form med bindestreck. | 1 Sam 6:9–20 |
+| betah | בֶּטַח | 984 | Betah | approved | Platsnamnet återges 'Betah'. FSB hade formen 'Beta'. | 2 Sam 8:8 |
 | betel | בֵּית אֵל | 1008 | Betel | approved | Etablerad svensk form. | 1 Sam 7:16; 10:3 |
 | betlehem | בֵּית לֶחֶם |  | Betlehem | approved | Enhetlig svensk form 'Betlehem' i GT, i linje med NT. FSB växlar mellan 'Betlehem' och 'Bet-Lehem'. | Rut 1:1,2,19,22; Nehemja 7:26 |
 | bezek | בָּזֶק | 966 | Bezek | approved | Ortnamnet återges 'Bezek' i 1 Sam 11:8 enligt hebreiskan. I Dom 1:4–5 behålls FSB-formen 'Besek'; sannolikt avses samma plats, men formen följer respektive texts vokalisering. | 1 Sam 11:8; jfr Dom 1:4–5 |
@@ -246,6 +247,7 @@ Antal poster: 321.
 | mara | מָרָא |  | Mara | approved | Namnet betyder 'bitter' och används av Noomi i ordleken i Rut 1:20. | Rut 1:20 |
 | matri | מַטְרִי | 4309 | Matri | approved | Benjamitisk släkt ('Matris släkt') i 1 Sam 10:21. Namnet återges 'Matri'. | 1 Sam 10:21 |
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
+| meteg-ha-amma | מֶתֶג הָאַמָּה | 4965 | Meteg ha-Amma | approved | Svårtydd beteckning som återges som egennamn. FSB hade den tolkande formen 'huvudstaden'. | 2 Sam 8:1 |
 | migron | מִגְרוֹן | 4051 | Migron | approved | Ortnamnet återges 'Migron'. | 1 Sam 14:2; Jes 10:28 |
 | mikal | מִיכַל | 4324 | Mikal | approved | Etablerad svensk form. Sauls dotter. | 1 Sam 14:49; 18:20–28; 19:11–17; 25:44 |
 | mikmas | מִכְמָשׂ | 4363 | Mikmas | approved | Etablerad svensk form. | 1 Sam 13:2–23; 14:5,31 |
