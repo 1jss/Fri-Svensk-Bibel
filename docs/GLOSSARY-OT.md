@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 544.
+Antal poster: 545.
 
 ## Termer
 
@@ -81,6 +81,7 @@ Antal poster: 544.
 | satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
 | seren | סֶרֶן / סַרְנֵי | 5633 | hövding | approved | Filistéernas ledare (סַרְנֵי פְלִשְׁתִּים) återges 'hövdingar'. Termen är en filistéisk titel för de fem stadsledarna och hålls åtskild från israelitiska 'furstar' och 'stamhövdingar'. | 1 Sam 5:8,11; 6:12,16,18; 7:7; 29:2,6 |
 | shachad | שֹׁחַד | 7810 | muta | approved | שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang. | Ordspr 6:35; 17:8,23; 21:14; 1 Kung 15:19 |
+| shalish | שָׁלִישׁ | 7991 | adjutant | proposed | שָׁלִישׁ betecknar en kunglig officer eller adjutant, nära knuten till kungen (jfr 2 Kung 7:2). Återges 'adjutant' i stället för FSB:s 'kämpe'. | 2 Kung 7:2,17,19; 9:25; 15:25 |
 | shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | approved | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
