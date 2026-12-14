@@ -324,6 +324,15 @@
   <TEXT>Ordet ariel kan betyda 'Guds lejon' och kan här vara ett namn eller en beteckning på Moabs kämpar.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n11-005-003-01" book="11" chapter="5" verse="3" type="variant" status="proposed" anchor="under mina fötter">
+  <TEXT>Ketiv läser 'under hans fötter' (רגלו), qere läser 'under mina fötter' (רַגְלַי). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>רַגְלָי (qere); רגלו (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n11-005-011-01" book="11" chapter="5" verse="11" type="measure" status="proposed" anchor="20 000 kor vete">
+  <TEXT>Ett kor (כֹּר) var ett antikt rymdmått för torra och flytande varor, omkring 220 liter. 20 000 kor motsvarar ungefär 4 400 kubikmeter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
