@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 340.
+Antal poster: 348.
 
 ## Termer
 
@@ -113,6 +113,7 @@ Antal poster: 340.
 | agag | אֲגָג | 90 | Agag | approved | Etablerad svensk form. Amaleks kung. | 1 Sam 15:8–33 |
 | agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
 | agur | אָגוּר | 94 | Agur | proposed | Namnet återges ’Agur’. | Ordspr 30:1 |
+| ahab | אַחְאָב | 256 | Ahab | approved | Etablerad svensk form. Kung i Israel. | 1 Kung 16:28–22:40; 18:1–46 |
 | ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
 | ahia | אֲחִיָּה | 281 | Ahia | approved | Namnet återges 'Ahia' enligt etablerad svensk form, i linje med 1 Kungaboken. | 1 Sam 14:3,18 |
 | ahimaas | אֲחִימָעַץ | 290 | Ahimaas | approved | Namnet återges 'Ahimaas' enligt etablerad svensk form. | 1 Sam 14:50 |
@@ -131,6 +132,7 @@ Antal poster: 340.
 | artasasta | אַרְתַּחְשַׁסְתְּא | 783 | Artasasta | approved | Persisk kung; etablerad svensk form. Genitiv Artasastas. | Nehemja 2:1; 5:14; 13:6; Esra 4:7–23; 6:14; 7:1–21 |
 | asdod | אַשְׁדּוֹד | 795 | Asdod | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:1–7; 6:17 |
 | aseka | עֲזֵקָה | 5825 | Aseka | approved | Ortnamn enligt hebreiskan; etablerad svensk form 'Aseka' (eng. Azekah). | 1 Sam 17:1 |
+| asera | אֲשֵׁרָה | 842 | Asera | approved | Gudinnan Asera återges 'Asera'. När ordet betecknar kultföremålet används 'Aseran' enligt FSB. | Dom 6:25–30; 1 Kung 15:13; 16:33; 18:19 |
 | askelon | אַשְׁקְלוֹן | 831 | Askelon | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 6:17 |
 | astarte | עַשְׁתֹּרֶת | 6252 | Astarte | approved | Gudinnan återges 'Astarte'; plural 'Astarterna'. | 1 Sam 7:3–4; 12:10; 31:10 |
 | baal | בַּעַל | 1168 | Baal | approved | Guden återges 'Baal'; plural 'Baalerna'. | 1 Sam 7:4; 12:10 |
@@ -164,6 +166,7 @@ Antal poster: 340.
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter / efraimit | approved | Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit. | Rut 1:2; 1 Sam 1:1 |
 | ekron | עֶקְרוֹן | 6138 | Ekron | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:10; 6:16–17; 7:14 |
 | eli | עֵלִי | 5941 | Eli | approved | Etablerad svensk form. Prästen i Silo. | 1 Sam 1:3,9; 2:12–36; 4:11–18 |
+| elia | אֵלִיָּהוּ / אֵלִיָּה | 452 | Elia | approved | Etablerad svensk form. Profeten Elia i Nordriket. | 1 Kung 17:1; 18:1–46 |
 | eliab | אֱלִיאָב | 446 | Eliab | approved | Etablerad svensk form. Isais äldste son. | 1 Sam 16:6; 17:13,28 |
 | elihu | אֱלִיהוּא |  | Elihu | approved | Behåll Elihu enligt etablerat svenskt bruk. | Job 32:2,4,5,6; 34:1; 35:1; 36:1 |
 | elimelek | אֱלִימֶלֶךְ |  | Elimelek | approved | Etablerad svensk form. | Rut 1:2–3 |
@@ -214,6 +217,7 @@ Antal poster: 340.
 | i-kabod | אִי־כָבוֹד | 350 | I-Kabod | approved | Namnet återges 'I-Kabod'. Det förklaras i 4:21 som 'Härligheten är borta från Israel' och anspelar på kavod, 'härlighet'. | 1 Sam 4:21 |
 | is-boset | אִישׁ־בֹּשֶׁת |  | Is-Boset | approved | Konsekvent hyphenform enligt projektets namnlista. FSB växlar mellan Isboset och Is-Boset. |  |
 | isai | יִשַׁי | 3448 | Isai | approved | Namn enligt hebreiskan; far till David. | Rut 4:17, 22 |
+| isebel | אִיזֶבֶל | 348 | Isebel | approved | Etablerad svensk form. Ahabs hustru. | 1 Kung 16:31; 18:4,13,19 |
 | itiel | אִיתִיאֵל | 384 | Itiel | proposed | Namnet återges ’Itiel’ konsekvent i 30:1. | Ordspr 30:1 |
 | jaare-oregim | יַעְרֵי אֹרְגִים | 3296 | Jaare-Oregim | approved | Namnet återges Jaare-Oregim enligt UXLC. I 1 Krön 20:5 står Jair och Lami, Goljats bror. | 2 Sam 21:19 |
 | jabes-gilead | יָבֵישׁ גִּלְעָד | 3003,1568 | Jabes i Gilead | approved | Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs). | 1 Sam 11:1–11; 31:11–13 |
@@ -242,6 +246,7 @@ Antal poster: 340.
 | kirjat-jearim | קִרְיַת יְעָרִים | 7157 | Kirjat-Jearim | approved | Etablerad svensk form. | 1 Sam 6:21; 7:1–2 |
 | kis | קִישׁ | 7027 | Kis | approved | Etablerad svensk form. Sauls far. | 1 Sam 9:1–3; 10:11,21; 14:51 |
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
+| kison | קִישׁוֹן | 7028 | Kison | approved | Bäcken Kison behåller den etablerade svenska namnformen Kison. | Dom 4:7,13; 5:21; 1 Kung 18:40 |
 | kittim | כִּתִּים | 3794 | Kittim | proposed | Namn på kustfolk och ö i väster; behålls som Kittim i Dan 11:30. | Dan 11:30 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
@@ -279,6 +284,7 @@ Antal poster: 340.
 | nisan | נִיסָן | 5212 | nisan | approved | Månadsnamn; behålls i stället för april. | Nehemja 2:1 |
 | nob | נֹב | 5011 | Nob | approved | Präststaden i Benjamin; återges 'Nob'. | 1 Sam 21:1–11; 22:9–19 |
 | noomi | נָעֳמִי |  | Noomi | approved | Etablerad svensk form. Namnet förknippas med no'am, 'ljuvlighet', i ordleken i Rut 1:20. | Rut 1:2–22 |
+| obadja | עֹבַדְיָהוּ | 5662 | Obadja | approved | Etablerad svensk form. Föreståndare för kung Ahabs hushåll. | 1 Kung 18:3–16 |
 | obed | עוֹבֵד | 5744 | Obed | approved | Namn enligt hebreiskan; son till Boas och Rut, far till Isai. | Rut 4:17, 21–22 |
 | ofel | עֹפֶל | 6077 | Ofel | approved | Stadsdel eller kulle i Jerusalem; behålls som Ofel. | Nehemja 3:26–27; 11:21 |
 | ofir | אוֹפִיר |  | Ofir | approved | Platsnamnet återges Ofir konsekvent på svenska. | Job 28:16 |
@@ -300,6 +306,7 @@ Antal poster: 340.
 | saaraim | שַׁעֲרַיִם | 8189 | Saaraim | approved | Ortnamn enligt hebreiskan; svensk form 'Saaraim'. | 1 Sam 17:52 |
 | salisa | שָׁלִשָׁה | 8031 | Salisa | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
+| samaria | שֹׁמְרוֹן | 8111 | Samaria | approved | Etablerad svensk form för staden och riket Samaria. | 1 Kung 13:32; 16:24,28–29; 18:2 |
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
@@ -361,6 +368,7 @@ Antal poster: 340.
 | efah | אֵיפָה | 374 | efa | proposed | אֵיפָה återges ’efa’ som mått för torra varor. I Ordspr 20:10 står två efa-mått för oärliga dubbla mått. | Ordspr 20:10 |
 | mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72; Esra 2:69; 8:26 |
 | pim | פִּים |  | pim | approved | Viktmått som används om slipavgiften i 1 Sam 13:21, omkring två tredjedelar av en sikel. | 1 Sam 13:21 |
+| seah | סְאָה / סָאתַיִם | 5429 | seah | approved | Ett seah (סְאָה) är ett antikt rymdmått för torra varor, omkring 7 liter. Dualformen סָאתַיִם återges i löptexten som 'två seah-mått'. | 1 Sam 25:18; 1 Kung 18:32 |
 | sikel | שֶׁקֶל | 8255 | sikel | approved | Antikt viktmått för silver, omkring 11–12 gram. Behålls som sikel. | Nehemja 5:15; 10:32 |
 | span | זֶרֶת | 2239 | span | approved | Antikt längdmått, en span (זֶרֶת), omkring 22 cm eller en halv aln. Behålls som 'span' i texten och förklaras i not. | 1 Sam 17:4 |
 
