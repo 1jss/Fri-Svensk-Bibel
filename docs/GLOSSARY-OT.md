@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 323.
+Antal poster: 330.
 
 ## Termer
 
@@ -188,6 +188,7 @@ Antal poster: 323.
 | gilgal | גִּלְגָּל | 1537 | Gilgal | approved | Etablerad svensk form. | 1 Sam 7:16; 10:8; 11:14–15; 13:4–15; 15:12–33 |
 | girzi | גִּזְרִי | 1511 | girsiter | approved | Folket återges 'girsiter' (singular 'girsit'). | 1 Sam 27:8 |
 | goljat | גָּלְיָת | 1555 | Goljat | approved | Etablerad svensk form (inte 'Goliath'). Filistéen från Gat. | 1 Sam 17:4–23; 21:9; 22:10 |
+| hadadeser | הֲדַדְעֶזֶר | 1928 | Hadadeser | approved | Svensk form 'Hadadeser', inte 'Hadadezer', för kungen i Soba. | 2 Sam 8:3–12; 10:16–19 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
 | hakila | הַחֲכִילָה | 2444 | Hakilahöjden | approved | Höjd vid Sif; återges 'Hakilahöjden' enligt FSB. | 1 Sam 23:19; 26:1,3 |
 | haman | הָמָן | 2001 | Haman | approved | Etablerad svensk form. | Ester 3–9 |
@@ -195,11 +196,13 @@ Antal poster: 323.
 | hananeltornet | מִגְדַּל חֲנַנְאֵל | 4026,2606 | Hananeltornet | approved | Tornnamn; behålls som Hananeltornet. | Nehemja 3:1; 12:39 |
 | hanani | חֲנָנִי | 2607 | Hanani | approved | Nehemjas bror; etablerad svensk form. | Nehemja 1:2; 7:2 |
 | hanna | חַנָּה | 2584 | Hanna | approved | Etablerad svensk form. Elkanas hustru och Samuels mor. | 1 Sam 1:2–22; 2:1–21 |
+| hanun | חָנוּן | 2586 | Hanun | approved | Svensk form 'Hanun' för ammoniternas kung, Nahas son. | 2 Sam 10:1–5 |
 | harbona | חַרְבוֹנָא | 2726 | Harbona | approved | En av kungens hovmän. FSB:s ’Harebona’ normaliseras till Harbona. | Ester 1:10; 7:9 |
 | hasor | חָצוֹר | 2674 | Hasor | approved | Etablerad svensk form. | 1 Sam 12:9; Jos 11; Dom 4 |
 | havila | חֲוִילָה | 2341 | Havila | approved | Platsnamn som återges 'Havila' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 2:11; 10:7,29; 25:18 |
 | hebre | עִבְרִי | 5680 | hebré | approved | Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'. | Jona 1:9 |
 | hegai | הֵגַי / הֵגֶא | 1896 | Hegai | approved | Kungens hovman och kvinnovaktare. FSB växlade mellan Hege och Hegai; Hegai används konsekvent. | Ester 2:3,8,15 |
+| helam | חֵילָם | 2431 | Helam | approved | Platsen חֵילָם återges 'Helam'. | 2 Sam 10:16–17 |
 | hesron | חֶצְרוֹן | 2696 | Hesron | approved | OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3). | Rut 4:18–19 |
 | hetit | חִתִּי | 2850 | hetit | approved | Folket återges 'hetit' (plural 'hetiter') enligt FSB. | 1 Mos 23:10; 2 Sam 11:3; 1 Sam 26:6 |
 | hofni | חָפְנִי | 2652 | Hofni | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17 |
@@ -240,6 +243,7 @@ Antal poster: 323.
 | lea | לֵאָה | 3812 | Lea | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | lemuel | לְמוּאֵל | 3927 | Lemuel | proposed | Namnet återges ’Lemuel’ konsekvent. FSB:s sidoform ’Lemoel’ normaliseras. | Ordspr 31:1,4 |
 | leviatan | לִוְיָתָן |  | Leviatan | approved | Behåll Leviatan som egennamn för det stora havs- eller flododjuret i Job 40–41. Identiteten är omdiskuterad. | Job 3:8; 40:20 (FSB; UXLC 40:25); Job 41 |
+| maaka | מַעֲכָה | 4601 | Maaka | approved | Riket מַעֲכָה återges 'Maaka'; invånarna återges 'maakatéer'. | 2 Sam 10:6,8 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | malki-sua | מַלְכִּי־שׁוּעַ | 4444 | Malki-Sua | approved | Sauls son återges 'Malki-Sua' med bindestreck enligt etablerad svensk form. | 1 Sam 14:49; 31:2 |
 | maok | מָעוֹךְ | 4582 | Maok | approved | Etablerad svensk form. Akis far. | 1 Sam 27:2 |
@@ -281,6 +285,7 @@ Antal poster: 323.
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
 | rama | הָרָמָה | 7414 | Rama | approved | Etablerad svensk form. Samuels hemort. | 1 Sam 1:19; 2:11; 7:17; 8:4; 15:34; 16:13; 19:18–23; 22:1; 25:1; 28:3 |
+| rehob | רְחוֹב | 7340 | Rehob | approved | Platsnamnet רְחוֹב återges 'Rehob'; בֵּית־רְחוֹב återges 'Bet-Rehob'. | 2 Sam 10:6,8 |
 | rizpa | רִצְפָּה | 7532 | Rizpa | approved | Namnformen Rizpa enligt projektets namnlista. Rizpa var Ajas dotter och Sauls bihustru. | 2 Sam 3:7; 21:8,10,11 |
 | rut | רוּת |  | Rut | approved | Etablerad svensk form. | Rut 1:4–22 |
 | saalim | שַׁעֲלִים | 8171 | Saalim | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
@@ -305,6 +310,7 @@ Antal poster: 323.
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sisera | סִיסְרָא | 5516 | Sisera | approved | Etablerad svensk form. Hasors härförare. | 1 Sam 12:9; Dom 4 |
 | soba | צוֹבָה | 6678 | Soba | approved | Rikets namn återges 'Soba'. | 1 Sam 14:47 |
+| sobak | שׁוֹבַךְ | 7731 | Sobak | approved | Svensk form 'Sobak' för Hadadesers härförare. | 2 Sam 10:16,18 |
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | soko | שֹׂכֹה / שׂוֹכֹה | 7755 | Soko | approved | Ortnamn enligt hebreiskan; svensk form 'Soko'. | 1 Sam 17:1 |
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
@@ -316,6 +322,7 @@ Antal poster: 323.
 | telaim | טְלָאִים | 2923 | Telaim | approved | Platsnamn i 1 Sam 15:4. Formen 'Telaim' följer FSB. | 1 Sam 15:4 |
 | terebintdalen | עֵמֶק הָאֵלָה | 6010,425 | Terebintdalen | approved | עֵמֶק הָאֵלָה, 'Elahdalen', återges med etablerat svenskt namn 'Terebintdalen'. | 1 Sam 17:2,19 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
+| tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
 | ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
 | ugnstornet | מִגְדַּל הַתַּנּוּרִים | 4026,8574 | Ugnstornet | approved | Tornnamn; återges Ugnstornet. | Nehemja 3:11; 12:38 |
