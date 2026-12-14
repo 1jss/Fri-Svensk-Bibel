@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 357.
+Antal poster: 362.
 
 ## Termer
 
@@ -34,7 +34,7 @@ Antal poster: 357.
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
 | goel-haddam | גֹּאֵל הַדָּם | 1350 | blodshämnare | approved | גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp. | Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9 |
-| gudsman | אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים |  | gudsman | approved | אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term. | 1 Kung 17:18,24; 13:1; 2 Kung 1:9–13 |
+| gudsman | אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים | 376,430 | gudsman | approved | אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term. | 1 Kung 17:18,24; 13:1; 2 Kung 1:9–13; 1 Kung 13:1,4,5,6,7,8,11,14,21,26,29,31 |
 | herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
 | irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
@@ -55,6 +55,7 @@ Antal poster: 357.
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
+| offerhojd | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' och plural 'offerhöjder'. Avser lokala offerplatser. | 1 Kung 13:2,32,33 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
@@ -230,6 +231,7 @@ Antal poster: 357.
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jerameel | יְרַחְמְאֵל / הַיַּרְחְמְאֵלִי | 3396,3397 | Jerameel / jerameelit | approved | Personnamnet återges 'Jerameel' och gentilikonet 'jerameelit' i singular och 'jerameeliter' i plural enligt FSB. | 1 Sam 27:10; 30:29; 1 Krön 2:9-42 |
+| jerobeam | יָרָבְעָם | 3379 | Jerobeam | approved | Etablerad svensk form. Kung över Nordriket under 1 Kungaboken. | 1 Kung 13:1,2,4,33,34 |
 | jerubbaal | יְרֻבַּעַל | 3378 | Jerubbaal | approved | Namnet återges 'Jerubbaal'; samma person som Gideon. | 1 Sam 12:11; Dom 6–9 |
 | jeshimon | הַיְשִׁימוֹן | 3452 | Jeshimon | approved | Ödemarksområde öster om Juda; återges som egennamnet 'Jeshimon'. | 1 Sam 23:19,24; 26:1,3 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
@@ -240,6 +242,8 @@ Antal poster: 357.
 | jonatan | יוֹנָתָן | 3129 | Jonatan | approved | Etablerad svensk form. Sauls son. | 1 Sam 13–14; 18–20; 23; 31 |
 | jordan | יַרְדֵּן | 3383 | Jordan | approved | Flodnamnet återges 'Jordan' enligt etablerat svenskt bruk. | 1 Kung 17:3,5 |
 | joseb-bassebet | יֹשֵׁב בַּשֶּׁבֶת | 3429 | Joseb-Bassebet | approved | Namnet återges enligt UXLC. Parallellstället 1 Krön 11:11 har Jashobeam. | 2 Sam 23:8 |
+| josia | יֹאשִׁיָּהוּ | 2977 | Josia | approved | Etablerad svensk form. Judeisk kung som förutsägs i 1 Kung 13:2. | 1 Kung 13:2 |
+| juda | יְהוּדָה | 3063 | Juda | approved | Etablerad svensk form för stammen och riket Juda. | 1 Kung 13:1,2,12,14,21 |
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
 | keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila' enligt etablerat svenskt bruk. FSB-formen 'Kegila' normaliseras till 'Keila' i 1 Sam 23. | 1 Sam 23:1–13 |
@@ -311,6 +315,7 @@ Antal poster: 357.
 | salisa | שָׁלִשָׁה | 8031 | Salisa | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
 | salomo | שְׁלֹמֹה | 8010 | Salomo | approved | Kung i Israel, Davids son. Följer etablerad svensk form. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18 |
+| samaria | שֹׁמְרוֹן | 8111 | Samaria | approved | Etablerad svensk form för staden och området. | 1 Kung 13:32 |
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |

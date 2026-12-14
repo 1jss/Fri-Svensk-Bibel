@@ -344,7 +344,7 @@ sidon	name	צִידוֹן	6721	Sidon	approved	Fenikisk stad. Följer etablerad s
 ahab	name	אַחְאָב	256	Ahab	approved	Etablerad svensk form 'Ahab' för kungen i Israel.	1 Kung 17:1; 18; 21
 gilead	name	גִלְעָד	1568	Gilead	approved	Områdesnamnet återges 'Gilead' enligt etablerat svenskt bruk.	1 Kung 17:1
 tisbiten	name	תִּשְׁבִּי	8664	tisbiten	approved	Beteckningen för Elia återges 'tisbiten' med gemen, enligt FSB.	1 Kung 17:1; 21:28; 2 Kung 1:3
-gudsman	term	אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים		gudsman	approved	אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term.	1 Kung 17:18,24; 13:1; 2 Kung 1:9–13
+gudsman	term	אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים	376,430	gudsman	approved	אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term.	1 Kung 17:18,24; 13:1; 2 Kung 1:9–13; 1 Kung 13:1,4,5,6,7,8,11,14,21,26,29,31
 sarefat	name	צָרְפַת	6886	Sarefat	approved	Platsnamnet återges 'Sarefat' enligt FSB och etablerat svenskt bruk.	1 Kung 17:9,10; Ob 1:20
 kerit	name	כְּרִית	3747	Kerit	approved	Bäckens namn återges 'Kerit' enligt FSB.	1 Kung 17:3,5
 jordan	name	יַרְדֵּן	3383	Jordan	approved	Flodnamnet återges 'Jordan' enligt etablerat svenskt bruk.	1 Kung 17:3,5
@@ -356,3 +356,8 @@ sidonier	name	צִידֹנִי / צִדֹנִים	6722	sidonier	approved	Invåna
 adoniram	name	אֲדֹנִירָם	141	Adoniram	approved	Ansvarig för Salomos arbetsfolk. Följer etablerad svensk form.	1 Kung 5:14
 gebal	name	גְּבָל / גִּבְלִי	1382	Gebal	approved	Fenizisk stad; invånare kallas gibliter. I 1 Kung 5:18 återges הַגִּבְלִים som 'männen från Gebal'.	1 Kung 5:18
 kor	measure	כֹּר	3734	kor	approved	Antikt rymdmått, omkring 220 liter. Behålls som 'kor' i texten och förklaras i not.	1 Kung 5:11
+jerobeam	name	יָרָבְעָם	3379	Jerobeam	approved	Etablerad svensk form. Kung över Nordriket under 1 Kungaboken.	1 Kung 13:1,2,4,33,34
+josia	name	יֹאשִׁיָּהוּ	2977	Josia	approved	Etablerad svensk form. Judeisk kung som förutsägs i 1 Kung 13:2.	1 Kung 13:2
+samaria	name	שֹׁמְרוֹן	8111	Samaria	approved	Etablerad svensk form för staden och området.	1 Kung 13:32
+juda	name	יְהוּדָה	3063	Juda	approved	Etablerad svensk form för stammen och riket Juda.	1 Kung 13:1,2,12,14,21
+offerhojd	term	בָּמָה / בָּמוֹת	1116	offerhöjd	approved	בָּמָה återges 'offerhöjd' och plural 'offerhöjder'. Avser lokala offerplatser.	1 Kung 13:2,32,33
