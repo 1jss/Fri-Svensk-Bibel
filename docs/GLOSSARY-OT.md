@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 340.
+Antal poster: 349.
 
 ## Termer
 
@@ -34,6 +34,7 @@ Antal poster: 340.
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
 | goel-haddam | גֹּאֵל הַדָּם | 1350 | blodshämnare | approved | גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp. | Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9 |
+| gudsman | אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים |  | gudsman | approved | אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term. | 1 Kung 17:18,24; 13:1; 2 Kung 1:9–13 |
 | herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
 | irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
@@ -113,6 +114,7 @@ Antal poster: 340.
 | agag | אֲגָג | 90 | Agag | approved | Etablerad svensk form. Amaleks kung. | 1 Sam 15:8–33 |
 | agagiten | הָאֲגָגִי | 91 | agagiten | approved | Beteckning på Haman med syftning på Agag, amalekiternas kung (1 Sam 15). Behålls som gentilikon. | Ester 3:1,10; 8:3,5; 9:24 |
 | agur | אָגוּר | 94 | Agur | proposed | Namnet återges ’Agur’. | Ordspr 30:1 |
+| ahab | אַחְאָב | 256 | Ahab | approved | Etablerad svensk form 'Ahab' för kungen i Israel. | 1 Kung 17:1; 18; 21 |
 | ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
 | ahia | אֲחִיָּה | 281 | Ahia | approved | Namnet återges 'Ahia' enligt etablerad svensk form, i linje med 1 Kungaboken. | 1 Sam 14:3,18 |
 | ahimaas | אֲחִימָעַץ | 290 | Ahimaas | approved | Namnet återges 'Ahimaas' enligt etablerad svensk form. | 1 Sam 14:50 |
@@ -164,6 +166,7 @@ Antal poster: 340.
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter / efraimit | approved | Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit. | Rut 1:2; 1 Sam 1:1 |
 | ekron | עֶקְרוֹן | 6138 | Ekron | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:10; 6:16–17; 7:14 |
 | eli | עֵלִי | 5941 | Eli | approved | Etablerad svensk form. Prästen i Silo. | 1 Sam 1:3,9; 2:12–36; 4:11–18 |
+| elia | אֵלִיָּהוּ | 452 | Elia | approved | Etablerad svensk form 'Elia' enligt FSB och NT. | 1 Kung 17:1,13,19,23,24 |
 | eliab | אֱלִיאָב | 446 | Eliab | approved | Etablerad svensk form. Isais äldste son. | 1 Sam 16:6; 17:13,28 |
 | elihu | אֱלִיהוּא |  | Elihu | approved | Behåll Elihu enligt etablerat svenskt bruk. | Job 32:2,4,5,6; 34:1; 35:1; 36:1 |
 | elimelek | אֱלִימֶלֶךְ |  | Elimelek | approved | Etablerad svensk form. | Rut 1:2–3 |
@@ -186,6 +189,7 @@ Antal poster: 340.
 | gibea | גִּבְעָה | 1390 | Gibea | approved | Staden återges 'Gibea' (Sauls Gibea) och skiljs vid behov från 'Gibeat' i andra sammanhang. | 1 Sam 10:5,26; 11:4; 13:2,15; 14:2,16; 15:34; 22:6; 23:19; 26:1 |
 | gibeat-haaralot | גִּבְעַת הָעֲרָלוֹת |  | Förhudshöjden | approved | Det beskrivande ortnamnet återges 'Förhudshöjden' enligt FSB; betyder 'förhudarnas höjd'. | Jos 5:3 |
 | gilboa | גִּלְבֹּעַ | 1533 | Gilboa | approved | Berget återges 'Gilboa'. | 1 Sam 28:4; 31:1,8 |
+| gilead | גִלְעָד | 1568 | Gilead | approved | Områdesnamnet återges 'Gilead' enligt etablerat svenskt bruk. | 1 Kung 17:1 |
 | gilgal | גִּלְגָּל | 1537 | Gilgal | approved | Etablerad svensk form. | 1 Sam 7:16; 10:8; 11:14–15; 13:4–15; 15:12–33 |
 | girzi | גִּזְרִי | 1511 | girsiter | approved | Folket återges 'girsiter' (singular 'girsit'). | 1 Sam 27:8 |
 | goljat | גָּלְיָת | 1555 | Goljat | approved | Etablerad svensk form (inte 'Goliath'). Filistéen från Gat. | 1 Sam 17:4–23; 21:9; 22:10 |
@@ -231,6 +235,7 @@ Antal poster: 340.
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | jonatan | יוֹנָתָן | 3129 | Jonatan | approved | Etablerad svensk form. Sauls son. | 1 Sam 13–14; 18–20; 23; 31 |
+| jordan | יַרְדֵּן | 3383 | Jordan | approved | Flodnamnet återges 'Jordan' enligt etablerat svenskt bruk. | 1 Kung 17:3,5 |
 | joseb-bassebet | יֹשֵׁב בַּשֶּׁבֶת | 3429 | Joseb-Bassebet | approved | Namnet återges enligt UXLC. Parallellstället 1 Krön 11:11 har Jashobeam. | 2 Sam 23:8 |
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
@@ -238,6 +243,7 @@ Antal poster: 340.
 | kenaseen | קְנִזִּי | 7074 | kenaséen | approved | Släktbeteckningen återges 'kenaséen' (plural 'kenaséerna'), knuten till Kenas. Kaleb kallas kenaséen även i Numeri 32:12. | Gen 15:19; Num 32:12; Jos 14:6,14; 15:17 |
 | kenit | קֵינִי | 7017 | kainé / kainéer | approved | Folket קֵינִי återges 'kainé' i singular och 'kainéer' i plural enligt etablerat bruk i FSB. | 1 Sam 15:6; Dom 1:16; 4:11,17; Num 24:21 |
 | kereti | כְּרֵתִי | 3774 | keretéer | approved | Folket återges 'keretéer' (singular 'kereté'). | 1 Sam 30:14 |
+| kerit | כְּרִית | 3747 | Kerit | approved | Bäckens namn återges 'Kerit' enligt FSB. | 1 Kung 17:3,5 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kirjat-jearim | קִרְיַת יְעָרִים | 7157 | Kirjat-Jearim | approved | Etablerad svensk form. | 1 Sam 6:21; 7:1–2 |
 | kis | קִישׁ | 7027 | Kis | approved | Etablerad svensk form. Sauls far. | 1 Sam 9:1–3; 10:11,21; 14:51 |
@@ -303,6 +309,7 @@ Antal poster: 340.
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
 | sanballat | סַנְבַלַּט | 5571 | Sanballat | approved | Horoniten; etablerad svensk form. | Nehemja 2:10,19; 4:1,7; 6:1–14; 13:28 |
+| sarefat | צָרְפַת | 6886 | Sarefat | approved | Platsnamnet återges 'Sarefat' enligt FSB och etablerat svenskt bruk. | 1 Kung 17:9,10; Ob 1:20 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
 | seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
@@ -315,6 +322,7 @@ Antal poster: 340.
 | sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
 | sheva | וּשְׁוָא | 7724 | Sheva | approved | Namnet återges 'Sheva' enligt qere שׁוָא (ketiv ושיא). Sekreterare hos David. | 2 Sam 20:25 |
 | shur | שׁוּר | 7793 | Sur | approved | Platsnamn som återges 'Sur' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 16:7; 20:1; 25:18; Ex 15:22 |
+| sidon | צִידוֹן | 6721 | Sidon | approved | Stadsnamnet återges 'Sidon' enligt etablerat svenskt bruk. | 1 Kung 17:9 |
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
 | simea | שִׁמְעָה / שִׁמְעָא | 8093 | Simea | approved | Davids bror återges Simea konsekvent. FSB växlade mellan Simei och Simea. | 2 Sam 13:3,32; 21:21; 1 Krön 2:13 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
@@ -332,6 +340,7 @@ Antal poster: 340.
 | telaim | טְלָאִים | 2923 | Telaim | approved | Platsnamn i 1 Sam 15:4. Formen 'Telaim' följer FSB. | 1 Sam 15:4 |
 | terebintdalen | עֵמֶק הָאֵלָה | 6010,425 | Terebintdalen | approved | עֵמֶק הָאֵלָה, 'Elahdalen', återges med etablerat svenskt namn 'Terebintdalen'. | 1 Sam 17:2,19 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
+| tisbiten | תִּשְׁבִּי | 8664 | tisbiten | approved | Beteckningen för Elia återges 'tisbiten' med gemen, enligt FSB. | 1 Kung 17:1; 21:28; 2 Kung 1:3 |
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
 | ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
