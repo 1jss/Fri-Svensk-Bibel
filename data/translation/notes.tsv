@@ -495,3 +495,8 @@ n66-016-021-01	66	16	21	measure	ett talent	Ett talent (τάλαντον) var ett
 n66-018-013-01	66	18	13	culture	amomum	Amomum är en väldoftande krydda som importerades från Asien.			proposed
 n66-021-016-01	66	21	16	measure	tolv tusen stadier	Ett stadion (στάδιον) var ett antikt längdmått på omkring 185 meter. Tolv tusen stadier motsvarar ungefär 220 mil.	Nestle 1904		proposed
 n66-021-017-01	66	21	17	measure	etthundrafyrtiofyra alnar	En aln (πῆχυς) var ett antikt längdmått på omkring 45 centimeter. Etthundrafyrtiofyra alnar motsvarar ungefär 65 meter.	Nestle 1904		proposed
+n11-014-003-01	11	14	3	comment	kakor	Det hebreiska ordet נִקֻּדִים förekommer bara här i Bibeln och betydelsen är osäker. Det kan avse någon sorts brödkakor.	UXLC; BDB		proposed
+n11-014-010-01	11	14	10	comment	alla män	På hebreiska står ordagrant ”den som urinerar mot en vägg”, ett nedsättande uttryck för varje man.	UXLC; BDB		proposed
+n11-014-014-01	11	14	14	comment	Vad nu? Redan nu!	Den avslutande hebreiska satsen (זֶה הַיּוֹם וּמֶה גַּם־עָתָּה) är svårtolkad. Den kan också återges ”Vad ska då inte hända nu!” eller ”Vad mer? Redan nu!”	UXLC		proposed
+n11-014-015-01	11	14	15	culture	Aseror	Aseror (singular asera) var kultföremål, ofta stoder eller pålar, tillägnade gudinnan Asera.	UXLC; BDB		proposed
+n11-014-025-01	11	14	25	variant	Sosak	Ketiv skriver שושק, medan qere läser שִׁישַׁק. Löptexten följer qere, som återges med den etablerade svenska formen Sosak.	UXLC	שִׁישַׁק	proposed
