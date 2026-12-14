@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 420.
+Antal poster: 428.
 
 ## Termer
 
@@ -57,7 +57,7 @@ Antal poster: 420.
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
-| offerhojd | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' och plural 'offerhöjder'. Avser lokala offerplatser. | 1 Kung 13:2,32,33 |
+| offerhojd | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges offerhöjd. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 13:2,32,33; 1 Kung 12:31,32 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
@@ -84,6 +84,7 @@ Antal poster: 420.
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
 | skadebrod | לֶחֶם הַפָּנִים | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33 |
+| skorpionpiska | עַקְרַבִּים | 6137 | skorpionpiska | approved | Pluralformen בָּעַקְרַבִּים i 1 Kung 12:11,14 återges med skorpionpiskor. Ordet betyder ordagrant skorpioner och avser troligen piskor med vassa metallspetsar. | 1 Kung 12:11,14; 2 Krön 10:11,14 |
 | spakvinna | בַּעֲלַת אוֹב | 1172,178 | spåkvinna | approved | בַּעֲלַת אוֹב återges 'spåkvinna' (den som kallar på de döda). | 1 Sam 28:7 |
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
 | tannin | תַּנִּין |  | havsvidunder | approved | I Job 7:12 återges תַּנִּין som ”havsvidunder”, det mytiska havsodjuret. På andra ställen kan ”drake” eller ”orm” passa bättre efter kontexten. | Job 7:12 |
@@ -116,6 +117,7 @@ Antal poster: 420.
 | absalom | אֲבִישָׁלוֹם | 53 | Absalom | approved | Etablerad svensk form. Den hebreiska formen i 1 Kung 15:2,10 normaliseras till Absalom. | 2 Sam 3:3; 13–19; 1 Kung 1:6; 2:7,28; 15:2,10; 2 Krön 11:20–21 |
 | adino | עֲדִינוֹ | 5722 | Adino | approved | Egennamn i 2 Sam 23:8; återges Adino enligt hebreiskan. | 2 Sam 23:8 |
 | adoniram | אֲדֹנִירָם | 141 | Adoniram | approved | Ansvarig för Salomos arbetsfolk. Följer etablerad svensk form. | 1 Kung 5:14 |
+| adoram | אֲדֹרָם | 151 | Adoram | approved | Formen följer UXLC i 1 Kung 12:18. Samme ämbetsman förekommer också under namnet Adoniram. | 1 Kung 12:18 |
 | adriel | עַדְרִיאֵל | 5741 | Adriel | approved | Etablerad svensk form. Merabs man. | 1 Sam 18:19 |
 | adullam | עֲדֻלָּם | 5725 | Adullam | approved | Ortnamn; återges 'Adullam' (jfr 'Adullams grotta'). | 1 Sam 22:1 |
 | afek | אֲפֵק | 663 | Afek | approved | Etablerad svensk form. Filistéisk stad där filistéerna slog läger inför slaget vid Eben-Haeser. | 1 Sam 4:1; 29:1 |
@@ -172,6 +174,7 @@ Antal poster: 420.
 | bus | בּוּז |  | Bus | approved | Behåll Bus som namn enligt Gen 22:21. Gentiliket återges ”från Bus”. | Job 32:2,6; Gen 22:21 |
 | dagon | דָּגוֹן | 1712 | Dagon | approved | Filistéernas gud i Asdod. Namnet behålls som 'Dagon'. | 1 Sam 5:2–7 |
 | damaskus | דַמָּשֶׂק | 1834 | Damaskus | approved | Etablerad svensk form för staden. | 1 Kung 19:15; 1 Kung 11:24 |
+| dan | דָּן | 1835 | Dan | approved | Etablerad svensk form för ort och stam. Namnet återges inte som Danmark. | 1 Kung 12:29,30 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
 | doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
@@ -179,6 +182,7 @@ Antal poster: 420.
 | edom | אֱדוֹם | 123 | Edom | approved | Folket och landet återges 'Edom'. | 1 Sam 14:47 |
 | edome | אֲדֹמִי | 130 | edomé | approved | Folket från Edom; gentilicium till Edom. Svenska formen edomé/edoméer följer FSB. | 1 Sam 21:7; 22:9, 18, 22 |
 | efes-dammim | אֶפֶס דַּמִּים | 658 | Efes-Dammim | approved | Ortnamn enligt hebreiskan; behåller bindestreck. | 1 Sam 17:1 |
+| efraim | אֶפְרַיִם | 669 | Efraim | approved | Etablerad svensk form för stam och område. | 1 Kung 12:25 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter / efraimit | approved | Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit. | Rut 1:2; 1 Sam 1:1 |
 | ekron | עֶקְרוֹן | 6138 | Ekron | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:10; 6:16–17; 7:14 |
@@ -265,7 +269,7 @@ Antal poster: 420.
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jehu | יֵהוּא | 3058 | Jehu | approved | Etablerad svensk form. | 1 Kung 19:16,17 |
 | jerameel | יְרַחְמְאֵל / הַיַּרְחְמְאֵלִי | 3396,3397 | Jerameel / jerameelit | approved | Personnamnet återges 'Jerameel' och gentilikonet 'jerameelit' i singular och 'jerameeliter' i plural enligt FSB. | 1 Sam 27:10; 30:29; 1 Krön 2:9-42 |
-| jerobeam | יָרָבְעָם | 3379 | Jerobeam | approved | Etablerad svensk form. Nebats son, Salomos tjänare och kung över norra riket. | 1 Kung 13:1,2,4,33,34; 1 Kung 11:26–14:20; 15:1,6–7,9,25–34; 1 Kung 11:26,29,31,40 |
+| jerobeam | יָרָבְעָם | 3379 | Jerobeam | approved | Etablerad svensk form. Nebats son, Salomos tjänare och kung över norra riket. | 1 Kung 13:1,2,4,33,34; 1 Kung 11:26–14:20; 15:1,6–7,9,25–34; 1 Kung 11:26,29,31,40; 1 Kung 12:2,3,12,15,20,25,26,32 |
 | jerubbaal | יְרֻבַּעַל | 3378 | Jerubbaal | approved | Namnet återges 'Jerubbaal'; samma person som Gideon. | 1 Sam 12:11; Dom 6–9 |
 | jeshimon | הַיְשִׁימוֹן | 3452 | Jeshimon | approved | Ödemarksområde öster om Juda; återges som egennamnet 'Jeshimon'. | 1 Sam 23:19,24; 26:1,3 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
@@ -278,7 +282,7 @@ Antal poster: 420.
 | josafat | יְהוֹשָׁפָט | 3092 | Josafat | approved | Etablerad svensk form för Asas son, Judas kung. | 1 Kung 15:24; 22; 2 Krön 17–20 |
 | joseb-bassebet | יֹשֵׁב בַּשֶּׁבֶת | 3429 | Joseb-Bassebet | approved | Namnet återges enligt UXLC. Parallellstället 1 Krön 11:11 har Jashobeam. | 2 Sam 23:8 |
 | josia | יֹאשִׁיָּהוּ | 2977 | Josia | approved | Etablerad svensk form. Judeisk kung som förutsägs i 1 Kung 13:2. | 1 Kung 13:2 |
-| juda | יְהוּדָה | 3063 | Juda | approved | Etablerad svensk form för stammen och riket Juda. | 1 Kung 13:1,2,12,14,21 |
+| juda | יְהוּדָה | 3063 | Juda | approved | Etablerad svensk form för stam och område; kungen betecknas kungen av Juda. | 1 Kung 13:1,2,12,14,21; 1 Kung 12:17,21,23,27,32 |
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
 | keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila' enligt etablerat svenskt bruk. FSB-formen 'Kegila' normaliseras till 'Keila' i 1 Sam 23. | 1 Sam 23:1–13 |
@@ -300,6 +304,7 @@ Antal poster: 420.
 | lais | לַיִשׁ | 3919 | Lais | approved | Etablerad svensk form. Paltis far. | 1 Sam 25:44 |
 | lea | לֵאָה | 3812 | Lea | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | lemuel | לְמוּאֵל | 3927 | Lemuel | proposed | Namnet återges ’Lemuel’ konsekvent. FSB:s sidoform ’Lemoel’ normaliseras. | Ordspr 31:1,4 |
+| levi | לֵוִי | 3878 | Levi | approved | Etablerad svensk form för stam och person. Ättlingar och präster återges leviter. | 1 Kung 12:31 |
 | leviatan | לִוְיָתָן |  | Leviatan | approved | Behåll Leviatan som egennamn för det stora havs- eller flododjuret i Job 40–41. Identiteten är omdiskuterad. | Job 3:8; 40:20 (FSB; UXLC 40:25); Job 41 |
 | libanon | לְבָנוֹן | 3844 | Libanon | approved | Bergsområde norr om Israel. Följer etablerad svensk form. | 1 Kung 5:6, 5:9, 5:14; 1 Kung 9:19 |
 | maaka | מַעֲכָה | 4601 | Maaka | approved | Namnet מַעֲכָה återges 'Maaka' både som personnamn och rike; invånarna återges 'maakatéer'. | 2 Sam 3:3; 10:6,8; 1 Kung 15:2,10,13; 2 Krön 11:20–21 |
@@ -330,7 +335,7 @@ Antal poster: 420.
 | nahash | נָחָשׁ | 5176 | Nahas | approved | Etablerad svensk form. Ammoniternas kung. | 1 Sam 11:1–2; 12:12 |
 | naheson | נַחְשׁוֹן | 5177 | Naheson | approved | OT-form enligt hebreiskan. NT har Naasson efter grekiskan (Matt 1:4). | Rut 4:20 |
 | najot | נָיוֹת | 5121 | Najot | approved | Etablerad svensk form. Ort/plats i Rama där Samuel och profeterna höll till. | 1 Sam 19:18–23; 20:1 |
-| nebat | נְבָט | 5028 | Nebat | approved | Etablerad svensk form. Jerobeams far. | 1 Kung 11:26 |
+| nebat | נְבָט | 5028 | Nebat | approved | Etablerad svensk form. Jerobeams far. | 1 Kung 11:26; 1 Kung 12:2,15 |
 | negev | נֶגֶב | 5045 | Sydlandet | approved | Regionen נֶגֶב återges 'Sydlandet' enligt FSB. I konstruktioner med folkgrupper används uttryck som 'Judas del av Sydlandet'. | 1 Sam 27:10; 30:1,14; Gen 13:1; Num 13:29 |
 | nehemja | נְחֶמְיָה | 5166 | Nehemja | approved | Huvudpersonen i boken; etablerad svensk form. | Nehemja 1:1; 3:16; 7:7; 8:9; 10:1; 12:26 |
 | ner | נֵר | 5369 | Ner | approved | Namnet återges 'Ner' enligt etablerad svensk form. | 1 Sam 14:50-51 |
@@ -346,6 +351,7 @@ Antal poster: 420.
 | palti | פַּלְטִי | 6406 | Palti | approved | Etablerad svensk form. Lais son från Gallim. | 1 Sam 25:44 |
 | paran | פָּארָן | 6290 | Paran | approved | Öknen återges 'Paran'. | 1 Sam 25:1 |
 | peninna | פְּנִנָּה | 6444 | Peninna | approved | Etablerad svensk form. Elkanas andra hustru. | 1 Sam 1:2–7 |
+| penuel | פְּנוּאֵל | 6439 | Penuel | approved | Etablerad svensk form för platsen öster om Jordan. | 1 Kung 12:25 |
 | peres | פֶּרֶץ | 6557 | Peres | approved | OT-form enligt hebreiskan; samma svenska form som i NT. | Rut 4:12, 18 |
 | pinehas | פִּינְחָס | 6372 | Pinehas | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17,19 |
 | rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
@@ -353,7 +359,7 @@ Antal poster: 420.
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
 | rama | הָרָמָה | 7414 | Rama | approved | Etablerad svensk form. Samuels hemort. | 1 Sam 1:19; 2:11; 7:17; 8:4; 15:34; 16:13; 19:18–23; 22:1; 25:1; 28:3 |
-| rehabeam | רְחַבְעָם | 7346 | Rehabeam | approved | Etablerad svensk form. Salomos son och efterträdare. | 1 Kung 11:43–15:6; 2 Krön 10–12; 1 Kung 11:43 |
+| rehabeam | רְחַבְעָם | 7346 | Rehabeam | approved | Etablerad svensk form. Salomos son och efterträdare. | 1 Kung 11:43–15:6; 2 Krön 10–12; 1 Kung 11:43; 1 Kung 12:1,6,12,17,18,21,23 |
 | rehob | רְחוֹב | 7340 | Rehob | approved | Platsnamnet רְחוֹב återges 'Rehob'; בֵּית־רְחוֹב återges 'Bet-Rehob'. | 2 Sam 10:6,8 |
 | reson | רְזוֹן | 7331 | Reson | approved | Namnet återges 'Reson' enligt FSB. Eljadas son, motståndare till Salomo. | 1 Kung 11:23 |
 | rizpa | רִצְפָּה | 7532 | Rizpa | approved | Namnformen Rizpa enligt projektets namnlista. Rizpa var Ajas dotter och Sauls bihustru. | 2 Sam 3:7; 21:8,10,11 |
@@ -364,7 +370,7 @@ Antal poster: 420.
 | safat | שָׁפָט | 8202 | Safat | approved | Etablerad svensk form; genitiv Safats. | 1 Kung 19:16,19 |
 | salisa | שָׁלִשָׁה | 8031 | Salisa | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
-| salomo | שְׁלֹמֹה | 8010 | Salomo | approved | Etablerad svensk form för Davids son och Israels kung; återges Salomo konsekvent i Första Kungaboken. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18; 1 Kung 3:1,3,4,5,6,10,15; 1 Kung 9:1–28; 1 Kung 10:1–3,13,21,23 |
+| salomo | שְׁלֹמֹה | 8010 | Salomo | approved | Etablerad svensk form för Davids son och Israels kung; återges Salomo konsekvent i Första Kungaboken. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18; 1 Kung 3:1,3,4,5,6,10,15; 1 Kung 9:1–28; 1 Kung 10:1–3,13,21,23; 1 Kung 12:2,6,11,21,23 |
 | samaria | שֹׁמְרוֹן | 8111 | Samaria | approved | Etablerad svensk form för staden och området. | 1 Kung 13:32 |
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |
@@ -375,6 +381,7 @@ Antal poster: 420.
 | seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
 | sela-hammahlekot | סֶלַע הַמַּחְלְקוֹת | 5555 | Sela Hammahlekot | approved | Klippa i Maons öken; namnet återges 'Sela Hammahlekot' (FSB: 'Sela-Hammalekot'). | 1 Sam 23:28 |
 | selsa | צֶלְצַח | 6766 | Selsa | approved | Ort vid Rakels grav i Benjamins område. FSB-formen 'Selsa' behålls. | 1 Sam 10:2 |
+| semaja | שְׁמַעְיָה | 8098 | Semaja | approved | Etablerad svensk form. Gudsman i Juda. | 1 Kung 12:22 |
 | sene | סֶנֶּה | 5573 | Sene | approved | Klippan vid Mikmas återges 'Sene' enligt etablerad svensk form. | 1 Sam 14:4 |
 | sereda | הַצְּרֵדָה | 6868 | Sereda | approved | Ortnamnet återges 'Sereda' enligt FSB. | 1 Kung 11:26 |
 | seres | זֶרֶשׁ | 2238 | Seres | approved | Haman hustru. Svensk form enligt FSB; hebreiskan har Zeresh. | Ester 5:10,14; 6:13 |
@@ -386,6 +393,7 @@ Antal poster: 420.
 | shur | שׁוּר | 7793 | Sur | approved | Platsnamn som återges 'Sur' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 16:7; 20:1; 25:18; Ex 15:22 |
 | sidon | צִידוֹן | 6721 | Sidon | approved | Staden återges 'Sidon' och invånarna 'sidonier' enligt etablerat svenskt bruk. | 1 Kung 5:6 (som folkbeteckning); 17:9; 1 Kung 11:1,5,33 |
 | sidonier | צִידֹנִי / צִדֹנִים | 6722 | sidonier | approved | Invånare i Sidon. Skrivs sidonier med gemen initial. | 1 Kung 5:6 |
+| sikem | שְׁכֶם | 7927 | Sikem | approved | Etablerad svensk form för staden i Efraims bergsbygd. | 1 Kung 12:1,25 |
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
 | simea | שִׁמְעָה / שִׁמְעָא | 8093 | Simea | approved | Davids bror återges Simea konsekvent. FSB växlade mellan Simei och Simea. | 2 Sam 13:3,32; 21:21; 1 Krön 2:13 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |

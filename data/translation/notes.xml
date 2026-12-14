@@ -409,6 +409,19 @@
   <TEXT>Millo var en befästningsanläggning i Jerusalem, förbunden med stadens försvar. Dess exakta utformning är osäker.</TEXT>
   <SOURCE>Jfr 2 Sam 5:9; 1 Kung 9:15,24</SOURCE>
  </NOTE>
+ <NOTE id="n11-012-011-01" book="11" chapter="12" verse="11" type="culture" status="proposed" anchor="skorpionpiskor">
+  <TEXT>I grundtexten står ordagrant 'med skorpioner'. Här avses troligen piskor med vassa metallspetsar.</TEXT>
+  <SOURCE>UXLC; BDB (עַקְרָב)</SOURCE>
+ </NOTE>
+ <NOTE id="n11-012-028-01" book="11" chapter="12" verse="28" type="comment" status="proposed" anchor="dina gudar">
+  <TEXT>Grundtexten har plural, 'dina gudar', och verbet står i plural ('de som förde dig upp'). Samma ordalydelse återkommer i 2 Mos 32:4.</TEXT>
+  <SOURCE>UXLC; jfr 2 Mos 32:4</SOURCE>
+ </NOTE>
+ <NOTE id="n11-012-033-01" book="11" chapter="12" verse="33" type="variant" status="proposed" anchor="hittat på">
+  <TEXT>Ketiv läser מִלְּבַד, 'skilt från', medan qere läser מִלִּבּוֹ, 'av hans eget hjärta'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>מִלִּבּוֹ (qere); מלבד (ketiv)</READING>
+ </NOTE>
  <NOTE id="n11-013-002-01" book="11" chapter="13" verse="2" type="culture" status="proposed" anchor="offerhöjdarna">
   <TEXT>Offerhöjder var lokala offerplatser, ofta på förhöjd mark.</TEXT>
   <SOURCE>UXLC; BDB</SOURCE>
