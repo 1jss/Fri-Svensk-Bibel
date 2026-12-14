@@ -75,6 +75,9 @@ n10-017-025-01	10	17	25	comment		Uttrycket att gå in till någon är hebreiskan
 n10-018-013-01	10	18	13	comment		Grundtexten är svår. Qere läser 'mot mitt eget liv', ketiv 'mot hans liv'.	UXLC		proposed
 n10-019-020-01	10	19	20	culture		Josefs hus syftar här på de nordliga stammarna, till skillnad från Juda.			proposed
 n10-019-024-01	10	19	24	culture		Att inte vårda fötterna och mustaschen och inte tvätta sina kläder var tecken på sorg.	2 Sam 14:2		proposed
+n10-021-008-01	10	21	8	comment	Mikal	Grundtexten har Mikal som mor till de fem sönerna. Enligt 1 Sam 18:19 gavs hennes syster Merab åt Adriel.	UXLC; jfr 1 Sam 18:19		proposed
+n10-021-019-01	10	21	19	comment	Goljat	Grundtexten har Goljat. Enligt 1 Krön 20:5 slog Elhanan ner Lami, Goljats bror.	UXLC; jfr 1 Krön 20:5		proposed
+n10-022-051-01	10	22	51	variant	torn av frälsning	Den skrivna formen (ketiv) är magdil, ’gör stor’, men enligt masoretisk tradition (qere) läses migdol, ’torn’. Här följs qere: ’ett torn av frälsning’.	UXLC	מִגְדּוֹל (qere) / מַגְדִּיל (ketiv)	proposed
 n15-002-069-01	15	2	69	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
 n15-002-069-02	15	2	69	measure	5 000 minor i silver	En mina var ett viktmått på omkring 500 gram. 5 000 minor motsvarar ungefär 2,5 ton silver.	UXLC; historiska mått		proposed
 n15-004-008-01	15	4	8	culture		Från och med här och till 6:18 är detta parti av Esras bok skrivet på arameiska.	UXLC		proposed
@@ -490,5 +493,3 @@ n66-016-021-01	66	16	21	measure	ett talent	Ett talent (τάλαντον) var ett
 n66-018-013-01	66	18	13	culture	amomum	Amomum är en väldoftande krydda som importerades från Asien.			proposed
 n66-021-016-01	66	21	16	measure	tolv tusen stadier	Ett stadion (στάδιον) var ett antikt längdmått på omkring 185 meter. Tolv tusen stadier motsvarar ungefär 220 mil.	Nestle 1904		proposed
 n66-021-017-01	66	21	17	measure	etthundrafyrtiofyra alnar	En aln (πῆχυς) var ett antikt längdmått på omkring 45 centimeter. Etthundrafyrtiofyra alnar motsvarar ungefär 65 meter.	Nestle 1904		proposed
-n10-021-008-01	10	21	8	comment	Mikal	Grundtexten har Mikal som mor till de fem sönerna. Enligt 1 Sam 18:19 gavs hennes syster Merab åt Adriel.	UXLC; jfr 1 Sam 18:19		proposed
-n10-021-019-01	10	21	19	comment	Goljat	Grundtexten har Goljat. Enligt 1 Krön 20:5 slog Elhanan ner Lami, Goljats bror.	UXLC; jfr 1 Krön 20:5		proposed
