@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 542.
+Antal poster: 543.
 
 ## Termer
 
@@ -146,6 +146,7 @@ Antal poster: 542.
 | ajo | אַחְיוֹ |  | Ajo | approved | Följer FSB och etablerat svenskt bruk i arkberättelsen (2 Sam 6, 1 Kr 13). | 2 Sam 6; 1 Krön 13 |
 | akis | אָכִישׁ | 397 | Akis | approved | Etablerad svensk form. Filistéisk kung i Gat. | 1 Sam 21:10–15; 27:2–12; 29:2–9 |
 | amalek | עֲמָלֵק | 6002 | Amalek | approved | Folket återges 'amalekiter'; landet/personen 'Amalek'. | 1 Sam 15:1–32; 27:8; 30:1–18 |
+| amana | אֲמָנָה |  | Amana | approved | Följer UXLC:s qere (ketiv: אֲבָנָה, Abana) i 2 Kung 5:12. | 2 Kung 5:12 |
 | amasa | עֲמָשָׂא | 6021 | Amasa | approved | Namnet återges Amasa enligt etablerat svenskt bruk. | 1 Kung 2:5,32 |
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
 | ammoniter | עַמּוֹנִי | 5984 | ammoniter | approved | Folket återges 'ammoniter' (singular 'ammonit'). | 1 Sam 11:1–11; 12:12; 14:47 |
