@@ -247,6 +247,7 @@
   <TEXT>I den hebreiska texten markeras inget talarbyte före orden om Mefiboset. De kan läsas som kungens ord eller som berättarens sammanfattning.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+<<<<<<< HEAD
  <NOTE id="n10-011-001-01" book="10" chapter="11" verse="1" type="variant" status="proposed" anchor="kungarna">
   <TEXT>Det skrivna ordet är מַלְאָכִים, 'sändebud', men det läses מְלָכִים, 'kungar'. Översättningen följer den lästa formen.</TEXT>
   <SOURCE>UXLC</SOURCE>
@@ -302,6 +303,15 @@
  <NOTE id="n10-019-024-01" book="10" chapter="19" verse="24" type="culture" status="proposed">
   <TEXT>Att inte vårda fötterna och mustaschen och inte tvätta sina kläder var tecken på sorg.</TEXT>
   <SOURCE>2 Sam 14:2</SOURCE>
+=======
+ <NOTE id="n10-021-008-01" book="10" chapter="21" verse="8" type="comment" status="proposed" anchor="Mikal">
+  <TEXT>Grundtexten har Mikal som mor till de fem sönerna. Enligt 1 Sam 18:19 gavs hennes syster Merab åt Adriel.</TEXT>
+  <SOURCE>UXLC; jfr 1 Sam 18:19</SOURCE>
+ </NOTE>
+ <NOTE id="n10-021-019-01" book="10" chapter="21" verse="19" type="comment" status="proposed" anchor="Goljat">
+  <TEXT>Grundtexten har Goljat. Enligt 1 Krön 20:5 slog Elhanan ner Lami, Goljats bror.</TEXT>
+  <SOURCE>UXLC; jfr 1 Krön 20:5</SOURCE>
+>>>>>>> 2sa-21
  </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
