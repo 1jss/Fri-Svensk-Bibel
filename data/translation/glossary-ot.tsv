@@ -339,3 +339,12 @@ simea	name	שִׁמְעָה / שִׁמְעָא	8093	Simea	approved	Davids bror �
 sobak	name	שׁוֹבַךְ	7731	Sobak	approved	Svensk form 'Sobak' för Hadadesers härförare.	2 Sam 10:16,18
 tob	name	טוֹב	2897	Tob	approved	Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'.	2 Sam 10:6,8
 ussa	name	עֻזָּא		Ussa	approved	Följer FSB och etablerat svenskt bruk i arkberättelsen (2 Sam 6, 1 Kr 13).	2 Sam 6; 1 Krön 13
+hiram	name	חִירָם / חִירוֹם	2438	Hiram	approved	Kungen i Tyrus. FSB växlar mellan Hiram och Hirom; här normaliseras namnet till Hiram.	1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:12
+salomo	name	שְׁלֹמֹה	8010	Salomo	approved	Kung i Israel, Davids son. Följer etablerad svensk form.	1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18
+tyrus	name	צוֹר / צֹר	6865	Tyrus	approved	Fenikisk stad. Följer etablerad svensk form.	1 Kung 5:1
+libanon	name	לְבָנוֹן	3844	Libanon	approved	Bergsområde norr om Israel. Följer etablerad svensk form.	1 Kung 5:6, 5:9, 5:14
+sidon	name	צִידוֹן	6721	Sidon	approved	Fenikisk stad. Följer etablerad svensk form.	1 Kung 5:6 (som folkbeteckning)
+sidonier	name	צִידֹנִי / צִדֹנִים	6722	sidonier	approved	Invånare i Sidon. Skrivs sidonier med gemen initial.	1 Kung 5:6
+adoniram	name	אֲדֹנִירָם	141	Adoniram	approved	Ansvarig för Salomos arbetsfolk. Följer etablerad svensk form.	1 Kung 5:14
+gebal	name	גְּבָל / גִּבְלִי	1382	Gebal	approved	Fenizisk stad; invånare kallas gibliter. I 1 Kung 5:18 återges הַגִּבְלִים som 'männen från Gebal'.	1 Kung 5:18
+kor	measure	כֹּר	3734	kor	approved	Antikt rymdmått, omkring 220 liter. Behålls som 'kor' i texten och förklaras i not.	1 Kung 5:11
