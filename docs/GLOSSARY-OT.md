@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 319.
+Antal poster: 321.
 
 ## Termer
 
@@ -120,6 +120,7 @@ Antal poster: 319.
 | ahinoam | אֲחִינֹעַם | 293 | Ahinoam | approved | Namnet återges 'Ahinoam' enligt etablerad svensk form. | 1 Sam 14:50 |
 | ahitub | אֲחִיטוּב | 285 | Ahitub | approved | Namnet återges 'Ahitub' enligt etablerad svensk form. | 1 Sam 14:3 |
 | ajalon | אַיָּלוֹן | 357 | Ajalon | approved | Ortnamnet återges 'Ajalon' enligt etablerad svensk form. | 1 Sam 14:31 |
+| ajo | אַחְיוֹ |  | Ajo | approved | Följer FSB och etablerat svenskt bruk i arkberättelsen (2 Sam 6, 1 Kr 13). | 2 Sam 6; 1 Krön 13 |
 | akis | אָכִישׁ | 397 | Akis | approved | Etablerad svensk form. Filistéisk kung i Gat. | 1 Sam 21:10–15; 27:2–12; 29:2–9 |
 | amalek | עֲמָלֵק | 6002 | Amalek | approved | Folket återges 'amalekiter'; landet/personen 'Amalek'. | 1 Sam 15:1–32; 27:8; 30:1–18 |
 | amminadab | עַמִּינָדָב | 5992 | Amminadab | approved | OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4). | Rut 4:19–20 |
@@ -317,6 +318,7 @@ Antal poster: 319.
 | ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
 | ugnstornet | מִגְדַּל הַתַּנּוּרִים | 4026,8574 | Ugnstornet | approved | Tornnamn; återges Ugnstornet. | Nehemja 3:11; 12:38 |
 | ukal | אֻכָל | 401 | Ukal | proposed | Namnet återges ’Ukal’. | Ordspr 30:1 |
+| ussa | עֻזָּא |  | Ussa | approved | Följer FSB och etablerat svenskt bruk i arkberättelsen (2 Sam 6, 1 Kr 13). | 2 Sam 6; 1 Krön 13 |
 | vasti | וַשְׁתִּי | 2060 | Vasti | approved | Etablerad svensk form. FSB:s sidoform ’Västis’ normaliseras till Vasti. | Ester 1:9–19; 2:1,4,17 |
 | vattenporten | שַׁעַר הַמַּיִם | 8179,4325 | Vattenporten | approved | Portnamn; återges Vattenporten. | Nehemja 3:26; 8:1,3,16; 12:37 |
 | zif | זִיף | 2128 | Sif | approved | Ortnamn och öken; återges 'Sif' enligt etablerat svenskt bruk (FSB har 'Sif'). | 1 Sam 23:14–24; 26:1–2 |

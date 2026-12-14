@@ -215,6 +215,18 @@
   <TEXT>Hebreiskans בְּכָאִים är osäkert. Det kan avse balsamträd eller möjligen mullbärsträd. Här återges det som balsamträd.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n10-006-004-01" book="10" chapter="6" verse="4" type="comment" status="proposed">
+  <TEXT>Grundtexten upprepar 'Guds ark' i den här versen ('de förde den ... tillsammans med Guds ark'), vilket kan vara en textglidning.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n10-006-008-01" book="10" chapter="6" verse="8" type="wordplay" status="proposed">
+  <TEXT>Namnet Peres-Ussa betyder 'Ussas genombrott' och syftar på att Herren bröt fram mot Ussa.</TEXT>
+  <SOURCE>Brown-Driver-Briggs</SOURCE>
+ </NOTE>
+ <NOTE id="n10-006-019-01" book="10" chapter="6" verse="19" type="comment" status="proposed">
+  <TEXT>Det hebreiska ordet eshpar förekommer bara här och i 1 Krön 16:3, och betydelsen är osäker. 'En bit kött' är en möjlig tolkning.</TEXT>
+  <SOURCE>Brown-Driver-Briggs</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
