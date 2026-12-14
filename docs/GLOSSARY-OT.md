@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 317.
+Antal poster: 318.
 
 ## Termer
 
@@ -277,6 +277,7 @@ Antal poster: 317.
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
 | rama | הָרָמָה | 7414 | Rama | approved | Etablerad svensk form. Samuels hemort. | 1 Sam 1:19; 2:11; 7:17; 8:4; 15:34; 16:13; 19:18–23; 22:1; 25:1; 28:3 |
+| rizpa | רִצְפָּה | 7532 | Rizpa | approved | Namnformen Rizpa enligt projektets namnlista. Rizpa var Ajas dotter och Sauls bihustru. | 2 Sam 3:7; 21:8,10,11 |
 | rut | רוּת |  | Rut | approved | Etablerad svensk form. | Rut 1:4–22 |
 | saalim | שַׁעֲלִים | 8171 | Saalim | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
 | saaraim | שַׁעֲרַיִם | 8189 | Saaraim | approved | Ortnamn enligt hebreiskan; svensk form 'Saaraim'. | 1 Sam 17:52 |
