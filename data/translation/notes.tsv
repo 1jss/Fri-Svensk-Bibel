@@ -68,6 +68,8 @@ n10-012-031-01	10	12	31	comment	tegelugnen	Hebreiskan har en ketiv-läsning som 
 n10-014-026-01	10	14	26	measure	tvåhundra siklar	En sikel var ett viktmått på omkring 11–12 gram. Tvåhundra siklar motsvarar ungefär 2,3 kilo. ”Kungens vikt” var den officiella viktsten som användes vid vägning.	UXLC; historiska mått		proposed
 n10-015-007-01	10	15	7	comment	fyrtio år	Grundtexten anger ’fyrtio år’, en känd kronologisk svårighet. Siffran återges här som den står.	UXLC		proposed
 n10-015-024-01	10	15	24	comment	gick upp	Grundtexten är otydlig: ’Abjatar gick upp’ kan också förstås som att han offrade.	UXLC		proposed
+n10-016-012-01	10	16	12	variant	mina tårar	Ketiv har 'min nöd' (בעוני). Qere har 'mitt öga' (בְּעֵינִי), som traditionellt förstås som Davids tårar. Översättningen följer qere.	UXLC	בְּעֵינִי (qere); בעוני (ketiv)	proposed
+n10-016-022-01	10	16	22	culture	sin fars bihustrur	Att ta över en tidigare kungs bihustrur var ett sätt att göra anspråk på hans ställning.			proposed
 n15-002-069-01	15	2	69	coin	gulddariker	En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.	UXLC; historiska mynt		proposed
 n15-002-069-02	15	2	69	measure	5 000 minor i silver	En mina var ett viktmått på omkring 500 gram. 5 000 minor motsvarar ungefär 2,5 ton silver.	UXLC; historiska mått		proposed
 n15-004-008-01	15	4	8	culture		Från och med här och till 6:18 är detta parti av Esras bok skrivet på arameiska.	UXLC		proposed
