@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 698.
+Antal poster: 699.
 
 ## Termer
 
@@ -568,6 +568,7 @@ Antal poster: 698.
 | pul | פּוּל | 6322 | Pul | approved | Etablerad svensk form för Assyriens kung; identifieras med Tiglat-Pileser. | 2 Kung 15:19; 1 Krön 5:26 |
 | rab-sake | רַב־שָׁקֵה | 7262 | Rab-Sake | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17,19,26,27,28,37; 19:2,4,8 |
 | rab-saris | רַב־סָרִיס | 7249 | Rab-Saris | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17 |
+| rabba | רַבָּה | 7237 | Rabba | approved | Ortnamn; återges Rabba enligt etablerad svensk form. | 2 Sam 12:26–29; 1 Krön 20:1 |
 | rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
 | rahab-ot | רָהַב |  | Rahab | approved | Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab. | Job 9:13; 26:12 |
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
