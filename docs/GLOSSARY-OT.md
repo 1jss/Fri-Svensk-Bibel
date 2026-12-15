@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 856.
+Antal poster: 860.
 
 ## Termer
 
@@ -19,7 +19,9 @@ Antal poster: 856.
 | alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
 | almugtra | אַלְמֻגִּים | 484 | almugträ | approved | Okänt träslag; termen behålls som 'almugträ' enligt FSB. | 1 Kung 10:11–12 |
+| anav | עָנָו / עֲנָוִים | 6035 | ödmjuk / ödmjuka | approved | עָנָו / עֲנָוִים återges ”ödmjuk” / ”ödmjuka” i Psaltaren. I Ps 10:12 läses qere עֲנָוִים (ketiv עניים), och formen återges ”de ödmjuka” även i 10:17. Skilj från עָנִי (ani), ”fattig”. | Ps 10:12,17; guide Ps §6 |
 | andebesvarjare | יִדְּעֹנִי | 3049 | andebesvärjare | approved | יִדְּעֹנִי återges 'andebesvärjare' tillsammans med אוֹב ('spåkvinna'). | 1 Sam 28:3,9 |
+| ani | עָנִי | 6041 | fattig / betryckt | approved | עָנִי återges ”fattig” i Ps 10:2,9. Skilj från עָנָו (anav), ”ödmjuk”. | Ps 10:2,9; jfr Ps 9:13; 12:6 |
 | ariel | אֲרִיאֵל | 739 | Ariel | approved | Ordet kan betyda 'Guds lejon' och kan i 1 Krön 11:22 och 2 Sam 23:20 vara ett namn eller en beteckning på Moabs kämpar. Pluralformen återges 'Arielerna' i texten och förklaras i not. | 1 Krön 11:22; 2 Sam 23:20 |
 | asera | אֲשֵׁרָה / אֲשֵׁרִים / אֲשֵׁרֵיהֶם | 842 | Asera | approved | Gudinnan och hennes kultföremål återges 'Asera' (plural 'Aseror'). Avser kultföremål, ofta stoder eller pålar, tillägnade gudinnan Asera. Termen behålls som etablerat svenskt bibelord. | Dom 6:25–30; 1 Kung 14:15,23; 15:13; 16:33; 18:19; 2 Kung 21:3,7; 23:4,6–7 |
 | ash | עָשׁ / עַיִשׁ |  | Karlavagnen | approved | Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild. | Job 9:9; 38:32 |
@@ -37,6 +39,7 @@ Antal poster: 856.
 | chatsotserah | חֲצֹצְרוֹת | 2689 | trumpeter | proposed | Blåsinstrument av metall; återges trumpeter. | 1 Krön 13:8; 15:24,28; 16:6 |
 | chatta | חַטָּא / חַטָּאִים | 2400 | syndare | approved | חַטָּאִים återges 'syndare' i Psaltaren och skiljs från רְשָׁעִים 'ogudaktiga'. | Ps 1:1,5; 25:8; 26:9; 51:15; 104:35 |
 | cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
+| chelekha | חֵלְכָה | 2489 | hjälplös | approved | חֵלְכָה (Ps 10:8,14; jfr ketiv חלכאים i 10:10) återges ”hjälplös”. Sällsynt ord för den utblottade eller hjälplöse. | Ps 10:8,10,14 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
 | chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6; 5:8 |
 | chokmah | חָכְמָה | 2451 | vishet | proposed | חָכְמָה återges ’vishet’ och är vishetslitteraturens huvudterm. Skiljs från בִּינָה ’insikt’, תְּבוּנָה ’förstånd’ och דַּעַת ’kunskap’. | Ordspr 1:2,7,20; 2:2,6,10; 3:13,19; 4:5,7; 8:1,11; 9:1,10; 10:31; 14:33 |
@@ -177,6 +180,7 @@ Antal poster: 856.
 | urim | אוּרִים | 224 | urim | approved | Urim behålls som term i uttrycket 'urim och tummim'. | 1 Sam 28:6 |
 | urim-tummim | אוּרִים וְתֻמִּים | 224,8550 | urim och tummim | approved | Heligt förfarande för att utröna Guds vilja; behålls som urim och tummim. | Nehemja 7:65 |
 | yaqush | יָקוּשׁ | 3353 | fågelfängare / fångare | approved | Fågelfängarens fälla i Ps 91:3; konkret bild som hänger samman med fjädrar och vingar i v. 4. | Ps 91:3; Ordspr 6:5; Jer 5:26 |
+| yatom | יָתוֹם | 3490 | faderlös | approved | יָתוֹם återges ”faderlös” (substantiviskt ”den faderlöse”) i Psaltaren, i Ps 10:14 och 10:18. | Ps 10:14,18; Ps 68:6; 146:9 |
 | yeshuah | יְשׁוּעָה | 3444 | räddning | approved | I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord. | Ps 3:3,9; 9:15; 18:47; 91:16 |
 | yirat-yhwh | יִרְאַת יְהוָה | 3374,3068 | fruktan för Herren | proposed | יִרְאַת יְהוָה återges ’fruktan för Herren’ och tetragrammet återges ’Herren’. Frasen är en nyckelterm i Ordspråksboken. Den absoluta formen יִרְאָה med preposition (בְּיִרְאָה) återges ’fruktan’ i Ps 2:11. | Ordspr 1:7,29; 2:5; 9:10; 10:27; 14:2,26,27; 15:16,33; 16:6; 19:23; 22:4; 23:17; 31:30; Ps 2:11 |
 

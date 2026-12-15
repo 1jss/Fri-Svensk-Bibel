@@ -1280,6 +1280,14 @@
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
   <READING>הִגָּיוֹן</READING>
  </NOTE>
+ <NOTE id="n19-010-003-01" book="19" chapter="10" verse="3" type="comment" status="proposed" anchor="förbannar">
+  <TEXT>Hebreiskan har ordagrant ”välsignar” (בֵּרֵךְ). Här används verbet sannolikt som eufemism för ”förbannar” (jfr 1 Kung 21:10).</TEXT>
+  <SOURCE>UXLC; BDB (בָּרַךְ); jfr 1 Kung 21:10</SOURCE>
+ </NOTE>
+ <NOTE id="n19-010-010-01" book="19" chapter="10" verse="10" type="comment" status="proposed" anchor="hans styrka">
+  <TEXT>Hebreiskan i denna vers är svår. Qere läser חֵיל כָּאִים, ”skaran av de nedslagna”, medan ketiv har חלכאים, ”de hjälplösa”. בַּעֲצוּמָּיו kan förstås som ”hans styrka” eller ”hans starka”.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+ </NOTE>
  <NOTE id="n19-023-006-01" book="19" chapter="23" verse="6" type="comment" status="approved" anchor="återvända">
   <TEXT>På hebreiska står ordagrant ”och jag ska återvända”. Många översättningar förstår uttrycket som ”och jag ska bo”.</TEXT>
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
