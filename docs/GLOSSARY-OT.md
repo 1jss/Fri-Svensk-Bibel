@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 629.
+Antal poster: 633.
 
 ## Termer
 
@@ -212,10 +212,12 @@ Antal poster: 629.
 | ben-hesed | בֶּן־חֶסֶד | 2618 | Ben-Hesed | approved | FSB-formen 'Ben-Hesed' behålls. | 1 Kung 4:10 |
 | ben-hur | בֶּן־חוּר | 1133 | Ben-Hur | approved | FSB-formen 'Ben-Hur' behålls. | 1 Kung 4:8 |
 | ben-levit | בֵּן | 1122 | Ben | proposed | Namnform enligt hebreiskan; levit i 1 Krön 15:18. | 1 Krön 15:18 |
+| ben-sohet | בֶּן־זוֹחֵת | 1132 | Ben-Sohet | approved | Namnet בֶּן־זוֹחֵת (H1132) återges som sammanhållet namn 'Ben-Sohet', i linje med Ben-Hanan i samma vers. FSB hade den tolkande formen 'Sohets son'. | 1 Krön 4:20 |
 | benaja | בְּנָיָהוּ | 1141 | Benaja | approved | Etablerad svensk form. Jojadas son och kungens livvakt. | 1 Kung 1:8,10,26,32,36,38,44; 1 Kung 4:4; 1 Kung 2:25,29,30,34,35,46 |
 | benjamin | בִּנְיָמִין | 1144 | Benjamin | approved | Etablerad svensk form. Stam och område; invånaren återges 'benjaminit'. | 1 Sam 4:12; 9:1–2,21; 10:20–21; 13:2,15–16 |
 | berekja | בֶּרֶכְיָהוּ | 1296 | Berekja | proposed | Namnform enligt hebreiskan; förekommer som Asafs far (1 Krön 15:17) och som dörrvaktare (15:23). | 1 Krön 15:17,23 |
 | besor | נַחַל הַבְּשׂוֹר | 5158,1308 | Besor | approved | Bäcken återges 'bäcken Besor'. | 1 Sam 30:9,21 |
+| bet-asbea | בֵּית אַשְׁבֵּעַ | 1004,791 | Bet-Asbea | approved | Platsbeteckningen לְבֵית אַשְׁבֵּעַ i 1 Krön 4:21 återges 'Bet-Asbea'. FSB hade den tolkande formen 'Asbeas hus'. | 1 Krön 4:21 |
 | bet-aven | בֵּית אָוֶן | 1007 | Bet-Aven | approved | Ortnamnet återges 'Bet-Aven' med bindestreck. | 1 Sam 14:23 |
 | bet-hajesimot | בֵּית הַיְשִׁמוֹת | 1020 | Bet-Hajesimot | approved | Platsnamnet återges 'Bet-Hajesimot' med pluraländelse, i linje med Numeri 33:49 och Josua 13:20. | Num 33:49; Jos 12:3; 13:20; 18:21 |
 | bet-horon | בֵּית חוֹרֹן | 1032 | Bet-Horon | approved | Platsnamnet återges Bet-Horon, med Nedre Bet-Horon i 1 Kung 9:17. | 1 Kung 9:17 |
@@ -451,6 +453,7 @@ Antal poster: 629.
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
 | merari | מְרָרִי | 4847 | Merari | proposed | Namnform enligt hebreiskan; Levis son, stamfader för merariterna. | 1 Krön 6:1; 15:6,17 |
 | meteg-ha-amma | מֶתֶג הָאַמָּה | 4965 | Meteg ha-Amma | approved | Svårtydd beteckning som återges som egennamn. FSB hade den tolkande formen 'huvudstaden'. | 2 Sam 8:1 |
+| meuniter | מְעוּנִים | 4586 | meuniter | approved | Folkgruppen מְעוּנִים (H4586) återges 'meuniter' enligt hebreiskan. FSB hade 'miniter' i 1 Krön 4:41. Löptexten följer qere הַמְּעוּנִים. | 1 Krön 4:41 |
 | midjan | מִדְיָן | 4080 | Midjan | approved | Landet och folket återges 'Midjan' enligt etablerat svenskt bruk. | 1 Kung 11:18 |
 | migron | מִגְרוֹן | 4051 | Migron | approved | Ortnamnet återges 'Migron'. | 1 Sam 14:2; Jes 10:28 |
 | mika | מִיכָיְהוּ | 4321 | Mika | approved | Profeten Mika, Jimlas son. Återges Mika enligt etablerad svensk form. | 1 Kung 22:8,9,13,14,15,24,25,26,28 |
@@ -589,6 +592,7 @@ Antal poster: 629.
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | soheletstenen | אֶבֶן הַזֹּחֶלֶת |  | Soheletstenen | approved | Stenen vid Rogelskällan; återges Soheletstenen. | 1 Kung 1:9 |
 | soko | שֹׂכֹה / שׂוֹכֹה | 7755 | Soko | approved | Ortnamn enligt hebreiskan; svensk form 'Soko'. | 1 Sam 17:1 |
+| sorait | הַצָּרְעָתִי / הַצָּרְעִי | 6882 | sorait | approved | Släktbeteckningen הַצָּרְעָתִי / הַצָּרְעִי (H6882) avser invånare från Sora och återges 'sorait' (plural 'soraiterna'). FSB hade den felaktiga formen 'sorgtittarnas' i 1 Krön 4:2 och 'sorgatiterna' i 2:53. | 1 Krön 2:53; 4:2 |
 | sosak | שִׁישַׁק / שׁוֹשֵׁק | 7895 | Sosak | approved | Egyptens kung. Löptexten följer qere שִׁישַׁק; etablerad svensk form är Sosak. | 1 Kung 14:25 |
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
 | suckot | סֻכּוֹת | 5523 | Suckot | approved | Ortnamnet återges 'Suckot' enligt etablerad svensk form. | 1 Kung 7:46 |
