@@ -940,6 +940,16 @@
   <TEXT>Hebreiskans חוֹזָי kan förstås antingen som 'siarna' (jfr v. 18) eller som egennamnet Hosaj.</TEXT>
   <SOURCE>UXLC; BDB</SOURCE>
  </NOTE>
+ <NOTE id="n14-034-006-01" book="14" chapter="34" verse="6" type="variant" status="proposed" anchor="ruiner">
+  <TEXT>Ketiv har בהר בתיהם, 'på berget, deras hus'. Qere har בְּחַרְבֹתֵיהֶם, 'i deras ruiner'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>בְּחַרְבֹתֵיהֶם (qere); בהר בתיהם (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n14-034-009-01" book="14" chapter="34" verse="9" type="variant" status="proposed" anchor="återvände">
+  <TEXT>Ketiv läser וישבי, 'och Jerusalems invånare'. Qere läser וַיָּשֻׁבוּ, 'och de återvände'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>וַיָּשֻׁבוּ (qere); וישבי (ketiv)</READING>
+ </NOTE>
  <NOTE id="n14-036-003-01" book="14" chapter="36" verse="3" type="coin" status="proposed" anchor="hundra talenter silver och en talent guld">
   <TEXT>En talent var ett viktmått på omkring 30–34 kg. Hundra talenter silver motsvarar ungefär 3–3,4 ton och en talent guld ungefär 30–34 kg.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>

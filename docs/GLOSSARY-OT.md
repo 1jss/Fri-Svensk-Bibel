@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 788.
+Antal poster: 798.
 
 ## Termer
 
@@ -115,6 +115,7 @@ Antal poster: 788.
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
 | skadebrod | לֶחֶם הַפָּנִים / לֶחֶם הַמַּעֲרֶכֶת | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33; 1 Krön 23:29 |
 | skorpionpiska | עַקְרַבִּים | 6137 | skorpionpiska | approved | Pluralformen בָּעַקְרַבִּים i 1 Kung 12:11,14 återges med skorpionpiskor. Ordet betyder ordagrant skorpioner och avser troligen piskor med vassa metallspetsar. | 1 Kung 12:11,14; 2 Krön 10:11,14 |
+| solstod | חַמָּן / חַמָּנִים | 2553 | solstod | proposed | חַמָּנִים återges 'solstoder' i linje med FSB. Avser kultföremål eller rökelsealtaren förknippade med solkulten. | 3 Mos 26:30; 2 Krön 14:5; 34:4,7; Jes 17:8; 27:9; Hes 6:4,6 |
 | spakvinna | בַּעֲלַת אוֹב | 1172,178 | spåkvinna | approved | בַּעֲלַת אוֹב återges 'spåkvinna' (den som kallar på de döda). | 1 Sam 28:7 |
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
 | tabnit | תַּבְנִית | 8403 | ritning | proposed | תַּבְנִית återges 'ritning' om det mönster David fick för templet i 1 Krön 28:11,12,18,19. FSB:s växlande 'mönsterbild' normaliseras till 'ritning'. | 1 Krön 28:11,12,18,19 |
@@ -136,6 +137,7 @@ Antal poster: 788.
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | abda | עַבְדָּא | 5653 | Abda | approved | FSB-formen 'Abda' behålls. | 1 Kung 4:6 |
+| abdon | עַבְדּוֹן | 5658 | Abdon | proposed | Namnform enligt hebreiskan och FSB; Mikas son, sänd av Josia. | 2 Krön 34:20 |
 | abel-bet-maaka | אָבֵל בֵּית־מַעֲכָה | 62 | Abel-Bet-Maaka | approved | Ortnamn; återges Abel-Bet-Maaka enligt etablerad svensk form. | 2 Sam 20:14–15; 1 Kung 15:20; 2 Kung 15:29 |
 | abel-mehola | אָבֵל מְחוֹלָה | 65 | Abel-Mehola | approved | Etablerad svensk form med bindestreck. | 1 Kung 19:16; 1 Kung 4:12 |
 | abi | אֲבִי | 21 | Abi | approved | Namnform enligt hebreiskan; Hiskias mor, Sakarjas dotter. | 2 Kung 18:2 |
@@ -171,6 +173,7 @@ Antal poster: 788.
 | ahasja | אֲחַזְיָהוּ | 274 | Ahasja | approved | Etablerad svensk form. Ahasja, Ahabs son, kung över Israel. | 1 Kung 22:40,50,52 |
 | ahasveros | אֲחַשְׁוֵרוֹשׁ | 325 | Ahasveros | approved | Etablerad svensk form för den persiske kungen (Xerxes I). Formen behålls konsekvent i Ester i stället för Xerxes. | Ester 1:1–2,9–10,15–17,19; 3:1,8,12; 8:7; 10:1 |
 | ahia | אֲחִיָּה | 281 | Ahia | approved | Namnet återges 'Ahia' enligt etablerad svensk form, i linje med 1 Kungaboken. | 1 Sam 14:3,18 |
+| ahikam | אֲחִיקָם | 296 | Ahikam | proposed | Namnform enligt hebreiskan och FSB; Safans son, sänd av Josia. | 2 Krön 34:20; 2 Kung 22:12 |
 | ahilud | אֲחִילוּד | 286 | Ahilud | approved | FSB-formen 'Ahilud' behålls. | 1 Kung 4:3,12 |
 | ahimaas | אֲחִימָעַץ | 290 | Ahimaas | approved | Namnet återges 'Ahimaas' enligt etablerad svensk form. | 1 Sam 14:50 |
 | ahimelek | אֲחִימֶלֶךְ | 288 | Ahimelek | approved | Etablerad svensk form. Prästen i Nob. | 1 Sam 21:1–8; 22:9–20 |
@@ -208,6 +211,7 @@ Antal poster: 788.
 | asa | אָסָא | 609 | Asa | approved | Etablerad svensk form; kung i Juda, Josafats far. | 1 Kung 15:8–33; 2 Krön 14–16; 1 Kung 22:41,43,47; 1 Kung 15–16 |
 | asaf | אָסָף | 623 | Asaf | approved | Namnform enligt hebreiskan; Joas far. Skiljs från sångaren Asaf. | 2 Kung 18:18,37 |
 | asaja | עֲשָׂיָה | 6222 | Asaja | approved | Namnform enligt hebreiskan och FSB:s bruk på andra ställen (t.ex. 2 Kung 22:12); meraritisk ledare i 1 Krön 15. FSB hade tidigare Asa i 1 Krön 6:30. | 1 Krön 6:30; 15:6,11; 2 Kung 22:12 |
+| asalja | אֲצַלְיָהוּ | 683 | Asalja | proposed | Namnform enligt hebreiskan och FSB; Safans far. | 2 Krön 34:8; 2 Kung 22:3 |
 | asarja | עֲזַרְיָהוּ | 5838 | Asarja | approved | Etablerad svensk form, i linje med FSB. I 2 Krön 22:6 står עֲזַרְיָהוּ om samme kung som i 2 Kung 8:29 kallas Ahasja. Texten följer UXLC och återger Asarja. | 1 Kung 4:2,5; 2 Krön 22:6 |
 | asas | עָזָז | 5811 | Asas | approved | Namnform enligt hebreiskan עָזָז; skiljs från kungen Asa (אָסָא). FSB hade 'Asa' i 1 Krön 5:8. | 1 Krön 5:8 |
 | asasja | עֲזַזְיָהוּ | 5812 | Asasja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:21 |
@@ -385,6 +389,7 @@ Antal poster: 788.
 | hasadja | חֲסַדְיָה | 2619 | Hasadja | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
 | hasael | חֲזָאֵל | 2371 | Hasael | approved | Etablerad svensk form. | 1 Kung 19:15,17 |
 | hasor | חָצוֹר | 2674 | Hasor | approved | Etablerad svensk form. | 1 Sam 12:9; Jos 11; Dom 4 |
+| hasra | חַסְרָה | 2641 | Hasra | proposed | Namnform enligt hebreiskan och FSB; Tokehats far. | 2 Krön 34:22 |
 | hasuba | חֲשֻׁבָה | 2807 | Hasuba | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
 | hattus | חַטּוּשׁ | 2407 | Hattus | approved | Etablerad svensk form; Semajas son. | 1 Krön 3:22; Esra 8:2; Neh 3:10 |
 | havila | חֲוִילָה | 2341 | Havila | approved | Platsnamn som återges 'Havila' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 2:11; 10:7,29; 25:18 |
@@ -413,6 +418,7 @@ Antal poster: 788.
 | hosama | הוֹשָׁמָע | 1953 | Hosama | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:18 |
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
 | hubba | חֻבָּה | 3160 | Hubba | approved | Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'. | 1 Krön 7:34 |
+| hulda | חֻלְדָּה | 2468 | Hulda | proposed | Namnform enligt hebreiskan och FSB; profetissa i Jerusalem. | 2 Krön 34:22; 2 Kung 22:14 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
 | huram | חוּרָם | 2361 | Huram | approved | Namnet חוּרָם återges 'Huram' i Andra Krönikeboken för både kungen i Tyrus (2:3,11–13) och kopparsmeden (4:11,16), enligt hebreiskan och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. I 2 Krön 8:2,18 och 9:10,21 normaliseras FSB:s växlande former till Huram. | 2 Krön 2:3,11–13; 4:11,16; 8:2,18; 9:10,21 |
 | huram-abi | חוּרָם אָבִי | 2361,1 | Huram-Abi | proposed | Namnet på den skicklige hantverkaren från Tyrus i 2 Krön 2:13–14. Återges Huram-Abi enligt FSB och hebreiskan חוּרָם אָבִי. | 2 Krön 2:13–14 |
@@ -438,6 +444,7 @@ Antal poster: 788.
 | jadai | יָהְדָּי | 3056 | Jadai | approved | Namnet återges Jadai i 1 Krön 2:47. FSB:s form 'Jadais' normaliseras till Jadai. Skiljs från Jada (יָדָע, 3047). | 1 Krön 2:47 |
 | jafia | יָפִיעַ | 3309 | Jafia | approved | Namnform enligt hebreiskan, i linje med 2 Sam 5:15 och Josua 10:3; Davids son. Rättar FSB:s felöversatta 'Jämtland' i 1 Krön 3:7 och 14:6. | 2 Sam 5:15; 1 Krön 3:7; 14:6 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
+| jahat | יַחַת | 3189 | Jahat | proposed | Namnform enligt hebreiskan och FSB; levit av Merari, tillsynsman vid tempelarbetet. | 2 Krön 34:12 |
 | jair | יָאִיר | 2971 | Jair | approved | Etablerad svensk form. | 1 Kung 4:13 |
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
 | jakim | יָקִים | 3356 | Jakim | approved | Namnform enligt hebreiskan; präst i det tolfte skiftet. Skiljs från Jakob. | 1 Krön 24:12 |
@@ -481,7 +488,7 @@ Antal poster: 788.
 | joa | יוֹאָח | 3098 | Joa | approved | Namnform enligt hebreiskan; Asafs son, kansler. | 2 Kung 18:18,26,37 |
 | joab | יוֹאָב | 3097 | Joab | approved | Etablerad svensk form. Serujas son och befälhavare. | 1 Kung 1:7,19,41; 2 Sam 2:13; 1 Kung 2:5,28,29,32,34 |
 | joaddan | יְהוֹעַדָּן | 3086 | Joaddan | approved | Namnet följer qere (יְהוֹעַדָּן) och normaliseras till Joaddan i linje med 2 Krön 25:1. FSB har Joaddin i 2 Kung 14:2 efter ketiv. | 2 Kung 14:2; 2 Krön 25:1 |
-| joahas | יְהוֹאָחָז / יוֹאָחָז | 3059,3099 | Joahas | proposed | Namnform enligt hebreiskan; kung i Juda, Josias son. | 2 Kung 23:30–34; 2 Krön 36:1–4 |
+| joahas | יְהוֹאָחָז / יוֹאָחָז | 3059,3099 | Joahas | proposed | Namnform enligt hebreiskan och FSB. Namnet bärs av kung i Juda, Josias son (2 Kung 23:30–34; 2 Krön 36:1–4), och av Joas far (2 Krön 34:8). | 2 Kung 23:30–34; 2 Krön 34:8; 36:1–4 |
 | joas | יוֹאָשׁ | 3101 | Joas | approved | Namnform enligt hebreiskan; kungasonen i Samaria. | 1 Kung 22:26 |
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | johanan | יוֹחָנָן / יְהוֹחָנָן | 3110,3076 | Johanan | approved | Namnform enligt FSB och hebreiskan; återkommande namn i släktregistret. Den långa formen יְהוֹחָנָן återges också Johanan. FSB:s 'Johan' i 2 Krön 17:15 normaliseras till Johanan. | 1 Krön 3:15,24; 2 Krön 17:15; 23:1; 28:12 |
@@ -570,6 +577,7 @@ Antal poster: 788.
 | mikneja | מִקְנֵיָהוּ | 4737 | Mikneja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:18,21 |
 | milkom | מִלְכֹּם | 4445 | Milkom | approved | Namnet på ammoniternas gud återges 'Milkom' enligt FSB. | 1 Kung 11:5,33 |
 | millo | הַמִּלּוֹא | 4407 | Millo | approved | Beteckningen för befästningsanläggningen i Jerusalem behålls som egennamn, Millo. | 1 Kung 9:15,24; 1 Kung 11:27 |
+| mishneh | בַּמִּשְׁנֶה | 4932 | Nya staden | proposed | Benämningen på Jerusalems andra stadsdel återges 'Nya staden' i linje med FSB. | 2 Krön 34:22; 2 Kung 22:14 |
 | mispa | מִצְפָּה | 4709 | Mispa | approved | Etablerad svensk form. Samlingsplatsen i Benjamin. | 1 Sam 7:5–7,16; 10:17 |
 | misraim | מִצְרַיִם |  | Misraim | approved | Personnamnet מִצְרַיִם i släktregistren återges 'Misraim' (1 Krön 1:8,11), skilt från landnamnet Egypten (jfr egypten). | 1 Krön 1:8,11; Gen 10:6,13 |
 | moab | מוֹאָב |  | Moab | approved | Etablerad svensk form. Folket kallas moabiter och språket/landet Moab. | Rut 1:1,2,6,22; Nehemja 13:1,23 |
@@ -658,6 +666,7 @@ Antal poster: 788.
 | saba | שְׁבָא | 7614 | Saba | approved | Etablerad svensk form för drottningens hemland. | 1 Kung 10:1,2,4,10,13 |
 | sabud | זָבוּד | 2071 | Sabud | approved | FSB-formen 'Sabud' behålls. | 1 Kung 4:5 |
 | sadok | צָדוֹק | 6659 | Sadok | approved | Etablerad svensk form. Präst under David och Salomo. | 1 Kung 1:8,26,32,34,38–39,44–45; 1 Kung 4:2,4; 2 Sam 15:24; 1 Kung 2:35 |
+| safan | שָׁפָן | 8227 | Safan | proposed | Namnform enligt hebreiskan och FSB; skrivaren under kung Josia. | 2 Krön 34:8,9,15,16,18,20; 2 Kung 22:3,8–12 |
 | safat | שָׁפָט | 8202 | Safat | approved | Etablerad svensk form; genitiv Safats. | 1 Kung 19:16,19 |
 | saham | זָהַם | 2093 | Saham | approved | FSB-formen Saham behålls. Hebreiskt z återges med s enligt svenskt bruk. | 2 Krön 11:19 |
 | sakarja | זְכַרְיָה | 2148 | Sakarja | approved | Namnform enligt hebreiskan; Abis far. | 2 Kung 18:2 |
@@ -769,6 +778,7 @@ Antal poster: 788.
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
 | tob-adonia | טוֹב אֲדוֹנִיָּה | 2899 | Tob-Adonia | proposed | Dubbelnamnet skrivs Tob-Adonia enligt FSB. Hebreiskan har två ord, טוֹב och אֲדוֹנִיָּה. Skiljs från Tob (טוֹב, 2897) och Adonia (אֲדֹנִיָּה, 138). | 2 Krön 17:8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
+| tokehat | תָּקְהַת | 8616 | Tokehat | proposed | Namnform enligt hebreiskan och FSB; Sallums far. I 2 Kung 22:14 har namnet formen Tikva. | 2 Krön 34:22 |
 | tou | תֹּעוּ | 8583 | Tou | approved | Kungen i Hamat; återges Tou enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Toi. | 1 Krön 18:9–10 |
 | tyrier | צֹרִי / צֹרִים | 6876 | tyrier | approved | Invånarna i Tyrus återges 'tyrier', i linje med 'sidonier' (צִידֹנִי). | 1 Krön 22:4; Esra 3:7; Neh 13:16 |
 | tyrus | צוֹר / צֹר | 6865 | Tyrus | approved | Fenikisk stad. Följer etablerad svensk form. | 1 Kung 5:1; 1 Kung 9:11–12 |
