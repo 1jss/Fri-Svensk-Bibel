@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 741.
+Antal poster: 745.
 
 ## Termer
 
@@ -275,7 +275,7 @@ Antal poster: 741.
 | delaja | דְּלָיָה | 1806 | Delaja | approved | Etablerad svensk form; Eljoenais son. | 1 Krön 3:24; 24:18; Neh 6:10 |
 | doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
 | eben-haeser | אֶבֶן הָעֵזֶר | 72 | Eben-Haeser | approved | Etablerad svensk form med bindestreck. | 1 Sam 4:1; 5:1; 7:12 |
-| eder | עֵדֶר | 5740 | Eder | approved | Musis son; återges Eder enligt hebreiskan. FSB hade felaktigt 'Er' i 23:23. | 1 Krön 8:15; 23:23 |
+| eder | עֵדֶר | 5740 | Eder | approved | Namnform enligt hebreiskan; musit i 1 Krön 23:23 och 24:30 (FSB hade felaktigt 'Er' i 23:23) samt benjaminit i 8:15. Skiljs från Er. | 1 Krön 8:15; 23:23; 24:30 |
 | edom | אֱדוֹם | 123 | Edom | approved | Folket och landet återges 'Edom'. | 1 Sam 14:47 |
 | edome | אֲדֹמִי | 130 | edomé | approved | Folket från Edom; gentilicium till Edom. Svenska formen edomé/edoméer följer FSB. | 1 Sam 21:7; 22:9, 18, 22 |
 | efes-dammim | אֶפֶס דַּמִּים | 658 | Efes-Dammim | approved | Ortnamn enligt hebreiskan; behåller bindestreck. | 1 Sam 17:1 |
@@ -353,6 +353,7 @@ Antal poster: 741.
 | goljat | גָּלְיָת | 1555 | Goljat | approved | Etablerad svensk form (inte 'Goliath'). Filistéen från Gat. | 1 Sam 17:4–23; 21:9; 22:10 |
 | gosan | גּוֹזָן | 1470 | Gosan | approved | Områdesnamn enligt FSB; floden i Gosan. | 2 Kung 17:6; 18:11 |
 | habor | חָבוֹר | 2249 | Habor | approved | Flodnamn enligt FSB; vid Habor. | 2 Kung 17:6; 18:11 |
+| hackos | הַקּוֹץ | 6976 | Hackos | approved | Namnform enligt FSB i Esra och Nehemja. Prästen i det sjunde skiftet i 1 Krön 24:10 återges Hackos, inte Hacko. | 1 Krön 24:10; Esra 2:61; Neh 3:4,21; 7:63 |
 | hadad | הֲדַד / אֲדַד | 1908,111 | Hadad / Adad | approved | Namnet återges 'Hadad', men i 1 Kung 11:17 första förekomsten 'Adad' efter grundtextens form. | 1 Kung 11:14,17,19,21 |
 | hadadeser | הֲדַדְעֶזֶר | 1928 | Hadadeser | approved | Svensk form 'Hadadeser', inte 'Hadadezer', för kungen i Soba. | 2 Sam 8:3–12; 10:16–19 |
 | hadoram | הֲדוֹרָם | 1913 | Hadoram | approved | Tous son, som sändes till David; återges Hadoram enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Joram. | 1 Krön 18:10 |
@@ -415,6 +416,7 @@ Antal poster: 741.
 | itiel | אִיתִיאֵל | 384 | Itiel | proposed | Namnet återges ’Itiel’ konsekvent i 30:1. | Ordspr 30:1 |
 | iva | עִוָּה | 5755 | Iva | approved | Ortnamn enligt FSB. | 2 Kung 18:34; 19:13 |
 | jaare-oregim | יַעְרֵי אֹרְגִים | 3296 | Jaare-Oregim | approved | Namnet återges Jaare-Oregim enligt UXLC. I 1 Krön 20:5 står Jair och Lami, Goljats bror. | 2 Sam 21:19 |
+| jaasia | יַעֲזִיָּהוּ | 3269 | Jaasia | approved | Namnform enligt hebreiskan; merarit som i 24:26–27 kallas Meraris son. בְנוֹ i 24:26–27 återges 'hans son', inte som egennamnet Beno. | 1 Krön 24:26–27 |
 | jaasiel | יַעֲזִיאֵל | 3268 | Jaasiel | proposed | Namnform enligt hebreiskan; levit av andra ledet i 1 Krön 15:18. Skiljs från Asiel (עֲזִיאֵל) i 15:20. | 1 Krön 15:18 |
 | jabes-gilead | יָבֵישׁ גִּלְעָד | 3003,1568 | Jabes i Gilead | approved | Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs). | 1 Sam 11:1–11; 31:11–13 |
 | jada | יָדָע | 3047 | Jada | approved | Namnet återges Jada i 1 Krön 2:28 och 2:32. FSB har 'Ja' i 2:32, vilket har rättats. Skiljs från Jadai (יָהְדָּי, 3056). | 1 Krön 2:28,32 |
@@ -423,6 +425,7 @@ Antal poster: 741.
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
 | jair | יָאִיר | 2971 | Jair | approved | Etablerad svensk form. | 1 Kung 4:13 |
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
+| jakim | יָקִים | 3356 | Jakim | approved | Namnform enligt hebreiskan; präst i det tolfte skiftet. Skiljs från Jakob. | 1 Krön 24:12 |
 | jakin | יָכִין | 3199 | Jakin | approved | Namnet på den högra tempelpilaren återges 'Jakin' enligt hebreiskan. | 1 Kung 7:21 |
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
 | jasub | יָשׁוּב | 3437 | Jasub | approved | Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24. | Num 26:24; 1 Krön 7:1 |
@@ -631,6 +634,7 @@ Antal poster: 741.
 | salmon | שַׂלְמָה / שַׂלְמוֹן |  | Salmon | approved | Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5). | Rut 4:20–21 |
 | salomo | שְׁלֹמֹה | 8010 | Salomo | approved | Etablerad svensk form för Davids son och Israels kung; återges Salomo konsekvent i Första Kungaboken. | 1 Kung 5:1, 5:2, 5:7, 5:8, 5:10, 5:11, 5:12, 5:13, 5:15, 5:18; 1 Kung 3:1,3,4,5,6,10,15; 1 Kung 9:1–28; 1 Kung 10:1–3,13,21,23; 1 Kung 12:2,6,11,21,23; 1 Kung 1:10–13,17,19,21,26,30,32–35,38–39,43–46,50–53; 1 Kung 4:1,7,11,15,21,22,25,26,27,29,30,31,32,34; 1 Kung 2:1,12,46 |
 | samaria | שֹׁמְרוֹן | 8111 | Samaria | approved | Stadsnamnet återges 'Samaria' enligt etablerat svenskt bruk. | 1 Kung 13:32; 1 Kung 16:24,29,32; 21:1,18; 22:10,37,51; 16:24,28–29; 18:2; 1 Kung 20:1,10,17,34,43; 1 Kung 22:10,37,38,52; 1 Kung 16:24,28–29,32; 18; 2 Kung |
+| samir | שָׁמִיר | 8069 | Samir | approved | Löptexten följer qere שָׁמִיר; ketiv skriver שמור. Återges Samir enligt svensk translitterering av shin. | 1 Krön 24:24 |
 | samma | שַׁמָּה | 8048 | Samma | approved | Etablerad svensk form. Isais son. | 1 Sam 16:9; 17:13 |
 | sammai | שַׁמַּי / שַׁמָּי | 8060 | Sammai | approved | Namnet återges Sammai i 1 Krön 2:28, 32, 44–45. FSB växlar mellan 'Sammai' och 'Samai'. Skiljs från Samma (שַׁמָּה, 8048). | 1 Krön 2:28,32,44–45 |
 | samuel | שְׁמוּאֵל | 8050 | Samuel | approved | Etablerad svensk form. Profet och domare i Första Samuelsboken. | 1 Sam 1:20; 3:1–21; 7:15–17 |

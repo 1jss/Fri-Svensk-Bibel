@@ -717,6 +717,19 @@
   <TEXT>En talent var ett viktmått på omkring 30–34 kg. 100 000 talenter guld motsvarar ungefär 3 000–3 400 ton guld och 1 000 000 talenter silver ungefär 30 000–34 000 ton silver.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>
  </NOTE>
+ <NOTE id="n13-024-023-01" book="13" chapter="24" verse="23" type="comment" status="proposed" anchor="Jeriahs söner">
+  <TEXT>Hebreiskan har ordagrant 'och Jeriahs söner'. Amarja kallas den andre, Jahasiel den tredje och Jekameam den fjärde. I parallellstället 23:19 står Jeria som den förste.</TEXT>
+  <SOURCE>UXLC; jfr 1 Krön 23:19</SOURCE>
+ </NOTE>
+ <NOTE id="n13-024-024-01" book="13" chapter="24" verse="24" type="variant" status="proposed" anchor="Samir">
+  <TEXT>Ketiv skriver שמור och qere läser שָׁמִיר. Löptexten följer qere, som återges Samir.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>שָׁמִיר (qere); שמור (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n13-024-026-01" book="13" chapter="24" verse="26" type="comment" status="proposed" anchor="Meraris son Jaasia">
+  <TEXT>Hebreiskan בְנוֹ betyder 'hans son' och har ibland tagits som egennamnet Beno. Här återges ordet som 'son', och Jaasia räknas som Meraris son.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n13-025-001-01" book="13" chapter="25" verse="1" type="comment" status="proposed" anchor="profeterade">
   <TEXT>Den lästa texten (qere) har 'de som profeterade', medan den skrivna texten (ketiv) har 'profeterna'.</TEXT>
   <SOURCE>UXLC</SOURCE>
