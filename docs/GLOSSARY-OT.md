@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 580.
+Antal poster: 583.
 
 ## Termer
 
@@ -169,6 +169,7 @@ Antal poster: 580.
 | asa | אָסָא | 609 | Asa | approved | Etablerad svensk form; kung i Juda, Josafats far. | 1 Kung 15:8–33; 2 Krön 14–16; 1 Kung 22:41,43,47; 1 Kung 15–16 |
 | asaf | אָסָף | 623 | Asaf | approved | Namnform enligt hebreiskan; Joas far. Skiljs från sångaren Asaf. | 2 Kung 18:18,37 |
 | asarja | עֲזַרְיָהוּ | 5838 | Asarja | approved | Etablerad svensk form, i linje med FSB. | 1 Kung 4:2,5 |
+| asas | עָזָז | 5811 | Asas | approved | Namnform enligt hebreiskan עָזָז; skiljs från kungen Asa (אָסָא). FSB hade 'Asa' i 1 Krön 5:8. | 1 Krön 5:8 |
 | asdod | אַשְׁדּוֹד | 795 | Asdod | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:1–7; 6:17 |
 | aseka | עֲזֵקָה | 5825 | Aseka | approved | Ortnamn enligt hebreiskan; etablerad svensk form 'Aseka' (eng. Azekah). | 1 Sam 17:1 |
 | aser | אָשֵׁר | 836 | Aser | approved | Etablerad svensk form för stammen och området. | 1 Kung 4:16 |
@@ -469,6 +470,7 @@ Antal poster: 580.
 | penuel | פְּנוּאֵל | 6439 | Penuel | approved | Etablerad svensk form för platsen öster om Jordan. | 1 Kung 12:25 |
 | peres | פֶּרֶץ | 6557 | Peres | approved | OT-form enligt hebreiskan; samma svenska form som i NT. | Rut 4:12, 18 |
 | pinehas | פִּינְחָס | 6372 | Pinehas | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17,19 |
+| pul | פּוּל | 6322 | Pul | approved | Etablerad svensk form för Assyriens kung; identifieras med Tiglat-Pileser. | 2 Kung 15:19; 1 Krön 5:26 |
 | rab-sake | רַב־שָׁקֵה | 7262 | Rab-Sake | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17,19,26,27,28,37; 19:2,4,8 |
 | rab-saris | רַב־סָרִיס | 7249 | Rab-Saris | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17 |
 | rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
@@ -563,6 +565,7 @@ Antal poster: 580.
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
 | tibni | תִּבְנִי | 8402 | Tibni | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:21–22 |
 | tifsah | תִּפְסַח | 8607 | Tifsah | approved | Transliteration av תִּפְסַח; FSB har 'Tifsa'. | 1 Kung 4:24 |
+| tiglat-pileser | תִּלְּגַת פִּלְנֶסֶר | 8407 | Tiglat-Pileser | approved | Etablerad svensk form för Assyriens kung, i linje med 2 Kung 15:29; 16:7,10. Normaliserar FSB:s växlande former 'Tiglat-Pilneser' och 'Tillegat-Pilneser'. | 2 Kung 15:29; 16:7,10; 1 Krön 5:6,26 |
 | tirsa | תִּרְצָה | 8656 | Tirsa | approved | Ortnamn; återges Tirsa enligt etablerad svensk form. | 1 Kung 14:17; 15:21,33; 16:6; 1 Kung 15:21,33; 16:6,8–10,15,17,23 |
 | tisbiten | תִּשְׁבִּי | 8664 | tisbiten | approved | Beteckningen för Elia återges 'tisbiten' med gemen, enligt FSB. | 1 Kung 17:1; 21:28; 2 Kung 1:3 |
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
