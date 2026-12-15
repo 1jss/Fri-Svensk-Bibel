@@ -1484,6 +1484,14 @@
       "notes_sha256": "eed52db0201becf98581370ab9db0fe99b40e5023016d4502e33a119213b0139",
       "status": "self_checked"
     },
+    "19:3": {
+      "date": "2026-12-15",
+      "fsb_sha256": "e6a65c2acb74f2885c51356927b6f120c2eeb63350bff19686b4f3f866f46d86",
+      "hebrew_sha256": "d4de21ddf6c3c4a5015513cc29a5ba8d5fe387aa480c6946ae3d4356b17facb9",
+      "note": "Översättning mot UXLC pågår",
+      "notes_sha256": "bbbe56e723bba2f5db68b7c8b83a18554643c948ab5c4194f3a9d07032a63482",
+      "status": "self_checked"
+    },
     "19:91": {
       "date": "2026-12-15",
       "fsb_sha256": "ef208621c062073a9c2a3ced79a888152178a6cbdeb700eed72dc5724049a636",
