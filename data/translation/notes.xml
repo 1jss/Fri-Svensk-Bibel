@@ -611,6 +611,11 @@
   <TEXT>Namnet Jaebes (יַעְבֵּץ) förknippas med det hebreiska ordet עֹצֶב, 'smärta', i denna vers och med עָצְבִּי, 'min smärta', i 4:10.</TEXT>
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
  </NOTE>
+ <NOTE id="n13-006-026-01" book="13" chapter="6" verse="26" type="variant" status="proposed" anchor="söner">
+  <TEXT>Ketiv läser 'hans son'; qere läser 'söner till'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>בְּנֵי (qere); בנו (ketiv)</READING>
+ </NOTE>
  <NOTE id="n13-007-015-01" book="13" chapter="7" verse="15" type="comment" status="proposed" anchor="Den andre">
   <TEXT>Grundtexten säger ordagrant ’den andres namn var Selofhad’ och anger inte vem ’den andre’ syftar på.</TEXT>
   <SOURCE>UXLC</SOURCE>

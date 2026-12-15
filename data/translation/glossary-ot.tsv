@@ -582,7 +582,7 @@ amnon	name	אַמְנֹן	550	Amnon	approved	Namnform enligt FSB och hebreiskan;
 anani	name	עֲנָנִי	6054	Anani	approved	Namnform enligt hebreiskan; Eljoenais son.	1 Krön 3:24
 ariel	term	אֲרִיאֵל	739	Ariel	approved	Ordet kan betyda 'Guds lejon' och kan i 1 Krön 11:22 och 2 Sam 23:20 vara ett namn eller en beteckning på Moabs kämpar. Pluralformen återges 'Arielerna' i texten och förklaras i not.	1 Krön 11:22; 2 Sam 23:20
 arnan	name	אַרְנָן	770	Arnan	approved	Namnform enligt hebreiskan; i Hananjas släktled.	1 Krön 3:21
-asaja	name	עֲשָׂיָה	6222	Asaja	proposed	Namnform enligt hebreiskan; meraritisk ledare i 1 Krön 15.	1 Krön 15:6,11
+asaja	name	עֲשָׂיָה	6222	Asaja	approved	Namnform enligt hebreiskan och FSB:s bruk på andra ställen (t.ex. 2 Kung 22:12); meraritisk ledare i 1 Krön 15. FSB hade tidigare Asa i 1 Krön 6:30.	1 Krön 6:30; 15:6,11; 2 Kung 22:12
 asas	name	עָזָז	5811	Asas	approved	Namnform enligt hebreiskan עָזָז; skiljs från kungen Asa (אָסָא). FSB hade 'Asa' i 1 Krön 5:8.	1 Krön 5:8
 asasja	name	עֲזַזְיָהוּ	5812	Asasja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:21
 asiel	name	עֲזִיאֵל	5815	Asiel	proposed	Namnform enligt hebreiskan; levit och psaltspelare i 1 Krön 15:20. Skiljs från Jaasiel (יַעֲזִיאֵל) i 15:18.	1 Krön 15:20
@@ -613,7 +613,7 @@ eljasib	name	אֶלְיָשִׁיב	475	Eljasib	approved	Etablerad svensk form; 
 eljoenai	name	אֶלְיוֹעֵינַי	454	Eljoenai	approved	Etablerad svensk form; Nearjas son.	1 Krön 3:23,24; 4:36; Esra 8:4
 elpelet	name	אֶלְפָּלֶט	467	Elpelet	proposed	Namnform enligt hebreiskan. Skiljs från Elifelet (אֱלִיפָלֶט), som också förekommer i kapitlet.	1 Krön 14:5
 emunah	term	אֱמוּנָה	530	trohet / trofast / trogen	approved	אֱמוּנָה återges med former av 'trohet' eller 'trogen/trofast' i 1 Krön 9:22,26,31 i stället för FSB:s 'heder och tro'.	1 Krön 9:22,26,31
-gersom	name	גֵּרְשׁוֹם	1648	Gersom	proposed	Namnform enligt hebreiskan; Levis son.	1 Krön 6:1; 15:7
+gersom	name	גֵּרְשׁוֹם	1647	Gersom	approved	Namnform enligt hebreiskan; Levis son. Skiljs från Gerson (גֵּרְשׁוֹן), som har annan slutkonsonant.	1 Krön 6:1,16,17,20,43,62,71; 15:7
 gesur	name	גְּשׁוּר	1650	Gesur	approved	Områdesnamnet återges Gesur; skiljs från folket gesuréer.	2 Sam 3:3; 13:37; 1 Krön 3:2
 hananja	name	חֲנַנְיָה	2608	Hananja	approved	Etablerad svensk form; återkommande namn i Krönikeboken.	1 Krön 3:19,21; 8:24
 hasadja	name	חֲסַדְיָה	2619	Hasadja	approved	Namnform enligt hebreiskan; Serubbabels son.	1 Krön 3:20
@@ -698,3 +698,10 @@ tiglat-pileser	name	תִּלְּגַת פִּלְנֶסֶר	8407	Tiglat-Pileser	
 unni	name	עֻנִּי	6042	Unni	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
 uriel	name	אוּרִיאֵל	222	Uriel	proposed	Namnform enligt hebreiskan; kehatitisk ledare i 1 Krön 15.	1 Krön 15:5,11
 ussiel	name	עֻזִּיאֵל	5816	Ussiel	proposed	Namnform enligt hebreiskan; levit och ledare i 1 Krön 15.	1 Krön 15:10
+gerson	name	גֵּרְשׁוֹן	1648	Gerson	approved	Namnform enligt hebreiskan och etablerat svenskt bruk i GT (jfr 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17). Skiljs från Gersom (גֵּרְשׁוֹם).	1 Krön 6:1; 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17
+gad	name	גָּד	1410	Gad	approved	Stamfader och stam; återges Gad enligt hebreiskan och etablerat svenskt bruk.	1 Krön 6:63,80
+hilez	name	חִילֵז	2432	Hilez	approved	Ortnamn enligt hebreiskan. FSB hade tidigare felaktigt Hälsingland.	1 Krön 6:58
+haggia	name	חַגִּיָּה	2293	Haggia	approved	Namnform enligt hebreiskan. FSB hade tidigare Hagge.	1 Krön 6:30
+suf	name	צוּף / צוֹפַי	6689	Suf / Sofai	approved	Namnet återges Suf i 1 Krön 6:35 enligt qere och 1 Sam 1:1, och Sofai i 1 Krön 6:26. Ketiv i 6:35 läser ציף.	1 Krön 6:26,35; 1 Sam 1:1
+migrash	term	מִגְרָשׁ / מִגְרָשֶׁיהָ	4054	utmarker	approved	מִגְרָשׁ återges utmarker konsekvent, i linje med FSB i Josua 21. FSB växlade i 1 Krön 6 mellan utmarker, omgivningar, områden och kringliggande områden.	1 Krön 6:55–81; Jos 21
+miklat	term	מִקְלָט / עָרֵי הַמִּקְלָט	4733	fristad / fristäder	approved	עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder.	1 Krön 6:57,67
