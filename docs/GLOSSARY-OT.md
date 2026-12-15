@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 813.
 
 ## Termer
 
@@ -28,12 +28,13 @@ Antal poster: 803.
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bekaim | בְּכָאִים | 1057 | balsamträd | proposed | Den osäkra växtarten בְּכָאִים återges 'balsamträd' i linje med 2 Sam 5:23–24. Ordet kan möjligen avse mullbärsträd. | 2 Sam 5:23–24; 1 Krön 14:14–15 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
+| bet-yhwh | בֵּית יְהוָה | 1004,3068 | Herrens hus | approved | Bevara den konkreta husbilden. I Ps 23:6 ”Herrens hus”. Byt bara till ”templet” där sammanhanget uttryckligen avser byggnaden och bilden inte bärs av ”hus”. | Ps 23:6; 27:4; 36:9; 65:5 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
 | chatsotserah | חֲצֹצְרוֹת | 2689 | trumpeter | proposed | Blåsinstrument av metall; återges trumpeter. | 1 Krön 13:8; 15:24,28; 16:6 |
 | cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
-| chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26 |
+| chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6 |
 | chokmah | חָכְמָה | 2451 | vishet | proposed | חָכְמָה återges ’vishet’ och är vishetslitteraturens huvudterm. Skiljs från בִּינָה ’insikt’, תְּבוּנָה ’förstånd’ och דַּעַת ’kunskap’. | Ordspr 1:2,7,20; 2:2,6,10; 3:13,19; 4:5,7; 8:1,11; 9:1,10; 10:31; 14:33 |
 | daat | דַּעַת | 1847 | kunskap | proposed | דַּעַת återges ’kunskap’ och skiljs från חָכְמָה ’vishet’, בִּינָה ’insikt’ och תְּבוּנָה ’förstånd’. | Ordspr 1:4,7,22,29; 2:5,6,10; 3:20; 5:2; 8:9,10,12; 10:14; 12:1 |
 | dorrvaktare | שֹׁעֲרִים | 7778 | dörrvaktare | approved | Tempelvakt vid portarna; återges dörrvaktare. | Nehemja 7:1,3,45,73; 10:28,39; 12:25,45,47; 13:5 |
@@ -65,19 +66,23 @@ Antal poster: 803.
 | mezimmah | מְזִמָּה | 4209 | omdöme | proposed | מְזִמָּה återges ’omdöme’ i positiva sammanhang om eftertänksamhet och gott omdöme. Negativa betydelser av samma rot återges med ’ränker’ eller ’planer’. | Ordspr 1:4; 2:11; 3:21; 5:2; 8:12; 11:22 |
 | migrash | מִגְרָשׁ / מִגְרָשֶׁיהָ | 4054 | utmarker | approved | מִגְרָשׁ återges utmarker konsekvent, i linje med FSB i Josua 21. FSB växlade i 1 Krön 6 mellan utmarker, omgivningar, områden och kringliggande områden. | 1 Krön 6:55–81; Jos 21 |
 | miklat | מִקְלָט / עָרֵי הַמִּקְלָט | 4733 | fristad / fristäder | approved | עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder. | 1 Krön 6:57,67 |
+| mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5 |
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. | 1 Krön 28:7; jfr mesharim |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
+| mizmor | מִזְמוֹר | 4210 | psalm | approved | Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 23:1; 3:1; 4:1; 48:1 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
 | musar | מוּסָר | 4148 | fostran | proposed | מוּסָר återges ’fostran’ i Ordspråksboken, i betydelsen fostran och tillrättavisning. Skiljs från תּוֹכַחַת ’tillrättavisning’. | Ordspr 1:2,3,7,8; 3:11; 5:12,23; 8:10,33; 10:17; 13:1; 15:5,10,32,33 |
 | nagid | נָגִיד | 5057 | furste | approved | נָגִיד återges 'furste' om den av Herren smorde ledaren över Israel. | 1 Sam 9:16; 10:1; 13:14 |
 | nebel | נֵבֶל / נְבָלִים | 5035 | psaltare | approved | Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB. | 1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6 |
+| nefesh | נֶפֶשׁ / נַפְשִׁי | 5315 | själ / liv | approved | Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ. | Ps 23:3; 6:4–5; 16:10; 30:4; 35:9 |
 | neshekh-tarbit | נֶשֶׁךְ / תַּרְבִּית | 5392,8636 | ocker och ränta | proposed | נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning. | Ordspr 28:8 |
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | olah | עֹלָה | 5930 | brännoffer | approved | עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'. | 1 Mos 22:2; 3 Mos 1:3; 1 Krön 22:1 |
+| orekh-yamim | לְאֹרֶךְ יָמִים | 753,3117 | för alltid / lång tid | approved | Fast hebreisk idiom, ordagrant ”för dagars längd”. Återges idiomatiskt ”för alltid” i Ps 23:6 och ”långt liv” eller ”under lång tid” där sammanhanget talar om livslängd. | Ps 23:6; 91:16; Ordspr 3:2,16 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
 | otsar | אוֹצָר / אֹצָרוֹת | 214 | skattkammare | proposed | אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'. | 1 Krön 26:20,22,24,26 |
 | ov | אוֹב | 178 | ande | approved | אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'. | 1 Krön 10:13; 1 Sam 28:8; jfr spakvinna |
@@ -95,6 +100,7 @@ Antal poster: 803.
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
 | reem | רְאֵם |  | vildoxe | approved | Behålls som ”vildoxe”. Ordet betecknar sannolikt uroxen (aurochs) och har ibland återgetts med ”enhörning”. | Job 39:12 |
 | refaim | רְפָאִים |  | skuggor | approved | I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang. | Job 26:5 |
+| roeh | רֹעֶה / רֹעִי | 7462 | herde | approved | Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”. | Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3 |
 | sacktyg | שַׂק | 8242 | säcktyg | approved | שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'. | Jona 3:5–8 |
 | sakhir | שָׂכִיר |  | daglönare | approved | Använd modern formen daglönare för שָׂכִיר. Ersätt äldre dagakarl/dagskarl där samma term avses. | Job 7:1; 14:6; Jes 16:14; 21:16 |
 | sar-hameot | שָׂרֵי הַמֵּאוֹת | 8269,3967 | befälhavare över hundra | proposed | Uttrycket återges 'befälhavare över hundra' i stället för FSB:s 'underhövitsmän' och 'underlöjtnanter'. | 2 Kung 11:4,10,14,15,19; 2 Krön 23:1,9,14,20 |
@@ -109,7 +115,9 @@ Antal poster: 803.
 | shalish | שָׁלִישׁ | 7991 | adjutant | proposed | שָׁלִישׁ betecknar en kunglig officer eller adjutant, nära knuten till kungen (jfr 2 Kung 7:2). Återges 'adjutant' i stället för FSB:s 'kämpe'. | 2 Kung 7:2,17,19; 9:25; 15:25 |
 | shalishim-tre | הַשָּׁלִישִׁים |  | de tre | approved | I 1 Krön 11:11 läser qere הַשָּׁלִישִׁים, 'de tre', medan ketiv har הַשְּׁלוֹשִׁים, 'de trettio'. Löptexten följer qere och återger uttrycket 'de tre' (jfr 2 Sam 23:8). | 1 Krön 11:11; 2 Sam 23:8 |
 | shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | approved | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
+| shem | שֵׁם / שְׁמוֹ | 8034 | namn | approved | Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”. | Ps 23:3; 106:8; 5 Mos 16:2 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
+| shevet | שֵׁבֶט | 7626 | käpp (herdestav) | approved | I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam” och kräver kontextstyrd hantering. | Ps 23:4; 3 Mos 27:32; Ps 45:7 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
 | skadebrod | לֶחֶם הַפָּנִים / לֶחֶם הַמַּעֲרֶכֶת | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33; 1 Krön 23:29 |
@@ -125,7 +133,9 @@ Antal poster: 803.
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
-| tsalmavet | צַלְמָוֶת |  | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17 |
+| tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
+| tsalmavet | צַלְמָוֶת | 6757 | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4 |
+| tsedeq | צֶדֶק | 6664 | rättfärdighet / rätt | approved | I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. | Ps 23:3; 5:9; 9:9; 11:7 |
 | tsemach | צֶמַח | 6780 | Skottet | approved | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt. | Sakarja 3:8; 6:12 |
 | urim | אוּרִים | 224 | urim | approved | Urim behålls som term i uttrycket 'urim och tummim'. | 1 Sam 28:6 |
 | urim-tummim | אוּרִים וְתֻמִּים | 224,8550 | urim och tummim | approved | Heligt förfarande för att utröna Guds vilja; behålls som urim och tummim. | Nehemja 7:65 |
@@ -281,7 +291,7 @@ Antal poster: 803.
 | daniel | דָּנִיֵּאל | 1840 | Daniel | approved | Etablerad svensk form; Davids son i Hebron. | 1 Krön 3:1 |
 | darda | דַּרְדַּע | 1862 | Darda | approved | FSB-formen 'Darda' behålls. | 1 Kung 4:31 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
-| david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
+| david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22; Ps 23:1 |
 | delaja | דְּלָיָה | 1806 | Delaja | approved | Etablerad svensk form; Eljoenais son. | 1 Krön 3:24; 24:18; Neh 6:10 |
 | doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
 | eben-haeser | אֶבֶן הָעֵזֶר | 72 | Eben-Haeser | approved | Etablerad svensk form med bindestreck. | 1 Sam 4:1; 5:1; 7:12 |

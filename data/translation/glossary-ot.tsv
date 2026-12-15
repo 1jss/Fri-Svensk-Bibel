@@ -19,7 +19,7 @@ naheson	name	נַחְשׁוֹן	5177	Naheson	approved	OT-form enligt hebreiskan.
 salmon	name	שַׂלְמָה / שַׂלְמוֹן		Salmon	approved	Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5).	Rut 4:20–21
 obed	name	עוֹבֵד	5744	Obed	approved	Namn enligt hebreiskan; son till Boas och Rut, far till Isai. I 1 Krön 2:38 normaliseras FSB:s 'Obad' till Obed.	Rut 4:17, 21–22; 1 Krön 2:12,37–38
 isai	name	יִשַׁי	3448	Isai	approved	Namn enligt hebreiskan; far till David.	Rut 4:17, 22
-david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22
+david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 23:1
 tamar	name	תָּמָר	8559	Tamar	approved	Namn enligt hebreiskan; Juda sonhustru och mor till Peres.	Rut 4:12
 rakel	name	רָחֵל	7354	Rakel	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
 lea	name	לֵאָה	3812	Lea	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
@@ -30,7 +30,7 @@ jafo	name	יָפוֹ	3305	Jafo	approved	Hamnstad enligt hebreiskan; svensk form 
 sacktyg	term	שַׂק	8242	säcktyg	approved	שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'.	Jona 3:5–8
 kikajon	term	קִיקָיוֹן	7021	ricinbuske	approved	קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls.	Jona 4:6–10
 sheol	term	שְׁאוֹל	7585	dödsriket	approved	שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet.	Jona 2:3
-chesed	term	חֶסֶד	2617	nåd	approved	חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla.	Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26
+chesed	term	חֶסֶד	2617	nåd	approved	חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla.	Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6
 chasah	term	חוּס	2347	förbarma sig över / förbarma	approved	Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman.	Jona 4:10–11
 hebre	name	עִבְרִי	5680	hebré	approved	Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'.	Jona 1:9
 sebaot	divine-title	צְבָאוֹת	6635	Sebaot	approved	יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB.	Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5
@@ -146,7 +146,7 @@ sua	name	שׁוּחַ / הַשּׁוּחִי		Sua	approved	Ort/personnamnet Shua
 sofar	name	צֹפַר		Sofar	approved	Behåll etablerad svensk form Sofar.	Job 2:11; 11:1; 20:1; 42:9
 naama	name	נַעֲמָתִי		Naama	approved	Sofar kallas naamatit, det vill säga från Naama. Behåll Naama som ortnamn.	Job 2:11; 11:1; 20:1; 42:9
 sakhir	term	שָׂכִיר		daglönare	approved	Använd modern formen daglönare för שָׂכִיר. Ersätt äldre dagakarl/dagskarl där samma term avses.	Job 7:1; 14:6; Jes 16:14; 21:16
-tsalmavet	term	צַלְמָוֶת		dödsskugga	approved	צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT.	Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17
+tsalmavet	term	צַלְמָוֶת	6757	dödsskugga	approved	צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT.	Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4
 rahab-ot	name	רָהַב		Rahab	approved	Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab.	Job 9:13; 26:12
 refaim	term	רְפָאִים		skuggor	approved	I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang.	Job 26:5
 ofir	name	אוֹפִיר		Ofir	approved	Platsnamnet återges Ofir konsekvent på svenska.	Job 28:16
@@ -802,3 +802,13 @@ hasabja	name	חֲשַׁבְיָהוּ	2811	Hasabja	proposed	Namnform enligt FSB;
 josabad	name	יוֹזָבָד	3107	Josabad	proposed	Namnform enligt FSB; levit, bland annat i 2 Krön 35:9.	1 Krön 12:20; 26:4; 2 Krön 17:18; 31:13; 35:9; Esra 8:33; 10:22,23; Neh 8:7; 11:16
 karkemis	name	כַּרְכְּמִישׁ	3751	Karkemis	proposed	Ortnamn enligt FSB; stad vid Frat.	Jes 10:9; Jer 46:2; 2 Krön 35:20
 frat	name	פְּרָת	6578	Frat	proposed	Flodnamn enligt FSB; återges Frat konsekvent i GT.	1 Mos 2:14; Jos 1:4; 2 Kung 23:29; 2 Krön 35:20; Jer 46:2
+mizmor	term	מִזְמוֹר	4210	psalm	approved	Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15.	Ps 23:1; 3:1; 4:1; 48:1
+roeh	term	רֹעֶה / רֹעִי	7462	herde	approved	Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”.	Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3
+nefesh	term	נֶפֶשׁ / נַפְשִׁי	5315	själ / liv	approved	Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ.	Ps 23:3; 6:4–5; 16:10; 30:4; 35:9
+shevet	term	שֵׁבֶט	7626	käpp (herdestav)	approved	I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam” och kräver kontextstyrd hantering.	Ps 23:4; 3 Mos 27:32; Ps 45:7
+mishanet	term	מִשְׁעֶנֶת	4938	stav	approved	Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande.	Ps 23:4; 2 Sam 3:29; 2 Kung 18:21
+tsedeq	term	צֶדֶק	6664	rättfärdighet / rätt	approved	I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form.	Ps 23:3; 5:9; 9:9; 11:7
+shem	term	שֵׁם / שְׁמוֹ	8034	namn	approved	Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”.	Ps 23:3; 106:8; 5 Mos 16:2
+tov-godhet	term	טוֹב	2896	gott / godhet	approved	Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”.	Ps 23:6; 34:9; 119:68
+bet-yhwh	term	בֵּית יְהוָה	1004,3068	Herrens hus	approved	Bevara den konkreta husbilden. I Ps 23:6 ”Herrens hus”. Byt bara till ”templet” där sammanhanget uttryckligen avser byggnaden och bilden inte bärs av ”hus”.	Ps 23:6; 27:4; 36:9; 65:5
+orekh-yamim	term	לְאֹרֶךְ יָמִים	753,3117	för alltid / lång tid	approved	Fast hebreisk idiom, ordagrant ”för dagars längd”. Återges idiomatiskt ”för alltid” i Ps 23:6 och ”långt liv” eller ”under lång tid” där sammanhanget talar om livslängd.	Ps 23:6; 91:16; Ordspr 3:2,16
