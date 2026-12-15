@@ -19,7 +19,7 @@ naheson	name	נַחְשׁוֹן	5177	Naheson	approved	OT-form enligt hebreiskan.
 salmon	name	שַׂלְמָה / שַׂלְמוֹן		Salmon	approved	Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5).	Rut 4:20–21
 obed	name	עוֹבֵד	5744	Obed	approved	Namn enligt hebreiskan; son till Boas och Rut, far till Isai. I 1 Krön 2:38 normaliseras FSB:s 'Obad' till Obed.	Rut 4:17, 21–22; 1 Krön 2:12,37–38
 isai	name	יִשַׁי	3448	Isai	approved	Namn enligt hebreiskan; far till David.	Rut 4:17, 22
-david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 23:1
+david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 20:1; Ps 23:1
 tamar	name	תָּמָר	8559	Tamar	approved	Namn enligt hebreiskan; Juda sonhustru och mor till Peres.	Rut 4:12
 rakel	name	רָחֵל	7354	Rakel	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
 lea	name	לֵאָה	3812	Lea	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
@@ -257,7 +257,7 @@ engedi	name	עֵין גֶּדִי	5872	En-Gedi	approved	Ortnamn; återges 'En-Ge
 gai	name	גַּיְא	1516	Gai	approved	Ortnamn i 1 Sam 17:52. Hebreiskan גַּיְא kan också betyda 'dal'; här återges det som ortnamnet Gai.	1 Sam 17:52
 hasor	name	חָצוֹר	2674	Hasor	approved	Etablerad svensk form.	1 Sam 12:9; Jos 11; Dom 4
 havila	name	חֲוִילָה	2341	Havila	approved	Platsnamn som återges 'Havila' enligt etablerat bruk i FSB.	1 Sam 15:7; Gen 2:11; 10:7,29; 25:18
-jakob	name	יַעֲקֹב	3290	Jakob	approved	Etablerad svensk form.	1 Sam 12:8
+jakob	name	יַעֲקֹב	3290	Jakob	approved	Etablerad svensk form.	1 Sam 12:8; Ps 20:2
 jefta	name	יִפְתָּח	3316	Jefta	approved	Etablerad svensk form.	1 Sam 12:11; Dom 11–12
 jerubbaal	name	יְרֻבַּעַל	3378	Jerubbaal	approved	Namnet återges 'Jerubbaal'; samma person som Gideon.	1 Sam 12:11; Dom 6–9
 jisvi	name	יִשְׁוִי	3440	Jisvi	approved	Sauls son återges 'Jisvi' enligt etablerad svensk form.	1 Sam 14:49
@@ -666,7 +666,7 @@ kun	name	כּוּן	3560	Kun	approved	Ortnamn hos Hadadeser; återges Kun enligt
 kusaja	name	קוּשָׁיָהוּ	6984	Kusaja	proposed	Namnform enligt hebreiskan; Etans far.	1 Krön 15:17
 maaseja	name	מַעֲשֵׂיָהוּ	4641	Maaseja	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
 malkiram	name	מַלְכִּירָם	4443	Malkiram	approved	Namnform enligt FSB och hebreiskan; Jekonjas son.	1 Krön 3:18
-mashiach	term	מָשִׁיחַ	4899	smord	proposed	מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'.	1 Krön 16:22; Ps 105:15
+mashiach	term	מָשִׁיחַ	4899	smord	proposed	מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15) och i suffixformen מְשִׁיחוֹ, 'sin smorde' (Ps 20:7). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'.	1 Krön 16:22; Ps 20:7; Ps 105:15
 mattitja	name	מַתִּתְיָהוּ	4993	Mattitja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
 merari	name	מְרָרִי	4847	Merari	approved	Levis son; återges Merari enligt FSB. Släkten kallas merariter.	1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:6,17; 23:6,21
 meselemja	name	מְשֶׁלֶמְיָהוּ	4920	Meselemja	proposed	Namnet återges Meselemja enligt hebreiskan och skiljs från Selemja (שֶׁלֶמְיָהוּ) i 26:14.	1 Krön 9:21; 26:1,2,9
@@ -687,7 +687,7 @@ netanel	name	נְתַנְאֵל	5417	Netanel	proposed	Namnform enligt hebreiskan
 noga	name	נֹגַהּ	5052	Noga	approved	Namnform enligt hebreiskan; Davids son. Rättar FSB:s felöversatta 'Noggrant' i 1 Krön 3:7 och 14:6.	1 Krön 3:7; 14:6
 obed-edom	name	עֹבֵד־אֱדֹם / עֹבֵד אֱדֹם	5654	Obed-Edom	approved	Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'. Gittiten förvarade arken och tjänstgjorde som levit.	2 Sam 6:10–12; 1 Krön 13:13–14; 15:18,21,24–25
 ohel	name	אֹהֶל	169	Ohel	approved	Namnform enligt hebreiskan; Serubbabels son.	1 Krön 3:20
-olah	term	עֹלָה	5930	brännoffer	approved	עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'.	1 Mos 22:2; 3 Mos 1:3; 1 Krön 22:1
+olah	term	עֹלָה	5930	brännoffer	approved	עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'.	1 Mos 22:2; 3 Mos 1:3; Ps 20:4; 1 Krön 22:1
 ornan	name	אָרְנָן	771	Ornan	proposed	Namnet återges Ornan enligt hebreiskan i 1 Kr 21, till skillnad från Arauna (אֲרַוְנָה) i 2 Sam 24. Formerna harmoniseras inte.	1 Kr 21:15,18,20–25,28
 otsar	term	אוֹצָר / אֹצָרוֹת	214	skattkammare	proposed	אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'.	1 Krön 26:20,22,24,26
 ov	term	אוֹב	178	ande	approved	אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'.	1 Krön 10:13; 1 Sam 28:8; jfr spakvinna
@@ -805,7 +805,7 @@ frat	name	פְּרָת	6578	Frat	proposed	Flodnamn enligt FSB; återges Frat kon
 bet-yhwh	term	בֵּית יְהוָה	1004,3068	Herrens hus	approved	Bevara den konkreta husbilden. I Ps 23:6 ”Herrens hus”. Byt bara till ”templet” där sammanhanget uttryckligen avser byggnaden och bilden inte bärs av ”hus”.	Ps 23:6; 27:4; 36:9; 65:5
 chasah-tillflykt	term	חָסָה	2620	ta sin tillflykt / söka skydd	approved	Verbet חָסָה återges ta sin tillflykt eller söka skydd. Viktigt: befintliga chasah gäller חוּס (H2347, Jona), så denna post har eget id.	Ps 2:12; 5:12; 7:2; 11:1; 16:1; 17:7; 18:3,31; 25:20; 31:2; 57:2; 91:4
 dever	term	דֶּבֶר	1698	pest	approved	Pest i både Ps 91:3 och 91:6; הַוּוֹת i v. 3 ger nyansen förödande pest.	Ps 78:50; 91:3,6; jfr 2 Sam 24:13–15
-elohim	divine-title	אֱלֹהִים	430	Gud	approved	אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7.	Ps 91:2; guide § 7
+elohim	divine-title	אֱלֹהִים	430	Gud	approved	אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7.	Ps 20:2,6,8; Ps 91:2; guide §7
 emet	term	אֱמֶת	571	pålitlighet / trohet	approved	I Ps 91:4 återges אֱמֶת pålitlighet, vilket är modernt och klart; i andra kontexter kan trohet eller sanning krävas.	Ps 25:5; 31:6; 40:11; 57:4; 91:4
 evra	term	אֶבְרָה	84	fjäder / vingfjäder	approved	Fjädrar i Ps 91:4; står parallellt med כָּנָף vingar. Undvik att återge båda med vingar.	Ps 91:4; jfr 55:7; 68:14
 kanaf	term	כָּנָף	3671	vinge	approved	Vingar; bilden under hans vingar bevaras.	Ps 17:8; 36:8; 57:2; 61:5; 63:8; 91:4
@@ -824,7 +824,7 @@ qetev	term	קֶטֶב	6986	förödelse	approved	Sällsynt ord (Ps 91:6; 5 Mos 32
 roeh	term	רֹעֶה / רֹעִי	7462	herde	approved	Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”.	Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3
 seter	term	סֵתֶר	5643	skydd / fördolt rum	approved	I Ps 91:1 återges בְּסֵתֶר עֶלְיוֹן i den Högstes skydd. Grundbetydelsen är fördold plats eller hemlighet; om skydd används kan en kort kommentarsnot förklara bilden.	Ps 18:12; 27:5; 31:21; 81:8; 91:1
 shachal	term	שַׁחַל	7826	lejon	approved	Poetiskt ord för lejon.	Ps 91:13; Job 4:10; 10:16; 28:8; Hos 5:14; 13:7
-shem	term	שֵׁם / שְׁמוֹ	8034	namn	approved	Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”.	Ps 23:3; 106:8; 5 Mos 16:2
+shem	term	שֵׁם / שְׁמוֹ	8034	namn	approved	Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”.	Ps 20:2,6,8; Ps 23:3; 106:8; 5 Mos 16:2
 shevet	term	שֵׁבֶט	7626	käpp (herdestav)	approved	I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam” och kräver kontextstyrd hantering.	Ps 23:4; 3 Mos 27:32; Ps 45:7
 shillumat	term	שִׁלֻּמַת	8011	vedergällning / lön	approved	Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas.	Ps 91:8
 sochereh	term	סֹחֵרָה	5507	värn	approved	Hapax i Ps 91:4; betydelsen är något osäker (traditionellt skärm/buckler). Värn är begripligt och undviker det otydliga skärm.	Ps 91:4
@@ -833,5 +833,8 @@ tsedeq	term	צֶדֶק	6664	rättfärdighet / rätt	approved	I Ps 23:3 מַעְ�
 tsel	term	צֵל	6738	skugga	approved	Konkret skugga, inte abstrakt skydd när hebreiskan har bilden.	Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5
 tsinnah	term	צִנָּה	6793	sköld	approved	Stor sköld; Ps 91:4; 5:13; 35:2; jfr 2 Sam 22:3.	Ps 5:13; 35:2; 91:4; 2 Sam 22:3
 yaqush	term	יָקוּשׁ	3353	fågelfängare / fångare	approved	Fågelfängarens fälla i Ps 91:3; konkret bild som hänger samman med fjädrar och vingar i v. 4.	Ps 91:3; Ordspr 6:5; Jer 5:26
-yeshuah	term	יְשׁוּעָה	3444	räddning	approved	I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord.	Ps 3:3,9; 9:15; 18:47; 91:16
+yeshuah	term	יְשׁוּעָה	3444	räddning	approved	I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord.	Ps 3:3,9; 9:15; 18:47; 20:6; 91:16
 yhwh	divine-title	יהוה	3068	Herren	approved	Tetragrammet återges alltid Herren i enlighet med guide § 5; inte HERREN eller Jehova. Skilj från אֲדֹנָי (Herre/Herren) och אֱלֹהִים (Gud).	Ps 91:2,9; hela GT
+lamnasseach	term	לַמְנַצֵּחַ	5329	För sångledaren	approved	לַמְנַצֵּחַ normaliseras till 'För sångledaren' i psalmernas överskrifter enligt den psalmspecifika guiden.	Ps 20:1; guide §5
+sela	term	סֶלָה	5542	Sela	approved	סֶלָה behålls som etablerad liturgisk markör i löptexten. Skiljs från ortnamnet סֶלַע, 'klippa' (jfr sela-hammahlekot). Lägg inte in tomma verser.	Ps 20:4; guide §5
+mincha	term	מִנְחָה	4503	matoffer	approved	מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'.	Ps 20:4
