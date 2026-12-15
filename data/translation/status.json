@@ -1477,6 +1477,14 @@
       "notes_sha256": "312aede8804b710da2159fa590c00a9f29a5a58e7040cdcaeae608d9bd2cfc78",
       "status": "self_checked"
     },
+    "19:16": {
+      "date": "2026-12-15",
+      "fsb_sha256": "a44777f62b3561d4281b3583f353d19a0976a2d41dbcf6593bfc5beebb9c3a4a",
+      "hebrew_sha256": "0b2bec1da9cd35182c00f29d1a22669bb17352dd401e7abe7048dbcb349ec6c2",
+      "note": "Översatt mot UXLC. Följer ketiv i 16:2 (du har sagt) med kommentarsnot; miktam translittererat; terminologi och noter kontrollerade.",
+      "notes_sha256": "56224b6b954101931397971496bc45812e083a4c34ac116ecb0fd1204f936e6f",
+      "status": "self_checked"
+    },
     "19:23": {
       "date": "2026-12-15",
       "fsb_sha256": "1fe314f27f272069360cccf69d4a0f0dcb93a303f05633ea69e5aafc0ef4fa12",

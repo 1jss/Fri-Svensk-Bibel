@@ -657,3 +657,6 @@ n19-091-009-01	19	91	9	comment	min tillflykt	Hebreiskans ordföljd är ovanlig: 
 n19-091-013-01	19	91	13	culture	drakar	תַּנִּין är ett mytiskt havsodjur, en drake, som här står parallellt med lejon och huggormar som bild för fara.	UXLC; jfr Job 7:12		approved
 n19-091-006-01	19	91	6	comment	förödelsen	Det sällsynta hebreiska ordet קֶטֶב (även 5 Mos 32:24; Jes 28:2) betyder ungefär ”förödelse” eller ”farsot”.	UXLC		approved
 n19-091-001-01	19	91	1	comment	skydd	סֵתֶר betyder egentligen ”fördold plats” och används här bildligt om Guds beskydd.	UXLC; hebreiskt lexikon		approved
+n19-016-001-01	19	16	1	comment	miktam	מִכְתָּם är en osäker beteckning i psalmöverskrifterna (även Ps 56–60). Den translittereras här som ”miktam” i stället för att översättas.	UXLC		proposed
+n19-016-002-01	19	16	2	comment	Du har sagt	Den hebreiska texten har andra person femininum singularis, ”du har sagt”. Det kan förstås som ett tilltal till den egna själen. Septuaginta har första person, ”jag sa”.	UXLC; Septuaginta		proposed
+n19-016-002-02	19	16	2	comment	Jag har inget gott utom dig	Hebreiskan är kortfattad och svårtolkad, ordagrant ”mitt goda är inte över dig”. Det kan förstås både som ”jag har inget gott utom dig” och som ”mitt goda gagnar inte dig”.	UXLC		proposed
