@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 744.
 
 ## Termer
 
@@ -201,7 +201,7 @@ Antal poster: 742.
 | asa | אָסָא | 609 | Asa | approved | Etablerad svensk form; kung i Juda, Josafats far. | 1 Kung 15:8–33; 2 Krön 14–16; 1 Kung 22:41,43,47; 1 Kung 15–16 |
 | asaf | אָסָף | 623 | Asaf | approved | Namnform enligt hebreiskan; Joas far. Skiljs från sångaren Asaf. | 2 Kung 18:18,37 |
 | asaja | עֲשָׂיָה | 6222 | Asaja | approved | Namnform enligt hebreiskan och FSB:s bruk på andra ställen (t.ex. 2 Kung 22:12); meraritisk ledare i 1 Krön 15. FSB hade tidigare Asa i 1 Krön 6:30. | 1 Krön 6:30; 15:6,11; 2 Kung 22:12 |
-| asarja | עֲזַרְיָהוּ | 5838 | Asarja | approved | Etablerad svensk form, i linje med FSB. | 1 Kung 4:2,5 |
+| asarja | עֲזַרְיָהוּ | 5838 | Asarja | approved | Etablerad svensk form, i linje med FSB. I 2 Krön 22:6 står עֲזַרְיָהוּ om samme kung som i 2 Kung 8:29 kallas Ahasja. Texten följer UXLC och återger Asarja. | 1 Kung 4:2,5; 2 Krön 22:6 |
 | asas | עָזָז | 5811 | Asas | approved | Namnform enligt hebreiskan עָזָז; skiljs från kungen Asa (אָסָא). FSB hade 'Asa' i 1 Krön 5:8. | 1 Krön 5:8 |
 | asasja | עֲזַזְיָהוּ | 5812 | Asasja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:21 |
 | asdod | אַשְׁדּוֹד | 795 | Asdod | approved | Etablerad svensk form. Filistéisk stad. | 1 Sam 5:1–7; 6:17 |
@@ -213,6 +213,7 @@ Antal poster: 742.
 | assir | אַסִּר | 616 | Assir | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:17 |
 | astarte | עַשְׁתֹּרֶת | 6252 | Astarte | approved | Gudinnan återges 'Astarte'; plural 'Astarterna'. | 1 Sam 7:3–4; 12:10; 31:10 |
 | asuba | עֲזוּבָה | 5806 | Asuba | approved | Namnform enligt hebreiskan; Josafats mor. | 1 Kung 22:42 |
+| atalja | עֲתַלְיָהוּ / עֲתַלְיָה | 6271 | Atalja | proposed | Etablerad svensk form; drottning i Juda, Ahasjas mor. Hebreiskan växlar mellan עֲתַלְיָהוּ och עֲתַלְיָה. | 2 Krön 22:2,10–12; 2 Kung 11 |
 | baal | בַּעַל | 1168 | Baal | approved | Guden återges 'Baal'; plural 'Baalerna'. | 1 Sam 7:4; 12:10 |
 | baal-perasim | בַּעַל־פְּרָצִים | 1188 | Baal-Perasim | proposed | Platsnamnet återges Baal-Perasim. Namnet förknippas med verbet פָּרַץ, 'bryta igenom', och פֶּרֶץ, 'genombrott', i 2 Sam 5:20 och 1 Krön 14:11. | 2 Sam 5:20; 1 Krön 14:11 |
 | baala | בַּעֲלָתָה | 1173 | Baala | approved | Ortnamnet återges Baala, en annan benämning på Kirjat-Jearim i Juda. Skiljs från Baalat. | Jos 15:9; 1 Krön 13:6 |
@@ -466,6 +467,7 @@ Antal poster: 742.
 | jonatan | יוֹנָתָן | 3129 | Jonatan | approved | Etablerad svensk form. Sauls son. | 1 Sam 13–14; 18–20; 23; 31 |
 | joram | יְהוֹרָם / יוֹרָם | 3088,3141 | Joram | approved | Etablerad svensk form; Josafats son, kung i Juda. Hebreiskan växlar mellan יְהוֹרָם och יוֹרָם. | 1 Kung 22:51; 1 Krön 3:11 |
 | jordan | יַרְדֵּן | 3383 | Jordan | approved | Flodnamnet återges 'Jordan' enligt etablerat svenskt bruk. | 1 Kung 17:3,5 |
+| josabeat | יְהוֹשַׁבְעַת | 3090 | Josabeat | proposed | Namnform enligt hebreiskan i 2 Krön 22:11. Skiljs från Joseba (יְהוֹשֶׁבַע, Strongs 3089) i 2 Kung 11:2. | 2 Krön 22:11 |
 | josafat | יְהוֹשָׁפָט | 3092 | Josafat | approved | Etablerad svensk form. Kansler under David och Salomo. | 1 Kung 15:24; 22; 2 Krön 17–20; 1 Kung 4:3,17; 1 Kung 22:2,4,5,7,8,10,18,29,30,32,41,42,45,46,49,50,51 |
 | josafat-prast | יְהוֹשָׁפָט | 3146 | Josafat | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15:24. Skiljs från kungen Josafat (Strongs 3092). | 1 Krön 15:24 |
 | joseb-bassebet | יֹשֵׁב בַּשֶּׁבֶת | 3429 | Joseb-Bassebet | approved | Namnet återges enligt UXLC. Parallellstället 1 Krön 11:11 har Jashobeam. | 2 Sam 23:8 |

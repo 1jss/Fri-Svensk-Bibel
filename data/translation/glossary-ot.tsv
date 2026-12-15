@@ -453,7 +453,7 @@ obadja	name	עֹבַדְיָהוּ	5662	Obadja	approved	Etablerad svensk form. F
 kison	name	קִישׁוֹן	7028	Kison	approved	Bäcken Kison behåller den etablerade svenska namnformen Kison.	Dom 4:7,13; 5:21; 1 Kung 18:40
 seah	measure	סְאָה / סָאתַיִם	5429	seah	approved	Ett seah (סְאָה) är ett antikt rymdmått för torra varor, omkring 7 liter. Dualformen סָאתַיִם återges i löptexten som 'två seah-mått'.	1 Sam 25:18; 1 Kung 18:32
 sar-medinot	term	שָׂרֵי הַמְּדִינוֹת	8269,4082	provinsernas furstar	approved	Uttrycket återges 'provinsernas furstar' (jfr Ester 1:3), inte 'landshövdingar'. Det följer beslutet för מְדִינָה → provins och skiljs från פֶּחָה → ståthållare i 20:24.	1 Kung 20:14,15,17,19
-asarja	name	עֲזַרְיָהוּ	5838	Asarja	approved	Etablerad svensk form, i linje med FSB.	1 Kung 4:2,5
+asarja	name	עֲזַרְיָהוּ	5838	Asarja	approved	Etablerad svensk form, i linje med FSB. I 2 Krön 22:6 står עֲזַרְיָהוּ om samme kung som i 2 Kung 8:29 kallas Ahasja. Texten följer UXLC och återger Asarja.	1 Kung 4:2,5; 2 Krön 22:6
 elihoref	name	אֱלִיחֹרֶף	456	Elihoref	approved	FSB-formen 'Elihoref' behålls.	1 Kung 4:3
 sisa	name	שִׁישָׁא	7894	Sisa	approved	FSB-formen 'Sisa' behålls.	1 Kung 4:3
 ahilud	name	אֲחִילוּד	286	Ahilud	approved	FSB-formen 'Ahilud' behålls.	1 Kung 4:3,12
@@ -741,3 +741,5 @@ hackos	name	הַקּוֹץ	6976	Hackos	approved	Namnform enligt FSB i Esra och N
 jakim	name	יָקִים	3356	Jakim	approved	Namnform enligt hebreiskan; präst i det tolfte skiftet. Skiljs från Jakob.	1 Krön 24:12
 samir	name	שָׁמִיר	8069	Samir	approved	Löptexten följer qere שָׁמִיר; ketiv skriver שמור. Återges Samir enligt svensk translitterering av shin.	1 Krön 24:24
 jaasia	name	יַעֲזִיָּהוּ	3269	Jaasia	approved	Namnform enligt hebreiskan; merarit som i 24:26–27 kallas Meraris son. בְנוֹ i 24:26–27 återges 'hans son', inte som egennamnet Beno.	1 Krön 24:26–27
+atalja	name	עֲתַלְיָהוּ / עֲתַלְיָה	6271	Atalja	proposed	Etablerad svensk form; drottning i Juda, Ahasjas mor. Hebreiskan växlar mellan עֲתַלְיָהוּ och עֲתַלְיָה.	2 Krön 22:2,10–12; 2 Kung 11
+josabeat	name	יְהוֹשַׁבְעַת	3090	Josabeat	proposed	Namnform enligt hebreiskan i 2 Krön 22:11. Skiljs från Joseba (יְהוֹשֶׁבַע, Strongs 3089) i 2 Kung 11:2.	2 Krön 22:11
