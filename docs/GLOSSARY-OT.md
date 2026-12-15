@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 873.
+Antal poster: 875.
 
 ## Termer
 
@@ -96,7 +96,7 @@ Antal poster: 873.
 | mincha | מִנְחָה | 4503 | matoffer | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. | Ps 20:4 |
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5 |
-| mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. | 1 Krön 28:7; Ps 18:23; jfr mesharim |
+| mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa / dom | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. I Ps 7:7 מִשְׁפָּט צִוִּיתָ återges 'domen' i 'den dom du har befallt'. | 1 Krön 28:7; Ps 18:23; jfr mesharim |
 | mishpat-dom | מִשְׁפָּט | 4941 | dom | approved | I juridisk betydelse, som i Ps 1:5 בַּמִּשְׁפָּט, återges מִשְׁפָּט 'dom'. Skiljs från mishpat 'föreskrifter / rättvisa' i andra sammanhang. | Ps 1:5; 9:5,8; 96:13; 98:9; jfr mishpat |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
 | mizmor | מִזְמוֹר | 4210 | psalm | approved | Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 23:1; 3:1; 4:1; 48:1 |
@@ -160,6 +160,7 @@ Antal poster: 873.
 | shem | שֵׁם / שְׁמוֹ | 8034 | namn | approved | Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”. | Ps 23:3; 106:8; 5 Mos 16:2; Ps 5:12 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3; Ps 18:6 |
 | shevet | שֵׁבֶט | 7626 | käpp (herdestav) | approved | I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam”. I kunglig domskontext (Ps 2:9) återges בְּשֵׁבֶט בַּרְזֶל ”med järnstång”. Övriga sammanhang kräver kontextstyrd hantering. | Ps 23:4; 3 Mos 27:32; Ps 45:7; Ps 2:9 |
+| shiggaion | שִׁגָּיוֹן | 7692 | sång | proposed | Osäker beteckning i psalmöverskrift (jfr שִׁגְיֹנוֹת i Hab 3:1). I Ps 7:1 återges ordet 'sång' i linje med FSB; innebörden är osäker. | Ps 7:1; Hab 3:1 |
 | shillumat | שִׁלֻּמַת | 8011 | vedergällning / lön | approved | Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas. | Ps 91:8 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
@@ -177,6 +178,7 @@ Antal poster: 873.
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
+| tom | תֹּם / תֻּמִּי | 8537 | integritet / uppriktighet | proposed | תֹּם / תֻּמִּי betecknar moralisk helhet och oskyldighet. I Ps 7:9 återges וּכְתֻמִּי 'och den integritet som finns i mig'. | Ps 7:9; 25:21; 26:1,11; 41:13 |
 | torah | תּוֹרָה | 8451 | lag | approved | תּוֹרָה återges 'lag' om Herrens undervisning i Psaltarens bruk, i linje med FSB. | Ps 1:2; 19:8; 37:31; 40:9; 78:5; 119:1 |
 | tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
 | tsaddik | צַדִּיק / צַדִּיקִים | 6662 | rättfärdig / rättfärdiga | approved | צַדִּיק / צַדִּיקִים återges 'rättfärdig' / 'rättfärdiga' i Psaltaren, i linje med צֶדֶק 'rättfärdighet'. | Ps 1:5–6; 7:10; 11:7; 34:20; 37:16–17; 97:12; jfr tsedeq |
@@ -602,7 +604,7 @@ Antal poster: 873.
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
 | kun | כּוּן | 3560 | Kun | approved | Ortnamn hos Hadadeser; återges Kun enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Berotai. | 1 Krön 18:8 |
 | kusaja | קוּשָׁיָהוּ | 6984 | Kusaja | proposed | Namnform enligt hebreiskan; Etans far. | 1 Krön 15:17 |
-| kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
+| kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7; Ps 7:1 |
 | kushi | כּוּשִׁי | 3569 | kushiten | approved | Gentilikon till Kush; svensk form enligt projektets namnform Kushi. | 2 Sam 18:21 |
 | laedan | לַעְדָּן | 3936 | Laedan | approved | Gersonitisk familjehövding; återges Laedan enligt FSB. | 1 Krön 23:7–9; 26:21 |
 | lais | לַיִשׁ | 3919 | Lais | approved | Etablerad svensk form. Paltis far. | 1 Sam 25:44 |

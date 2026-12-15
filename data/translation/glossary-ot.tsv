@@ -35,7 +35,7 @@ chasah	term	חוּס	2347	förbarma sig över / förbarma	approved	Verbet חוּ
 hebre	name	עִבְרִי	5680	hebré	approved	Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'.	Jona 1:9
 sebaot	divine-title	צְבָאוֹת	6635	Sebaot	approved	יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB.	Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5
 darius	name	דָּרְיָוֶשׁ	1867	Darejaves	approved	Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'.	Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7
-kush	name	כּוּשׁ	3568	Kush	approved	Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'.	Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7
+kush	name	כּוּשׁ	3568	Kush	approved	Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'.	Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7; Ps 7:1
 tsemach	term	צֶמַח	6780	Skottet	approved	Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt.	Sakarja 3:8; 6:12
 hevel	term	הֶבֶל / הֲבָלִים	1892	tomhet	approved	הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet.	Pred 1:2,14; 12:8; Ordspr 31:30
 qohelet	term	קֹהֶלֶת	6953	Predikaren	approved	קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls.	Pred 1:1,2,12; 12:8-10
@@ -677,7 +677,7 @@ migrash	term	מִגְרָשׁ / מִגְרָשֶׁיהָ	4054	utmarker	approved	
 miklat	term	מִקְלָט / עָרֵי הַמִּקְלָט	4733	fristad / fristäder	approved	עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder.	1 Krön 6:57,67
 mikneja	name	מִקְנֵיָהוּ	4737	Mikneja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
 mishkan	term	מִשְׁכָּן	4908	tabernakel	proposed	מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'.	2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5
-mishpat	term	מִשְׁפָּט / מִשְׁפָּטַי	4941	föreskrifter / rättvisa	proposed	Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim.	1 Krön 28:7; Ps 18:23; jfr mesharim
+mishpat	term	מִשְׁפָּט / מִשְׁפָּטַי	4941	föreskrifter / rättvisa / dom	proposed	Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. I Ps 7:7 מִשְׁפָּט צִוִּיתָ återges 'domen' i 'den dom du har befallt'.	1 Krön 28:7; Ps 18:23; jfr mesharim
 misraim	name	מִצְרַיִם		Misraim	approved	Personnamnet מִצְרַיִם i släktregistren återges 'Misraim' (1 Krön 1:8,11), skilt från landnamnet Egypten (jfr egypten).	1 Krön 1:8,11; Gen 10:6,13
 nearja	name	נְעַרְיָה	5294	Nearja	approved	Namnform enligt hebreiskan; Semajas son.	1 Krön 3:22,23; 4:42
 nebel	term	נֵבֶל / נְבָלִים	5035	psaltare	approved	Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB.	1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6
@@ -872,3 +872,5 @@ lamnasseach	term	לַמְנַצֵּחַ	5329	För sångledaren	approved	לַמְ
 mincha	term	מִנְחָה	4503	matoffer	approved	מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'.	Ps 20:4
 ajelet-hashachar	term	אַיֶּלֶת הַשַּׁחַר	355,7837	Morgonrodnadens hind	proposed	Musikalisk beteckning i psalmöverskriften Ps 22:1. Återges enligt FSB som 'Morgonrodnadens hind' (ordagrant 'gryningens hind') och hålls som fast titel.	Ps 22:1
 el	divine-title	אֵל / אֵלִי	410	Gud	proposed	אֵל återges 'Gud' som Gudsbeteckning; suffixformen אֵלִי återges 'min Gud'. Skiljs från elohim (אֱלֹהִים, 430).	Ps 22:2,11
+shiggaion	term	שִׁגָּיוֹן	7692	sång	proposed	Osäker beteckning i psalmöverskrift (jfr שִׁגְיֹנוֹת i Hab 3:1). I Ps 7:1 återges ordet 'sång' i linje med FSB; innebörden är osäker.	Ps 7:1; Hab 3:1
+tom	term	תֹּם / תֻּמִּי	8537	integritet / uppriktighet	proposed	תֹּם / תֻּמִּי betecknar moralisk helhet och oskyldighet. I Ps 7:9 återges וּכְתֻמִּי 'och den integritet som finns i mig'.	Ps 7:9; 25:21; 26:1,11; 41:13
