@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 625.
+Antal poster: 629.
 
 ## Termer
 
@@ -15,6 +15,7 @@ Antal poster: 625.
 |---|---|---|---|---|---|---|
 | abaddon | אֲבַדּוֹן | 11 | avgrunden | proposed | אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’. | Ordspr 15:11; 27:20 |
 | alamot | עֲלָמוֹת | 5961 | Alamót | proposed | Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB. | Ps 46:1; 1 Krön 15:20 |
+| alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
 | almugtra | אַלְמֻגִּים | 484 | almugträ | approved | Okänt träslag; termen behålls som 'almugträ' enligt FSB. | 1 Kung 10:11–12 |
 | andebesvarjare | יִדְּעֹנִי | 3049 | andebesvärjare | approved | יִדְּעֹנִי återges 'andebesvärjare' tillsammans med אוֹב ('spåkvinna'). | 1 Sam 28:3,9 |
@@ -157,6 +158,7 @@ Antal poster: 625.
 | ajalon | אַיָּלוֹן | 357 | Ajalon | approved | Ortnamnet återges 'Ajalon' enligt etablerad svensk form. | 1 Sam 14:31 |
 | ajo | אַחְיוֹ |  | Ajo | approved | Följer FSB och etablerat svenskt bruk i arkberättelsen (2 Sam 6, 1 Kr 13). | 2 Sam 6; 1 Krön 13 |
 | akis | אָכִישׁ | 397 | Akis | approved | Etablerad svensk form. Filistéisk kung i Gat. | 1 Sam 21:10–15; 27:2–12; 29:2–9 |
+| alva | עַלְוָה | 5933 | Alva | approved | Edoms stamhövding. Löptexten följer qere עַלְוָה (Alva); ketiv läser עליה. | 1 Krön 1:51; Gen 36:40 |
 | amalek | עֲמָלֵק | 6002 | Amalek | approved | Folket återges 'amalekiter'; landet/personen 'Amalek'. | 1 Sam 15:1–32; 27:8; 30:1–18 |
 | amana | אֲמָנָה |  | Amana | approved | Följer UXLC:s qere (ketiv: אֲבָנָה, Abana) i 2 Kung 5:12. | 2 Kung 5:12 |
 | amasa | עֲמָשָׂא | 6021 | Amasa | approved | Namnet återges Amasa enligt etablerat svenskt bruk. | 1 Kung 2:5,32 |
@@ -419,7 +421,7 @@ Antal poster: 625.
 | kis | קִישׁ | 7027 | Kis | approved | Etablerad svensk form. Sauls far. | 1 Sam 9:1–3; 10:11,21; 14:51 |
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
 | kison | קִישׁוֹן | 7028 | Kison | approved | Bäcken Kison behåller den etablerade svenska namnformen Kison. | Dom 4:7,13; 5:21; 1 Kung 18:40 |
-| kittim | כִּתִּים | 3794 | Kittim | proposed | Namn på kustfolk och ö i väster; behålls som Kittim i Dan 11:30. | Dan 11:30 |
+| kittim | כִּתִּים | 3794 | Kittim | approved | Namn bland Javans söner (1 Krön 1:7) och namn på kustfolk och ö i väster; återges 'Kittim' (jfr Dan 11:30). | 1 Krön 1:7; Dan 11:30 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
 | kusaja | קוּשָׁיָהוּ | 6984 | Kusaja | proposed | Namnform enligt hebreiskan; Etans far. | 1 Krön 15:17 |
@@ -458,6 +460,7 @@ Antal poster: 625.
 | milkom | מִלְכֹּם | 4445 | Milkom | approved | Namnet på ammoniternas gud återges 'Milkom' enligt FSB. | 1 Kung 11:5,33 |
 | millo | הַמִּלּוֹא | 4407 | Millo | approved | Beteckningen för befästningsanläggningen i Jerusalem behålls som egennamn, Millo. | 1 Kung 9:15,24; 1 Kung 11:27 |
 | mispa | מִצְפָּה | 4709 | Mispa | approved | Etablerad svensk form. Samlingsplatsen i Benjamin. | 1 Sam 7:5–7,16; 10:17 |
+| misraim | מִצְרַיִם |  | Misraim | approved | Personnamnet מִצְרַיִם i släktregistren återges 'Misraim' (1 Krön 1:8,11), skilt från landnamnet Egypten (jfr egypten). | 1 Krön 1:8,11; Gen 10:6,13 |
 | moab | מוֹאָב |  | Moab | approved | Etablerad svensk form. Folket kallas moabiter och språket/landet Moab. | Rut 1:1,2,6,22; Nehemja 13:1,23 |
 | molok | מֹלֶךְ | 4432 | Molok | approved | Namnet återges 'Molok' enligt etablerat svenskt bruk. | 1 Kung 11:7 |
 | monstringsporten | שַׁעַר הַמִּפְקָד | 8179,4662 | Mönstringsporten | approved | Portnamn; återges Mönstringsporten. | Nehemja 3:31 |
@@ -520,6 +523,7 @@ Antal poster: 625.
 | rei | רֵעִי |  | Rei | approved | Namnform enligt hebreiskan; behålls som Rei. | 1 Kung 1:8 |
 | reson | רְזוֹן | 7331 | Reson | approved | Namnet återges 'Reson' enligt FSB. Eljadas son, motståndare till Salomo. | 1 Kung 11:23 |
 | rizpa | רִצְפָּה | 7532 | Rizpa | approved | Namnformen Rizpa enligt projektets namnlista. Rizpa var Ajas dotter och Sauls bihustru. | 2 Sam 3:7; 21:8,10,11 |
+| rodanim | רוֹדָנִים | 1721 | Rodanim | approved | Namn bland Javans söner i 1 Krön 1:7; motsvarande lista i Gen 10:4 har דֹּדָנִים (Dodanim). | 1 Krön 1:7 |
 | rogelskallan | עֵין רֹגֵל |  | Rogelskällan | approved | Etablerad svensk form för källan söder om Jerusalem. | 1 Kung 1:9; Jos 15:7; 18:16 |
 | rut | רוּת |  | Rut | approved | Etablerad svensk form. | Rut 1:4–22 |
 | saalbim | שַׁעַלְבִים | 8169 | Saalbim | approved | FSB-formen 'Saalbim' behålls. | 1 Kung 4:9 |
