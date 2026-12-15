@@ -1514,6 +1514,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:14": {
+      "date": "2026-12-15",
+      "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",
+      "hebrew_sha256": "bdb599cc67eb599d22fcb83cfa079d179f1a6bf2cd3780c797761a7e194f9bbf",
+      "note": "Översatt mot UXLC. Dåren (נבל) singular och pluralverk följer hebreiskan; sångledaren och Sion enligt guide.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:2": {
       "date": "2026-12-15",
       "fsb_sha256": "81c1407b41af81c0f5806d42c7c7f916f8a0756a747e40e18edcf3990c1a1f44",
