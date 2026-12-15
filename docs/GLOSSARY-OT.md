@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 574.
 
 ## Termer
 
@@ -17,6 +17,7 @@ Antal poster: 571.
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
 | almugtra | אַלְמֻגִּים | 484 | almugträ | approved | Okänt träslag; termen behålls som 'almugträ' enligt FSB. | 1 Kung 10:11–12 |
 | andebesvarjare | יִדְּעֹנִי | 3049 | andebesvärjare | approved | יִדְּעֹנִי återges 'andebesvärjare' tillsammans med אוֹב ('spåkvinna'). | 1 Sam 28:3,9 |
+| ariel | אֲרִיאֵל | 739 | Ariel | approved | Ordet kan betyda 'Guds lejon' och kan i 1 Krön 11:22 och 2 Sam 23:20 vara ett namn eller en beteckning på Moabs kämpar. Pluralformen återges 'Arielerna' i texten och förklaras i not. | 1 Krön 11:22; 2 Sam 23:20 |
 | asera | אֲשֵׁרָה / אֲשֵׁרִים / אֲשֵׁרֵיהֶם | 842 | Asera | approved | Gudinnan och hennes kultföremål återges 'Asera' (plural 'Aseror'). Avser kultföremål, ofta stoder eller pålar, tillägnade gudinnan Asera. Termen behålls som etablerat svenskt bibelord. | Dom 6:25–30; 1 Kung 14:15,23; 15:13; 16:33; 18:19; 2 Kung 21:3,7; 23:4,6–7 |
 | ash | עָשׁ / עַיִשׁ |  | Karlavagnen | approved | Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild. | Job 9:9; 38:32 |
 | bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33 |
@@ -82,6 +83,7 @@ Antal poster: 571.
 | seren | סֶרֶן / סַרְנֵי | 5633 | hövding | approved | Filistéernas ledare (סַרְנֵי פְלִשְׁתִּים) återges 'hövdingar'. Termen är en filistéisk titel för de fem stadsledarna och hålls åtskild från israelitiska 'furstar' och 'stamhövdingar'. | 1 Sam 5:8,11; 6:12,16,18; 7:7; 29:2,6 |
 | shachad | שֹׁחַד | 7810 | muta | approved | שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang. | Ordspr 6:35; 17:8,23; 21:14; 1 Kung 15:19 |
 | shalish | שָׁלִישׁ | 7991 | adjutant | proposed | שָׁלִישׁ betecknar en kunglig officer eller adjutant, nära knuten till kungen (jfr 2 Kung 7:2). Återges 'adjutant' i stället för FSB:s 'kämpe'. | 2 Kung 7:2,17,19; 9:25; 15:25 |
+| shalishim-tre | הַשָּׁלִישִׁים |  | de tre | approved | I 1 Krön 11:11 läser qere הַשָּׁלִישִׁים, 'de tre', medan ketiv har הַשְּׁלוֹשִׁים, 'de trettio'. Löptexten följer qere och återger uttrycket 'de tre' (jfr 2 Sam 23:8). | 1 Krön 11:11; 2 Sam 23:8 |
 | shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | approved | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
@@ -469,6 +471,7 @@ Antal poster: 571.
 | rama | הָרָמָה | 7414 | Rama | approved | Etablerad svensk form. Samuels hemort. | 1 Sam 1:19; 2:11; 7:17; 8:4; 15:34; 16:13; 19:18–23; 22:1; 25:1; 28:3 |
 | ramot | רָמֹת | 7418 | Ramot | approved | I 1 Kung 4:13 återges רָמֹת גִּלְעָד 'Ramot i Gilead'. | 1 Kung 4:13 |
 | ramot-gilead | רָמֹת גִּלְעָד | 7418,1568 | Ramot i Gilead | approved | Staden återges Ramot i Gilead konsekvent, i linje med FSB. | 1 Kung 22:3,4,6,12,15,20,29 |
+| refaimsdalen | עֵמֶק רְפָאִים | 7497 | Refaimsdalen | approved | Dalnamnet עֵמֶק רְפָאִים återges 'Refaimsdalen'. Det ska skiljas från refaim i Job 26:5, som återges 'skuggor'. | 2 Sam 5:18,22; 23:13; 1 Krön 11:15; 14:9 |
 | rehabeam | רְחַבְעָם | 7346 | Rehabeam | approved | Etablerad svensk form. Salomos son och efterträdare. | 1 Kung 11:43–15:6; 2 Krön 10–12; 1 Kung 11:43; 1 Kung 12:1,6,12,17,18,21,23; 1 Kung 14:21,30,31 |
 | rehob | רְחוֹב | 7340 | Rehob | approved | Platsnamnet רְחוֹב återges 'Rehob'; בֵּית־רְחוֹב återges 'Bet-Rehob'. | 2 Sam 10:6,8 |
 | rei | רֵעִי |  | Rei | approved | Namnform enligt hebreiskan; behålls som Rei. | 1 Kung 1:8 |

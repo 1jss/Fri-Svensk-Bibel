@@ -563,3 +563,7 @@ n12-014-013-01	12	14	13	measure	fyrahundra alnar	En aln var ett antikt längdmå
 n12-023-024-01	12	23	24	culture	terafim	Terafim var husgudar, små gudabilder som användes i hemmen.	UXLC		proposed
 n12-018-004-01	12	18	4	wordplay	Nehustan	Namnet Nehustan låter som de hebreiska orden för koppar eller brons (נְחֹשֶׁת) och orm (נָחָשׁ).	UXLC; BDB		proposed
 n12-018-014-01	12	18	14	coin	trehundra talenter silver och trettio talenter guld	En talent var ett viktmått på omkring 30–34 kg. Trehundra talenter silver motsvarar ungefär 9–10 ton silver och trettio talenter guld ungefär 0,9–1 ton guld.	UXLC; historiska mått		proposed
+n13-011-020-01	13	11	20	variant	känd bland de tre	Ketiv har וְלֹא, 'och inte', men qere har וְלוֹ, 'och han hade'. Löptexten följer qere: han hade ett namn, det vill säga var känd, bland de tre.	UXLC	qere: וְלוֹ (och han hade); ketiv: וְלֹא (och inte)	proposed
+n13-011-011-01	13	11	11	variant	de tre	Ketiv läser הַשְּׁלוֹשִׁים, 'de trettio', men qere läser הַשָּׁלִישִׁים, 'de tre'. Löptexten följer qere.	UXLC	qere: הַשָּׁלִישִׁים (de tre); ketiv: הַשְּׁלוֹשִׁים (de trettio)	proposed
+n13-011-022-01	13	11	22	comment	Arielerna	Ordet ariel kan betyda 'Guds lejon' och kan här vara ett namn eller en beteckning på Moabs kämpar.	UXLC		proposed
+n13-011-023-01	13	11	23	measure	fem alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Fem alnar motsvarar alltså omkring 2,25 meter.	UXLC 2.6; BDB		proposed
