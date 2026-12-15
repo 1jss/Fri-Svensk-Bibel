@@ -603,6 +603,10 @@
   <TEXT>Terafim var husgudar, små gudabilder som användes i hemmen.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n13-019-006-01" book="13" chapter="19" verse="6" type="coin" status="proposed" anchor="1 000 talenter">
+  <TEXT>En talent var ett viktmått för silver, omkring 30–34 kg. 1 000 talenter motsvarar ungefär 30 ton silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
