@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 579.
 
 ## Termer
 
@@ -19,6 +19,7 @@ Antal poster: 571.
 | andebesvarjare | יִדְּעֹנִי | 3049 | andebesvärjare | approved | יִדְּעֹנִי återges 'andebesvärjare' tillsammans med אוֹב ('spåkvinna'). | 1 Sam 28:3,9 |
 | asera | אֲשֵׁרָה / אֲשֵׁרִים / אֲשֵׁרֵיהֶם | 842 | Asera | approved | Gudinnan och hennes kultföremål återges 'Asera' (plural 'Aseror'). Avser kultföremål, ofta stoder eller pålar, tillägnade gudinnan Asera. Termen behålls som etablerat svenskt bibelord. | Dom 6:25–30; 1 Kung 14:15,23; 15:13; 16:33; 18:19; 2 Kung 21:3,7; 23:4,6–7 |
 | ash | עָשׁ / עַיִשׁ |  | Karlavagnen | approved | Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild. | Job 9:9; 38:32 |
+| asuppim | הָאֲסֻפִּים | 624 | förrådshuset | proposed | הָאֲסֻפִּים i 1 Krön 26:15,17 kan vara ett egennamn (Asuppim) eller beteckna förrådshus. Det återges 'förrådshuset' i löptexten och förklaras i en not. | 1 Krön 26:15,17 |
 | bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33 |
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
@@ -34,6 +35,7 @@ Antal poster: 571.
 | etz-chayyim | עֵץ חַיִּים | 6086,2416 | livets träd | proposed | עֵץ חַיִּים återges ’livets träd’ som fast bild i vishetslitteraturen. Skiljs från עֵץ i avrättningssammanhang, som återges ’påle’. | Ordspr 3:18; 11:30; 13:12; 15:4 |
 | fordbundsark | אֲרוֹן בְּרִית | 727,1285 | förbundsark | approved | אֲרוֹן בְּרִית återges 'förbundsark'. När sammanhanget redan gör klart att det är Herrens ark kan 'arken' användas. | 1 Sam 4:3–5; 5:1–11; 6:1–21; 7:1–2 |
 | forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
+| gibbor-chayil | גִּבּוֹרֵי חַיִל / בְּנֵי־חַיִל | 1368,2428 | dugliga män | proposed | Om tempeltjänare i 1 Krön 26 återges גִּבּוֹרֵי חַיִל och בְּנֵי־חַיִל enhetligt som 'dugliga män' i stället för FSB:s växlande 'skickliga', 'duktiga' och 'dugliga'. | 1 Krön 26:6–9,30–32 |
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
 | goel-haddam | גֹּאֵל הַדָּם | 1350 | blodshämnare | approved | גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp. | Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9 |
@@ -59,6 +61,7 @@ Antal poster: 571.
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
+| otsar | אוֹצָר / אֹצָרוֹת | 214 | skattkammare | proposed | אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'. | 1 Krön 26:20,22,24,26 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt / slända | approved | Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’. | Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19 |
@@ -409,6 +412,7 @@ Antal poster: 571.
 | matri | מַטְרִי | 4309 | Matri | approved | Benjamitisk släkt ('Matris släkt') i 1 Sam 10:21. Namnet återges 'Matri'. | 1 Sam 10:21 |
 | megiddo | מְגִדּוֹ | 4023 | Megiddo | approved | Platsnamnet återges Megiddo. | 1 Kung 9:15; 1 Kung 4:12 |
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
+| meselemja | מְשֶׁלֶמְיָהוּ | 4920 | Meselemja | proposed | Namnet återges Meselemja enligt hebreiskan och skiljs från Selemja (שֶׁלֶמְיָהוּ) i 26:14. | 1 Krön 9:21; 26:1,2,9 |
 | meteg-ha-amma | מֶתֶג הָאַמָּה | 4965 | Meteg ha-Amma | approved | Svårtydd beteckning som återges som egennamn. FSB hade den tolkande formen 'huvudstaden'. | 2 Sam 8:1 |
 | midjan | מִדְיָן | 4080 | Midjan | approved | Landet och folket återges 'Midjan' enligt etablerat svenskt bruk. | 1 Kung 11:18 |
 | migron | מִגְרוֹן | 4051 | Migron | approved | Ortnamnet återges 'Migron'. | 1 Sam 14:2; Jes 10:28 |
@@ -454,6 +458,7 @@ Antal poster: 571.
 | orpa | עָרְפָּה |  | Orpa | approved | Etablerad svensk form. | Rut 1:4,14 |
 | palti | פַּלְטִי | 6406 | Palti | approved | Etablerad svensk form. Lais son från Gallim. | 1 Sam 25:44 |
 | paran | פָּארָן | 6290 | Paran | approved | Öknen återges 'Paran'. | 1 Sam 25:1 |
+| parbar | פַּרְבָּר | 6503 | Parbar | proposed | Namnet återges Parbar enligt hebreiskan. Rättar FSB:s 'Pärbo' i 1 Krön 26:18. Jfr pluralformen Parvarim i 2 Kung 23:11. | 1 Krön 26:18; 2 Kung 23:11 |
 | parua | פָּרוּחַ | 6515 | Parua | approved | FSB-formen 'Parua' behålls. | 1 Kung 4:17 |
 | peleti | פְּלֵתִי |  | peletéer | approved | Folket återges peletéer (singular peleté), parallellt med keretéer. | 1 Kung 1:38,44; 2 Sam 8:18; 20:23 |
 | peninna | פְּנִנָּה | 6444 | Peninna | approved | Etablerad svensk form. Elkanas andra hustru. | 1 Sam 1:2–7 |
@@ -503,6 +508,9 @@ Antal poster: 571.
 | segub | שְׂגוּב | 7687 | Segub | approved | Namnet följer qere (שְׂגוּב) och normaliseras till Segub i linje med 1 Krön 2:21–22. FSB har Segib i 1 Kung 16:34. | 1 Kung 16:34; 1 Krön 2:21–22 |
 | seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
 | sela-hammahlekot | סֶלַע הַמַּחְלְקוֹת | 5555 | Sela Hammahlekot | approved | Klippa i Maons öken; namnet återges 'Sela Hammahlekot' (FSB: 'Sela-Hammalekot'). | 1 Sam 23:28 |
+| selemja | שֶׁלֶמְיָהוּ | 8018 | Selemja | proposed | Namnet återges Selemja enligt hebreiskan i 1 Krön 26:14 och skiljs från Meselemja (מְשֶׁלֶמְיָהוּ). | 1 Krön 26:14 |
+| selomit | שְׁלֹמִית | 8019 | Selomit | proposed | Namnet återges Selomit enligt qere וּשְׁלֹמִית i 1 Krön 26:25 och enligt UXLC i 26:28. Ketiv i 26:25 läser ושלמות. | 1 Krön 26:25,28 |
+| selomot | שְׁלֹמוֹת | 8013 | Selomot | proposed | Namnet återges Selomot enligt UXLC i 1 Krön 26:26 och skiljs från Selomit (שְׁלֹמִית). | 1 Krön 26:26 |
 | selsa | צֶלְצַח | 6766 | Selsa | approved | Ort vid Rakels grav i Benjamins område. FSB-formen 'Selsa' behålls. | 1 Sam 10:2 |
 | semaja | שְׁמַעְיָה | 8098 | Semaja | approved | Etablerad svensk form. Gudsman i Juda. | 1 Kung 12:22 |
 | semer | שֶׁמֶר | 8106 | Semer | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:24 |
