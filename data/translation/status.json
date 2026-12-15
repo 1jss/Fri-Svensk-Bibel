@@ -1477,6 +1477,14 @@
       "notes_sha256": "312aede8804b710da2159fa590c00a9f29a5a58e7040cdcaeae608d9bd2cfc78",
       "status": "self_checked"
     },
+    "19:13": {
+      "date": "2026-12-15",
+      "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
+      "hebrew_sha256": "4fe0df2b2c07d4039458dbb4e4b699b9a973df456a52317ad4b3160cc6ddcd12",
+      "note": "Källtroget översatt mot UXLC; grubbla/sorg, ge ljus åt ögonen, besegrat, motståndare, vacklar. Inga nya ordliste- eller noteposter behövdes.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:23": {
       "date": "2026-12-15",
       "fsb_sha256": "1fe314f27f272069360cccf69d4a0f0dcb93a303f05633ea69e5aafc0ef4fa12",
