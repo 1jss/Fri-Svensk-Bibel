@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 786.
+Antal poster: 788.
 
 ## Termer
 
@@ -15,6 +15,7 @@ Antal poster: 786.
 |---|---|---|---|---|---|---|
 | abaddon | אֲבַדּוֹן | 11 | avgrunden | proposed | אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’. | Ordspr 15:11; 27:20 |
 | alamot | עֲלָמוֹת | 5961 | Alamót | proposed | Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB. | Ps 46:1; 1 Krön 15:20 |
+| algum | אַלְגּוּמִּים | 418 | algumträ | proposed | Träslag från Libanon av osäker art. Återges 'algumträ' i Andra Krönikeboken enligt FSB och skiljs från אַלְמֻגִּים i Första Kungaboken, som återges 'almugträ'. | 2 Krön 2:8; 9:10–11 |
 | algumtra | אַלְגּוּמִּים | 418 | algumträ | proposed | Okänt träslag. I 2 Krön 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים) i 1 Kung 10:11–12. | 2 Krön 9:10–11 |
 | alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
@@ -414,6 +415,7 @@ Antal poster: 786.
 | hubba | חֻבָּה | 3160 | Hubba | approved | Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'. | 1 Krön 7:34 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
 | huram | חוּרָם | 2361 | Huram | approved | Namnet חוּרָם återges 'Huram' i Andra Krönikeboken för både kungen i Tyrus (2:3,11–13) och kopparsmeden (4:11,16), enligt hebreiskan och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. I 2 Krön 8:2,18 och 9:10,21 normaliseras FSB:s växlande former till Huram. | 2 Krön 2:3,11–13; 4:11,16; 8:2,18; 9:10,21 |
+| huram-abi | חוּרָם אָבִי | 2361,1 | Huram-Abi | proposed | Namnet på den skicklige hantverkaren från Tyrus i 2 Krön 2:13–14. Återges Huram-Abi enligt FSB och hebreiskan חוּרָם אָבִי. | 2 Krön 2:13–14 |
 | husai | חוּשָׁי | 2365 | Husai | approved | FSB-formen 'Husai' behålls. | 1 Kung 4:16 |
 | husatiten | חֻשָׁתִי | 2843 | husatiten | approved | Beteckningen för Sibbekai återges enhetligt husatiten, i linje med 2 Sam 21:18 och 1 Krön 20:4, i stället för FSB:s avvikande 'husariten' i 1 Krön 27:11. | 2 Sam 21:18; 1 Krön 20:4; 27:11 |
 | husim | חוּשִׁים / חֻשִׁים / חֻשִׁם | 2366 | Husim | approved | Namnet återges Husim. FSB växlade mellan Husim och Huseim i 1 Krön 8:8 och 8:11. | 1 Krön 7:12; 8:8,11 |
