@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 709.
+Antal poster: 715.
 
 ## Termer
 
@@ -134,6 +134,7 @@ Antal poster: 709.
 | abiel | אֲבִיאֵל | 22 | Abiel | approved | Namnet återges 'Abiel' enligt etablerad svensk form. | 1 Sam 14:51 |
 | abigail | אֲבִיגַיִל | 26 | Abigail | approved | Etablerad svensk form. Nabals hustru. | 1 Sam 25:3–42; 27:3; 30:5 |
 | abihail | אֲבִיחַיִל | 32 | Abihail | approved | Ester far; Mordokais farbror. | Ester 2:15; 9:29 |
+| abimelek | אֲבִימֶלֶךְ | 40 | Abimelek | approved | Namnform enligt hebreiskan; en av prästerna under David i 1 Krön 18:16. Skiljs från Ahimelek i 2 Sam 8:17. | 1 Krön 18:16 |
 | abinadab | אֲבִינָדָב | 41 | Abinadab | approved | Etablerad svensk form. Isais son. | 1 Sam 16:8; 17:13 |
 | abiram | אֲבִירָם | 48 | Abiram | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:34 |
 | abisag | אֲבִישַׁג | 49 | Abisag | approved | Namnet återges Abisag enligt etablerat svenskt bruk. | 1 Kung 1:3,15; 2:13–22; 1 Kung 2:17,21,22 |
@@ -343,6 +344,7 @@ Antal poster: 709.
 | habor | חָבוֹר | 2249 | Habor | approved | Flodnamn enligt FSB; vid Habor. | 2 Kung 17:6; 18:11 |
 | hadad | הֲדַד / אֲדַד | 1908,111 | Hadad / Adad | approved | Namnet återges 'Hadad', men i 1 Kung 11:17 första förekomsten 'Adad' efter grundtextens form. | 1 Kung 11:14,17,19,21 |
 | hadadeser | הֲדַדְעֶזֶר | 1928 | Hadadeser | approved | Svensk form 'Hadadeser', inte 'Hadadezer', för kungen i Soba. | 2 Sam 8:3–12; 10:16–19 |
+| hadoram | הֲדוֹרָם | 1913 | Hadoram | approved | Tous son, som sändes till David; återges Hadoram enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Joram. | 1 Krön 18:10 |
 | haggia | חַגִּיָּה | 2293 | Haggia | approved | Namnform enligt hebreiskan. FSB hade tidigare Hagge. | 1 Krön 6:30 |
 | haggit | חַגִּית | 2294 | Haggit | approved | Etablerad svensk form. Adonias mor. | 1 Kung 1:5,11; 2 Sam 3:4; 1 Kung 2:13 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
@@ -480,6 +482,7 @@ Antal poster: 709.
 | kittim | כִּתִּים | 3794 | Kittim | approved | Namn bland Javans söner (1 Krön 1:7) och namn på kustfolk och ö i väster; återges 'Kittim' (jfr Dan 11:30). | 1 Krön 1:7; Dan 11:30 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
+| kun | כּוּן | 3560 | Kun | approved | Ortnamn hos Hadadeser; återges Kun enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Berotai. | 1 Krön 18:8 |
 | kusaja | קוּשָׁיָהוּ | 6984 | Kusaja | proposed | Namnform enligt hebreiskan; Etans far. | 1 Krön 15:17 |
 | kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
 | kushi | כּוּשִׁי | 3569 | kushiten | approved | Gentilikon till Kush; svensk form enligt projektets namnform Kushi. | 2 Sam 18:21 |
@@ -618,6 +621,7 @@ Antal poster: 709.
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | sasak | שָׁשָׁק | 8349 | Sasak | approved | Namnet återges Sasak i både 1 Krön 8:14 och 8:25. FSB växlade mellan Sasak och Sasas. | 1 Krön 8:14,25 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
+| sausa | שַׁוְשָׁא | 7798 | Sausa | approved | FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja. | 1 Krön 18:16 |
 | sealtiel | שְׁאַלְתִּיאֵל | 7597 | Sealtiel | approved | Etablerad svensk form; Serubbabels far. | Esra 3:2; 1 Krön 3:17 |
 | sebanja | שְׁבַנְיָהוּ | 7645 | Sebanja | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15. | 1 Krön 15:24 |
 | sebna | שֶׁבְנָה | 7644 | Sebna | approved | Namnform enligt hebreiskan; sekreterare. | 2 Kung 18:18,26,37; 19:2 |
@@ -686,6 +690,7 @@ Antal poster: 709.
 | telaim | טְלָאִים | 2923 | Telaim | approved | Platsnamn i 1 Sam 15:4. Formen 'Telaim' följer FSB. | 1 Sam 15:4 |
 | terebintdalen | עֵמֶק הָאֵלָה | 6010,425 | Terebintdalen | approved | עֵמֶק הָאֵלָה, 'Elahdalen', återges med etablerat svenskt namn 'Terebintdalen'. | 1 Sam 17:2,19 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
+| tibhat | טִבְחַת | 2880 | Tibhat | approved | Ortnamn hos Hadadeser; återges Tibhat enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Betah. | 1 Krön 18:8 |
 | tibni | תִּבְנִי | 8402 | Tibni | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:21–22 |
 | tifsah | תִּפְסַח | 8607 | Tifsah | approved | Transliteration av תִּפְסַח; FSB har 'Tifsa'. | 1 Kung 4:24 |
 | tiglat-pileser | תִּלְּגַת פִּלְנֶסֶר | 8407 | Tiglat-Pileser | approved | Etablerad svensk form för Assyriens kung, i linje med 2 Kung 15:29; 16:7,10. Normaliserar FSB:s växlande former 'Tiglat-Pilneser' och 'Tillegat-Pilneser'. | 2 Kung 15:29; 16:7,10; 1 Krön 5:6,26 |
@@ -693,6 +698,7 @@ Antal poster: 709.
 | tisbiten | תִּשְׁבִּי | 8664 | tisbiten | approved | Beteckningen för Elia återges 'tisbiten' med gemen, enligt FSB. | 1 Kung 17:1; 21:28; 2 Kung 1:3 |
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
+| tou | תֹּעוּ | 8583 | Tou | approved | Kungen i Hamat; återges Tou enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Toi. | 1 Krön 18:9–10 |
 | tyrus | צוֹר / צֹר | 6865 | Tyrus | approved | Fenikisk stad. Följer etablerad svensk form. | 1 Kung 5:1; 1 Kung 9:11–12 |
 | ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
 | ugnstornet | מִגְדַּל הַתַּנּוּרִים | 4026,8574 | Ugnstornet | approved | Tornnamn; återges Ugnstornet. | Nehemja 3:11; 12:38 |
