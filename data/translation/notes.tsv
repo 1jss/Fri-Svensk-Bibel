@@ -574,3 +574,7 @@ n13-007-015-01	13	7	15	comment	Den andre	Grundtexten säger ordagrant ’den and
 n13-007-031-01	13	7	31	variant	Birsait	Ketiv har ברזות och qere läser בִרְזָיִת. Löptexten följer qere.	UXLC	בִרְזָיִת	proposed
 n13-007-023-01	13	7	23	wordplay	olycka	Namnet Beria påminner om hebreiska בְּרָעָה (bera’ah), ’olycka’. Namnet anspelar på den olycka som hade drabbat hans hus.	UXLC; BDB		proposed
 n13-007-034-01	13	7	34	variant	Rahga	Ketiv har ורוהגה och יחבה; qere läser וְרָהְגָּה och וְחֻבָּה. Löptexten följer qere.	UXLC	וְרָהְגָּה; וְחֻבָּה	proposed
+n13-011-020-01	13	11	20	variant	känd bland de tre	Ketiv har וְלֹא, 'och inte', men qere har וְלוֹ, 'och han hade'. Löptexten följer qere: han hade ett namn, det vill säga var känd, bland de tre.	UXLC	qere: וְלוֹ (och han hade); ketiv: וְלֹא (och inte)	proposed
+n13-011-011-01	13	11	11	variant	de tre	Ketiv läser הַשְּׁלוֹשִׁים, 'de trettio', men qere läser הַשָּׁלִישִׁים, 'de tre'. Löptexten följer qere.	UXLC	qere: הַשָּׁלִישִׁים (de tre); ketiv: הַשְּׁלוֹשִׁים (de trettio)	proposed
+n13-011-022-01	13	11	22	comment	Arielerna	Ordet ariel kan betyda 'Guds lejon' och kan här vara ett namn eller en beteckning på Moabs kämpar.	UXLC		proposed
+n13-011-023-01	13	11	23	measure	fem alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Fem alnar motsvarar alltså omkring 2,25 meter.	UXLC 2.6; BDB		proposed

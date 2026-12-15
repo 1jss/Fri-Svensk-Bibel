@@ -629,6 +629,24 @@
   <SOURCE>UXLC</SOURCE>
   <READING>וְרָהְגָּה; וְחֻבָּה</READING>
  </NOTE>
+ <NOTE id="n13-011-011-01" book="13" chapter="11" verse="11" type="variant" status="proposed" anchor="de tre">
+  <TEXT>Ketiv läser הַשְּׁלוֹשִׁים, 'de trettio', men qere läser הַשָּׁלִישִׁים, 'de tre'. Löptexten följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>qere: הַשָּׁלִישִׁים (de tre); ketiv: הַשְּׁלוֹשִׁים (de trettio)</READING>
+ </NOTE>
+ <NOTE id="n13-011-020-01" book="13" chapter="11" verse="20" type="variant" status="proposed" anchor="känd bland de tre">
+  <TEXT>Ketiv har וְלֹא, 'och inte', men qere har וְלוֹ, 'och han hade'. Löptexten följer qere: han hade ett namn, det vill säga var känd, bland de tre.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>qere: וְלוֹ (och han hade); ketiv: וְלֹא (och inte)</READING>
+ </NOTE>
+ <NOTE id="n13-011-022-01" book="13" chapter="11" verse="22" type="comment" status="proposed" anchor="Arielerna">
+  <TEXT>Ordet ariel kan betyda 'Guds lejon' och kan här vara ett namn eller en beteckning på Moabs kämpar.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n13-011-023-01" book="13" chapter="11" verse="23" type="measure" status="proposed" anchor="fem alnar">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Fem alnar motsvarar alltså omkring 2,25 meter.</TEXT>
+  <SOURCE>UXLC 2.6; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n13-013-011-01" book="13" chapter="13" verse="11" type="wordplay" status="proposed">
   <TEXT>Namnet Peres-Ussa betyder 'Ussas genombrott' och syftar på att Herren bröt fram mot Ussa.</TEXT>
   <SOURCE>Brown-Driver-Briggs</SOURCE>
