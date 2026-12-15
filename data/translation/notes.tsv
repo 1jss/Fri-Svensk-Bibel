@@ -610,3 +610,7 @@ n14-016-010-01	14	16	10	culture	stocken	Stocken var en träanordning som använd
 n14-016-014-01	14	16	14	culture	en mycket stor eld	Vid kungars begravning hörde det till att bränna välluktande kryddor. Här talas om en särskilt stor sådan eld (jfr 2 Krön 21:19).	UXLC; jfr 2 Krön 21:19		proposed
 n14-001-016-01	14	1	16	comment	Kue	Hebreiskan מִקְוֵא är svårtolkat. Här förstås ordet som platsnamnet Kue i Kilikien, i linje med 1 Kung 10:28. Andra förstår det som 'en samling' eller 'en grupp'.	UXLC; jfr 1 Kung 10:28		proposed
 n14-001-017-01	14	1	17	measure	600 siklar silver	En sikel var ett viktmått på omkring 11–12 gram. 600 siklar silver motsvarar ungefär 6,6–7,2 kg, och 150 siklar ungefär 1,7–1,8 kg.	UXLC; historiska mått		proposed
+n14-003-003-01	14	3	3	measure	sextio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Sextio alnar motsvarar ungefär 27 meter, och tjugo alnar ungefär 9 meter.	UXLC; historiska mått		proposed
+n14-003-008-01	14	3	8	coin	sexhundra talenter	En talent var ett viktmått på omkring 30–34 kg. Sexhundra talenter motsvarar ungefär 18–20 ton guld.	UXLC; historiska mått		proposed
+n14-003-009-01	14	3	9	measure	femtio siklar guld	En sikel var ett viktmått på omkring 11–12 gram. Femtio siklar guld motsvarar ungefär 0,55–0,6 kg.	UXLC; historiska mått		proposed
+n14-003-012-01	14	3	12	comment	Den ena kerubens vinge	I hebreiskan står ”den ena keruben” även här, men sammanhanget talar för att versen avser den andra keruben.	UXLC		proposed
