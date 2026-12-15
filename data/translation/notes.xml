@@ -704,6 +704,19 @@
   <TEXT>En sikel var ett viktmått på omkring 11–12 gram. 600 siklar guld motsvarar ungefär 6,6–7,2 kg.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>
  </NOTE>
+ <NOTE id="n13-022-007-01" book="13" chapter="22" verse="7" type="variant" status="proposed" anchor="min son">
+  <TEXT>Ketiv läser 'hans son' (בנו), qere läser 'min son' (בְּנִי). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>בְּנִי (qere); בנו (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n13-022-009-01" book="13" chapter="22" verse="9" type="wordplay" status="proposed" anchor="Salomo">
+  <TEXT>Namnet Salomo (שְׁלֹמֹה) är bildat av samma rot som שָׁלוֹם, 'frid', och förbinds här med löftet om frid och ro.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n13-022-014-01" book="13" chapter="22" verse="14" type="measure" status="proposed" anchor="100 000 talenter guld">
+  <TEXT>En talent var ett viktmått på omkring 30–34 kg. 100 000 talenter guld motsvarar ungefär 3 000–3 400 ton guld och 1 000 000 talenter silver ungefär 30 000–34 000 ton silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n13-025-001-01" book="13" chapter="25" verse="1" type="comment" status="proposed" anchor="profeterade">
   <TEXT>Den lästa texten (qere) har 'de som profeterade', medan den skrivna texten (ketiv) har 'profeterna'.</TEXT>
   <SOURCE>UXLC</SOURCE>
