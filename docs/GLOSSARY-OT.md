@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 588.
+Antal poster: 590.
 
 ## Termer
 
@@ -328,6 +328,7 @@ Antal poster: 588.
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
 | husai | חוּשָׁי | 2365 | Husai | approved | FSB-formen 'Husai' behålls. | 1 Kung 4:16 |
+| husim | חוּשִׁים / חֻשִׁים / חֻשִׁם | 2366 | Husim | approved | Namnet återges Husim. FSB växlade mellan Husim och Huseim i 1 Krön 8:8 och 8:11. | 1 Krön 7:12; 8:8,11 |
 | i-kabod | אִי־כָבוֹד | 350 | I-Kabod | approved | Namnet återges 'I-Kabod'. Det förklaras i 4:21 som 'Härligheten är borta från Israel' och anspelar på kavod, 'härlighet'. | 1 Sam 4:21 |
 | iddo | עִדֹּא | 5714 | Iddo | approved | FSB-formen 'Iddo' behålls. | 1 Kung 4:14 |
 | ijon | עִיּוֹן | 5859 | Ijon | approved | Ortnamn; återges Ijon enligt hebreiskan. | 1 Kung 15:20; 2 Kung 15:29 |
@@ -470,7 +471,7 @@ Antal poster: 588.
 | parua | פָּרוּחַ | 6515 | Parua | approved | FSB-formen 'Parua' behålls. | 1 Kung 4:17 |
 | peleti | פְּלֵתִי |  | peletéer | approved | Folket återges peletéer (singular peleté), parallellt med keretéer. | 1 Kung 1:38,44; 2 Sam 8:18; 20:23 |
 | peninna | פְּנִנָּה | 6444 | Peninna | approved | Etablerad svensk form. Elkanas andra hustru. | 1 Sam 1:2–7 |
-| penuel | פְּנוּאֵל | 6439 | Penuel | approved | Etablerad svensk form för platsen öster om Jordan. | 1 Kung 12:25 |
+| penuel | פְּנוּאֵל | 6439 | Penuel | approved | Etablerad svensk form för platsen öster om Jordan. I 1 Krön 8:25 återges qere וּפְנוּאֵל som Penuel (ketiv ופניאל motsvarar Peniel). | 1 Kung 12:25; 1 Krön 8:25 |
 | peres | פֶּרֶץ | 6557 | Peres | approved | OT-form enligt hebreiskan; samma svenska form som i NT. | Rut 4:12, 18 |
 | peres-ussa | פֶּרֶץ עֻזָּא | 6560 | Peres-Ussa | approved | Platsnamn som återspeglar ordleken mellan פָּרַץ (bröt fram) och פֶּרֶץ (genombrott). | 2 Sam 6:8; 1 Krön 13:11 |
 | pinehas | פִּינְחָס | 6372 | Pinehas | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17,19 |
@@ -511,6 +512,7 @@ Antal poster: 588.
 | sarefat | צָרְפַת | 6886 | Sarefat | approved | Platsnamnet återges 'Sarefat' enligt FSB och etablerat svenskt bruk. | 1 Kung 17:9,10; Ob 1:20 |
 | saretan | צָרְתָן / צָרְתַנָה | 6891 | Saretan | approved | Ortnamnet återges 'Saretan' enligt etablerad svensk form. | 1 Kung 4:12; 7:46 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
+| sasak | שָׁשָׁק | 8349 | Sasak | approved | Namnet återges Sasak i både 1 Krön 8:14 och 8:25. FSB växlade mellan Sasak och Sasas. | 1 Krön 8:14,25 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
 | sebna | שֶׁבְנָה | 7644 | Sebna | approved | Namnform enligt hebreiskan; sekreterare. | 2 Kung 18:18,26,37; 19:2 |
 | sebuda | זְבוּדָּה |  | Sebuda | proposed | Qere-läsningen זְבוּדָּה i 2 Kung 23:36 återges Sebuda. Ketiv läser זבידה (Sebida). | 2 Kung 23:36 |
@@ -539,7 +541,7 @@ Antal poster: 588.
 | silhi | שִׁלְחִי | 7977 | Silhi | approved | Namnform enligt hebreiskan; Asubas far. | 1 Kung 22:42 |
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
 | simea | שִׁמְעָה / שִׁמְעָא | 8093 | Simea | approved | Davids bror återges Simea konsekvent. FSB växlade mellan Simei och Simea. | 2 Sam 13:3,32; 21:21; 1 Krön 2:13 |
-| simei | שִׁמְעִי | 8096 | Simei | approved | Namnet återges Simei. Geras son, benjaminiten från Bahurim. Skiljs från Davids bror Simea. | 1 Kung 1:8; 1 Kung 4:18; 1 Kung 2:8,36,38,39,40,42,44 |
+| simei | שִׁמְעִי | 8096 | Simei | approved | Namnet återges Simei. Geras son, benjaminiten från Bahurim, och far till Adaja, Beraja och Simrat i 1 Krön 8:21. Skiljs från Davids bror Simea. | 1 Kung 1:8; 1 Kung 4:18; 1 Kung 2:8,36,38,39,40,42,44; 1 Krön 8:21 |
 | simri | זִמְרִי | 2174 | Simri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:9–12,15–16,18,20; 2 Kung 9:31 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sisa | שִׁישָׁא | 7894 | Sisa | approved | FSB-formen 'Sisa' behålls. | 1 Kung 4:3 |
