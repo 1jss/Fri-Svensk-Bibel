@@ -123,7 +123,7 @@ mesharim	term	מֵישָׁרִים	4339	rättrådighet	proposed	מֵישָׁרִ
 nokhriyyah	term	נָכְרִיָּה	5237	främmande kvinna	proposed	נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten.	Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13
 etz-chayyim	term	עֵץ חַיִּים	6086,2416	livets träd	proposed	עֵץ חַיִּים återges ’livets träd’ som fast bild i vishetslitteraturen. Skiljs från עֵץ i avrättningssammanhang, som återges ’påle’.	Ordspr 3:18; 11:30; 13:12; 15:4
 abaddon	term	אֲבַדּוֹן	11	avgrunden	proposed	אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’.	Ordspr 15:11; 27:20
-yirat-yhwh	term	יִרְאַת יְהוָה	3374,3068	fruktan för Herren	proposed	יִרְאַת יְהוָה återges ’fruktan för Herren’ och tetragrammet återges ’Herren’. Frasen är en nyckelterm i Ordspråksboken.	Ordspr 1:7,29; 2:5; 9:10; 10:27; 14:2,26,27; 15:16,33; 16:6; 19:23; 22:4; 23:17; 31:30
+yirat-yhwh	term	יִרְאַת יְהוָה	3374,3068	fruktan för Herren	proposed	יִרְאַת יְהוָה återges ’fruktan för Herren’ och tetragrammet återges ’Herren’. Frasen är en nyckelterm i Ordspråksboken. Den absoluta formen יִרְאָה med preposition (בְּיִרְאָה) återges ’fruktan’ i Ps 2:11.	Ordspr 1:7,29; 2:5; 9:10; 10:27; 14:2,26,27; 15:16,33; 16:6; 19:23; 22:4; 23:17; 31:30; Ps 2:11
 shachad	term	שֹׁחַד	7810	muta	approved	שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang.	Ordspr 6:35; 17:8,23; 21:14; 1 Kung 15:19
 shelamim	term	שְׁלָמִים	8002	gemenskapsoffer	approved	שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה.	Ordspr 7:14
 kikkar-lechem	term	כִּכַּר לֶחֶם	3603	brödlimpa	proposed	כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått.	Ordspr 6:26; 1 Sam 2:36
@@ -666,7 +666,7 @@ kun	name	כּוּן	3560	Kun	approved	Ortnamn hos Hadadeser; återges Kun enligt
 kusaja	name	קוּשָׁיָהוּ	6984	Kusaja	proposed	Namnform enligt hebreiskan; Etans far.	1 Krön 15:17
 maaseja	name	מַעֲשֵׂיָהוּ	4641	Maaseja	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
 malkiram	name	מַלְכִּירָם	4443	Malkiram	approved	Namnform enligt FSB och hebreiskan; Jekonjas son.	1 Krön 3:18
-mashiach	term	מָשִׁיחַ	4899	smord	proposed	מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'.	1 Krön 16:22; Ps 105:15
+mashiach	term	מָשִׁיחַ	4899	smord	proposed	מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15) och suffixformen מְשִׁיחוֹ 'hans smorde' (Ps 2:2) följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'.	1 Krön 16:22; Ps 105:15; Ps 2:2
 mattitja	name	מַתִּתְיָהוּ	4993	Mattitja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
 merari	name	מְרָרִי	4847	Merari	approved	Levis son; återges Merari enligt FSB. Släkten kallas merariter.	1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:6,17; 23:6,21
 meselemja	name	מְשֶׁלֶמְיָהוּ	4920	Meselemja	proposed	Namnet återges Meselemja enligt hebreiskan och skiljs från Selemja (שֶׁלֶמְיָהוּ) i 26:14.	1 Krön 9:21; 26:1,2,9
@@ -825,7 +825,7 @@ roeh	term	רֹעֶה / רֹעִי	7462	herde	approved	Behåll den konkreta herde
 seter	term	סֵתֶר	5643	skydd / fördolt rum	approved	I Ps 91:1 återges בְּסֵתֶר עֶלְיוֹן i den Högstes skydd. Grundbetydelsen är fördold plats eller hemlighet; om skydd används kan en kort kommentarsnot förklara bilden.	Ps 18:12; 27:5; 31:21; 81:8; 91:1
 shachal	term	שַׁחַל	7826	lejon	approved	Poetiskt ord för lejon.	Ps 91:13; Job 4:10; 10:16; 28:8; Hos 5:14; 13:7
 shem	term	שֵׁם / שְׁמוֹ	8034	namn	approved	Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”.	Ps 23:3; 106:8; 5 Mos 16:2
-shevet	term	שֵׁבֶט	7626	käpp (herdestav)	approved	I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam” och kräver kontextstyrd hantering.	Ps 23:4; 3 Mos 27:32; Ps 45:7
+shevet	term	שֵׁבֶט	7626	käpp (herdestav)	approved	I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam”. I kunglig domskontext (Ps 2:9) återges בְּשֵׁבֶט בַּרְזֶל ”med järnstång”. Övriga sammanhang kräver kontextstyrd hantering.	Ps 23:4; 3 Mos 27:32; Ps 45:7; Ps 2:9
 shillumat	term	שִׁלֻּמַת	8011	vedergällning / lön	approved	Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas.	Ps 91:8
 sochereh	term	סֹחֵרָה	5507	värn	approved	Hapax i Ps 91:4; betydelsen är något osäker (traditionellt skärm/buckler). Värn är begripligt och undviker det otydliga skärm.	Ps 91:4
 tov-godhet	term	טוֹב	2896	gott / godhet	approved	Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”.	Ps 23:6; 34:9; 119:68
@@ -841,3 +841,4 @@ tsaddik	term	צַדִּיק / צַדִּיקִים	6662	rättfärdig / rättfär
 chatta	term	חַטָּא / חַטָּאִים	2400	syndare	approved	חַטָּאִים återges 'syndare' i Psaltaren och skiljs från רְשָׁעִים 'ogudaktiga'.	Ps 1:1,5; 25:8; 26:9; 51:15; 104:35
 torah	term	תּוֹרָה	8451	lag	approved	תּוֹרָה återges 'lag' om Herrens undervisning i Psaltarens bruk, i linje med FSB.	Ps 1:2; 19:8; 37:31; 40:9; 78:5; 119:1
 mishpat-dom	term	מִשְׁפָּט	4941	dom	approved	I juridisk betydelse, som i Ps 1:5 בַּמִּשְׁפָּט, återges מִשְׁפָּט 'dom'. Skiljs från mishpat 'föreskrifter / rättvisa' i andra sammanhang.	Ps 1:5; 9:5,8; 96:13; 98:9; jfr mishpat
+adonai	divine-title	אֲדֹנָי	136	Herren	proposed	אֲדֹנָי återges Herren som Gudsbeteckning i Ps 2:4. Grundtextens åtskillnad mellan אֲדֹנָי och tetragrammet יהוה (också återgivet Herren) bevaras i ordlistan; formen Herre används i direkt tilltal.	Ps 2:4; guide §5
