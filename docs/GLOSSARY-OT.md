@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 743.
 
 ## Termer
 
@@ -459,7 +459,7 @@ Antal poster: 742.
 | joaddan | יְהוֹעַדָּן | 3086 | Joaddan | approved | Namnet följer qere (יְהוֹעַדָּן) och normaliseras till Joaddan i linje med 2 Krön 25:1. FSB har Joaddin i 2 Kung 14:2 efter ketiv. | 2 Kung 14:2; 2 Krön 25:1 |
 | joas | יוֹאָשׁ | 3101 | Joas | approved | Namnform enligt hebreiskan; kungasonen i Samaria. | 1 Kung 22:26 |
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
-| johanan | יוֹחָנָן | 3110 | Johanan | approved | Namnform enligt FSB och hebreiskan; återkommande namn i släktregistret. | 1 Krön 3:15,24 |
+| johanan | יוֹחָנָן / יְהוֹחָנָן | 3110,3076 | Johanan | approved | Namnform enligt FSB och hebreiskan; återkommande namn i släktregistret. Den långa formen יְהוֹחָנָן återges också Johanan. FSB:s 'Johan' i 2 Krön 17:15 normaliseras till Johanan. | 1 Krön 3:15,24; 2 Krön 17:15; 23:1; 28:12 |
 | jojada | יְהוֹיָדָע | 3077 | Jojada | approved | Etablerad svensk form. Benajas far. | 1 Kung 1:8,26,32,36,38,44; 1 Kung 4:4; 1 Kung 2:25,29,30,34,35,46 |
 | jojakim | יְהוֹיָקִים | 3079 | Jojakim | approved | Etablerad svensk form; kung i Juda, Josias son. | 2 Kung 23:34–24:6; 1 Krön 3:15,16 |
 | jokmeam | יָקְמְעָם | 3361 | Jokmeam | approved | FSB-formen 'Jokmeam' behålls. | 1 Kung 4:12 |
@@ -723,6 +723,7 @@ Antal poster: 742.
 | tirsa | תִּרְצָה | 8656 | Tirsa | approved | Ortnamn; återges Tirsa enligt etablerad svensk form. | 1 Kung 14:17; 15:21,33; 16:6; 1 Kung 15:21,33; 16:6,8–10,15,17,23 |
 | tisbiten | תִּשְׁבִּי | 8664 | tisbiten | approved | Beteckningen för Elia återges 'tisbiten' med gemen, enligt FSB. | 1 Kung 17:1; 21:28; 2 Kung 1:3 |
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
+| tob-adonia | טוֹב אֲדוֹנִיָּה | 2899 | Tob-Adonia | proposed | Dubbelnamnet skrivs Tob-Adonia enligt FSB. Hebreiskan har två ord, טוֹב och אֲדוֹנִיָּה. Skiljs från Tob (טוֹב, 2897) och Adonia (אֲדֹנִיָּה, 138). | 2 Krön 17:8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
 | tou | תֹּעוּ | 8583 | Tou | approved | Kungen i Hamat; återges Tou enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Toi. | 1 Krön 18:9–10 |
 | tyrier | צֹרִי / צֹרִים | 6876 | tyrier | approved | Invånarna i Tyrus återges 'tyrier', i linje med 'sidonier' (צִידֹנִי). | 1 Krön 22:4; Esra 3:7; Neh 13:16 |
