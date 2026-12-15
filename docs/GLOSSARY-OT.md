@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 805.
 
 ## Termer
 
@@ -27,6 +27,7 @@ Antal poster: 803.
 | bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33 |
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bekaim | בְּכָאִים | 1057 | balsamträd | proposed | Den osäkra växtarten בְּכָאִים återges 'balsamträd' i linje med 2 Sam 5:23–24. Ordet kan möjligen avse mullbärsträd. | 2 Sam 5:23–24; 1 Krön 14:14–15 |
+| ben-adam | בֶּן־אָדָם | 1121,120 | människobarn | proposed | Som tilltalsord till Hesekiel återges בֶּן־אָדָם 'människobarn' enhetligt i Hes 2, i linje med FSB:s vanligaste form. FSB:s växling mellan 'människa' och 'människobarn' normaliseras. | Hes 2:1,3,6,8; 3:1 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
@@ -60,6 +61,7 @@ Antal poster: 803.
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
+| meri | מְרִי / בֵּית מְרִי | 4805 | trots / trotsigt folk | proposed | מְרִי återges 'trots' och 'trotsig', och בֵּית מְרִי 'trotsigt folk', i Hes 2 i stället för FSB:s växlande 'envis', 'motvillig' och 'trotsig'. | Hes 2:5,6,7,8; 3:9 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | metziltayim | מְצִלְתַּיִם | 4700 | cymbaler | approved | Slagverket מְצִלְתַּיִם återges 'cymbaler' i GT, i enlighet med FSB. I 1 Krön 15:19 av koppar. | 1 Krön 13:8; 15:16,19,28; 16:5; 25:1,6 |
 | mezimmah | מְזִמָּה | 4209 | omdöme | proposed | מְזִמָּה återges ’omdöme’ i positiva sammanhang om eftertänksamhet och gott omdöme. Negativa betydelser av samma rot återges med ’ränker’ eller ’planer’. | Ordspr 1:4; 2:11; 3:21; 5:2; 8:12; 11:22 |
