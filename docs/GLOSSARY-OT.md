@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 743.
+Antal poster: 745.
 
 ## Termer
 
@@ -15,6 +15,7 @@ Antal poster: 743.
 |---|---|---|---|---|---|---|
 | abaddon | אֲבַדּוֹן | 11 | avgrunden | proposed | אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’. | Ordspr 15:11; 27:20 |
 | alamot | עֲלָמוֹת | 5961 | Alamót | proposed | Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB. | Ps 46:1; 1 Krön 15:20 |
+| algumtra | אַלְגּוּמִּים | 418 | algumträ | proposed | Okänt träslag. I 2 Krön 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים) i 1 Kung 10:11–12. | 2 Krön 9:10–11 |
 | alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
 | almugtra | אַלְמֻגִּים | 484 | almugträ | approved | Okänt träslag; termen behålls som 'almugträ' enligt FSB. | 1 Kung 10:11–12 |
@@ -399,7 +400,7 @@ Antal poster: 743.
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
 | hubba | חֻבָּה | 3160 | Hubba | approved | Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'. | 1 Krön 7:34 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
-| huram | חוּרָם | 2361 | Huram | approved | Namnet på kopparsmeden i Andra Krönikeboken återges 'Huram' enligt hebreiskan חוּרָם och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. | 2 Krön 2:3,11–13; 4:11,16 |
+| huram | חוּרָם | 2361 | Huram | approved | Namnet på kopparsmeden i Andra Krönikeboken återges 'Huram' enligt hebreiskan חוּרָם och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. I 2 Krön 9:10 normaliseras FSB:s växlande form Hirams till Huram. | 2 Krön 2:3,11–13; 4:11,16; 8:2,18; 9:10,21 |
 | husai | חוּשָׁי | 2365 | Husai | approved | FSB-formen 'Husai' behålls. | 1 Kung 4:16 |
 | husatiten | חֻשָׁתִי | 2843 | husatiten | approved | Beteckningen för Sibbekai återges enhetligt husatiten, i linje med 2 Sam 21:18 och 1 Krön 20:4, i stället för FSB:s avvikande 'husariten' i 1 Krön 27:11. | 2 Sam 21:18; 1 Krön 20:4; 27:11 |
 | husim | חוּשִׁים / חֻשִׁים / חֻשִׁם | 2366 | Husim | approved | Namnet återges Husim. FSB växlade mellan Husim och Huseim i 1 Krön 8:8 och 8:11. | 1 Krön 7:12; 8:8,11 |
@@ -428,6 +429,7 @@ Antal poster: 743.
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
 | jasub | יָשׁוּב | 3437 | Jasub | approved | Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24. | Num 26:24; 1 Krön 7:1 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
+| jedo | יֶעְדּוֹ | 3260 | Jedo | proposed | Siaren i 2 Krön 9:29 återges Jedo enligt qere יֶעְדּוֹ. Ketiv läser יעדי. FSB har formen Jedais. | 2 Krön 9:29 |
 | jedutun | יְדוּתוּן / יְדִיתוּן | 3038 | Jedutun | approved | Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. Varianten יְדִיתוּן i 1 Krön 16:38 normaliseras till Jedutun. | 1 Krön 16:38,41–42; 25:1,3,6; Ps 39:1; 62:1; 77:1 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jegiel | יְעִיאֵל | 3273 | Jegiel | proposed | Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15. | 1 Krön 15:18,21 |
