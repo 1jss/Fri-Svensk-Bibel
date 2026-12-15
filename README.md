@@ -63,6 +63,8 @@ filerna.
 - [`docs/GLOSSARY-OT.md`](docs/GLOSSARY-OT.md) – genererad ordlista för GT.
 - [`docs/TRANSLATION_GUIDE_OT.md`](docs/TRANSLATION_GUIDE_OT.md) – principer
   för GT-översättningen.
+- [`docs/TRANSLATION_GUIDE_PSALMS.md`](docs/TRANSLATION_GUIDE_PSALMS.md) –
+  psalmspecifika riktlinjer och beslut.
 - [`docs/VERSIFIERING.md`](docs/VERSIFIERING.md) – versifiering jämförd med
   Svenska Folkbibeln (SFB15/SFB98) och åtgärder för att följa SFB15.
 - [`data/translation/README.md`](data/translation/README.md) – datafilerna.
