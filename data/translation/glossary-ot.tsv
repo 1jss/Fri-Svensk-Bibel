@@ -453,7 +453,7 @@ obadja	name	עֹבַדְיָהוּ	5662	Obadja	approved	Etablerad svensk form. F
 kison	name	קִישׁוֹן	7028	Kison	approved	Bäcken Kison behåller den etablerade svenska namnformen Kison.	Dom 4:7,13; 5:21; 1 Kung 18:40
 seah	measure	סְאָה / סָאתַיִם	5429	seah	approved	Ett seah (סְאָה) är ett antikt rymdmått för torra varor, omkring 7 liter. Dualformen סָאתַיִם återges i löptexten som 'två seah-mått'.	1 Sam 25:18; 1 Kung 18:32
 sar-medinot	term	שָׂרֵי הַמְּדִינוֹת	8269,4082	provinsernas furstar	approved	Uttrycket återges 'provinsernas furstar' (jfr Ester 1:3), inte 'landshövdingar'. Det följer beslutet för מְדִינָה → provins och skiljs från פֶּחָה → ståthållare i 20:24.	1 Kung 20:14,15,17,19
-asarja	name	עֲזַרְיָהוּ	5838	Asarja	approved	Etablerad svensk form, i linje med FSB.	1 Kung 4:2,5
+asarja	name	עֲזַרְיָהוּ	5838	Asarja	approved	Etablerad svensk form, i linje med FSB. I 2 Krön 22:6 står עֲזַרְיָהוּ om samme kung som i 2 Kung 8:29 kallas Ahasja. Texten följer UXLC och återger Asarja.	1 Kung 4:2,5; 2 Krön 22:6
 elihoref	name	אֱלִיחֹרֶף	456	Elihoref	approved	FSB-formen 'Elihoref' behålls.	1 Kung 4:3
 sisa	name	שִׁישָׁא	7894	Sisa	approved	FSB-formen 'Sisa' behålls.	1 Kung 4:3
 ahilud	name	אֲחִילוּד	286	Ahilud	approved	FSB-formen 'Ahilud' behålls.	1 Kung 4:3,12
@@ -743,12 +743,14 @@ samir	name	שָׁמִיר	8069	Samir	approved	Löptexten följer qere שָׁמִ
 jaasia	name	יַעֲזִיָּהוּ	3269	Jaasia	approved	Namnform enligt hebreiskan; merarit som i 24:26–27 kallas Meraris son. בְנוֹ i 24:26–27 återges 'hans son', inte som egennamnet Beno.	1 Krön 24:26–27
 algumtra	term	אַלְגּוּמִּים	418	algumträ	proposed	Okänt träslag. I 2 Krön 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים) i 1 Kung 10:11–12.	2 Krön 9:10–11
 amarja	name	אֲמַרְיָהוּ	568	Amarja	proposed	Namnform enligt hebreiskan och FSB; överstepräst i 2 Krön 19:11.	2 Krön 19:11
+atalja	name	עֲתַלְיָהוּ / עֲתַלְיָה	6271	Atalja	proposed	Etablerad svensk form; drottning i Juda, Ahasjas mor. Hebreiskan växlar mellan עֲתַלְיָהוּ och עֲתַלְיָה.	2 Krön 22:2,10–12; 2 Kung 11
 efrain	name	עֶפְרַיִן / עֶפְרוֹן (ketiv)	6085	Efrain	proposed	Löptexten följer qere עֶפְרַיִן (Efrain) i 2 Krön 13:19. Ketiv läser עפרון (Efron). FSB hade Efron.	2 Krön 13:19
 hornporten	name	שַׁעַר הַפּוֹנֶה	8179,6437	Hörnporten	proposed	Portnamnet שַׁעַר הַפּוֹנֶה återges Hörnporten i linje med 2 Kung 14:13, 2 Krön 26:9, Jer 31:38 och Sak 14:10. FSB har Poneporten i 2 Krön 25:23; formen normaliseras.	2 Kung 14:13; 2 Krön 26:9; Jer 31:38; Sak 14:10
 huram	name	חוּרָם	2361	Huram	approved	Namnet חוּרָם återges 'Huram' i Andra Krönikeboken för både kungen i Tyrus (2:3,11–13) och kopparsmeden (4:11,16), enligt hebreiskan och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. I 2 Krön 8:2,18 och 9:10,21 normaliseras FSB:s växlande former till Huram.	2 Krön 2:3,11–13; 4:11,16; 8:2,18; 9:10,21
 ismael	name	יִשְׁמָעֵאל	3458	Ismael	proposed	Etablerad svensk form enligt hebreiskan och FSB; far till Sebadja i 2 Krön 19:11.	2 Krön 19:11
 jedo	name	יֶעְדּוֹ	3260	Jedo	proposed	Siaren i 2 Krön 9:29 återges Jedo enligt qere יֶעְדּוֹ. Ketiv läser יעדי. FSB har formen Jedais.	2 Krön 9:29
 jesana	name	יְשָׁנָה	3466	Jesana	proposed	Namnform enligt hebreiskan och FSB; stad som Abia erövrade.	2 Krön 13:19
+josabeat	name	יְהוֹשַׁבְעַת	3090	Josabeat	proposed	Namnform enligt hebreiskan i 2 Krön 22:11. Skiljs från Joseba (יְהוֹשֶׁבַע, Strongs 3089) i 2 Kung 11:2.	2 Krön 22:11
 lubim	name	לוּבִים	3864	libyer	proposed	Folket לוּבִים återges 'libyer' enligt FSB och etablerat svenskt bruk.	2 Krön 12:3; 16:8; Dan 11:43
 mikaja	name	מִיכָיָהוּ	4322	Mikaja	proposed	Namnform enligt hebreiskan och FSB; Abias mor. Skiljs från profeten Mika (מִיכָיְהוּ, Strong 4321) i 1 Kung 22.	2 Krön 13:2
 oded	name	עוֹדֵד	5752	Oded	proposed	Namnform enligt hebreiskan; Oded, Asarjas far (15:1) och profeten Oded (15:8).	2 Krön 15:1,8
