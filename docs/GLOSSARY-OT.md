@@ -444,7 +444,7 @@ Antal poster: 767.
 | jegiel | יְעִיאֵל | 3273 | Jegiel | proposed | Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15. | 1 Krön 15:18,21 |
 | jeguel | יְעִיאֵל / יְעוּאֵל | 3273,3262 | Jeguel | approved | Namnet återges Jeguel i linje med 11:44 och 2 Krön 29:13. I 9:35 följs qere יְעִיאֵל; FSB-formen 'Jaguel' normaliseras. | 1 Krön 9:6,35; 11:44; 2 Krön 26:11; 29:13 |
 | jehia | יְחִיָּה | 3174 | Jehia | proposed | Namnform enligt hebreiskan; dörrvaktare i 1 Krön 15:24. Skiljs från Jehiel (יְחִיאֵל) i 15:18,20. | 1 Krön 15:24 |
-| jehiel | יְחִיאֵל | 3171 | Jehiel | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. Skiljs från Jehia (יְחִיָּה) i 15:24. | 1 Krön 15:18,20 |
+| jehiel | יְחִיאֵל | 3171 | Jehiel | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. Skiljs från Jehia (יְחִיָּה) i 15:24. I 2 Krön 29:14 följs qere יְחִיאֵל; FSB-formen 'Jehuel' följer ketiv. | 1 Krön 15:18,20; 2 Krön 29:14 |
 | jehu | יֵהוּא | 3058 | Jehu | approved | Etablerad svensk form; följer FSB. | 1 Kung 19:16,17; 1 Kung 16:1,7,12; 2 Kung 9–10 |
 | jekamja | יְקַמְיָה | 3359 | Jekamja | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 2:41; 3:18 |
 | jekonja | יְכָנְיָה | 3204 | Jekonja | approved | Etablerad svensk form; kung i Juda, Jojakims son. | Ester 2:6; Jer 24:1; 1 Krön 3:16,17 |
