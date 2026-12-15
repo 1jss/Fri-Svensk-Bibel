@@ -103,7 +103,7 @@ fangelseporten	name	שַׁעַר הַמַּטָּרָה	8179,4307	Fängelseporte
 farporten	name	שַׁעַר הַצֹּאן	8179,6629	Fårporten	approved	Portnamn; återges Fårporten.	Nehemja 3:1,32; 12:39
 vattenporten	name	שַׁעַר הַמַּיִם	8179,4325	Vattenporten	approved	Portnamn; återges Vattenporten.	Nehemja 3:26; 8:1,3,16; 12:37
 urim-tummim	term	אוּרִים וְתֻמִּים	224,8550	urim och tummim	approved	Heligt förfarande för att utröna Guds vilja; behålls som urim och tummim.	Nehemja 7:65
-skadebrod	term	לֶחֶם הַפָּנִים	3899,4635	skådebröd	approved	Brödet som låg framme inför Gud i helgedomen; återges skådebröd.	Nehemja 10:33
+skadebrod	term	לֶחֶם הַפָּנִים / לֶחֶם הַמַּעֲרֶכֶת	3899,4635	skådebröd	approved	Brödet som låg framme inför Gud i helgedomen; återges skådebröd.	Nehemja 10:33; 1 Krön 23:29
 dorrvaktare	term	שֹׁעֲרִים	7778	dörrvaktare	approved	Tempelvakt vid portarna; återges dörrvaktare.	Nehemja 7:1,3,45,73; 10:28,39; 12:25,45,47; 13:5
 kores	name	כּוֹרֶשׁ	3566	Kores	approved	Persisk kung; etablerad svensk form. Genitiv Kores.	Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14
 sesbassar	name	שֵׁשְׁבַּצַּר	8339	Sesbassar	approved	Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form.	Esra 1:8,11; 5:14–16
@@ -570,3 +570,11 @@ sebuda	name	זְבוּדָּה		Sebuda	proposed	Qere-läsningen זְבוּדָּ
 sefarvaim	name	סְפַרְוַיִם	5617	Sefarvaim	approved	Ortnamn enligt FSB.	2 Kung 17:24,31; 18:34; 19:13
 shalish	term	שָׁלִישׁ	7991	adjutant	proposed	שָׁלִישׁ betecknar en kunglig officer eller adjutant, nära knuten till kungen (jfr 2 Kung 7:2). Återges 'adjutant' i stället för FSB:s 'kämpe'.	2 Kung 7:2,17,19; 9:25; 15:25
 tartan	name	תַּרְתָּן	8661	Tartan	approved	Assyrisk titel som i FSB återges som namnform.	2 Kung 18:17
+gerson	name	גֵּרְשׁוֹן	1648	Gerson	approved	Levis son; återges Gerson enligt FSB. Skiljs från Gersom, Moses son. Gentilikon גֵּרְשֻׁנִּי återges gersonit.	1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 23:6–7
+gersom	name	גֵּרְשׁוֹם	1647	Gersom	approved	Moses son; återges Gersom enligt FSB. Skiljs från Gerson, Levis son.	2 Mos 2:22; 1 Krön 6:16–17,20,43,62,71; 23:15–16; 26:24
+kehat	name	קְהָת	6955	Kehat	approved	Levis son; återges Kehat enligt FSB. Släkten kallas kehatiter.	1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 23:6,12
+merari	name	מְרָרִי	4847	Merari	approved	Levis son; återges Merari enligt FSB. Släkten kallas merariter.	1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 23:6,21
+laedan	name	לַעְדָּן	3936	Laedan	approved	Gersonitisk familjehövding; återges Laedan enligt FSB.	1 Krön 23:7–9; 26:21
+selomit	name	שְׁלוֹמִית / שְׁלֹמִית	8019	Selomit	approved	Namnform enligt hebreiskan. I 23:9 följer texten qere שְׁלוֹמִית; FSB hade felaktigt 'Selom'. Samma svenska form i 23:18.	1 Krön 23:9,18; 3:19
+sebuel	name	שְׁבוּאֵל / שְׁבֻאֵל	7619	Sebuel	approved	Gersoms son och Mose sonson; återges Sebuel enligt hebreiskan och 1 Krön 25:4. FSB hade 'Sebul' i 23:16 och 26:24.	1 Krön 23:16; 25:4; 26:24
+eder	name	עֵדֶר	5740	Eder	approved	Musis son; återges Eder enligt hebreiskan. FSB hade felaktigt 'Er' i 23:23.	1 Krön 8:15; 23:23
