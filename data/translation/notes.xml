@@ -652,6 +652,15 @@
   <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Fem alnar motsvarar alltså omkring 2,25 meter.</TEXT>
   <SOURCE>UXLC 2.6; BDB</SOURCE>
  </NOTE>
+ <NOTE id="n13-012-018-01" book="13" chapter="12" verse="18" type="comment" status="proposed" anchor="adjutanterna">
+  <TEXT>I den skrivna texten står det 'de trettio', men qere läser ett ord som betyder 'adjutanterna' eller 'officerarna'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>qere: הַשָּׁלִישִׁים; ketiv: השלושים</READING>
+ </NOTE>
+ <NOTE id="n13-012-019-01" book="13" chapter="12" verse="19" type="comment" status="proposed" anchor="hjälpte dem inte">
+  <TEXT>Det är oklart vilka 'de' och 'dem' syftar på i grundtexten. Det kan avse att manassiterna inte hjälpte filistéerna, eller att filistéerna inte hjälpte David och hans män.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n13-013-011-01" book="13" chapter="13" verse="11" type="wordplay" status="proposed">
   <TEXT>Namnet Peres-Ussa betyder 'Ussas genombrott' och syftar på att Herren bröt fram mot Ussa.</TEXT>
   <SOURCE>Brown-Driver-Briggs</SOURCE>

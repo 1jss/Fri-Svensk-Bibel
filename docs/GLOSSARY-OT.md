@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 707.
+Antal poster: 708.
 
 ## Termer
 
@@ -432,6 +432,7 @@ Antal poster: 707.
 | jigeal | יִגְאָל | 3008 | Jigeal | approved | Etablerad svensk form; Semajas son. | 1 Krön 3:22 |
 | jimla | יִמְלָה | 3229 | Jimla | approved | Namnform enligt hebreiskan; Mikas far. | 1 Kung 22:8,9 |
 | jisbi-benob | יִשְׁבִּי בְּנֹב | 3430 | Jisbi-Benob | approved | Namnet translittereras Jisbi-Benob efter hebreiskan. FSB hade formen Jisbo-Benob. | 2 Sam 21:16 |
+| jisiel | וִיזִיאֵל | 3149 | Jisiel | approved | I 1 Krön 12:3 följs qere וִיזִיאֵל; ketiv har ויזואל. Namnet återges Jisiel. | 1 Krön 12:3 |
 | jisreeliten | יִּזְרְעֵאלִי / יִזְרְעֵאלִי | 3158 | jisreeliten | approved | Beteckningen för Nabot återges 'jisreeliten' med gemen enligt FSB, i linje med ortnamnet Jisreel. | 1 Kung 21:1,4,6,7,15,16; 2 Kung 9:21,25 |
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
 | jitream | יִתְרְעָם | 3507 | Jitream | approved | Namnform enligt FSB och hebreiskan; Davids son. | 2 Sam 3:5; 1 Krön 3:3 |
