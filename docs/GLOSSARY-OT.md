@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 804.
 
 ## Termer
 
@@ -27,6 +27,7 @@ Antal poster: 803.
 | bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33 |
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bekaim | בְּכָאִים | 1057 | balsamträd | proposed | Den osäkra växtarten בְּכָאִים återges 'balsamträd' i linje med 2 Sam 5:23–24. Ordet kan möjligen avse mullbärsträd. | 2 Sam 5:23–24; 1 Krön 14:14–15 |
+| ben-adam | בֶּן־אָדָם | 1121,120 | människa | proposed | Tilltalet בֶּן־אָדָם i Hesekiel återges 'Du människa' i modern svenska, i linje med Dan 8:17, i stället för 'människobarn'. I Nya testamentet återges ὁ υἱὸς τοῦ ἀνθρώπου som 'Människosonen' (jfr bar-enash). | Hes 22:2; 22:18; 22:24; jfr Dan 8:17 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
