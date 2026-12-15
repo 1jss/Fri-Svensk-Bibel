@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 573.
 
 ## Termer
 
@@ -59,6 +59,7 @@ Antal poster: 571.
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
+| ov | אוֹב | 178 | ande | approved | אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'. | 1 Krön 10:13; 1 Sam 28:8; jfr spakvinna |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt / slända | approved | Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’. | Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19 |
@@ -93,6 +94,7 @@ Antal poster: 571.
 | tannin | תַּנִּין |  | havsvidunder | approved | I Job 7:12 återges תַּנִּין som ”havsvidunder”, det mytiska havsodjuret. På andra ställen kan ”drake” eller ”orm” passa bättre efter kontexten. | Job 7:12 |
 | tehorim | טְחֹרִים | 2914 | bölder | approved | טְחֹרִים (ketiv עֳפָלִים) återges 'bölder' i 1 Sam 5:6,9,12. Samma återgivning används i 1 Sam 6:5 och bör hållas enhetlig när 1 Sam 6 revideras. | 1 Sam 5:6,9,12; 6:4–5,11,17 |
 | terafim | תְּרָפִים | 8655 | terafim | approved | Husgudar/avgudsbilder återges 'terafim' (plural); singular 'teraf' används bara om sammanhanget kräver det. | 1 Sam 19:13,16 |
+| terebint | אֵלָה | 424 | terebint | approved | Trädet אֵלָה återges 'terebint' i linje med övriga GT-texter. FSB:s sidoform 'terebinth' i 1 Krön 10:12 och Jes 6:13 normaliseras till 'terebint'. | 1 Krön 10:12; Jes 6:13; Dom 6:11; Jos 19:33 |
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
