@@ -603,6 +603,19 @@
   <TEXT>Terafim var husgudar, små gudabilder som användes i hemmen.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n13-024-023-01" book="13" chapter="24" verse="23" type="comment" status="proposed" anchor="Jeriahs söner">
+  <TEXT>Hebreiskan har ordagrant 'och Jeriahs söner'. Amarja kallas den andre, Jahasiel den tredje och Jekameam den fjärde. I parallellstället 23:19 står Jeria som den förste.</TEXT>
+  <SOURCE>UXLC; jfr 1 Krön 23:19</SOURCE>
+ </NOTE>
+ <NOTE id="n13-024-024-01" book="13" chapter="24" verse="24" type="variant" status="proposed" anchor="Samir">
+  <TEXT>Ketiv skriver שמור och qere läser שָׁמִיר. Löptexten följer qere, som återges Samir.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>שָׁמִיר (qere); שמור (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n13-024-026-01" book="13" chapter="24" verse="26" type="comment" status="proposed" anchor="Meraris son Jaasia">
+  <TEXT>Hebreiskan בְנוֹ betyder 'hans son' och har ibland tagits som egennamnet Beno. Här återges ordet som 'son', och Jaasia räknas som Meraris son.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>

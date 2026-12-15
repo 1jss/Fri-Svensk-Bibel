@@ -563,3 +563,6 @@ n12-014-013-01	12	14	13	measure	fyrahundra alnar	En aln var ett antikt längdmå
 n12-023-024-01	12	23	24	culture	terafim	Terafim var husgudar, små gudabilder som användes i hemmen.	UXLC		proposed
 n12-018-004-01	12	18	4	wordplay	Nehustan	Namnet Nehustan låter som de hebreiska orden för koppar eller brons (נְחֹשֶׁת) och orm (נָחָשׁ).	UXLC; BDB		proposed
 n12-018-014-01	12	18	14	coin	trehundra talenter silver och trettio talenter guld	En talent var ett viktmått på omkring 30–34 kg. Trehundra talenter silver motsvarar ungefär 9–10 ton silver och trettio talenter guld ungefär 0,9–1 ton guld.	UXLC; historiska mått		proposed
+n13-024-024-01	13	24	24	variant	Samir	Ketiv skriver שמור och qere läser שָׁמִיר. Löptexten följer qere, som återges Samir.	UXLC (Leningradcodex)	שָׁמִיר (qere); שמור (ketiv)	proposed
+n13-024-026-01	13	24	26	comment	Meraris son Jaasia	Hebreiskan בְנוֹ betyder 'hans son' och har ibland tagits som egennamnet Beno. Här återges ordet som 'son', och Jaasia räknas som Meraris son.	UXLC; BDB		proposed
+n13-024-023-01	13	24	23	comment	Jeriahs söner	Hebreiskan har ordagrant 'och Jeriahs söner'. Amarja kallas den andre, Jahasiel den tredje och Jekameam den fjärde. I parallellstället 23:19 står Jeria som den förste.	UXLC; jfr 1 Krön 23:19		proposed
