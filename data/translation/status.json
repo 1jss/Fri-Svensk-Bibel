@@ -1573,6 +1573,14 @@
       "notes_sha256": "e2975cdf7b62435b91e1ff0fc202111f4e1c6de21e475d92804527442f62f6f5",
       "status": "self_checked"
     },
+    "19:21": {
+      "date": "2026-12-15",
+      "fsb_sha256": "89479aa35015c75218e3365e7cbfcd75b22cd3c3b98ab9dd6f25ebbc90bc4320",
+      "hebrew_sha256": "f7f5dbf2173abd9af5af67342558d4c230a31affd94d94c96209faa5da17d01e",
+      "note": "Översatt mot UXLC och kontrollerad: ordlisteposter följda (yeshuah=räddning, chesed=nåd, elyon=den Högste, mezimmah negativt=planer); ketiv/qere i 21:2 följer qere; validering och mappning gröna.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:23": {
       "date": "2026-12-15",
       "fsb_sha256": "1fe314f27f272069360cccf69d4a0f0dcb93a303f05633ea69e5aafc0ef4fa12",
