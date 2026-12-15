@@ -603,6 +603,18 @@
   <TEXT>Terafim var husgudar, små gudabilder som användes i hemmen.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n13-025-001-01" book="13" chapter="25" verse="1" type="comment" status="proposed" anchor="profeterade">
+  <TEXT>Den lästa texten (qere) har 'de som profeterade', medan den skrivna texten (ketiv) har 'profeterna'.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n13-025-003-01" book="13" chapter="25" verse="3" type="comment" status="proposed" anchor="sex stycken">
+  <TEXT>Den hebreiska texten säger 'sex' men räknar upp fem namn. I Septuaginta finns ytterligare ett namn, Simei.</TEXT>
+  <SOURCE>UXLC; Septuaginta</SOURCE>
+ </NOTE>
+ <NOTE id="n13-025-005-01" book="13" chapter="25" verse="5" type="culture" status="proposed" anchor="höja hornet">
+  <TEXT>Att höja hornet är en hebreisk bild för att ge någon styrka och ära.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
