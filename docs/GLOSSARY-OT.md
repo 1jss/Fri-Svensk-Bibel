@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 689.
+Antal poster: 692.
 
 ## Termer
 
@@ -35,6 +35,7 @@ Antal poster: 689.
 | daat | דַּעַת | 1847 | kunskap | proposed | דַּעַת återges ’kunskap’ och skiljs från חָכְמָה ’vishet’, בִּינָה ’insikt’ och תְּבוּנָה ’förstånd’. | Ordspr 1:4,7,22,29; 2:5,6,10; 3:20; 5:2; 8:9,10,12; 10:14; 12:1 |
 | dorrvaktare | שֹׁעֲרִים | 7778 | dörrvaktare | approved | Tempelvakt vid portarna; återges dörrvaktare. | Nehemja 7:1,3,45,73; 10:28,39; 12:25,45,47; 13:5 |
 | efod | אֵפוֹד | 646 | efod | proposed | Prästplagg som bärs över axlarna; behålls som ’efod’ i texten. | 2 Mos 28:4; 1 Sam 2:18, 28 |
+| emunah | אֱמוּנָה | 530 | trohet / trofast / trogen | approved | אֱמוּנָה återges med former av 'trohet' eller 'trogen/trofast' i 1 Krön 9:22,26,31 i stället för FSB:s 'heder och tro'. | 1 Krön 9:22,26,31 |
 | etz-chayyim | עֵץ חַיִּים | 6086,2416 | livets träd | proposed | עֵץ חַיִּים återges ’livets träd’ som fast bild i vishetslitteraturen. Skiljs från עֵץ i avrättningssammanhang, som återges ’påle’. | Ordspr 3:18; 11:30; 13:12; 15:4 |
 | fordbundsark | אֲרוֹן בְּרִית | 727,1285 | förbundsark | approved | אֲרוֹן בְּרִית återges 'förbundsark'. När sammanhanget redan gör klart att det är Herrens ark kan 'arken' användas. | 1 Sam 4:3–5; 5:1–11; 6:1–21; 7:1–2 |
 | forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
@@ -207,6 +208,7 @@ Antal poster: 689.
 | baana | בַּעֲנָא | 1195 | Baana | approved | Enhetlig svensk form 'Baana' för båda förekomsterna i kapitlet, i linje med FSB 4:12. FSB 4:16 har 'Banan'. | 1 Kung 4:12,16 |
 | baesa | בַּעְשָׁא | 1201 | Baesa | approved | Etablerad svensk form 'Baesa' enligt FSB. | 1 Kung 15:16–16:13; 1 Kung 15:16,17,19,21,22,27,28,32,33; 16:1,3,4,6,7,11,12; 21:22; 2 Kung 3:3; 9:9; 1 Kung 15:16–22,27–34; 16:1–13 |
 | bahurim | בַּחֻרִים | 980 | Bahurim | approved | Ortnamnet återges Bahurim enligt etablerat svenskt bruk. | 1 Kung 2:8 |
+| bani | בָּנִי | 1137 | Bani | approved | Namnet följer qere בָּנִי i 1 Krön 9:4. Ketiv läser בנימן (Benjamin). | 1 Krön 9:4 |
 | barakel | בַּרַכְאֵל |  | Barakel | approved | Behåll Barakel. Undvik genitivformen Barakels; skriv ”son till Barakel”. | Job 32:2,6 |
 | baria | בָּרִיחַ | 1282 | Baria | approved | Namnform enligt hebreiskan; Semajas son. | 1 Krön 3:22 |
 | barsillai | בַּרְזִלַּי | 1271 | Barsillai | approved | Etablerad svensk form. Gileaditen som hjälpte David. | 1 Kung 2:7 |
@@ -401,6 +403,7 @@ Antal poster: 689.
 | jedutun | יְדוּתוּן | 3038 | Jedutun | approved | Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. | 1 Krön 25:1,3,6; 1 Krön 16:41–42 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jegiel | יְעִיאֵל | 3273 | Jegiel | proposed | Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15. | 1 Krön 15:18,21 |
+| jeguel | יְעִיאֵל / יְעוּאֵל | 3273,3262 | Jeguel | approved | Namnet återges Jeguel i linje med 11:44 och 2 Krön 29:13. I 9:35 följs qere יְעִיאֵל; FSB-formen 'Jaguel' normaliseras. | 1 Krön 9:6,35; 11:44; 2 Krön 26:11; 29:13 |
 | jehia | יְחִיָּה | 3174 | Jehia | proposed | Namnform enligt hebreiskan; dörrvaktare i 1 Krön 15:24. Skiljs från Jehiel (יְחִיאֵל) i 15:18,20. | 1 Krön 15:24 |
 | jehiel | יְחִיאֵל | 3171 | Jehiel | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. Skiljs från Jehia (יְחִיָּה) i 15:24. | 1 Krön 15:18,20 |
 | jehu | יֵהוּא | 3058 | Jehu | approved | Etablerad svensk form; följer FSB. | 1 Kung 19:16,17; 1 Kung 16:1,7,12; 2 Kung 9–10 |
