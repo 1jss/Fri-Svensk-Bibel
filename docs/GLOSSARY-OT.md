@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 804.
 
 ## Termer
 
@@ -805,6 +805,7 @@ Antal poster: 803.
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
+| adonai-yhwh | אֲדֹנָי יְהוִה | 136,3069 | Herre Gud | proposed | Förbindelsen אֲדֹנָי יְהוִה återges 'Herre Gud'. Den skiljer sig från tetragrammet יהוה (Herren) och från אֲדֹנָי (Herren) genom att båda beteckningarna förs samman. | Hes 9:8; jfr 1 Krön 17:16–17; 2 Krön 6:41–42; guide §5, §7 |
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
 | elyon | עֶלְיוֹן | 5946 | den Högste | proposed | Gudsbeteckning i Daniel; återges den Högste med versal som titel. | Dan 3:26; Dan 4:14; Dan 7:18 |
 | netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
