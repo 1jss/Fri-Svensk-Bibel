@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 743.
 
 ## Termer
 
@@ -476,6 +476,7 @@ Antal poster: 742.
 | jusab-hesed | יוּשַׁב חֶסֶד | 3142 | Jusab-Hesed | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | kalkol | כַּלְכֹּל | 3633 | Kalkol | approved | FSB-formen 'Kalkol' behålls. | 1 Kung 4:31 |
+| kananja | כָּנַנְיָהוּ | 3562 | Kananja | proposed | Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15. | 2 Krön 31:12–13; 35:9 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
 | kehat | קְהָת | 6955 | Kehat | approved | Levis son; återges Kehat enligt FSB. Släkten kallas kehatiter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:5; 23:6,12 |
 | keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila' enligt etablerat svenskt bruk. FSB-formen 'Kegila' normaliseras till 'Keila' i 1 Sam 23. | 1 Sam 23:1–13 |
