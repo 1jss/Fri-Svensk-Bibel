@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 574.
 
 ## Termer
 
@@ -41,6 +41,7 @@ Antal poster: 571.
 | herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
 | irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
+| kapporet | כַּפֹּרֶת | 3727 | nådastol | proposed | כַּפֹּרֶת återges 'nådastol' om locket på förbundsarken, där Gud möter sitt folk. Termen är etablerad i svensk bibel och behålls. | 2 Mos 25:17–22; 26:34; 3 Mos 16:2,13–15; 1 Krön 28:11 |
 | keruber | כְּרוּבִים | 3742 | keruber | approved | Väsendena på förbundsarkens lock återges 'keruber' (singular 'kerub'). | 1 Sam 4:4; 2 Sam 6:2; 22:11; Ps 80:2; 99:1 |
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
@@ -49,6 +50,7 @@ Antal poster: 571.
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | mezimmah | מְזִמָּה | 4209 | omdöme | proposed | מְזִמָּה återges ’omdöme’ i positiva sammanhang om eftertänksamhet och gott omdöme. Negativa betydelser av samma rot återges med ’ränker’ eller ’planer’. | Ordspr 1:4; 2:11; 3:21; 5:2; 8:12; 11:22 |
+| mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. | 1 Krön 28:7; jfr mesharim |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
 | musar | מוּסָר | 4148 | fostran | proposed | מוּסָר återges ’fostran’ i Ordspråksboken, i betydelsen fostran och tillrättavisning. Skiljs från תּוֹכַחַת ’tillrättavisning’. | Ordspr 1:2,3,7,8; 3:11; 5:12,23; 8:10,33; 10:17; 13:1; 15:5,10,32,33 |
@@ -90,6 +92,7 @@ Antal poster: 571.
 | skorpionpiska | עַקְרַבִּים | 6137 | skorpionpiska | approved | Pluralformen בָּעַקְרַבִּים i 1 Kung 12:11,14 återges med skorpionpiskor. Ordet betyder ordagrant skorpioner och avser troligen piskor med vassa metallspetsar. | 1 Kung 12:11,14; 2 Krön 10:11,14 |
 | spakvinna | בַּעֲלַת אוֹב | 1172,178 | spåkvinna | approved | בַּעֲלַת אוֹב återges 'spåkvinna' (den som kallar på de döda). | 1 Sam 28:7 |
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
+| tabnit | תַּבְנִית | 8403 | ritning | proposed | תַּבְנִית återges 'ritning' om det mönster David fick för templet i 1 Krön 28:11,12,18,19. FSB:s växlande 'mönsterbild' normaliseras till 'ritning'. | 1 Krön 28:11,12,18,19 |
 | tannin | תַּנִּין |  | havsvidunder | approved | I Job 7:12 återges תַּנִּין som ”havsvidunder”, det mytiska havsodjuret. På andra ställen kan ”drake” eller ”orm” passa bättre efter kontexten. | Job 7:12 |
 | tehorim | טְחֹרִים | 2914 | bölder | approved | טְחֹרִים (ketiv עֳפָלִים) återges 'bölder' i 1 Sam 5:6,9,12. Samma återgivning används i 1 Sam 6:5 och bör hållas enhetlig när 1 Sam 6 revideras. | 1 Sam 5:6,9,12; 6:4–5,11,17 |
 | terafim | תְּרָפִים | 8655 | terafim | approved | Husgudar/avgudsbilder återges 'terafim' (plural); singular 'teraf' används bara om sammanhanget kräver det. | 1 Sam 19:13,16 |
