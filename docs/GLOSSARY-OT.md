@@ -7,13 +7,14 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 836.
+Antal poster: 839.
 
 ## Termer
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | abaddon | אֲבַדּוֹן | 11 | avgrunden | proposed | אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’. | Ordspr 15:11; 27:20 |
+| ajelet-hashachar | אַיֶּלֶת הַשַּׁחַר | 355,7837 | Morgonrodnadens hind | proposed | Musikalisk beteckning i psalmöverskriften Ps 22:1. Återges enligt FSB som 'Morgonrodnadens hind' (ordagrant 'gryningens hind') och hålls som fast titel. | Ps 22:1 |
 | alamot | עֲלָמוֹת | 5961 | Alamót | proposed | Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB. | Ps 46:1; 1 Krön 15:20 |
 | algumtra | אַלְגּוּמִּים | 418 | algumträ | proposed | Okänt träslag. I 2 Krön 2:8 och 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים, Strong 484) i 1 Kung 10:11–12. | 2 Krön 2:8; 9:10–11 |
 | alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
@@ -152,6 +153,7 @@ Antal poster: 836.
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
 | tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
 | tsalmavet | צַלְמָוֶת | 6757 | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4 |
+| tsedaqah | צְדָקָה / צִדְקָתוֹ | 6666 | rättfärdighet | proposed | צְדָקָה återges 'rättfärdighet' om Guds rättfärdighet, i linje med tsedeq (צֶדֶק, 6664). I Ps 22:32 om Guds rättfärdighet. | Ps 22:32 |
 | tsedeq | צֶדֶק | 6664 | rättfärdighet / rätt | approved | I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. | Ps 23:3; 5:9; 9:9; 11:7 |
 | tsel | צֵל | 6738 | skugga | approved | Konkret skugga, inte abstrakt skydd när hebreiskan har bilden. | Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5 |
 | tsemach | צֶמַח | 6780 | Skottet | approved | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt. | Sakarja 3:8; 6:12 |
@@ -837,6 +839,7 @@ Antal poster: 836.
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
+| el | אֵל / אֵלִי | 410 | Gud | proposed | אֵל återges 'Gud' som Gudsbeteckning; suffixformen אֵלִי återges 'min Gud'. Skiljs från elohim (אֱלֹהִים, 430). | Ps 22:2,11 |
 | elohim | אֱלֹהִים | 430 | Gud | approved | אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7. | Ps 91:2; guide § 7 |
 | elyon | עֶלְיוֹן | 5945,5946 | den Högste | approved | Gudsbeteckning; återges ’den Högste’ med versal som titel. Hebreiskt Strong 5945 används i Psaltaren, arameiska 5946 i Daniel. | Dan 3:26; Dan 4:14; Dan 7:18; Ps 7:18; 9:3; 21:8; 46:5; 50:14; 57:3; 91:1,9 |
 | netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
