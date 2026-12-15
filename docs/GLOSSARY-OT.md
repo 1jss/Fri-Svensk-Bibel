@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 685.
+Antal poster: 689.
 
 ## Termer
 
@@ -49,10 +49,12 @@ Antal poster: 685.
 | kikajon | קִיקָיוֹן | 7021 | ricinbuske | approved | קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls. | Jona 4:6–10 |
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
 | kinnor | כִּנּוֹר / כִּנּוֹרוֹת | 3658 | harpa | proposed | Stränginstrument; återges harpa i linje med FSB. | 1 Krön 13:8; 15:16,21,28; 16:5; 25:1 |
+| kinor | כִּנּוֹר / כִּנֹּרוֹת | 3658 | harpa | approved | Stränginstrumentet כִּנּוֹר återges 'harpa' i GT, i enlighet med FSB och etablerat svenskt bruk. | 1 Krön 25:1,3,6; 1 Krön 13:8; 15:16 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
+| metsiltayim | מְצִלְתַּיִם | 4700 | cymbaler | approved | Slagverket מְצִלְתַּיִם återges 'cymbaler' i GT, i enlighet med FSB. | 1 Krön 25:1,6; 1 Krön 15:16,19 |
 | metziltayim | מְצִלְתַּיִם | 4700 | cymbaler | proposed | Slagverk av metall; återges cymbaler. I 1 Krön 15:19 av koppar. | 1 Krön 13:8; 15:16,19,28; 16:5; 25:1 |
 | mezimmah | מְזִמָּה | 4209 | omdöme | proposed | מְזִמָּה återges ’omdöme’ i positiva sammanhang om eftertänksamhet och gott omdöme. Negativa betydelser av samma rot återges med ’ränker’ eller ’planer’. | Ordspr 1:4; 2:11; 3:21; 5:2; 8:12; 11:22 |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
@@ -63,6 +65,7 @@ Antal poster: 685.
 | neshekh-tarbit | נֶשֶׁךְ / תַּרְבִּית | 5392,8636 | ocker och ränta | proposed | נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning. | Ordspr 28:8 |
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
+| nevel | נֵבֶל / נְבָלִים | 5035 | psaltare | approved | Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB. | 1 Krön 25:1,6; 1 Krön 13:8; 15:16 |
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
@@ -395,6 +398,7 @@ Antal poster: 685.
 | jakin | יָכִין | 3199 | Jakin | approved | Namnet på den högra tempelpilaren återges 'Jakin' enligt hebreiskan. | 1 Kung 7:21 |
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
+| jedutun | יְדוּתוּן | 3038 | Jedutun | approved | Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. | 1 Krön 25:1,3,6; 1 Krön 16:41–42 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jegiel | יְעִיאֵל | 3273 | Jegiel | proposed | Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15. | 1 Krön 15:18,21 |
 | jehia | יְחִיָּה | 3174 | Jehia | proposed | Namnform enligt hebreiskan; dörrvaktare i 1 Krön 15:24. Skiljs från Jehiel (יְחִיאֵל) i 15:18,20. | 1 Krön 15:24 |
