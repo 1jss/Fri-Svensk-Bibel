@@ -1536,6 +1536,14 @@
       "notes_sha256": "cc8795d687576a12f17ee8dd81b391560ba45dc21c0d3ef88f8f6864588de4a7",
       "status": "self_checked"
     },
+    "19:9": {
+      "date": "2026-12-15",
+      "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
+      "hebrew_sha256": "c25e944b5345efe2660bbfeb0fe11d53a56a0dc24f57f2dd2aee9a56b58dfa72",
+      "note": "Översatt mot UXLC; ketiv/qere kontrollerat (9:13, 9:19), ordlista och tre comment-noter tillagda; validering grön.",
+      "notes_sha256": "d33afdf9922a7ca2abdd72db55ccb4f5a549e81b84d1089ce19c05f25451698f",
+      "status": "self_checked"
+    },
     "19:91": {
       "date": "2026-12-15",
       "fsb_sha256": "ef208621c062073a9c2a3ced79a888152178a6cbdeb700eed72dc5724049a636",

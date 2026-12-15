@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 853.
+Antal poster: 856.
 
 ## Termer
 
@@ -59,6 +59,7 @@ Antal poster: 853.
 | gudsman | אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים | 376,430 | gudsman | approved | אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term. | 1 Kung 17:18,24; 13:1; 2 Kung 1:9–13; 1 Kung 13:1,4,5,6,7,8,11,14,21,26,29,31 |
 | herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
+| higgayon | הִגָּיוֹן | 1902 | Higgajón | proposed | Osäker musikalisk eller liturgisk anvisning i Ps 9:17. Translittereras Higgajón; ordet kan också betyda meditation eller eftertanke (jfr Ps 19:15). | Ps 9:17; jfr Ps 19:15 |
 | irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
 | kanaf | כָּנָף | 3671 | vinge | approved | Vingar; bilden under hans vingar bevaras. | Ps 17:8; 36:8; 57:2; 61:5; 63:8; 91:4 |
 | kapporet | כַּפֹּרֶת | 3727 | nådastol | proposed | כַּפֹּרֶת återges 'nådastol' om locket på förbundsarken, där Gud möter sitt folk. Termen är etablerad i svensk bibel och behålls. | 2 Mos 25:17–22; 26:34; 3 Mos 16:2,13–15; 1 Krön 28:11 |
@@ -91,6 +92,7 @@ Antal poster: 853.
 | mizmor | מִזְמוֹר | 4210 | psalm | approved | Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 23:1; 3:1; 4:1; 48:1 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
 | musar | מוּסָר | 4148 | fostran | proposed | מוּסָר återges ’fostran’ i Ordspråksboken, i betydelsen fostran och tillrättavisning. Skiljs från תּוֹכַחַת ’tillrättavisning’. | Ordspr 1:2,3,7,8; 3:11; 5:12,23; 8:10,33; 10:17; 13:1; 15:5,10,32,33 |
+| mutlabben | עַלְמוּת לַבֵּן | 5961,4192 | Mutlabbén | proposed | Musikalisk eller liturgisk beteckning i Ps 9:1; betydelsen är osäker. Translittereras Mutlabbén enligt guide §5 och FSB och översätts inte gissningsvis. Skiljs från עֲלָמוֹת (alamot). | Ps 9:1; guide §5 |
 | nagid | נָגִיד | 5057 | furste | approved | נָגִיד återges 'furste' om den av Herren smorde ledaren över Israel. | 1 Sam 9:16; 10:1; 13:14 |
 | nebel | נֵבֶל / נְבָלִים | 5035 | psaltare | approved | Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB. | 1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6 |
 | nefesh | נֶפֶשׁ / נַפְשִׁי | 5315 | själ / liv | approved | Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ. | Ps 23:3; 6:4–5; 16:10; 30:4; 35:9 |
@@ -133,6 +135,7 @@ Antal poster: 853.
 | satan-ot | שָׂטָן |  | Åklagaren | approved | הַשָּׂטָן med artikel återges som beteckningen Åklagaren med versal i Job 1–2 och Sakarja 3. Gemen form används inte som namn i löptexten. | Job 1:6–12; 2:1–7; Sakarja 3:1–2 |
 | satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
 | seirim | שָׂעִיר / שְׂעִירִים | 8163 | bockdemoner | proposed | שְׂעִירִים (H8163C) betecknar demoniska väsen förknippade med getter. Återges bockdemoner i 2 Krön 11:15; FSB har onda andar även i 3 Mos 17:7. | 3 Mos 17:7; 2 Krön 11:15 |
+| sela | סֶלָה | 5542 | Sela | approved | סֶלָה behålls som etablerad liturgisk markör i Psaltaren och översätts inte. Lägg inte in tomma verser. | Ps 9:17,21; guide §5 |
 | selah | סֶלָה | 5542 | Sela | approved | Behålls som etablerad liturgisk markör i Psaltaren och återges 'Sela' med versal. Lägg inte in tomma verser. Skilj från ortnamnet Sela (sela-hammahlekot). | Ps 3:3,5,9; guide §5 |
 | seminit | הַשְּׁמִינִית | 8067 | Seminit | proposed | Musikalisk beteckning, troligen 'den åttonde' eller en oktav; behålls som Seminit enligt FSB. | Ps 6:1; 1 Krön 15:21 |
 | seren | סֶרֶן / סַרְנֵי | 5633 | hövding | approved | Filistéernas ledare (סַרְנֵי פְלִשְׁתִּים) återges 'hövdingar'. Termen är en filistéisk titel för de fem stadsledarna och hålls åtskild från israelitiska 'furstar' och 'stamhövdingar'. | 1 Sam 5:8,11; 6:12,16,18; 7:7; 29:2,6 |
