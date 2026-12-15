@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 583.
+Antal poster: 588.
 
 ## Termer
 
@@ -178,6 +178,7 @@ Antal poster: 583.
 | asuba | עֲזוּבָה | 5806 | Asuba | approved | Namnform enligt hebreiskan; Josafats mor. | 1 Kung 22:42 |
 | baal | בַּעַל | 1168 | Baal | approved | Guden återges 'Baal'; plural 'Baalerna'. | 1 Sam 7:4; 12:10 |
 | baal-perasim | בַּעַל־פְּרָצִים | 1188 | Baal-Perasim | proposed | Platsnamnet återges Baal-Perasim. Namnet förknippas med verbet פָּרַץ, 'bryta igenom', och פֶּרֶץ, 'genombrott', i 2 Sam 5:20 och 1 Krön 14:11. | 2 Sam 5:20; 1 Krön 14:11 |
+| baala | בַּעֲלָתָה | 1173 | Baala | approved | Ortnamnet återges Baala, en annan benämning på Kirjat-Jearim i Juda. Skiljs från Baalat. | Jos 15:9; 1 Krön 13:6 |
 | baalat | בַּעֲלָת | 1191 | Baalat | approved | Platsnamnet återges Baalat. | 1 Kung 9:18 |
 | baana | בַּעֲנָא | 1195 | Baana | approved | Enhetlig svensk form 'Baana' för båda förekomsterna i kapitlet, i linje med FSB 4:12. FSB 4:16 har 'Banan'. | 1 Kung 4:12,16 |
 | baesa | בַּעְשָׁא | 1201 | Baesa | approved | Etablerad svensk form 'Baesa' enligt FSB. | 1 Kung 15:16–16:13; 1 Kung 15:16,17,19,21,22,27,28,32,33; 16:1,3,4,6,7,11,12; 21:22; 2 Kung 3:3; 9:9; 1 Kung 15:16–22,27–34; 16:1–13 |
@@ -385,6 +386,7 @@ Antal poster: 583.
 | kenit | קֵינִי | 7017 | kainé / kainéer | approved | Folket קֵינִי återges 'kainé' i singular och 'kainéer' i plural enligt etablerat bruk i FSB. | 1 Sam 15:6; Dom 1:16; 4:11,17; Num 24:21 |
 | kereti | כְּרֵתִי | 3774 | keretéer | approved | Folket återges 'keretéer' (singular 'kereté'). | 1 Sam 30:14 |
 | kerit | כְּרִית | 3747 | Kerit | approved | Bäckens namn återges 'Kerit' enligt FSB. | 1 Kung 17:3,5 |
+| kidon | כִּידֹן | 3592 | Kidon | approved | Ortnamn; tröskplatsen kallas Kidons tröskplats. | 1 Krön 13:9 |
 | kidron | קִדְרוֹן | 6939 | Kidronbäcken | approved | Bäcken קִדְרוֹן återges Kidronbäcken i linje med 2 Sam 15:23. Dalen kallas Kidrons dal. | 2 Sam 15:23; 1 Kung 2:37 |
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kinarot | כִּנְרוֹת | 3672 | Kinarot | approved | Områdesnamn vid Galileiska sjön; återges Kinarot enligt hebreiskan. | 1 Kung 15:20 |
@@ -457,6 +459,7 @@ Antal poster: 583.
 | nun | נוּן | 5126 | Nun | approved | Etablerad svensk form; följer FSB. | Josua; 1 Kung 16:34 |
 | obadja | עֹבַדְיָהוּ | 5662 | Obadja | approved | Etablerad svensk form. Föreståndare för kung Ahabs hushåll. | 1 Kung 18:3–16 |
 | obed | עוֹבֵד | 5744 | Obed | approved | Namn enligt hebreiskan; son till Boas och Rut, far till Isai. | Rut 4:17, 21–22 |
+| obed-edom | עֹבֵד־אֱדֹם | 5654 | Obed-Edom | approved | Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'. | 2 Sam 6:10–12; 1 Krön 13:13–14; 15:18–25 |
 | ofel | עֹפֶל | 6077 | Ofel | approved | Stadsdel eller kulle i Jerusalem; behålls som Ofel. | Nehemja 3:26–27; 11:21 |
 | ofir | אוֹפִיר |  | Ofir | approved | Platsnamnet återges Ofir konsekvent på svenska. | Job 28:16 |
 | og | עוֹג | 5747 | Og | approved | Etablerad svensk form. | 1 Kung 4:19 |
@@ -469,6 +472,7 @@ Antal poster: 583.
 | peninna | פְּנִנָּה | 6444 | Peninna | approved | Etablerad svensk form. Elkanas andra hustru. | 1 Sam 1:2–7 |
 | penuel | פְּנוּאֵל | 6439 | Penuel | approved | Etablerad svensk form för platsen öster om Jordan. | 1 Kung 12:25 |
 | peres | פֶּרֶץ | 6557 | Peres | approved | OT-form enligt hebreiskan; samma svenska form som i NT. | Rut 4:12, 18 |
+| peres-ussa | פֶּרֶץ עֻזָּא | 6560 | Peres-Ussa | approved | Platsnamn som återspeglar ordleken mellan פָּרַץ (bröt fram) och פֶּרֶץ (genombrott). | 2 Sam 6:8; 1 Krön 13:11 |
 | pinehas | פִּינְחָס | 6372 | Pinehas | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17,19 |
 | pul | פּוּל | 6322 | Pul | approved | Etablerad svensk form för Assyriens kung; identifieras med Tiglat-Pileser. | 2 Kung 15:19; 1 Krön 5:26 |
 | rab-sake | רַב־שָׁקֵה | 7262 | Rab-Sake | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17,19,26,27,28,37; 19:2,4,8 |
@@ -530,6 +534,7 @@ Antal poster: 583.
 | sidon | צִידוֹן | 6721 | Sidon | approved | Staden återges 'Sidon' och invånarna 'sidonier' enligt etablerat svenskt bruk. | 1 Kung 5:6; 11:1,5,33; 17:9 |
 | sidonier | צִידֹנִי / צִדֹנִים | 6722 | sidonier | approved | Folket återges 'sidonier', bestämd form 'sidonierna'. | 1 Kung 5:6; 11:1,5,33; 16:31 |
 | sihon | סִיחוֹן | 5511 | Sihon | approved | Etablerad svensk form. | 1 Kung 4:19 |
+| sihor | שִׁיחוֹר | 7883 | Sihor | approved | Namn enligt hebreiskan; gränsflod eller område i Egypten. | Jos 13:3; 1 Krön 13:5 |
 | sikem | שְׁכֶם | 7927 | Sikem | approved | Etablerad svensk form för staden i Efraims bergsbygd. | 1 Kung 12:1,25 |
 | silhi | שִׁלְחִי | 7977 | Silhi | approved | Namnform enligt hebreiskan; Asubas far. | 1 Kung 22:42 |
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
