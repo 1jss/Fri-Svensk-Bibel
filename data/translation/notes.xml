@@ -1249,6 +1249,21 @@
   <TEXT>Kesita är en gammal vikt eller mynt; värdet är okänt.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n19-009-001-01" book="19" chapter="9" verse="1" type="comment" status="proposed" anchor="Mutlabbén">
+  <TEXT>Det hebreiska uttrycket עַלְמוּת לַבֵּן är svårtolkat. Översättningen följer den traditionella translittereringen Mutlabbén. Uttrycket kan vara en melodiangivelse, eller betyda ungefär ”till den unge mannens död”.</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+  <READING>עַלְמוּת לַבֵּן</READING>
+ </NOTE>
+ <NOTE id="n19-009-007-01" book="19" chapter="9" verse="7" type="comment" status="proposed" anchor="ligger i ruiner">
+  <TEXT>Den hebreiska satsen הָאוֹיֵב תַּמּוּ חֳרָבוֹת לָנֶצַח är ovanlig och kan tolkas på flera sätt, till exempel ”Fiendens ruiner har upphört för alltid” eller ”Fienden har gått under i ruiner för alltid”. Översättningen följer den senare tolkningen.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>הָאוֹיֵב תַּמּוּ חֳרָבוֹת לָנֶצַח</READING>
+ </NOTE>
+ <NOTE id="n19-009-017-01" book="19" chapter="9" verse="17" type="comment" status="proposed" anchor="Higgajón">
+  <TEXT>Higgajón är en osäker musikalisk eller liturgisk anvisning. Ordet kan också betyda ”meditation” eller ”eftertanke” (jfr Ps 19:15).</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+  <READING>הִגָּיוֹן</READING>
+ </NOTE>
  <NOTE id="n19-023-006-01" book="19" chapter="23" verse="6" type="comment" status="approved" anchor="återvända">
   <TEXT>På hebreiska står ordagrant ”och jag ska återvända”. Många översättningar förstår uttrycket som ”och jag ska bo”.</TEXT>
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
