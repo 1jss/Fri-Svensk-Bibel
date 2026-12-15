@@ -850,6 +850,15 @@
   <TEXT>סֻכִּיִּים (sukréer) är ett folk som bara nämns här i Bibeln, och identifieringen är osäker.</TEXT>
   <SOURCE>UXLC; BDB</SOURCE>
  </NOTE>
+ <NOTE id="n14-013-005-01" book="14" chapter="13" verse="5" type="culture" status="proposed" anchor="saltförbund">
+  <TEXT>Ett saltförbund är ett förbund som gäller för evigt; salt var ett tecken på beständighet. Jämför 4 Mos 18:19.</TEXT>
+  <SOURCE>UXLC; 4 Mos 18:19</SOURCE>
+ </NOTE>
+ <NOTE id="n14-013-019-01" book="14" chapter="13" verse="19" type="variant" status="proposed" anchor="Efrain">
+  <TEXT>Ketiv läser Efron (עפרון); qere läser Efrain (עֶפְרַיִן). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>עֶפְרַיִן (qere); עפרון (ketiv)</READING>
+ </NOTE>
  <NOTE id="n14-016-010-01" book="14" chapter="16" verse="10" type="culture" status="proposed" anchor="stocken">
   <TEXT>Stocken var en träanordning som användes för att hålla en fånge fast.</TEXT>
   <SOURCE>UXLC; BDB (מַהְפֶּכֶת)</SOURCE>
