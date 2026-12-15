@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 577.
 
 ## Termer
 
@@ -115,6 +115,7 @@ Antal poster: 571.
 | abiel | אֲבִיאֵל | 22 | Abiel | approved | Namnet återges 'Abiel' enligt etablerad svensk form. | 1 Sam 14:51 |
 | abigail | אֲבִיגַיִל | 26 | Abigail | approved | Etablerad svensk form. Nabals hustru. | 1 Sam 25:3–42; 27:3; 30:5 |
 | abihail | אֲבִיחַיִל | 32 | Abihail | approved | Ester far; Mordokais farbror. | Ester 2:15; 9:29 |
+| abimelek | אֲבִימֶלֶךְ | 40 | Abimelek | approved | Namnform enligt hebreiskan; en av prästerna under David i 1 Krön 18:16. Skiljs från Ahimelek i 2 Sam 8:17. | 1 Krön 18:16 |
 | abinadab | אֲבִינָדָב | 41 | Abinadab | approved | Etablerad svensk form. Isais son. | 1 Sam 16:8; 17:13 |
 | abiram | אֲבִירָם | 48 | Abiram | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:34 |
 | abisag | אֲבִישַׁג | 49 | Abisag | approved | Namnet återges Abisag enligt etablerat svenskt bruk. | 1 Kung 1:3,15; 2:13–22; 1 Kung 2:17,21,22 |
@@ -283,6 +284,7 @@ Antal poster: 571.
 | habor | חָבוֹר | 2249 | Habor | approved | Flodnamn enligt FSB; vid Habor. | 2 Kung 17:6; 18:11 |
 | hadad | הֲדַד / אֲדַד | 1908,111 | Hadad / Adad | approved | Namnet återges 'Hadad', men i 1 Kung 11:17 första förekomsten 'Adad' efter grundtextens form. | 1 Kung 11:14,17,19,21 |
 | hadadeser | הֲדַדְעֶזֶר | 1928 | Hadadeser | approved | Svensk form 'Hadadeser', inte 'Hadadezer', för kungen i Soba. | 2 Sam 8:3–12; 10:16–19 |
+| hadoram | הֲדוֹרָם | 1913 | Hadoram | approved | Tous son, som sändes till David; återges Hadoram enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Joram. | 1 Krön 18:10 |
 | haggit | חַגִּית | 2294 | Haggit | approved | Etablerad svensk form. Adonias mor. | 1 Kung 1:5,11; 2 Sam 3:4; 1 Kung 2:13 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
 | hakila | הַחֲכִילָה | 2444 | Hakilahöjden | approved | Höjd vid Sif; återges 'Hakilahöjden' enligt FSB. | 1 Sam 23:19; 26:1,3 |
@@ -387,6 +389,7 @@ Antal poster: 571.
 | kittim | כִּתִּים | 3794 | Kittim | proposed | Namn på kustfolk och ö i väster; behålls som Kittim i Dan 11:30. | Dan 11:30 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
+| kun | כּוּן | 3560 | Kun | approved | Ortnamn hos Hadadeser; återges Kun enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Berotai. | 1 Krön 18:8 |
 | kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
 | kushi | כּוּשִׁי | 3569 | kushiten | approved | Gentilikon till Kush; svensk form enligt projektets namnform Kushi. | 2 Sam 18:21 |
 | lais | לַיִשׁ | 3919 | Lais | approved | Etablerad svensk form. Paltis far. | 1 Sam 25:44 |
@@ -497,6 +500,7 @@ Antal poster: 571.
 | saretan | צָרְתָן / צָרְתַנָה | 6891 | Saretan | approved | Ortnamnet återges 'Saretan' enligt etablerad svensk form. | 1 Kung 4:12; 7:46 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
+| sausa | שַׁוְשָׁא | 7798 | Sausa | approved | FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja. | 1 Krön 18:16 |
 | sebna | שֶׁבְנָה | 7644 | Sebna | approved | Namnform enligt hebreiskan; sekreterare. | 2 Kung 18:18,26,37; 19:2 |
 | sebuda | זְבוּדָּה |  | Sebuda | proposed | Qere-läsningen זְבוּדָּה i 2 Kung 23:36 återges Sebuda. Ketiv läser זבידה (Sebida). | 2 Kung 23:36 |
 | sefarvaim | סְפַרְוַיִם | 5617 | Sefarvaim | approved | Ortnamn enligt FSB. | 2 Kung 17:24,31; 18:34; 19:13 |
@@ -552,12 +556,14 @@ Antal poster: 571.
 | telaim | טְלָאִים | 2923 | Telaim | approved | Platsnamn i 1 Sam 15:4. Formen 'Telaim' följer FSB. | 1 Sam 15:4 |
 | terebintdalen | עֵמֶק הָאֵלָה | 6010,425 | Terebintdalen | approved | עֵמֶק הָאֵלָה, 'Elahdalen', återges med etablerat svenskt namn 'Terebintdalen'. | 1 Sam 17:2,19 |
 | teres | תֶרֶשׁ | 8657 | Teres | approved | Den andre av de två hovmännen. | Ester 2:21; 6:2 |
+| tibhat | טִבְחַת | 2880 | Tibhat | approved | Ortnamn hos Hadadeser; återges Tibhat enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Betah. | 1 Krön 18:8 |
 | tibni | תִּבְנִי | 8402 | Tibni | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:21–22 |
 | tifsah | תִּפְסַח | 8607 | Tifsah | approved | Transliteration av תִּפְסַח; FSB har 'Tifsa'. | 1 Kung 4:24 |
 | tirsa | תִּרְצָה | 8656 | Tirsa | approved | Ortnamn; återges Tirsa enligt etablerad svensk form. | 1 Kung 14:17; 15:21,33; 16:6; 1 Kung 15:21,33; 16:6,8–10,15,17,23 |
 | tisbiten | תִּשְׁבִּי | 8664 | tisbiten | approved | Beteckningen för Elia återges 'tisbiten' med gemen, enligt FSB. | 1 Kung 17:1; 21:28; 2 Kung 1:3 |
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
+| tou | תֹּעוּ | 8583 | Tou | approved | Kungen i Hamat; återges Tou enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Toi. | 1 Krön 18:9–10 |
 | tyrus | צוֹר / צֹר | 6865 | Tyrus | approved | Fenikisk stad. Följer etablerad svensk form. | 1 Kung 5:1; 1 Kung 9:11–12 |
 | ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
 | ugnstornet | מִגְדַּל הַתַּנּוּרִים | 4026,8574 | Ugnstornet | approved | Tornnamn; återges Ugnstornet. | Nehemja 3:11; 12:38 |
