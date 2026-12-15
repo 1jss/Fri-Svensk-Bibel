@@ -745,8 +745,7 @@ abdon	name	עַבְדּוֹן	5658	Abdon	proposed	Namnform enligt hebreiskan och
 adaja	name	עֲדָיָהוּ	5718	Adaja	proposed	Namnform enligt hebreiskan; återges Adaja enligt FSB.	2 Krön 23:1
 adoraim	name	אֲדוֹרַיִם	115	Adoraim	approved	Ortnamn enligt FSB och hebreiskan.	2 Krön 11:9
 ahikam	name	אֲחִיקָם	296	Ahikam	proposed	Namnform enligt hebreiskan och FSB; Safans son, sänd av Josia.	2 Krön 34:20; 2 Kung 22:12
-algum	term	אַלְגּוּמִּים	418	algumträ	proposed	Träslag från Libanon av osäker art. Återges 'algumträ' i Andra Krönikeboken enligt FSB och skiljs från אַלְמֻגִּים i Första Kungaboken, som återges 'almugträ'.	2 Krön 2:8; 9:10–11
-algumtra	term	אַלְגּוּמִּים	418	algumträ	proposed	Okänt träslag. I 2 Krön 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים) i 1 Kung 10:11–12.	2 Krön 9:10–11
+algumtra	term	אַלְגּוּמִּים	418	algumträ	proposed	Okänt träslag. I 2 Krön 2:8 och 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים, Strong 484) i 1 Kung 10:11–12.	2 Krön 2:8; 9:10–11
 amarja	name	אֲמַרְיָהוּ	568	Amarja	proposed	Namnform enligt hebreiskan och FSB; överstepräst i 2 Krön 19:11.	2 Krön 19:11
 asalja	name	אֲצַלְיָהוּ	683	Asalja	proposed	Namnform enligt hebreiskan och FSB; Safans far.	2 Krön 34:8; 2 Kung 22:3
 atalja	name	עֲתַלְיָהוּ / עֲתַלְיָה	6271	Atalja	proposed	Etablerad svensk form; drottning i Juda, Ahasjas mor. Hebreiskan växlar mellan עֲתַלְיָהוּ och עֲתַלְיָה. Återges Atalja enligt FSB.	2 Kung 8:26; 11:1–20; 2 Krön 22:2,10–12; 23:12–15,21
@@ -772,7 +771,7 @@ jeus	name	יְעוּשׁ	3266	Jeus	approved	Namnform enligt FSB och hebreiskan.	
 joahas	name	יְהוֹאָחָז / יוֹאָחָז	3059,3099	Joahas	proposed	Namnform enligt hebreiskan och FSB. Namnet bärs av kung i Juda, Josias son (2 Kung 23:30–34; 2 Krön 36:1–4), och av Joas far (2 Krön 34:8).	2 Kung 23:30–34; 2 Krön 34:8; 36:1–4
 jojakin	name	יְהוֹיָכִין	3078	Jojakin	proposed	Namnform enligt hebreiskan; kung i Juda, Jojakims son. Skiljs från Jekonja (יְכָנְיָה, 3204).	2 Kung 24:6,8–17; 2 Krön 36:8–10; Jer 52:31
 josabeat	name	יְהוֹשַׁבְעַת	3090	Josabeat	proposed	Namnform enligt hebreiskan i 2 Krön 22:11. Skiljs från Joseba (יְהוֹשֶׁבַע, Strongs 3089) i 2 Kung 11:2.	2 Krön 22:11
-kananja	name	כָּנַנְיָהוּ	3562	Kananja	proposed	Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15.	2 Krön 31:12–13; 35:9
+kananja	name	כָּנַנְיָהוּ	3562	Kananja	proposed	Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv; formen normaliseras till Kananja även i 2 Krön 35:9. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15.	2 Krön 31:12–13; 35:9
 lubim	name	לוּבִים	3864	libyer	proposed	Folket לוּבִים återges 'libyer' enligt FSB och etablerat svenskt bruk.	2 Krön 12:3; 16:8; Dan 11:43
 mahalat	name	מָחֲלַת	4258	Mahalat	approved	Namnform enligt FSB och hebreiskan.	2 Krön 11:18
 maresa	name	מָרֵשָׁה	4762	Maresa	approved	Ortnamnet normaliseras till Maresa i enlighet med FSB på övriga ställen (Jos 15:44; 2 Krön 14:9–10; Mika 1:15). FSB hade Marisa i 2 Krön 11:8.	2 Krön 11:8; 14:9–10
@@ -799,7 +798,6 @@ tekoa	name	תְּקוֹעַ	8620	Tekoa	approved	Ortnamn enligt FSB och hebreiska
 tob-adonia	name	טוֹב אֲדוֹנִיָּה	2899	Tob-Adonia	proposed	Dubbelnamnet skrivs Tob-Adonia enligt FSB. Hebreiskan har två ord, טוֹב och אֲדוֹנִיָּה. Skiljs från Tob (טוֹב, 2897) och Adonia (אֲדֹנִיָּה, 138).	2 Krön 17:8
 tokehat	name	תָּקְהַת	8616	Tokehat	proposed	Namnform enligt hebreiskan och FSB; Sallums far. I 2 Kung 22:14 har namnet formen Tikva.	2 Krön 34:22
 ziza	name	זִיזָא	2124	Sisa	proposed	Hebreiskan זִיזָא återges Sisa enligt svenskt bruk (z blir s), i linje med FSB. Skiljs från sisa (שִׁישָׁא) i 1 Kung 4:3.	2 Krön 11:20
-konanja	name	כָּנַנְיָהוּ	3562	Konanja	proposed	Namnform enligt FSB; levitisk ledare i 2 Krön 31:12 och 35:9. Löptexten följer qere כָּנַנְיָהוּ; ketiv skriver כונניהו. Skiljs från Kenanja (כְּנַנְיָהוּ, 3663).	2 Krön 31:12; 35:9
 hasabja	name	חֲשַׁבְיָהוּ	2811	Hasabja	proposed	Namnform enligt FSB; levit och ledare, bland annat i 2 Krön 35:9.	1 Krön 6:45; 25:3,19; 2 Krön 35:9; Esra 8:19,24; Neh 12:24
 josabad	name	יוֹזָבָד	3107	Josabad	proposed	Namnform enligt FSB; levit, bland annat i 2 Krön 35:9.	1 Krön 12:20; 26:4; 2 Krön 17:18; 31:13; 35:9; Esra 8:33; 10:22,23; Neh 8:7; 11:16
 karkemis	name	כַּרְכְּמִישׁ	3751	Karkemis	proposed	Ortnamn enligt FSB; stad vid Frat.	Jes 10:9; Jer 46:2; 2 Krön 35:20

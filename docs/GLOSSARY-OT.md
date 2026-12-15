@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 805.
+Antal poster: 803.
 
 ## Termer
 
@@ -15,8 +15,7 @@ Antal poster: 805.
 |---|---|---|---|---|---|---|
 | abaddon | אֲבַדּוֹן | 11 | avgrunden | proposed | אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’. | Ordspr 15:11; 27:20 |
 | alamot | עֲלָמוֹת | 5961 | Alamót | proposed | Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB. | Ps 46:1; 1 Krön 15:20 |
-| algum | אַלְגּוּמִּים | 418 | algumträ | proposed | Träslag från Libanon av osäker art. Återges 'algumträ' i Andra Krönikeboken enligt FSB och skiljs från אַלְמֻגִּים i Första Kungaboken, som återges 'almugträ'. | 2 Krön 2:8; 9:10–11 |
-| algumtra | אַלְגּוּמִּים | 418 | algumträ | proposed | Okänt träslag. I 2 Krön 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים) i 1 Kung 10:11–12. | 2 Krön 9:10–11 |
+| algumtra | אַלְגּוּמִּים | 418 | algumträ | proposed | Okänt träslag. I 2 Krön 2:8 och 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים, Strong 484) i 1 Kung 10:11–12. | 2 Krön 2:8; 9:10–11 |
 | alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
 | almah | עַלְמָה | 5959 | ung kvinna | proposed | עַלְמָה återges ’ung kvinna’ i Ordspr 30:19 utan att låsa tolkningen till ’jungfru’. | Ordspr 30:19 |
 | almugtra | אַלְמֻגִּים | 484 | almugträ | approved | Okänt träslag; termen behålls som 'almugträ' enligt FSB. | 1 Kung 10:11–12 |
@@ -513,7 +512,7 @@ Antal poster: 805.
 | jusab-hesed | יוּשַׁב חֶסֶד | 3142 | Jusab-Hesed | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | kalkol | כַּלְכֹּל | 3633 | Kalkol | approved | FSB-formen 'Kalkol' behålls. | 1 Kung 4:31 |
-| kananja | כָּנַנְיָהוּ | 3562 | Kananja | proposed | Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15. | 2 Krön 31:12–13; 35:9 |
+| kananja | כָּנַנְיָהוּ | 3562 | Kananja | proposed | Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv; formen normaliseras till Kananja även i 2 Krön 35:9. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15. | 2 Krön 31:12–13; 35:9 |
 | karkemis | כַּרְכְּמִישׁ | 3751 | Karkemis | proposed | Ortnamn enligt FSB; stad vid Frat. | Jes 10:9; Jer 46:2; 2 Krön 35:20 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
 | kehat | קְהָת | 6955 | Kehat | approved | Levis son; återges Kehat enligt FSB. Släkten kallas kehatiter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:5; 23:6,12 |
@@ -534,7 +533,6 @@ Antal poster: 805.
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
 | kison | קִישׁוֹן | 7028 | Kison | approved | Bäcken Kison behåller den etablerade svenska namnformen Kison. | Dom 4:7,13; 5:21; 1 Kung 18:40 |
 | kittim | כִּתִּים | 3794 | Kittim | approved | Namn bland Javans söner (1 Krön 1:7) och namn på kustfolk och ö i väster; återges 'Kittim' (jfr Dan 11:30). | 1 Krön 1:7; Dan 11:30 |
-| konanja | כָּנַנְיָהוּ | 3562 | Konanja | proposed | Namnform enligt FSB; levitisk ledare i 2 Krön 31:12 och 35:9. Löptexten följer qere כָּנַנְיָהוּ; ketiv skriver כונניהו. Skiljs från Kenanja (כְּנַנְיָהוּ, 3663). | 2 Krön 31:12; 35:9 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
 | kun | כּוּן | 3560 | Kun | approved | Ortnamn hos Hadadeser; återges Kun enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Berotai. | 1 Krön 18:8 |
