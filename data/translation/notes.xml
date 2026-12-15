@@ -766,6 +766,14 @@
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. 10 000 dariker motsvarar ungefär 84 kg guld.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
  </NOTE>
+ <NOTE id="n14-006-013-01" book="14" chapter="6" verse="13" type="measure" status="proposed" anchor="fem alnar lång">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Plattformen var alltså ungefär 2,25 meter lång och bred och 1,35 meter hög.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n14-006-042-01" book="14" chapter="6" verse="42" type="comment" status="proposed" anchor="dina smorda">
+  <TEXT>Grundtexten har plural: 'dina smorda'. Det kan syfta på den smorde kungen eller på den davidiska kungadynastin.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
