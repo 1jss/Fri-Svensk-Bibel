@@ -257,7 +257,7 @@ engedi	name	עֵין גֶּדִי	5872	En-Gedi	approved	Ortnamn; återges 'En-Ge
 gai	name	גַּיְא	1516	Gai	approved	Ortnamn i 1 Sam 17:52. Hebreiskan גַּיְא kan också betyda 'dal'; här återges det som ortnamnet Gai.	1 Sam 17:52
 hasor	name	חָצוֹר	2674	Hasor	approved	Etablerad svensk form.	1 Sam 12:9; Jos 11; Dom 4
 havila	name	חֲוִילָה	2341	Havila	approved	Platsnamn som återges 'Havila' enligt etablerat bruk i FSB.	1 Sam 15:7; Gen 2:11; 10:7,29; 25:18
-jakob	name	יַעֲקֹב	3290	Jakob	approved	Etablerad svensk form.	1 Sam 12:8
+jakob	name	יַעֲקֹב	3290	Jakob	approved	Etablerad svensk form.	1 Sam 12:8; Ps 20:2
 jefta	name	יִפְתָּח	3316	Jefta	approved	Etablerad svensk form.	1 Sam 12:11; Dom 11–12
 jerubbaal	name	יְרֻבַּעַל	3378	Jerubbaal	approved	Namnet återges 'Jerubbaal'; samma person som Gideon.	1 Sam 12:11; Dom 6–9
 jisvi	name	יִשְׁוִי	3440	Jisvi	approved	Sauls son återges 'Jisvi' enligt etablerad svensk form.	1 Sam 14:49
@@ -687,7 +687,7 @@ netanel	name	נְתַנְאֵל	5417	Netanel	proposed	Namnform enligt hebreiskan
 noga	name	נֹגַהּ	5052	Noga	approved	Namnform enligt hebreiskan; Davids son. Rättar FSB:s felöversatta 'Noggrant' i 1 Krön 3:7 och 14:6.	1 Krön 3:7; 14:6
 obed-edom	name	עֹבֵד־אֱדֹם / עֹבֵד אֱדֹם	5654	Obed-Edom	approved	Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'. Gittiten förvarade arken och tjänstgjorde som levit.	2 Sam 6:10–12; 1 Krön 13:13–14; 15:18,21,24–25
 ohel	name	אֹהֶל	169	Ohel	approved	Namnform enligt hebreiskan; Serubbabels son.	1 Krön 3:20
-olah	term	עֹלָה	5930	brännoffer	approved	עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'.	1 Mos 22:2; 3 Mos 1:3; 1 Krön 22:1
+olah	term	עֹלָה	5930	brännoffer	approved	עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'.	1 Mos 22:2; 3 Mos 1:3; Ps 20:4; 1 Krön 22:1
 ornan	name	אָרְנָן	771	Ornan	proposed	Namnet återges Ornan enligt hebreiskan i 1 Kr 21, till skillnad från Arauna (אֲרַוְנָה) i 2 Sam 24. Formerna harmoniseras inte.	1 Kr 21:15,18,20–25,28
 otsar	term	אוֹצָר / אֹצָרוֹת	214	skattkammare	proposed	אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'.	1 Krön 26:20,22,24,26
 ov	term	אוֹב	178	ande	approved	אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'.	1 Krön 10:13; 1 Sam 28:8; jfr spakvinna
@@ -805,7 +805,7 @@ frat	name	פְּרָת	6578	Frat	proposed	Flodnamn enligt FSB; återges Frat kon
 bet-yhwh	term	בֵּית יְהוָה	1004,3068	Herrens hus	approved	Bevara den konkreta husbilden. I Ps 23:6 ”Herrens hus”. Byt bara till ”templet” där sammanhanget uttryckligen avser byggnaden och bilden inte bärs av ”hus”.	Ps 23:6; 27:4; 36:9; 65:5
 chasah-tillflykt	term	חָסָה	2620	ta sin tillflykt / söka skydd	approved	Verbet חָסָה återges ta sin tillflykt eller söka skydd. Viktigt: befintliga chasah gäller חוּס (H2347, Jona), så denna post har eget id.	Ps 2:12; 5:12; 7:2; 11:1; 16:1; 17:7; 18:3,31; 25:20; 31:2; 57:2; 91:4
 dever	term	דֶּבֶר	1698	pest	approved	Pest i både Ps 91:3 och 91:6; הַוּוֹת i v. 3 ger nyansen förödande pest.	Ps 78:50; 91:3,6; jfr 2 Sam 24:13–15
-elohim	divine-title	אֱלֹהִים	430	Gud	approved	אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7.	Ps 91:2; guide § 7
+elohim	divine-title	אֱלֹהִים	430	Gud	approved	אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7.	Ps 20:2,6,8; Ps 91:2; guide §7
 emet	term	אֱמֶת	571	pålitlighet / trohet	approved	I Ps 91:4 återges אֱמֶת pålitlighet, vilket är modernt och klart; i andra kontexter kan trohet eller sanning krävas.	Ps 25:5; 31:6; 40:11; 57:4; 91:4
 evra	term	אֶבְרָה	84	fjäder / vingfjäder	approved	Fjädrar i Ps 91:4; står parallellt med כָּנָף vingar. Undvik att återge båda med vingar.	Ps 91:4; jfr 55:7; 68:14
 kanaf	term	כָּנָף	3671	vinge	approved	Vingar; bilden under hans vingar bevaras.	Ps 17:8; 36:8; 57:2; 61:5; 63:8; 91:4; Ps 18:11
@@ -868,3 +868,5 @@ yesha	term	יֵשַׁע / יִשְׁעִי / יִשְׁעֶךָ	3468	räddning	p
 bamot-hojder	term	בָּמוֹת	1116	höjder	proposed	I Ps 18:34 om höga platser i terrängen, inte kultiska offerhöjder. Skilj från bamah 'offerhöjd'.	Ps 18:34; jfr 2 Sam 22:34; Hab 3:19
 keren-horn	term	קֶרֶן	7161	horn	proposed	Behåll den konkreta bilden horn som tecken på styrka och makt. I Ps 18:3 om hornet som räddar. Översätt inte bilden till abstrakt kraft eller styrka.	Ps 18:3; 75:11; 89:18,25; 92:11; 112:9; 132:17
 belial-ot	term	בְּלִיַּעַל	1100	fördärv	proposed	I Ps 18:5 i parallellism med döden om fördärv och undergång, inte om egennamnet Belial. Återges 'fördärvets strömmar'.	Ps 18:5; jfr 2 Sam 22:5
+lamnasseach	term	לַמְנַצֵּחַ	5329	För sångledaren	approved	לַמְנַצֵּחַ normaliseras till 'För sångledaren' i psalmernas överskrifter enligt den psalmspecifika guiden.	Ps 20:1; guide §5
+mincha	term	מִנְחָה	4503	matoffer	approved	מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'.	Ps 20:4

@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 869.
+Antal poster: 871.
 
 ## Termer
 
@@ -75,6 +75,7 @@ Antal poster: 869.
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
 | kinnor | כִּנּוֹר / כִּנּוֹרוֹת | 3658 | harpa | approved | Stränginstrumentet כִּנּוֹר återges 'harpa' i GT, i enlighet med FSB och etablerat svenskt bruk. | 1 Krön 13:8; 15:16,21,28; 16:5; 25:1,3,6 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
+| lamnasseach | לַמְנַצֵּחַ | 5329 | För sångledaren | approved | לַמְנַצֵּחַ normaliseras till 'För sångledaren' i psalmernas överskrifter enligt den psalmspecifika guiden. | Ps 20:1; guide §5 |
 | lamnatseach | לַמְנַצֵּחַ | 5329 | För sångledaren | proposed | לַמְנַצֵּחַ i psalmöverskrifter normaliseras till 'För sångledaren' enligt TRANSLATION_GUIDE_PSALMS §5. Ersätter FSB:s 'För sångmästaren'. | Ps 6:1; Ps 4:1; 5:1; 8:1; 9:1; 11:1; 12:1; 13:1; 14:1; 18:1; 19:1; 20:1; 21:1; 22:1; 31:1; 36:1; 39:1; 40:1; 41:1; 42:1; 44:1; 45:1; 46:1; 47:1; 49:1; 51:1; 52:1; 53:1; 54:1; 55:1; 56:1; 57:1; 58:1; 59:1; 60:1; 61:1; 62:1; 64:1; 65:1; 66:1; 67:1; 68:1; 69:1; 70:1; 75:1; 76:1; 77:1; 80:1; 81:1; 84:1; 85:1; 88:1; 89:1; 109:1; 139:1; 140:1 |
 | lamnazeach | לַמְנַצֵּחַ | 5329 | För sångledaren | approved | Psalmöverskriftens לַמְנַצֵּחַ normaliseras till 'För sångledaren' enligt de psalmspecifika instruktionerna. Överskriften hör till vers 1. | Ps 5:1; 11:1; 12:1; guide Ps §5 |
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ps 1:1; Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
@@ -91,6 +92,7 @@ Antal poster: 869.
 | migrash | מִגְרָשׁ / מִגְרָשֶׁיהָ | 4054 | utmarker | approved | מִגְרָשׁ återges utmarker konsekvent, i linje med FSB i Josua 21. FSB växlade i 1 Krön 6 mellan utmarker, omgivningar, områden och kringliggande områden. | 1 Krön 6:55–81; Jos 21 |
 | miklat | מִקְלָט / עָרֵי הַמִּקְלָט | 4733 | fristad / fristäder | approved | עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder. | 1 Krön 6:57,67 |
 | miktam | מִכְתָּם | 4387 | miktam | proposed | מִכְתָּם är en osäker beteckning i psalmöverskrifter (Ps 16; 56–60). Translittereras 'miktam' och översätts inte gissningsvis. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 16:1; 56:1; 57:1; 58:1; 59:1; 60:1 |
+| mincha | מִנְחָה | 4503 | matoffer | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. | Ps 20:4 |
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5 |
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. | 1 Krön 28:7; Ps 18:23; jfr mesharim |
@@ -111,7 +113,7 @@ Antal poster: 869.
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | ohel-talt | אֹהֶל | 168 | tält | approved | Vanligt substantiv tält i Ps 91:10 och på många andra ställen. Skilt från personnamnet ohel (Ohel, Strong 169). | Ps 91:10 |
-| olah | עֹלָה | 5930 | brännoffer | approved | עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'. | 1 Mos 22:2; 3 Mos 1:3; 1 Krön 22:1 |
+| olah | עֹלָה | 5930 | brännoffer | approved | עֹלָה betecknar brännoffret som helt bränns på altaret. Återges 'brännoffer' och skiljs från זֶבַח 'slaktoffer'. | 1 Mos 22:2; 3 Mos 1:3; Ps 20:4; 1 Krön 22:1 |
 | orekh-yamim | לְאֹרֶךְ יָמִים | 753,3117 | för alltid / lång tid | approved | Fast hebreisk idiom, ordagrant ”för dagars längd”. Återges idiomatiskt ”för alltid” i Ps 23:6 och ”långt liv” eller ”under lång tid” där sammanhanget talar om livslängd. | Ps 23:6; 91:16; Ordspr 3:2,16 |
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
 | otsar | אוֹצָר / אֹצָרוֹת | 214 | skattkammare | proposed | אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'. | 1 Krön 26:20,22,24,26 |
@@ -512,7 +514,7 @@ Antal poster: 869.
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
 | jakim | יָקִים | 3356 | Jakim | approved | Namnform enligt hebreiskan; präst i det tolfte skiftet. Skiljs från Jakob. | 1 Krön 24:12 |
 | jakin | יָכִין | 3199 | Jakin | approved | Namnet på den högra tempelpilaren återges 'Jakin' enligt hebreiskan. | 1 Kung 7:21 |
-| jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
+| jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8; Ps 20:2 |
 | jasub | יָשׁוּב | 3437 | Jasub | approved | Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24. | Num 26:24; 1 Krön 7:1 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jedo | יֶעְדּוֹ | 3260 | Jedo | proposed | Siaren i 2 Krön 9:29 återges Jedo enligt qere יֶעְדּוֹ. Ketiv läser יעדי. FSB har formen Jedais. | 2 Krön 9:29 |
@@ -870,7 +872,7 @@ Antal poster: 869.
 |---|---|---|---|---|---|---|
 | adonai | אֲדֹנָי | 136 | Herren | proposed | אֲדֹנָי återges Herren som Gudsbeteckning i Ps 2:4. Grundtextens åtskillnad mellan אֲדֹנָי och tetragrammet יהוה (också återgivet Herren) bevaras i ordlistan; formen Herre används i direkt tilltal. | Ps 2:4; guide §5 |
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
-| elohim | אֱלֹהִים | 430 | Gud | approved | אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7. | Ps 91:2; guide § 7 |
+| elohim | אֱלֹהִים | 430 | Gud | approved | אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7. | Ps 20:2,6,8; Ps 91:2; guide §7 |
 | elyon | עֶלְיוֹן | 5945,5946 | den Högste | approved | Gudsbeteckning; återges ’den Högste’ med versal som titel. Hebreiskt Strong 5945 används i Psaltaren, arameiska 5946 i Daniel. | Dan 3:26; Dan 4:14; Dan 7:18; Ps 7:18; 9:3; 21:8; 46:5; 50:14; 57:3; 91:1,9; Ps 18:14 |
 | netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
