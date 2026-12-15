@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 746.
 
 ## Termer
 
@@ -277,6 +277,7 @@ Antal poster: 742.
 | edome | אֲדֹמִי | 130 | edomé | approved | Folket från Edom; gentilicium till Edom. Svenska formen edomé/edoméer följer FSB. | 1 Sam 21:7; 22:9, 18, 22 |
 | efes-dammim | אֶפֶס דַּמִּים | 658 | Efes-Dammim | approved | Ortnamn enligt hebreiskan; behåller bindestreck. | 1 Sam 17:1 |
 | efraim | אֶפְרַיִם | 669 | Efraim | approved | Etablerad svensk form för stam och område. | 1 Kung 12:25; 1 Kung 4:8 |
+| efrain | עֶפְרַיִן / עֶפְרוֹן (ketiv) | 6085 | Efrain | proposed | Löptexten följer qere עֶפְרַיִן (Efrain) i 2 Krön 13:19. Ketiv läser עפרון (Efron). FSB hade Efron. | 2 Krön 13:19 |
 | efrata | אֶפְרָתָה | 672 | Efrata | approved | Ortnamn enligt hebreiskan; Efrata förknippas med Betlehem. | Rut 4:11 |
 | efratiter | אֶפְרָתִי / אֶפְרָתִים |  | efratiter / efraimit | approved | Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit. | Rut 1:2; 1 Sam 1:1 |
 | egla | עֶגְלָה | 5698 | Egla | approved | Namnform enligt FSB och hebreiskan; Davids hustru. | 2 Sam 3:5; 1 Krön 3:3 |
@@ -441,6 +442,7 @@ Antal poster: 742.
 | jerobeam | יָרָבְעָם | 3379 | Jerobeam | approved | Etablerad svensk form. Nebats son, Salomos tjänare och kung över norra riket. | 1 Kung 13:1,2,4,33,34; 1 Kung 11:26–14:20; 15:1,6–7,9,25–34; 1 Kung 11:26,29,31,40; 1 Kung 12:2,3,12,15,20,25,26,32; 1 Kung 11:26,28,31,40; 12:2,12,15,20,25,26,32; 13:1,4,33,34; 14:2,5,6,7,8,10,13,14,16,20; 15:1,7,9,29,30; 16:2,3,7,19,26,31; 21:22; 1 Kung 22:53; 1 Kung 11–16; 2 Kung 10:29; 13 |
 | jerubbaal | יְרֻבַּעַל | 3378 | Jerubbaal | approved | Namnet återges 'Jerubbaal'; samma person som Gideon. | 1 Sam 12:11; Dom 6–9 |
 | jesaja | יְשַׁעְיָה | 3470 | Jesaja | approved | Etablerad svensk form; Hananjas son. Samma svenska form som profeten Jesaja. | 1 Krön 3:21 |
+| jesana | יְשָׁנָה | 3466 | Jesana | proposed | Namnform enligt hebreiskan och FSB; stad som Abia erövrade. | 2 Krön 13:19 |
 | jeshimon | הַיְשִׁימוֹן | 3452 | Jeshimon | approved | Ödemarksområde öster om Juda; återges som egennamnet 'Jeshimon'. | 1 Sam 23:19,24; 26:1,3 |
 | jesua | יֵשׁוּעַ | 3442 | Jesua | approved | Överstepräst vid återvändandet. Skiljs från Josua (יְהוֹשֻׁעַ) och återges Jesua. | Esra 2:2,36,40; 3:2–9; 4:3; 5:2; 10:18 |
 | jeter | יֶתֶר | 3500 | Jeter | approved | Namnet återges Jeter enligt etablerat svenskt bruk. | 1 Kung 2:5,32 |
@@ -533,6 +535,7 @@ Antal poster: 742.
 | midjan | מִדְיָן | 4080 | Midjan | approved | Landet och folket återges 'Midjan' enligt etablerat svenskt bruk. | 1 Kung 11:18 |
 | migron | מִגְרוֹן | 4051 | Migron | approved | Ortnamnet återges 'Migron'. | 1 Sam 14:2; Jes 10:28 |
 | mika | מִיכָיְהוּ | 4321 | Mika | approved | Profeten Mika, Jimlas son. Återges Mika enligt etablerad svensk form. | 1 Kung 22:8,9,13,14,15,24,25,26,28 |
+| mikaja | מִיכָיָהוּ | 4322 | Mikaja | proposed | Namnform enligt hebreiskan och FSB; Abias mor. Skiljs från profeten Mika (מִיכָיְהוּ, Strong 4321) i 1 Kung 22. | 2 Krön 13:2 |
 | mikal | מִיכַל | 4324 | Mikal | approved | Etablerad svensk form. Sauls dotter. | 1 Sam 14:49; 18:20–28; 19:11–17; 25:44 |
 | mikmas | מִכְמָשׂ | 4363 | Mikmas | approved | Etablerad svensk form. | 1 Sam 13:2–23; 14:5,31 |
 | mikneja | מִקְנֵיָהוּ | 4737 | Mikneja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:18,21 |
@@ -660,6 +663,7 @@ Antal poster: 742.
 | selomot | שְׁלֹמוֹת | 8013 | Selomot | proposed | Namnet återges Selomot enligt UXLC i 1 Krön 26:26 och skiljs från Selomit (שְׁלֹמִית). | 1 Krön 26:26 |
 | selsa | צֶלְצַח | 6766 | Selsa | approved | Ort vid Rakels grav i Benjamins område. FSB-formen 'Selsa' behålls. | 1 Sam 10:2 |
 | semaja | שְׁמַעְיָה | 8098 | Semaja | approved | Etablerad svensk form. Gudsman i Juda. | 1 Kung 12:22 |
+| semaraim | צְמָרַיִם | 6787 | Semaraim | proposed | Namnform enligt hebreiskan och FSB; berg i Efraims bergstrakt. | 2 Krön 13:4 |
 | semer | שֶׁמֶר | 8106 | Semer | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:24 |
 | semiramot | שְׁמִירָמוֹת | 8070 | Semiramot | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. | 1 Krön 15:18,20 |
 | senassar | שֶׁנְאַצַּר | 8137 | Senassar | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:18 |

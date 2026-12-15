@@ -766,6 +766,15 @@
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. 10 000 dariker motsvarar ungefär 84 kg guld.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
  </NOTE>
+ <NOTE id="n14-013-005-01" book="14" chapter="13" verse="5" type="culture" status="proposed" anchor="saltförbund">
+  <TEXT>Ett saltförbund är ett förbund som gäller för evigt; salt var ett tecken på beständighet. Jämför 4 Mos 18:19.</TEXT>
+  <SOURCE>UXLC; 4 Mos 18:19</SOURCE>
+ </NOTE>
+ <NOTE id="n14-013-019-01" book="14" chapter="13" verse="19" type="variant" status="proposed" anchor="Efrain">
+  <TEXT>Ketiv läser Efron (עפרון); qere läser Efrain (עֶפְרַיִן). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>עֶפְרַיִן (qere); עפרון (ketiv)</READING>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
