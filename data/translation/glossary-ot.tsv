@@ -19,7 +19,7 @@ naheson	name	נַחְשׁוֹן	5177	Naheson	approved	OT-form enligt hebreiskan.
 salmon	name	שַׂלְמָה / שַׂלְמוֹן		Salmon	approved	Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5).	Rut 4:20–21
 obed	name	עוֹבֵד	5744	Obed	approved	Namn enligt hebreiskan; son till Boas och Rut, far till Isai. I 1 Krön 2:38 normaliseras FSB:s 'Obad' till Obed.	Rut 4:17, 21–22; 1 Krön 2:12,37–38
 isai	name	יִשַׁי	3448	Isai	approved	Namn enligt hebreiskan; far till David.	Rut 4:17, 22
-david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 23:1
+david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 23:1; Ps 7:1
 tamar	name	תָּמָר	8559	Tamar	approved	Namn enligt hebreiskan; Juda sonhustru och mor till Peres.	Rut 4:12
 rakel	name	רָחֵל	7354	Rakel	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
 lea	name	לֵאָה	3812	Lea	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
@@ -35,7 +35,7 @@ chasah	term	חוּס	2347	förbarma sig över / förbarma	approved	Verbet חוּ
 hebre	name	עִבְרִי	5680	hebré	approved	Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'.	Jona 1:9
 sebaot	divine-title	צְבָאוֹת	6635	Sebaot	approved	יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB.	Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5
 darius	name	דָּרְיָוֶשׁ	1867	Darejaves	approved	Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'.	Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7
-kush	name	כּוּשׁ	3568	Kush	approved	Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'.	Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7
+kush	name	כּוּשׁ	3568	Kush	approved	Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'.	Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7; Ps 7:1
 tsemach	term	צֶמַח	6780	Skottet	approved	Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt.	Sakarja 3:8; 6:12
 hevel	term	הֶבֶל / הֲבָלִים	1892	tomhet	approved	הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet.	Pred 1:2,14; 12:8; Ordspr 31:30
 qohelet	term	קֹהֶלֶת	6953	Predikaren	approved	קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls.	Pred 1:1,2,12; 12:8-10
@@ -677,7 +677,7 @@ migrash	term	מִגְרָשׁ / מִגְרָשֶׁיהָ	4054	utmarker	approved	
 miklat	term	מִקְלָט / עָרֵי הַמִּקְלָט	4733	fristad / fristäder	approved	עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder.	1 Krön 6:57,67
 mikneja	name	מִקְנֵיָהוּ	4737	Mikneja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
 mishkan	term	מִשְׁכָּן	4908	tabernakel	proposed	מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'.	2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5
-mishpat	term	מִשְׁפָּט / מִשְׁפָּטַי	4941	föreskrifter / rättvisa	proposed	Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim.	1 Krön 28:7; jfr mesharim
+mishpat	term	מִשְׁפָּט / מִשְׁפָּטַי	4941	föreskrifter / rättvisa / dom	proposed	Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. I Ps 7:7 מִשְׁפָּט צִוִּיתָ återges 'domen' i 'den dom du har befallt'.	1 Krön 28:7; jfr mesharim; Ps 7:7
 misraim	name	מִצְרַיִם		Misraim	approved	Personnamnet מִצְרַיִם i släktregistren återges 'Misraim' (1 Krön 1:8,11), skilt från landnamnet Egypten (jfr egypten).	1 Krön 1:8,11; Gen 10:6,13
 nearja	name	נְעַרְיָה	5294	Nearja	approved	Namnform enligt hebreiskan; Semajas son.	1 Krön 3:22,23; 4:42
 nebel	term	נֵבֶל / נְבָלִים	5035	psaltare	approved	Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB.	1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6
@@ -815,7 +815,7 @@ maon-boning	term	מָעוֹן	4583	boning	approved	Boning återger מָעוֹן 
 metsuda	term	מְצוּדָה	4686	borg / fäste	approved	Borg bevarar den konkreta fästningsbilden; skilj från betydelsen nät där kontexten kräver det.	Ps 91:2; 18:3; 31:3–4; 66:11; 144:2
 mishanet	term	מִשְׁעֶנֶת	4938	stav	approved	Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande.	Ps 23:4; 2 Sam 3:29; 2 Kung 18:21
 mizmor	term	מִזְמוֹר	4210	psalm	approved	Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15.	Ps 23:1; 3:1; 4:1; 48:1
-nefesh	term	נֶפֶשׁ / נַפְשִׁי	5315	själ / liv	approved	Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ.	Ps 23:3; 6:4–5; 16:10; 30:4; 35:9
+nefesh	term	נֶפֶשׁ / נַפְשִׁי	5315	själ / liv	approved	Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ.	Ps 23:3; 6:4–5; 16:10; 30:4; 35:9; Ps 7:3,6
 ohel-talt	term	אֹהֶל	168	tält	approved	Vanligt substantiv tält i Ps 91:10 och på många andra ställen. Skilt från personnamnet ohel (Ohel, Strong 169).	Ps 91:10
 orekh-yamim	term	לְאֹרֶךְ יָמִים	753,3117	för alltid / lång tid	approved	Fast hebreisk idiom, ordagrant ”för dagars längd”. Återges idiomatiskt ”för alltid” i Ps 23:6 och ”långt liv” eller ”under lång tid” där sammanhanget talar om livslängd.	Ps 23:6; 91:16; Ordspr 3:2,16
 pach	term	פַּח	6341	fälla	approved	Fälla (fågelfälla/snara).	Ps 91:3; 119:110; 124:7; 140:6; 141:9; 142:4
@@ -824,14 +824,19 @@ qetev	term	קֶטֶב	6986	förödelse	approved	Sällsynt ord (Ps 91:6; 5 Mos 32
 roeh	term	רֹעֶה / רֹעִי	7462	herde	approved	Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”.	Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3
 seter	term	סֵתֶר	5643	skydd / fördolt rum	approved	I Ps 91:1 återges בְּסֵתֶר עֶלְיוֹן i den Högstes skydd. Grundbetydelsen är fördold plats eller hemlighet; om skydd används kan en kort kommentarsnot förklara bilden.	Ps 18:12; 27:5; 31:21; 81:8; 91:1
 shachal	term	שַׁחַל	7826	lejon	approved	Poetiskt ord för lejon.	Ps 91:13; Job 4:10; 10:16; 28:8; Hos 5:14; 13:7
-shem	term	שֵׁם / שְׁמוֹ	8034	namn	approved	Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”.	Ps 23:3; 106:8; 5 Mos 16:2
+shem	term	שֵׁם / שְׁמוֹ	8034	namn	approved	Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”.	Ps 23:3; 106:8; 5 Mos 16:2; Ps 7:18
 shevet	term	שֵׁבֶט	7626	käpp (herdestav)	approved	I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam” och kräver kontextstyrd hantering.	Ps 23:4; 3 Mos 27:32; Ps 45:7
 shillumat	term	שִׁלֻּמַת	8011	vedergällning / lön	approved	Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas.	Ps 91:8
 sochereh	term	סֹחֵרָה	5507	värn	approved	Hapax i Ps 91:4; betydelsen är något osäker (traditionellt skärm/buckler). Värn är begripligt och undviker det otydliga skärm.	Ps 91:4
 tov-godhet	term	טוֹב	2896	gott / godhet	approved	Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”.	Ps 23:6; 34:9; 119:68
-tsedeq	term	צֶדֶק	6664	rättfärdighet / rätt	approved	I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form.	Ps 23:3; 5:9; 9:9; 11:7
+tsedeq	term	צֶדֶק	6664	rättfärdighet / rätt	approved	I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. I Ps 7:9,18 återges צֶדֶק 'rättfärdighet'.	Ps 23:3; 5:9; 9:9; 11:7; Ps 7:9,18
 tsel	term	צֵל	6738	skugga	approved	Konkret skugga, inte abstrakt skydd när hebreiskan har bilden.	Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5
 tsinnah	term	צִנָּה	6793	sköld	approved	Stor sköld; Ps 91:4; 5:13; 35:2; jfr 2 Sam 22:3.	Ps 5:13; 35:2; 91:4; 2 Sam 22:3
 yaqush	term	יָקוּשׁ	3353	fågelfängare / fångare	approved	Fågelfängarens fälla i Ps 91:3; konkret bild som hänger samman med fjädrar och vingar i v. 4.	Ps 91:3; Ordspr 6:5; Jer 5:26
 yeshuah	term	יְשׁוּעָה	3444	räddning	approved	I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord.	Ps 3:3,9; 9:15; 18:47; 91:16
 yhwh	divine-title	יהוה	3068	Herren	approved	Tetragrammet återges alltid Herren i enlighet med guide § 5; inte HERREN eller Jehova. Skilj från אֲדֹנָי (Herre/Herren) och אֱלֹהִים (Gud).	Ps 91:2,9; hela GT
+rasha	term	רָשָׁע / רְשָׁעִים	7563	ogudaktig / ogudaktiga	approved	I Psaltaren återges רָשָׁע / רְשָׁעִים ogudaktig / ogudaktiga enligt TRANSLATION_GUIDE_PSALMS §6, om inte sammanhanget kräver annat.	Ps 7:10; guide Ps §6
+sela	term	סֶלָה	5542	Sela	approved	Liturgisk markör i Psaltaren; behålls som Sela enligt FSB och TRANSLATION_GUIDE_PSALMS §5. Läggs inte in som egen vers.	Ps 7:6
+shiggaion	term	שִׁגָּיוֹן	7692	sång	proposed	Osäker beteckning i psalmöverskrift (jfr שִׁגְיֹנוֹת i Hab 3:1). I Ps 7:1 återges ordet 'sång' i linje med FSB; innebörden är osäker.	Ps 7:1; Hab 3:1
+magen	term	מָגֵן	4043	sköld	approved	מָגֵן återges sköld som konkret bild för Guds beskydd. Skiljs från צִנָּה, stor sköld, i t.ex. Ps 91:4.	Ps 7:11; 3:4; 18:3,31; 28:7; 33:20; 84:12; 115:9–11
+tom	term	תֹּם / תֻּמִּי	8537	integritet / uppriktighet	proposed	תֹּם / תֻּמִּי betecknar moralisk helhet och oskyldighet. I Ps 7:9 återges וּכְתֻמִּי 'och den integritet som finns i mig'.	Ps 7:9; 25:21; 26:1,11; 41:13
