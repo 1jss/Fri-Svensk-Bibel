@@ -310,7 +310,7 @@ Antal poster: 709.
 | farao | פַּרְעֹה | 6547 | Farao | approved | Egyptisk kungatitel; återges Farao med versal enligt etablerat svenskt bruk. | 1 Kung 3:1; 1 Kung 9:16,24 |
 | farporten | שַׁעַר הַצֹּאן | 8179,6629 | Fårporten | approved | Portnamn; återges Fårporten. | Nehemja 3:1,32; 12:39 |
 | filisteer | פְּלִשְׁתִּים | 6430 | filistéer | approved | Folket återges 'filistéer' (singular 'filisté') i hela Första Samuelsboken. Formen följer FSB och undviker varianten 'filisteer'. | 1 Sam 4–7; 13–14; 17–18; 21; 23; 27–31 |
-| gad | גָּד | 1410 | Gad | approved | Stamfader och stam; återges Gad enligt hebreiskan och etablerat svenskt bruk. | 1 Krön 6:63,80 |
+| gad | גָּד | 1410 | Gad | approved | Namnform enligt hebreiskan och etablerat svenskt bruk. Stamfader och stam (1 Krön 6:63,80) samt profeten och siaren Gad (21:9; 29:29; 2 Krön 29:25). Skiljs åt av sammanhanget. | 1 Krön 6:63,80; 21:9; 29:29; 2 Krön 29:25 |
 | gai | גַּיְא | 1516 | Gai | approved | Ortnamn i 1 Sam 17:52. Hebreiskan גַּיְא kan också betyda 'dal'; här återges det som ortnamnet Gai. | 1 Sam 17:52 |
 | galileen | גָּלִיל | 1551 | Galileen | approved | Områdesnamnet återges Galileen. | 1 Kung 9:11 |
 | gallim | גַּלִּים | 1554 | Gallim | approved | Ortnamn; återges 'Gallim'. | 1 Sam 25:44 |

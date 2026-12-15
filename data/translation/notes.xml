@@ -697,6 +697,14 @@
   <TEXT>Att höja hornet är en hebreisk bild för att ge någon styrka och ära.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n13-029-004-01" book="13" chapter="29" verse="4" type="measure" status="proposed" anchor="3 000 talenter guld">
+  <TEXT>En talent var ett viktmått på omkring 30–34 kg. 3 000 talenter guld motsvarar ungefär 90–100 ton och 7 000 talenter silver ungefär 210–240 ton.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n13-029-007-01" book="13" chapter="29" verse="7" type="coin" status="proposed" anchor="10 000 dariker">
+  <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. 10 000 dariker motsvarar ungefär 84 kg guld.</TEXT>
+  <SOURCE>UXLC; historiska mynt</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
