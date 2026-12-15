@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 706.
+Antal poster: 707.
 
 ## Termer
 
@@ -660,6 +660,7 @@ Antal poster: 706.
 | soba | צוֹבָה | 6678 | Soba | approved | Rikets namn återges 'Soba'. | 1 Sam 14:47 |
 | sobab | שׁוֹבָב | 7727 | Sobab | approved | Namnform enligt FSB och hebreiskan; Davids son. | 2 Sam 5:14; 1 Krön 3:5; 14:4 |
 | sobak | שׁוֹבַךְ | 7731 | Sobak | approved | Svensk form 'Sobak' för Hadadesers härförare. | 2 Sam 10:16,18 |
+| sofak | שׁוֹפַךְ | 7780 | Sofak | approved | Svensk form 'Sofak' för Hadadesers härförare i 1 Krön 19:16,18 enligt hebreiskans שׁוֹפַךְ (Strong 7780). Skiljs från Sobak i 2 Sam 10:16,18 (שׁוֹבַךְ, Strong 7731). | 1 Krön 19:16,18 |
 | sofar | צֹפַר |  | Sofar | approved | Behåll etablerad svensk form Sofar. | Job 2:11; 11:1; 20:1; 42:9 |
 | soheletstenen | אֶבֶן הַזֹּחֶלֶת |  | Soheletstenen | approved | Stenen vid Rogelskällan; återges Soheletstenen. | 1 Kung 1:9 |
 | soko | שֹׂכֹה / שׂוֹכֹה | 7755 | Soko | approved | Ortnamn enligt hebreiskan; svensk form 'Soko'. | 1 Sam 17:1 |
