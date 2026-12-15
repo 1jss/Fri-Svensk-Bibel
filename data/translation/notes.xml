@@ -806,6 +806,14 @@
   <TEXT>Grundtexten säger ordagrant 'hans far' (אָבִיו), vilket här kan förstås som en hedersbeteckning för en mästare.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n14-006-013-01" book="14" chapter="6" verse="13" type="measure" status="proposed" anchor="fem alnar lång">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Plattformen var alltså ungefär 2,25 meter lång och bred och 1,35 meter hög.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n14-006-042-01" book="14" chapter="6" verse="42" type="comment" status="proposed" anchor="dina smorda">
+  <TEXT>Grundtexten har plural: 'dina smorda'. Det kan syfta på den smorde kungen eller på den davidiska kungadynastin.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n14-008-018-01" book="14" chapter="8" verse="18" type="coin" status="proposed" anchor="fyrahundrafemtio talenter">
   <TEXT>En talent var ett viktmått för guld på omkring 30–34 kg. Fyrahundrafemtio talenter motsvarar ungefär 13,5–15,3 ton guld.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>
