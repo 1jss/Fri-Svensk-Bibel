@@ -353,7 +353,7 @@ Antal poster: 742.
 | hackos | הַקּוֹץ | 6976 | Hackos | approved | Namnform enligt FSB i Esra och Nehemja. Prästen i det sjunde skiftet i 1 Krön 24:10 återges Hackos, inte Hacko. | 1 Krön 24:10; Esra 2:61; Neh 3:4,21; 7:63 |
 | hadad | הֲדַד / אֲדַד | 1908,111 | Hadad / Adad | approved | Namnet återges 'Hadad', men i 1 Kung 11:17 första förekomsten 'Adad' efter grundtextens form. | 1 Kung 11:14,17,19,21 |
 | hadadeser | הֲדַדְעֶזֶר | 1928 | Hadadeser | approved | Svensk form 'Hadadeser', inte 'Hadadezer', för kungen i Soba. | 2 Sam 8:3–12; 10:16–19 |
-| hadoram | הֲדוֹרָם | 1913 | Hadoram | approved | Tous son, som sändes till David; återges Hadoram enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Joram. | 1 Krön 18:10 |
+| hadoram | הֲדוֹרָם | 1913 | Hadoram | approved | Namnet återges Hadoram enligt hebreiskan. I 1 Krön 18:10 är det Tous son som sändes till David. I 2 Krön 10:18 är det Rehabeams ämbetsman, som i 1 Kung 12:18 kallas Adoram. | 1 Krön 18:10; 2 Krön 10:18 |
 | haggia | חַגִּיָּה | 2293 | Haggia | approved | Namnform enligt hebreiskan. FSB hade tidigare Hagge. | 1 Krön 6:30 |
 | haggit | חַגִּית | 2294 | Haggit | approved | Etablerad svensk form. Adonias mor. | 1 Kung 1:5,11; 2 Sam 3:4; 1 Kung 2:13 |
 | hakalja | חֲכַלְיָה | 2446 | Hakalja | approved | Nehemjas far; etablerad svensk form. | Nehemja 1:1; 10:1 |
