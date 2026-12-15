@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 738.
+Antal poster: 741.
 
 ## Termer
 
@@ -112,7 +112,7 @@ Antal poster: 738.
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
-| skadebrod | לֶחֶם הַפָּנִים | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33 |
+| skadebrod | לֶחֶם הַפָּנִים / לֶחֶם הַמַּעֲרֶכֶת | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33; 1 Krön 23:29 |
 | skorpionpiska | עַקְרַבִּים | 6137 | skorpionpiska | approved | Pluralformen בָּעַקְרַבִּים i 1 Kung 12:11,14 återges med skorpionpiskor. Ordet betyder ordagrant skorpioner och avser troligen piskor med vassa metallspetsar. | 1 Kung 12:11,14; 2 Krön 10:11,14 |
 | spakvinna | בַּעֲלַת אוֹב | 1172,178 | spåkvinna | approved | בַּעֲלַת אוֹב återges 'spåkvinna' (den som kallar på de döda). | 1 Sam 28:7 |
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
@@ -275,6 +275,7 @@ Antal poster: 738.
 | delaja | דְּלָיָה | 1806 | Delaja | approved | Etablerad svensk form; Eljoenais son. | 1 Krön 3:24; 24:18; Neh 6:10 |
 | doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
 | eben-haeser | אֶבֶן הָעֵזֶר | 72 | Eben-Haeser | approved | Etablerad svensk form med bindestreck. | 1 Sam 4:1; 5:1; 7:12 |
+| eder | עֵדֶר | 5740 | Eder | approved | Musis son; återges Eder enligt hebreiskan. FSB hade felaktigt 'Er' i 23:23. | 1 Krön 8:15; 23:23 |
 | edom | אֱדוֹם | 123 | Edom | approved | Folket och landet återges 'Edom'. | 1 Sam 14:47 |
 | edome | אֲדֹמִי | 130 | edomé | approved | Folket från Edom; gentilicium till Edom. Svenska formen edomé/edoméer följer FSB. | 1 Sam 21:7; 22:9, 18, 22 |
 | efes-dammim | אֶפֶס דַּמִּים | 658 | Efes-Dammim | approved | Ortnamn enligt hebreiskan; behåller bindestreck. | 1 Sam 17:1 |
@@ -333,8 +334,8 @@ Antal poster: 738.
 | gelilot | גְּלִילוֹת |  | Gelilot | approved | Platsnamn vid Jordan; återges 'Gelilot' konsekvent i Josua 18:17 och 22:10–11. | Jos 18:17; 22:10–11 |
 | genubat | גְּנֻבַת | 1592 | Genubat | approved | Namnet återges 'Genubat' enligt FSB. Son till Hadad och Tapenes syster. | 1 Kung 11:20 |
 | gera | גֵּרָא | 1617 | Gera | approved | Namnet återges Gera enligt etablerat svenskt bruk. | 1 Kung 2:8 |
-| gersom | גֵּרְשׁוֹם | 1647 | Gersom | approved | Namnform enligt hebreiskan; Levis son. Skiljs från Gerson (גֵּרְשׁוֹן), som har annan slutkonsonant. | 1 Krön 6:1,16,17,20,43,62,71; 15:7 |
-| gerson | גֵּרְשׁוֹן | 1648 | Gerson | approved | Namnform enligt hebreiskan och etablerat svenskt bruk i GT (jfr 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17). Skiljs från Gersom (גֵּרְשׁוֹם). | 1 Krön 6:1; 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17 |
+| gersom | גֵּרְשׁוֹם | 1647 | Gersom | approved | Namnform enligt hebreiskan; Moses son (2 Mos 2:22) och i levitisk släktkedja (1 Krön 6:16–17,20,43,62,71; 23:15–16; 26:24). Skiljs från Gerson (גֵּרְשׁוֹן), som har annan slutkonsonant. | 2 Mos 2:22; 1 Krön 6:1,16,17,20,43,62,71; 15:7; 23:15–16; 26:24 |
+| gerson | גֵּרְשׁוֹן | 1648 | Gerson | approved | Namnform enligt hebreiskan och etablerat svenskt bruk i GT (jfr 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17). Levis son; skiljs från Gersom (גֵּרְשׁוֹם). Gentilikon גֵּרְשֻׁנִּי återges gersonit. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 23:6–7 |
 | gesem | גֶּשֶׁם | 1654 | Gesem | approved | Hebreiskan växlar mellan גֶּשֶׁם och גַּשְׁמוּ; båda återges Gesem för konsekvens. | Nehemja 2:19; 6:1–2,6 |
 | geser | גֶּזֶר | 1507 | Geser | approved | Platsnamnet återges Geser. | 1 Kung 9:15–17 |
 | geshuri | גְּשׁוּרִי | 1651 | gesuréer | approved | Folket återges 'gesuréer' (singular 'gesuré'). | 1 Sam 27:8 |
@@ -476,7 +477,7 @@ Antal poster: 738.
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | kalkol | כַּלְכֹּל | 3633 | Kalkol | approved | FSB-formen 'Kalkol' behålls. | 1 Kung 4:31 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
-| kehat | קְהָת | 6955 | Kehat | proposed | Namnform enligt hebreiskan; Levis son, stamfader för kehatiterna. | 1 Krön 15:5 |
+| kehat | קְהָת | 6955 | Kehat | approved | Levis son; återges Kehat enligt FSB. Släkten kallas kehatiter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:5; 23:6,12 |
 | keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila' enligt etablerat svenskt bruk. FSB-formen 'Kegila' normaliseras till 'Keila' i 1 Sam 23. | 1 Sam 23:1–13 |
 | kemosh | כְּמוֹשׁ | 3645 | Kemos | approved | Namnet på moabiternas gud återges 'Kemos' enligt FSB. | 1 Kung 11:7,33 |
 | kenaana | כְּנַעֲנָה | 3668 | Kenaana | approved | Namnform enligt hebreiskan; Sidkias far. | 1 Kung 22:11,24 |
@@ -500,6 +501,7 @@ Antal poster: 738.
 | kusaja | קוּשָׁיָהוּ | 6984 | Kusaja | proposed | Namnform enligt hebreiskan; Etans far. | 1 Krön 15:17 |
 | kush | כּוּשׁ | 3568 | Kush | approved | Hebreiska כּוּשׁ återges 'Kush' konsekvent i GT, både som folk och land, i stället för 'Etiopien/etiopier'. | Nah 3:9; Sef 2:12; Sef 3:10; Amos 9:7 |
 | kushi | כּוּשִׁי | 3569 | kushiten | approved | Gentilikon till Kush; svensk form enligt projektets namnform Kushi. | 2 Sam 18:21 |
+| laedan | לַעְדָּן | 3936 | Laedan | approved | Gersonitisk familjehövding; återges Laedan enligt FSB. | 1 Krön 23:7–9; 26:21 |
 | lais | לַיִשׁ | 3919 | Lais | approved | Etablerad svensk form. Paltis far. | 1 Sam 25:44 |
 | lakis | לָכִישׁ | 3923 | Lakis | approved | Ortnamn enligt etablerad svensk form. | 2 Kung 18:14,17 |
 | lea | לֵאָה | 3812 | Lea | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
@@ -523,7 +525,7 @@ Antal poster: 738.
 | mattitja | מַתִּתְיָהוּ | 4993 | Mattitja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:18,21 |
 | megiddo | מְגִדּוֹ | 4023 | Megiddo | approved | Platsnamnet återges Megiddo. | 1 Kung 9:15; 1 Kung 4:12 |
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
-| merari | מְרָרִי | 4847 | Merari | proposed | Namnform enligt hebreiskan; Levis son, stamfader för merariterna. | 1 Krön 6:1; 15:6,17 |
+| merari | מְרָרִי | 4847 | Merari | approved | Levis son; återges Merari enligt FSB. Släkten kallas merariter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:6,17; 23:6,21 |
 | meselemja | מְשֶׁלֶמְיָהוּ | 4920 | Meselemja | proposed | Namnet återges Meselemja enligt hebreiskan och skiljs från Selemja (שֶׁלֶמְיָהוּ) i 26:14. | 1 Krön 9:21; 26:1,2,9 |
 | mesullam | מְשֻׁלָּם | 4918 | Mesullam | approved | Etablerad svensk form; Serubbabels son. | 1 Krön 3:19; 9:7 |
 | meteg-ha-amma | מֶתֶג הָאַמָּה | 4965 | Meteg ha-Amma | approved | Svårtydd beteckning som återges som egennamn. FSB hade den tolkande formen 'huvudstaden'. | 2 Sam 8:1 |
@@ -645,6 +647,7 @@ Antal poster: 738.
 | sebanja | שְׁבַנְיָהוּ | 7645 | Sebanja | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15. | 1 Krön 15:24 |
 | sebna | שֶׁבְנָה | 7644 | Sebna | approved | Namnform enligt hebreiskan; sekreterare. | 2 Kung 18:18,26,37; 19:2 |
 | sebuda | זְבוּדָּה |  | Sebuda | proposed | Qere-läsningen זְבוּדָּה i 2 Kung 23:36 återges Sebuda. Ketiv läser זבידה (Sebida). | 2 Kung 23:36 |
+| sebuel | שְׁבוּאֵל / שְׁבֻאֵל | 7619 | Sebuel | approved | Gersoms son och Mose sonson; återges Sebuel enligt hebreiskan och 1 Krön 25:4. FSB hade 'Sebul' i 23:16 och 26:24. | 1 Krön 23:16; 25:4; 26:24 |
 | sefarvaim | סְפַרְוַיִם | 5617 | Sefarvaim | approved | Ortnamn enligt FSB. | 2 Kung 17:24,31; 18:34; 19:13 |
 | sefatja | שְׁפַטְיָה | 8203 | Sefatja | approved | Namnform enligt FSB och hebreiskan; Davids son. | 2 Sam 3:4; 1 Krön 3:3 |
 | segub | שְׂגוּב | 7687 | Segub | approved | Namnet följer qere (שְׂגוּב) och normaliseras till Segub i linje med 1 Krön 2:21–22. FSB har Segib i 1 Kung 16:34. | 1 Kung 16:34; 1 Krön 2:21–22 |
@@ -652,7 +655,7 @@ Antal poster: 738.
 | seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
 | sela-hammahlekot | סֶלַע הַמַּחְלְקוֹת | 5555 | Sela Hammahlekot | approved | Klippa i Maons öken; namnet återges 'Sela Hammahlekot' (FSB: 'Sela-Hammalekot'). | 1 Sam 23:28 |
 | selemja | שֶׁלֶמְיָהוּ | 8018 | Selemja | proposed | Namnet återges Selemja enligt hebreiskan i 1 Krön 26:14 och skiljs från Meselemja (מְשֶׁלֶמְיָהוּ). | 1 Krön 26:14 |
-| selomit | שְׁלֹמִית | 8019 | Selomit | approved | Namnform enligt FSB och hebreiskan; Serubbabels syster (3:19; 23:18) samt levitisk skattmästare (26:25,28). I 26:25 återges qere וּשְׁלֹמִית som Selomit; ketiv läser ושלמות. | 1 Krön 3:19; 23:18; 26:25,28 |
+| selomit | שְׁלוֹמִית / שְׁלֹמִית | 8019 | Selomit | approved | Namnform enligt FSB och hebreiskan; Serubbabels syster (3:19; 23:18), levitisk skattmästare (26:25,28) och en levit i 23:9. I 23:9 följer texten qere שְׁלוֹמִית; FSB hade felaktigt 'Selom'. I 26:25 återges qere וּשְׁלֹמִית som Selomit; ketiv läser ושלמות. | 1 Krön 3:19; 23:9,18; 26:25,28 |
 | selomot | שְׁלֹמוֹת | 8013 | Selomot | proposed | Namnet återges Selomot enligt UXLC i 1 Krön 26:26 och skiljs från Selomit (שְׁלֹמִית). | 1 Krön 26:26 |
 | selsa | צֶלְצַח | 6766 | Selsa | approved | Ort vid Rakels grav i Benjamins område. FSB-formen 'Selsa' behålls. | 1 Sam 10:2 |
 | semaja | שְׁמַעְיָה | 8098 | Semaja | approved | Etablerad svensk form. Gudsman i Juda. | 1 Kung 12:22 |
