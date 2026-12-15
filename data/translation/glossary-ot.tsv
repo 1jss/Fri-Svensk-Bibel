@@ -19,7 +19,7 @@ naheson	name	נַחְשׁוֹן	5177	Naheson	approved	OT-form enligt hebreiskan.
 salmon	name	שַׂלְמָה / שַׂלְמוֹן		Salmon	approved	Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5).	Rut 4:20–21
 obed	name	עוֹבֵד	5744	Obed	approved	Namn enligt hebreiskan; son till Boas och Rut, far till Isai. I 1 Krön 2:38 normaliseras FSB:s 'Obad' till Obed.	Rut 4:17, 21–22; 1 Krön 2:12,37–38
 isai	name	יִשַׁי	3448	Isai	approved	Namn enligt hebreiskan; far till David.	Rut 4:17, 22
-david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 23:1
+david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22; Ps 18:1,51; 23:1
 tamar	name	תָּמָר	8559	Tamar	approved	Namn enligt hebreiskan; Juda sonhustru och mor till Peres.	Rut 4:12
 rakel	name	רָחֵל	7354	Rakel	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
 lea	name	לֵאָה	3812	Lea	approved	Namn enligt hebreiskan; Jakobs hustru.	Rut 4:11
@@ -29,7 +29,7 @@ tarsis	name	תַּרְשִׁישׁ	8659	Tarsis	approved	Ortnamn enligt hebreiska
 jafo	name	יָפוֹ	3305	Jafo	approved	Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe).	Jona 1:3
 sacktyg	term	שַׂק	8242	säcktyg	approved	שַׂק återges 'säcktyg' i Jona 3:5, 3:6 och 3:8. Det bevarar den konkreta bilden av sorg- och botdräkt och undviker växlande 'sorgdräkt'.	Jona 3:5–8
 kikajon	term	קִיקָיוֹן	7021	ricinbuske	approved	קִיקָיוֹן återges 'ricinbuske' i Jona 4:6–10. Växtarten är osäker; den traditionella svenska formen behålls.	Jona 4:6–10
-sheol	term	שְׁאוֹל	7585	dödsriket	approved	שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet.	Jona 2:3
+sheol	term	שְׁאוֹל	7585	dödsriket	approved	שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet.	Jona 2:3; Ps 18:6
 chesed	term	חֶסֶד	2617	nåd	approved	חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla.	Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6; 5:8
 chasah	term	חוּס	2347	förbarma sig över / förbarma	approved	Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman.	Jona 4:10–11
 hebre	name	עִבְרִי	5680	hebré	approved	Demonym för hebréen/israeliten; återges 'hebré' i Jona 1:9. Formen är modern och ersätter det tidigare 'hebre'.	Jona 1:9
@@ -73,7 +73,7 @@ bar-enash	term	בַּר אֱנָשׁ	1247,606	Människosonen	proposed	Arameiskan
 irin	term	עִיר / עִירִין	5894	väktare	proposed	Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20.	Dan 4:10; Dan 4:14; Dan 4:20
 attiq-yomin	divine-title	עַתִּיק יוֹמִין	6268,3118	den Gamle	proposed	Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle.	Dan 7:9; Dan 7:13; Dan 7:22
 cheiva	term	חֵיוָה	2423	odjur	proposed	חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7.	Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7
-elyon	divine-title	עֶלְיוֹן	5945,5946	den Högste	approved	Gudsbeteckning; återges ’den Högste’ med versal som titel. Hebreiskt Strong 5945 används i Psaltaren, arameiska 5946 i Daniel.	Dan 3:26; Dan 4:14; Dan 7:18; Ps 7:18; 9:3; 21:8; 46:5; 50:14; 57:3; 91:1,9
+elyon	divine-title	עֶלְיוֹן	5945,5946	den Högste	approved	Gudsbeteckning; återges ’den Högste’ med versal som titel. Hebreiskt Strong 5945 används i Psaltaren, arameiska 5946 i Daniel.	Dan 3:26; Dan 4:14; Dan 7:18; Ps 7:18; 9:3; 21:8; 46:5; 50:14; 57:3; 91:1,9; Ps 18:14
 ufas	name	אוּפָז	210	Ufas	proposed	Namnform enligt Jer 10:9; används i Dan 10:5.	Jer 10:9; Dan 10:5
 kittim	name	כִּתִּים	3794	Kittim	approved	Namn bland Javans söner (1 Krön 1:7) och namn på kustfolk och ö i väster; återges 'Kittim' (jfr Dan 11:30).	1 Krön 1:7; Dan 11:30
 kisleu	name	כִּסְלֵו	3691	kisleu	approved	Månadsnamn; behålls och skrivs med gemen begynnelsebokstav.	Nehemja 1:1
@@ -218,7 +218,7 @@ jabes-gilead	name	יָבֵישׁ גִּלְעָד	3003,1568	Jabes i Gilead	appro
 joel	name	יוֹאֵל	3100	Joel	approved	Etablerad svensk form.	1 Sam 8:2; 1 Krön 6:28
 jonatan	name	יוֹנָתָן	3129	Jonatan	approved	Etablerad svensk form. Sauls son.	1 Sam 13–14; 18–20; 23; 31
 karmel	name	כַּרְמֶל	3760	Karmel	approved	Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang).	1 Sam 15:12; 25:2–40
-keruber	term	כְּרוּבִים	3742	keruber	approved	Väsendena på förbundsarkens lock återges 'keruber' (singular 'kerub').	1 Sam 4:4; 2 Sam 6:2; 22:11; Ps 80:2; 99:1
+keruber	term	כְּרוּבִים	3742	keruber	approved	Väsendena på förbundsarkens lock återges 'keruber' (singular 'kerub').	1 Sam 4:4; 2 Sam 6:2; 22:11; Ps 80:2; 99:1; Ps 18:11
 matri	name	מַטְרִי	4309	Matri	approved	Benjamitisk släkt ('Matris släkt') i 1 Sam 10:21. Namnet återges 'Matri'.	1 Sam 10:21
 mikal	name	מִיכַל	4324	Mikal	approved	Etablerad svensk form. Sauls dotter.	1 Sam 14:49; 18:20–28; 19:11–17; 25:44
 mikmas	name	מִכְמָשׂ	4363	Mikmas	approved	Etablerad svensk form.	1 Sam 13:2–23; 14:5,31
@@ -362,7 +362,7 @@ samaria	name	שֹׁמְרוֹן	8111	Samaria	approved	Stadsnamnet återges 'Sama
 juda	name	יְהוּדָה	3063	Juda	approved	Etablerad svensk form för stam och område; kungen betecknas kungen av Juda.	1 Kung 13:1,2,12,14,21; 1 Kung 12:17,21,23,27,32; 1 Kung 4:20,25
 farao	name	פַּרְעֹה	6547	Farao	approved	Egyptisk kungatitel; återges Farao med versal enligt etablerat svenskt bruk.	1 Kung 3:1; 1 Kung 9:16,24
 gibeon	name	גִּבְעֹן / גִּבְעֹנָה	1391	Gibeon	approved	Ortnamn; återges Gibeon enligt etablerad svensk form.	1 Kung 3:4,5; 1 Kung 9:2
-bamah	term	בָּמָה / בָּמוֹת	1116	offerhöjd	approved	בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna.	1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33
+bamah	term	בָּמָה / בָּמוֹת	1116	offerhöjd	approved	בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. I Ps 18:34 om terränghöjder, se bamot-hojder.	1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33
 elisa	name	אֱלִישָׁע	477	Elisa	approved	Etablerad svensk form.	1 Kung 19:16,17,19
 aram	name	אֲרָם	758	Aram	approved	Rikets och folkets namn återges 'Aram'. Folket kallas 'araméerna' och adjektivet är 'arameisk'.	1 Kung 19:15; 1 Kung 15:18; 20; 2 Kung 5–13; 1 Kung 10:29; 1 Kung 11:25; 1 Kung 20:1,20,21,23,26,27,28,29; 1 Kung 22:1,3,11,31,35
 isebel	name	אִיזֶבֶל	348	Isebel	approved	Etablerad svensk form 'Isebel' enligt FSB.	1 Kung 19:1,2; 1 Kung 16:31; 18:4,13,19; 19:1,2; 21; 19:1–2; 2 Kung 9
@@ -677,7 +677,7 @@ migrash	term	מִגְרָשׁ / מִגְרָשֶׁיהָ	4054	utmarker	approved	
 miklat	term	מִקְלָט / עָרֵי הַמִּקְלָט	4733	fristad / fristäder	approved	עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder.	1 Krön 6:57,67
 mikneja	name	מִקְנֵיָהוּ	4737	Mikneja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
 mishkan	term	מִשְׁכָּן	4908	tabernakel	proposed	מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'.	2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5
-mishpat	term	מִשְׁפָּט / מִשְׁפָּטַי	4941	föreskrifter / rättvisa	proposed	Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim.	1 Krön 28:7; jfr mesharim
+mishpat	term	מִשְׁפָּט / מִשְׁפָּטַי	4941	föreskrifter / rättvisa	proposed	Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim.	1 Krön 28:7; Ps 18:23; jfr mesharim
 misraim	name	מִצְרַיִם		Misraim	approved	Personnamnet מִצְרַיִם i släktregistren återges 'Misraim' (1 Krön 1:8,11), skilt från landnamnet Egypten (jfr egypten).	1 Krön 1:8,11; Gen 10:6,13
 nearja	name	נְעַרְיָה	5294	Nearja	approved	Namnform enligt hebreiskan; Semajas son.	1 Krön 3:22,23; 4:42
 nebel	term	נֵבֶל / נְבָלִים	5035	psaltare	approved	Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB.	1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6
@@ -808,7 +808,7 @@ dever	term	דֶּבֶר	1698	pest	approved	Pest i både Ps 91:3 och 91:6; הַו
 elohim	divine-title	אֱלֹהִים	430	Gud	approved	אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7.	Ps 91:2; guide § 7
 emet	term	אֱמֶת	571	pålitlighet / trohet	approved	I Ps 91:4 återges אֱמֶת pålitlighet, vilket är modernt och klart; i andra kontexter kan trohet eller sanning krävas.	Ps 25:5; 31:6; 40:11; 57:4; 91:4
 evra	term	אֶבְרָה	84	fjäder / vingfjäder	approved	Fjädrar i Ps 91:4; står parallellt med כָּנָף vingar. Undvik att återge båda med vingar.	Ps 91:4; jfr 55:7; 68:14
-kanaf	term	כָּנָף	3671	vinge	approved	Vingar; bilden under hans vingar bevaras.	Ps 17:8; 36:8; 57:2; 61:5; 63:8; 91:4
+kanaf	term	כָּנָף	3671	vinge	approved	Vingar; bilden under hans vingar bevaras.	Ps 17:8; 36:8; 57:2; 61:5; 63:8; 91:4; Ps 18:11
 kefir	term	כְּפִיר	3715	ungt lejon	approved	Ungt lejon / unga lejon; skilj från שַׁחַל lejon.	Ps 17:12; 34:11; 35:17; 58:7; 91:13; 104:21
 machaseh	term	מַחְסֶה / מַחְסִי	4268	tillflykt	approved	Återges konsekvent tillflykt (substantiv och suffixformer) i Psaltaren. I Ps 91:2 och 91:9 samma ord; använd inte skydd i v. 9.	Ps 14:6; 46:2; 61:4; 62:8–9; 71:7; 73:28; 91:2,9; 94:22; 142:6
 maon-boning	term	מָעוֹן	4583	boning	approved	Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584).	Ps 26:8; 68:6; 71:3; 90:1; 91:9
@@ -829,11 +829,11 @@ shevet	term	שֵׁבֶט	7626	käpp (herdestav)	approved	I herdesammanhang ”k�
 shillumat	term	שִׁלֻּמַת	8011	vedergällning / lön	approved	Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas.	Ps 91:8
 sochereh	term	סֹחֵרָה	5507	värn	approved	Hapax i Ps 91:4; betydelsen är något osäker (traditionellt skärm/buckler). Värn är begripligt och undviker det otydliga skärm.	Ps 91:4
 tov-godhet	term	טוֹב	2896	gott / godhet	approved	Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”.	Ps 23:6; 34:9; 119:68
-tsedeq	term	צֶדֶק / צְדָקוֹת	6664,6666	rättfärdighet / rätt	approved	I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. I Ps 11:7 återges pluralformen צְדָקוֹת som ”rättfärdiga gärningar”.	Ps 23:3; 5:9; 9:9; 11:7
+tsedeq	term	צֶדֶק / צְדָקוֹת	6664,6666	rättfärdighet / rätt	approved	I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. I Ps 11:7 återges pluralformen צְדָקוֹת som ”rättfärdiga gärningar”.	Ps 23:3; 5:9; 9:9; 11:7; Ps 18:21,25
 tsel	term	צֵל	6738	skugga	approved	Konkret skugga, inte abstrakt skydd när hebreiskan har bilden.	Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5
 tsinnah	term	צִנָּה	6793	sköld	approved	Stor sköld; Ps 91:4; 5:13; 35:2; jfr 2 Sam 22:3.	Ps 5:13; 35:2; 91:4; 2 Sam 22:3
 yaqush	term	יָקוּשׁ	3353	fågelfängare / fångare	approved	Fågelfängarens fälla i Ps 91:3; konkret bild som hänger samman med fjädrar och vingar i v. 4.	Ps 91:3; Ordspr 6:5; Jer 5:26
-yeshuah	term	יְשׁוּעָה	3444	räddning	approved	I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord.	Ps 3:3,9; 9:15; 18:47; 91:16
+yeshuah	term	יְשׁוּעָה	3444	räddning	approved	I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord. I Ps 18:51 återges pluralformen יְשׁוּעוֹת 'stora segrar'.	Ps 3:3,9; 9:15; 18:51; 91:16
 yhwh	divine-title	יהוה	3068	Herren	approved	Tetragrammet återges alltid Herren i enlighet med guide § 5; inte HERREN eller Jehova. Skilj från אֲדֹנָי (Herre/Herren) och אֱלֹהִים (Gud).	Ps 91:2,9; hela GT
 ashre	term	אַשְׁרֵי	835	lycklig	approved	אַשְׁרֵי återges 'lycklig' i Psaltaren som modern motsvarighet till den traditionella formeln 'salig är'. Uttrycket betecknar den som är lyckligt lottad.	Ps 1:1; 32:1–2; 40:5; 84:5,13; 119:1–2; 128:1
 rasha	term	רָשָׁע / רְשָׁעִים	7563	ogudaktig / ogudaktiga	approved	רָשָׁע / רְשָׁעִים återges 'ogudaktig' / 'ogudaktiga' i Psaltaren enligt de psalmspecifika instruktionerna.	Ps 1:1,4–6; 91:8; jfr guide §6
@@ -864,3 +864,7 @@ yeter-strang	term	יֶתֶר	3499	sträng (bågsträng)	approved	יֶתֶר bety
 naval-dare	term	נָבָל	5036	dåre	proposed	Common noun נָבָל (Strong 5036) återges 'dåre' i Ps 14:1 och 53:2, skilt från personnamnet Nabal (נָבָל, Strong 5037).	Ps 14:1; 53:2
 miktam	term	מִכְתָּם	4387	miktam	proposed	מִכְתָּם är en osäker beteckning i psalmöverskrifter (Ps 16; 56–60). Translittereras 'miktam' och översätts inte gissningsvis. Överskriften hör till vers 1 enligt FSB/SFB15.	Ps 16:1; 56:1; 57:1; 58:1; 59:1; 60:1
 netsach-alltid	term	נֶצַח	5331	för alltid	proposed	Adverbiel betydelse av נֶצַח: 'för alltid, ständigt' i Ps 16:11. Skiljs från den homonyma titeln נֵצַח 'Israels härlighet' (id netsach, 1 Sam 15:29) trots samma Strong-nummer 5331.	Ps 16:11; 49:9; 74:3; 79:5; 89:47; 103:9
+yesha	term	יֵשַׁע / יִשְׁעִי / יִשְׁעֶךָ	3468	räddning	proposed	I Psaltaren återges substantivet יֵשַׁע och suffixformerna räddning, i linje med yeshuah (H3444). Skiljs från H3444 genom Strong-numret.	Ps 18:3,36,47
+bamot-hojder	term	בָּמוֹת	1116	höjder	proposed	I Ps 18:34 om höga platser i terrängen, inte kultiska offerhöjder. Skilj från bamah 'offerhöjd'.	Ps 18:34; jfr 2 Sam 22:34; Hab 3:19
+keren-horn	term	קֶרֶן	7161	horn	proposed	Behåll den konkreta bilden horn som tecken på styrka och makt. I Ps 18:3 om hornet som räddar. Översätt inte bilden till abstrakt kraft eller styrka.	Ps 18:3; 75:11; 89:18,25; 92:11; 112:9; 132:17
+belial-ot	term	בְּלִיַּעַל	1100	fördärv	proposed	I Ps 18:5 i parallellism med döden om fördärv och undergång, inte om egennamnet Belial. Återges 'fördärvets strömmar'.	Ps 18:5; jfr 2 Sam 22:5
