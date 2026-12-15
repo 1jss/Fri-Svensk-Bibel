@@ -603,6 +603,24 @@
   <TEXT>Terafim var husgudar, små gudabilder som användes i hemmen.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n13-007-015-01" book="13" chapter="7" verse="15" type="comment" status="proposed" anchor="Den andre">
+  <TEXT>Grundtexten säger ordagrant ’den andres namn var Selofhad’ och anger inte vem ’den andre’ syftar på.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n13-007-023-01" book="13" chapter="7" verse="23" type="wordplay" status="proposed" anchor="olycka">
+  <TEXT>Namnet Beria påminner om hebreiska בְּרָעָה (bera’ah), ’olycka’. Namnet anspelar på den olycka som hade drabbat hans hus.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n13-007-031-01" book="13" chapter="7" verse="31" type="variant" status="proposed" anchor="Birsait">
+  <TEXT>Ketiv har ברזות och qere läser בִרְזָיִת. Löptexten följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>בִרְזָיִת</READING>
+ </NOTE>
+ <NOTE id="n13-007-034-01" book="13" chapter="7" verse="34" type="variant" status="proposed" anchor="Rahga">
+  <TEXT>Ketiv har ורוהגה och יחבה; qere läser וְרָהְגָּה och וְחֻבָּה. Löptexten följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>וְרָהְגָּה; וְחֻבָּה</READING>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
