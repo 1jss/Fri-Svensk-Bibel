@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 851.
+Antal poster: 853.
 
 ## Termer
 
@@ -52,6 +52,7 @@ Antal poster: 851.
 | forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
 | ger | גֵּר / גֵּרִים | 1616 | främling | approved | גֵּר betecknar en främling som är bosatt bland Israels folk. Återges 'främling' (plural 'främlingar'). | 1 Mos 15:13; 2 Mos 12:49; 3 Mos 19:34; 1 Krön 22:2 |
 | gibbor-chayil | גִּבּוֹרֵי חַיִל / בְּנֵי־חַיִל | 1368,2428 | dugliga män | proposed | Om tempeltjänare i 1 Krön 26 återges גִּבּוֹרֵי חַיִל och בְּנֵי־חַיִל enhetligt som 'dugliga män' i stället för FSB:s växlande 'skickliga', 'duktiga' och 'dugliga'. | 1 Krön 26:6–9,30–32 |
+| gittit | הַגִּתִּית | 1665 | Gittít | proposed | Musikalisk beteckning i psalmöverskrifter; translittereras konsekvent som 'Gittít' och översätts inte. | Ps 8:1; Ps 81:1; Ps 84:1 |
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
 | goel-haddam | גֹּאֵל הַדָּם | 1350 | blodshämnare | approved | גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp. | Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9 |
@@ -75,6 +76,7 @@ Antal poster: 851.
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15) och suffixformen מְשִׁיחוֹ 'hans smorde' (Ps 2:2) följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 105:15; Ps 2:2 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
+| menatseach | לַמְנַצֵּחַ | 5329 | För sångledaren | proposed | Psalmöverskriftens לַמְנַצֵּחַ normaliseras till 'För sångledaren' enligt TRANSLATION_GUIDE_PSALMS §5. | Ps 8:1; Ps 13:1; Ps 19:1; Ps 20:1; Psalmernas överskrifter |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | metsuda | מְצוּדָה | 4686 | borg / fäste | approved | Borg bevarar den konkreta fästningsbilden; skilj från betydelsen nät där kontexten kräver det. | Ps 91:2; 18:3; 31:3–4; 66:11; 144:2 |
 | metziltayim | מְצִלְתַּיִם | 4700 | cymbaler | approved | Slagverket מְצִלְתַּיִם återges 'cymbaler' i GT, i enlighet med FSB. I 1 Krön 15:19 av koppar. | 1 Krön 13:8; 15:16,19,28; 16:5; 25:1,6 |
