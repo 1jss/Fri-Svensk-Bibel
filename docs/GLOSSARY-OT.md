@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 863.
+Antal poster: 865.
 
 ## Termer
 
@@ -87,6 +87,7 @@ Antal poster: 863.
 | mezimmah | מְזִמָּה | 4209 | omdöme | proposed | מְזִמָּה återges ’omdöme’ i positiva sammanhang om eftertänksamhet och gott omdöme. Negativa betydelser av samma rot återges med ’ränker’ eller ’planer’. | Ordspr 1:4; 2:11; 3:21; 5:2; 8:12; 11:22 |
 | migrash | מִגְרָשׁ / מִגְרָשֶׁיהָ | 4054 | utmarker | approved | מִגְרָשׁ återges utmarker konsekvent, i linje med FSB i Josua 21. FSB växlade i 1 Krön 6 mellan utmarker, omgivningar, områden och kringliggande områden. | 1 Krön 6:55–81; Jos 21 |
 | miklat | מִקְלָט / עָרֵי הַמִּקְלָט | 4733 | fristad / fristäder | approved | עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder. | 1 Krön 6:57,67 |
+| miktam | מִכְתָּם | 4387 | miktam | proposed | מִכְתָּם är en osäker beteckning i psalmöverskrifter (Ps 16; 56–60). Translittereras 'miktam' och översätts inte gissningsvis. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 16:1; 56:1; 57:1; 58:1; 59:1; 60:1 |
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5 |
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. | 1 Krön 28:7; jfr mesharim |
@@ -103,6 +104,7 @@ Antal poster: 863.
 | neshekh-tarbit | נֶשֶׁךְ / תַּרְבִּית | 5392,8636 | ocker och ränta | proposed | נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning. | Ordspr 28:8 |
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
+| netsach-alltid | נֶצַח | 5331 | för alltid | proposed | Adverbiel betydelse av נֶצַח: 'för alltid, ständigt' i Ps 16:11. Skiljs från den homonyma titeln נֵצַח 'Israels härlighet' (id netsach, 1 Sam 15:29) trots samma Strong-nummer 5331. | Ps 16:11; 49:9; 74:3; 79:5; 89:47; 103:9 |
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | ohel-talt | אֹהֶל | 168 | tält | approved | Vanligt substantiv tält i Ps 91:10 och på många andra ställen. Skilt från personnamnet ohel (Ohel, Strong 169). | Ps 91:10 |
