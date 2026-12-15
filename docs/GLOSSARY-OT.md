@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 743.
 
 ## Termer
 
@@ -685,6 +685,7 @@ Antal poster: 742.
 | simri | זִמְרִי | 2174 | Simri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:9–12,15–16,18,20; 2 Kung 9:31 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sirtai | שִׁרְטַי | 7861 | Sirtai | approved | Namnet följer UXLC:s qere שִׁרְטַי i 1 Krön 27:29. FSB hade 'Sitrai' efter ketiv שטרי. | 1 Krön 27:29 |
+| sis | הַצִּיץ | 6732 | Sis | proposed | Platsnamn vid uppstigningen från Tekoas öken i 2 Krön 20:16. Hebr. הַצִּיץ translittereras 'Sis' enligt svenskt bruk (jfr Sion, Sisera); höjden återges 'Sishöjden'. FSB:s 'Hassis' normaliseras. | 2 Krön 20:16 |
 | sisa | שִׁישָׁא | 7894 | Sisa | approved | FSB-formen 'Sisa' behålls. | 1 Kung 4:3 |
 | sisak | שִׁישַׁק | 7895 | Sisak | approved | Namnet återges 'Sisak' enligt FSB. Kung i Egypten. | 1 Kung 11:40 |
 | sisera | סִיסְרָא | 5516 | Sisera | approved | Etablerad svensk form. Hasors härförare. | 1 Sam 12:9; Dom 4 |
