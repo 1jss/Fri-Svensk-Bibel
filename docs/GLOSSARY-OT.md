@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 767.
+Antal poster: 772.
 
 ## Termer
 
@@ -449,6 +449,7 @@ Antal poster: 767.
 | jekamja | יְקַמְיָה | 3359 | Jekamja | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 2:41; 3:18 |
 | jekonja | יְכָנְיָה | 3204 | Jekonja | approved | Etablerad svensk form; kung i Juda, Jojakims son. | Ester 2:6; Jer 24:1; 1 Krön 3:16,17 |
 | jerameel | יְרַחְמְאֵל / הַיַּרְחְמְאֵלִי | 3396,3397 | Jerameel / jerameelit | approved | Personnamnet återges 'Jerameel' och gentilikonet 'jerameelit' i singular och 'jerameeliter' i plural enligt FSB. | 1 Sam 27:10; 30:29; 1 Krön 2:9-42 |
+| jeremia | יִרְמְיָהוּ | 3414 | Jeremia | proposed | Etablerad svensk form; profeten Jeremia. | 2 Krön 36:12,21–22; Jeremia 1:1 |
 | jeriko | יְרִיחֹה | 3405 | Jeriko | approved | Etablerad svensk form; följer FSB. | Jos 6; 1 Kung 16:34 |
 | jerobeam | יָרָבְעָם | 3379 | Jerobeam | approved | Etablerad svensk form. Nebats son, Salomos tjänare och kung över norra riket. | 1 Kung 13:1,2,4,33,34; 1 Kung 11:26–14:20; 15:1,6–7,9,25–34; 1 Kung 11:26,29,31,40; 1 Kung 12:2,3,12,15,20,25,26,32; 1 Kung 11:26,28,31,40; 12:2,12,15,20,25,26,32; 13:1,4,33,34; 14:2,5,6,7,8,10,13,14,16,20; 15:1,7,9,29,30; 16:2,3,7,19,26,31; 21:22; 1 Kung 22:53; 1 Kung 11–16; 2 Kung 10:29; 13 |
 | jeroham | יְרֹחָם | 3395 | Jeroham | proposed | Namnform enligt hebreiskan; återges Jeroham enligt FSB. | 2 Krön 23:1 |
@@ -471,11 +472,13 @@ Antal poster: 767.
 | joa | יוֹאָח | 3098 | Joa | approved | Namnform enligt hebreiskan; Asafs son, kansler. | 2 Kung 18:18,26,37 |
 | joab | יוֹאָב | 3097 | Joab | approved | Etablerad svensk form. Serujas son och befälhavare. | 1 Kung 1:7,19,41; 2 Sam 2:13; 1 Kung 2:5,28,29,32,34 |
 | joaddan | יְהוֹעַדָּן | 3086 | Joaddan | approved | Namnet följer qere (יְהוֹעַדָּן) och normaliseras till Joaddan i linje med 2 Krön 25:1. FSB har Joaddin i 2 Kung 14:2 efter ketiv. | 2 Kung 14:2; 2 Krön 25:1 |
+| joahas | יְהוֹאָחָז / יוֹאָחָז | 3059,3099 | Joahas | proposed | Namnform enligt hebreiskan; kung i Juda, Josias son. | 2 Kung 23:30–34; 2 Krön 36:1–4 |
 | joas | יוֹאָשׁ | 3101 | Joas | approved | Namnform enligt hebreiskan; kungasonen i Samaria. | 1 Kung 22:26 |
 | joel | יוֹאֵל | 3100 | Joel | approved | Etablerad svensk form. | 1 Sam 8:2; 1 Krön 6:28 |
 | johanan | יוֹחָנָן / יְהוֹחָנָן | 3110,3076 | Johanan | approved | Namnform enligt FSB och hebreiskan; återkommande namn i släktregistret. Den långa formen יְהוֹחָנָן återges också Johanan. FSB:s 'Johan' i 2 Krön 17:15 normaliseras till Johanan. | 1 Krön 3:15,24; 2 Krön 17:15; 23:1; 28:12 |
 | jojada | יְהוֹיָדָע | 3077 | Jojada | approved | Etablerad svensk form. Benajas far. | 1 Kung 1:8,26,32,36,38,44; 1 Kung 4:4; 1 Kung 2:25,29,30,34,35,46 |
 | jojakim | יְהוֹיָקִים | 3079 | Jojakim | approved | Etablerad svensk form; kung i Juda, Josias son. | 2 Kung 23:34–24:6; 1 Krön 3:15,16 |
+| jojakin | יְהוֹיָכִין | 3078 | Jojakin | proposed | Namnform enligt hebreiskan; kung i Juda, Jojakims son. Skiljs från Jekonja (יְכָנְיָה, 3204). | 2 Kung 24:6,8–17; 2 Krön 36:8–10; Jer 52:31 |
 | jokmeam | יָקְמְעָם | 3361 | Jokmeam | approved | FSB-formen 'Jokmeam' behålls. | 1 Kung 4:12 |
 | jonatan | יוֹנָתָן | 3129 | Jonatan | approved | Etablerad svensk form. Sauls son. | 1 Sam 13–14; 18–20; 23; 31 |
 | joram | יְהוֹרָם / יוֹרָם | 3088,3141 | Joram | approved | Etablerad svensk form; Josafats son, kung i Juda. Hebreiskan växlar mellan יְהוֹרָם och יוֹרָם. | 1 Kung 22:51; 1 Krön 3:11 |
@@ -576,11 +579,13 @@ Antal poster: 767.
 | natan | נָתָן | 5416 | Natan | approved | Etablerad svensk form. Profet under David och Salomo. | 1 Kung 1:8,10–11,22–24,32,34,38–39,44–45; 2 Sam 7:2; 1 Kung 4:5 |
 | nearja | נְעַרְיָה | 5294 | Nearja | approved | Namnform enligt hebreiskan; Semajas son. | 1 Krön 3:22,23; 4:42 |
 | nebat | נְבָט | 5028 | Nebat | approved | Etablerad svensk form; följer FSB. Genitivformen skrivs 'Nebats'. | 1 Kung 11:26; 1 Kung 12:2,15; 12:2,15; 15:1,34; 16:3,26,31; 21:22; 22:52; 2 Kung 3:3; 9:9; 10:29; 13:2; 14:24; 15:9,18,24,28; 1 Kung 22:53; 1 Kung 16:3,26,31 |
+| nebukadnessar | נְבוּכַדְנֶאצַּר | 5019 | Nebukadnessar | proposed | Etablerad svensk form enligt FSB och hebreiskan; kung i Babel. | 2 Kung 24–25; 2 Krön 36:6–7,10; Esra 1:7 |
 | nedabja | נְדַבְיָה | 5072 | Nedabja | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:18 |
 | nefeg | נֶפֶג | 5298 | Nefeg | approved | Namnform enligt hebreiskan, i linje med 2 Sam 5:15; Davids son. Rättar FSB:s felöversatta 'Nyaföre' i 1 Krön 3:7 och 14:6. | 2 Sam 5:15; 1 Krön 3:7; 14:6 |
 | negev | נֶגֶב | 5045 | Sydlandet | approved | Regionen נֶגֶב återges 'Sydlandet' enligt FSB. I konstruktioner med folkgrupper används uttryck som 'Judas del av Sydlandet'. | 1 Sam 27:10; 30:1,14; Gen 13:1; Num 13:29 |
 | nehemja | נְחֶמְיָה | 5166 | Nehemja | approved | Huvudpersonen i boken; etablerad svensk form. | Nehemja 1:1; 3:16; 7:7; 8:9; 10:1; 12:26 |
 | nehustan | נְחֻשְׁתָּן | 5180 | Nehustan | approved | Namnet på kopparormen; behålls enligt FSB. Namnet anspelar på hebreiskans נְחֹשֶׁת (koppar/brons) och נָחָשׁ (orm). | 2 Kung 18:4 |
+| neko | נְכוֹ | 5224 | Neko | proposed | Etablerad svensk form för farao Neko enligt hebreiskan. | 2 Kung 23:29–35; 2 Krön 36:4 |
 | ner | נֵר | 5369 | Ner | approved | Namnet återges 'Ner' enligt etablerad svensk form. | 1 Sam 14:50-51 |
 | netanel | נְתַנְאֵל | 5417 | Netanel | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15. | 1 Krön 15:24 |
 | nimsi | נִמְשִׁי | 5250 | Nimsi | approved | Etablerad svensk form; genitiv Nimsis. | 1 Kung 19:16 |
