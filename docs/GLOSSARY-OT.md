@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 692.
+Antal poster: 695.
 
 ## Termer
 
@@ -377,6 +377,7 @@ Antal poster: 692.
 | hores | חֹרְשָׁה | 2793 | Hores | approved | Ort/område i Sifs öken; återges 'Hores' enligt FSB. | 1 Sam 23:15,16,18,19 |
 | hosama | הוֹשָׁמָע | 1953 | Hosama | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:18 |
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
+| hubba | חֻבָּה | 3160 | Hubba | approved | Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'. | 1 Krön 7:34 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
 | husai | חוּשָׁי | 2365 | Husai | approved | FSB-formen 'Husai' behålls. | 1 Kung 4:16 |
 | husim | חוּשִׁים / חֻשִׁים / חֻשִׁם | 2366 | Husim | approved | Namnet återges Husim. FSB växlade mellan Husim och Huseim i 1 Krön 8:8 och 8:11. | 1 Krön 7:12; 8:8,11 |
@@ -399,6 +400,7 @@ Antal poster: 692.
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
 | jakin | יָכִין | 3199 | Jakin | approved | Namnet på den högra tempelpilaren återges 'Jakin' enligt hebreiskan. | 1 Kung 7:21 |
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
+| jasub | יָשׁוּב | 3437 | Jasub | approved | Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24. | Num 26:24; 1 Krön 7:1 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
 | jedutun | יְדוּתוּן | 3038 | Jedutun | approved | Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. | 1 Krön 25:1,3,6; 1 Krön 16:41–42 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
@@ -567,6 +569,7 @@ Antal poster: 692.
 | rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
 | rahab-ot | רָהַב |  | Rahab | approved | Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab. | Job 9:13; 26:12 |
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
+| rakem | רָקֶם | 7552 | Rakem | approved | Namnet återges Rakem enligt UXLC:s vokalisering (וָרָקֶם). Skiljs från Rekem (רֶקֶם) på andra ställen. FSB hade 'Rekem'. | 1 Krön 7:16 |
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
 | rama | הָרָמָה | 7414 | Rama | approved | Etablerad svensk form. Samuels hemort. | 1 Sam 1:19; 2:11; 7:17; 8:4; 15:34; 16:13; 19:18–23; 22:1; 25:1; 28:3 |
 | ramot | רָמֹת | 7418 | Ramot | approved | I 1 Kung 4:13 återges רָמֹת גִּלְעָד 'Ramot i Gilead'. | 1 Kung 4:13 |

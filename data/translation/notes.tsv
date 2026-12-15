@@ -570,3 +570,7 @@ n13-003-022-01	13	3	22	comment	sex	Här räknas fem namn upp, men den hebreiska 
 n13-025-001-01	13	25	1	comment	profeterade	Den lästa texten (qere) har 'de som profeterade', medan den skrivna texten (ketiv) har 'profeterna'.	UXLC		proposed
 n13-025-003-01	13	25	3	comment	sex stycken	Den hebreiska texten säger 'sex' men räknar upp fem namn. I Septuaginta finns ytterligare ett namn, Simei.	UXLC; Septuaginta		proposed
 n13-025-005-01	13	25	5	culture	höja hornet	Att höja hornet är en hebreisk bild för att ge någon styrka och ära.	UXLC		proposed
+n13-007-015-01	13	7	15	comment	Den andre	Grundtexten säger ordagrant ’den andres namn var Selofhad’ och anger inte vem ’den andre’ syftar på.	UXLC		proposed
+n13-007-031-01	13	7	31	variant	Birsait	Ketiv har ברזות och qere läser בִרְזָיִת. Löptexten följer qere.	UXLC	בִרְזָיִת	proposed
+n13-007-023-01	13	7	23	wordplay	olycka	Namnet Beria påminner om hebreiska בְּרָעָה (bera’ah), ’olycka’. Namnet anspelar på den olycka som hade drabbat hans hus.	UXLC; BDB		proposed
+n13-007-034-01	13	7	34	variant	Rahga	Ketiv har ורוהגה och יחבה; qere läser וְרָהְגָּה och וְחֻבָּה. Löptexten följer qere.	UXLC	וְרָהְגָּה; וְחֻבָּה	proposed
