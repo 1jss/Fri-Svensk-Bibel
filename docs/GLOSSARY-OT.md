@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 573.
 
 ## Termer
 
@@ -46,6 +46,7 @@ Antal poster: 571.
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
+| mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | mezimmah | מְזִמָּה | 4209 | omdöme | proposed | מְזִמָּה återges ’omdöme’ i positiva sammanhang om eftertänksamhet och gott omdöme. Negativa betydelser av samma rot återges med ’ränker’ eller ’planer’. | Ordspr 1:4; 2:11; 3:21; 5:2; 8:12; 11:22 |
@@ -338,6 +339,7 @@ Antal poster: 571.
 | jakin | יָכִין | 3199 | Jakin | approved | Namnet på den högra tempelpilaren återges 'Jakin' enligt hebreiskan. | 1 Kung 7:21 |
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
+| jedutun | יְדוּתוּן / יְדִיתוּן | 3038 | Jedutun | proposed | Namnformen Jedutun används enhetligt. Varianten יְדִיתוּן i 1 Krön 16:38 normaliseras till Jedutun. | 1 Krön 16:38,41–42; 25:1,3,6; Ps 39:1; 62:1; 77:1 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jehu | יֵהוּא | 3058 | Jehu | approved | Etablerad svensk form; följer FSB. | 1 Kung 19:16,17; 1 Kung 16:1,7,12; 2 Kung 9–10 |
 | jerameel | יְרַחְמְאֵל / הַיַּרְחְמְאֵלִי | 3396,3397 | Jerameel / jerameelit | approved | Personnamnet återges 'Jerameel' och gentilikonet 'jerameelit' i singular och 'jerameeliter' i plural enligt FSB. | 1 Sam 27:10; 30:29; 1 Krön 2:9-42 |
