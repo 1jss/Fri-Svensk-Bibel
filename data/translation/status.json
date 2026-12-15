@@ -1484,6 +1484,14 @@
       "notes_sha256": "eed52db0201becf98581370ab9db0fe99b40e5023016d4502e33a119213b0139",
       "status": "self_checked"
     },
+    "19:8": {
+      "date": "2026-12-15",
+      "fsb_sha256": "189f62860928b8bf902b27c84129ff7a48ea42d58c1998600abcfe0a0dbeb8ec",
+      "hebrew_sha256": "49b609ded94d2b50ae509fbb8bc680088ee985716297466ac75e0d517008c7e5",
+      "note": "Översatt mot UXLC enligt psalmguiden; ordlisteposter menatseach och gittit tillagda, not om מֵאֱלֹהִים i v. 6.",
+      "notes_sha256": "cc8795d687576a12f17ee8dd81b391560ba45dc21c0d3ef88f8f6864588de4a7",
+      "status": "self_checked"
+    },
     "19:91": {
       "date": "2026-12-15",
       "fsb_sha256": "ef208621c062073a9c2a3ced79a888152178a6cbdeb700eed72dc5724049a636",
