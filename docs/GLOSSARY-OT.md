@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 744.
 
 ## Termer
 
@@ -509,6 +509,7 @@ Antal poster: 742.
 | levi | לֵוִי | 3878 | Levi | approved | Etablerad svensk form för stam och person. Ättlingar och präster återges leviter. | 1 Kung 12:31 |
 | leviatan | לִוְיָתָן |  | Leviatan | approved | Behåll Leviatan som egennamn för det stora havs- eller flododjuret i Job 40–41. Identiteten är omdiskuterad. | Job 3:8; 40:20 (FSB; UXLC 40:25); Job 41 |
 | libanon | לְבָנוֹן | 3844 | Libanon | approved | Bergsområde norr om Israel. Följer etablerad svensk form. | 1 Kung 5:6, 5:9, 5:14; 1 Kung 9:19; 1 Kung 4:33 |
+| lubim | לוּבִים | 3864 | libyer | proposed | Folket לוּבִים återges 'libyer' enligt FSB och etablerat svenskt bruk. | 2 Krön 12:3; 16:8; Dan 11:43 |
 | maaka | מַעֲכָה | 4601 | Maaka | approved | Namnet מַעֲכָה återges 'Maaka' både som personnamn och rike; invånarna återges 'maakatéer'. | 2 Sam 3:3; 10:6,8; 1 Kung 15:2,10,13; 2 Krön 11:20–21 |
 | maaseja | מַעֲשֵׂיָהוּ | 4641 | Maaseja | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. | 1 Krön 15:18,20 |
 | mahanaim | מַחֲנָיִם | 4266 | Mahanaim | approved | Ortnamnet återges Mahanaim enligt etablerat svenskt bruk. | 1 Kung 4:14; 1 Kung 2:8 |
@@ -701,6 +702,7 @@ Antal poster: 742.
 | sua | שׁוּחַ / הַשּׁוּחִי |  | Sua | approved | Ort/personnamnet Shuah återges Sua. Gentiliciet återges med omskrivningen ”från Sua”. | Job 2:11; 8:1; 18:1; 25:1; 42:9 |
 | suckot | סֻכּוֹת | 5523 | Suckot | approved | Ortnamnet återges 'Suckot' enligt etablerad svensk form. | 1 Kung 7:46 |
 | suf | צוּף / צוֹפַי | 6689 | Suf / Sofai | approved | Namnet återges Suf i 1 Krön 6:35 enligt qere och 1 Sam 1:1, och Sofai i 1 Krön 6:26. Ketiv i 6:35 läser ציף. | 1 Krön 6:26,35; 1 Sam 1:1 |
+| sukkiyyim | סֻכִּיִּים | 5525 | sukréer | proposed | Folket סֻכִּיִּים nämns bara i 2 Krön 12:3. Namnet återges 'sukréer' enligt FSB; identifieringen är osäker. | 2 Krön 12:3 |
 | sunem | שׁוּנֵם | 7766 | Sunem | approved | Ortnamn; återges 'Sunem'. | 1 Sam 28:4 |
 | susans-borg | שׁוּשַׁן הַבִּירָה | 7800,1002 | Susans borg | approved | Platsen återges ’Susans borg’ genomgående. FSB:s växlande ’Susanborg’ och ’Susans fästning’ undviks. | Ester 1:2,5; 2:3,5,8; 3:15; 8:15; 9:6,11–12; Nehemja 1:1 |
 | taanak | תַּעְנַךְ | 8590 | Taanak | approved | FSB-formen 'Taanak' behålls. | 1 Kung 4:12 |
