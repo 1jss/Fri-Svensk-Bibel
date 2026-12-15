@@ -11,13 +11,13 @@ orpa	name	עָרְפָּה		Orpa	approved	Etablerad svensk form.	Rut 1:4,14
 moab	name	מוֹאָב		Moab	approved	Etablerad svensk form. Folket kallas moabiter och språket/landet Moab.	Rut 1:1,2,6,22; Nehemja 13:1,23
 efratiter	name	אֶפְרָתִי / אֶפְרָתִים		efratiter / efraimit	approved	Demonym för invånare i Efrata/Betlehem (efratiter, Rut 1:2). I 1 Sam 1:1, där Elkana kommer från Efraims bergsbygd, avser samma form en efraimit.	Rut 1:2; 1 Sam 1:1
 goel	term	גֹּאֵל		lösköpare	approved	גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4.	Rut 2:20; Rut 3:9,12,13
-peres	name	פֶּרֶץ	6557	Peres	approved	OT-form enligt hebreiskan; samma svenska form som i NT.	Rut 4:12, 18
+peres	name	פֶּרֶץ	6557	Peres	approved	OT-form enligt hebreiskan; samma svenska form som i NT. I 1 Krön 2:5 normaliseras FSB:s 'Peras' till Peres.	Rut 4:12, 18; 1 Krön 2:4–5
 hesron	name	חֶצְרוֹן	2696	Hesron	approved	OT-form enligt hebreiskan. NT har Esrom efter grekiskan (Matt 1:3).	Rut 4:18–19
 ram	name	רָם	7410	Ram	approved	OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4).	Rut 4:19
 amminadab	name	עַמִּינָדָב	5992	Amminadab	approved	OT-form enligt hebreiskan. NT har Aminadab efter grekiskan (Matt 1:4).	Rut 4:19–20
 naheson	name	נַחְשׁוֹן	5177	Naheson	approved	OT-form enligt hebreiskan. NT har Naasson efter grekiskan (Matt 1:4).	Rut 4:20
 salmon	name	שַׂלְמָה / שַׂלְמוֹן		Salmon	approved	Hebreiskan har שַׂלְמָה i Rut 4:20 och שַׂלְמוֹן i 4:21, troligen samma person. Svensk text använder Salmon i båda verserna, samma form som i NT (Matt 1:4–5).	Rut 4:20–21
-obed	name	עוֹבֵד	5744	Obed	approved	Namn enligt hebreiskan; son till Boas och Rut, far till Isai.	Rut 4:17, 21–22
+obed	name	עוֹבֵד	5744	Obed	approved	Namn enligt hebreiskan; son till Boas och Rut, far till Isai. I 1 Krön 2:38 normaliseras FSB:s 'Obad' till Obed.	Rut 4:17, 21–22; 1 Krön 2:12,37–38
 isai	name	יִשַׁי	3448	Isai	approved	Namn enligt hebreiskan; far till David.	Rut 4:17, 22
 david	name	דָּוִד	1732	David	approved	Namn enligt hebreiskan; samma svenska form som i NT.	Rut 4:17, 22
 tamar	name	תָּמָר	8559	Tamar	approved	Namn enligt hebreiskan; Juda sonhustru och mor till Peres.	Rut 4:12
@@ -283,7 +283,7 @@ telaim	name	טְלָאִים	2923	Telaim	approved	Platsnamn i 1 Sam 15:4. Formen
 terafim	term	תְּרָפִים	8655	terafim	approved	Husgudar/avgudsbilder återges 'terafim' (plural); singular 'teraf' används bara om sammanhanget kräver det.	1 Sam 19:13,16
 terebintdalen	name	עֵמֶק הָאֵלָה	6010,425	Terebintdalen	approved	עֵמֶק הָאֵלָה, 'Elahdalen', återges med etablerat svenskt namn 'Terebintdalen'.	1 Sam 17:2,19
 zif	name	זִיף	2128	Sif	approved	Ortnamn och öken; återges 'Sif' enligt etablerat svenskt bruk (FSB har 'Sif').	1 Sam 23:14–24; 26:1–2
-abishai	name	אֲבִישַׁי	52	Abisai	approved	Etablerad svensk form. Serujas son, Joabs bror.	1 Sam 26:6–9
+abishai	name	אֲבִישַׁי	52	Abisai	approved	Etablerad svensk form. Serujas son, Joabs bror. I 1 Krön 2:16 normaliseras FSB:s 'Absai' till Abisai.	1 Sam 26:6–9; 1 Krön 2:16
 andebesvarjare	term	יִדְּעֹנִי	3049	andebesvärjare	approved	יִדְּעֹנִי återges 'andebesvärjare' tillsammans med אוֹב ('spåkvinna').	1 Sam 28:3,9
 besor	name	נַחַל הַבְּשׂוֹר	5158,1308	Besor	approved	Bäcken återges 'bäcken Besor'.	1 Sam 30:9,21
 bet-san	name	בֵּית שָׁן	1052	Bet-San	approved	Ortnamn; återges 'Bet-San' enligt FSB.	1 Sam 31:10,12
@@ -322,7 +322,7 @@ betah	name	בֶּטַח	984	Betah	approved	Platsnamnet återges 'Betah'. FSB had
 hadadeser	name	הֲדַדְעֶזֶר	1928	Hadadeser	approved	Svensk form 'Hadadeser', inte 'Hadadezer', för kungen i Soba.	2 Sam 8:3–12; 10:16–19
 hanun	name	חָנוּן	2586	Hanun	approved	Svensk form 'Hanun' för ammoniternas kung, Nahas son.	2 Sam 10:1–5
 helam	name	חֵילָם	2431	Helam	approved	Platsen חֵילָם återges 'Helam'.	2 Sam 10:16–17
-helez	name	חֶלֶץ	2460	Helez	approved	Namnet återges Helez enligt hebreiskan. FSB hade felaktigt 'Helge' i 2 Sam 23:26.	2 Sam 23:26; 1 Krön 11:27
+helez	name	חֶלֶץ	2460	Helez	approved	Namnet återges Helez enligt hebreiskan. FSB hade felaktigt 'Helge' i 2 Sam 23:26 och 'Helé' i 1 Krön 2:39.	2 Sam 23:26; 1 Krön 11:27; 1 Krön 2:39
 hesrai	name	חֶצְרַי	2695	Hesrai	approved	Qere-läsningen חֶצְרַי återges Hesrai. FSB hade 'Hesro' efter ketiv.	2 Sam 23:35
 is-boset	name	אִישׁ־בֹּשֶׁת		Is-Boset	approved	Konsekvent hyphenform enligt projektets namnlista. FSB växlar mellan Isboset och Is-Boset.	
 jaare-oregim	name	יַעְרֵי אֹרְגִים	3296	Jaare-Oregim	approved	Namnet återges Jaare-Oregim enligt UXLC. I 1 Krön 20:5 står Jair och Lami, Goljats bror.	2 Sam 21:19
@@ -334,7 +334,7 @@ meteg-ha-amma	name	מֶתֶג הָאַמָּה	4965	Meteg ha-Amma	approved	Svår
 rafa	name	הָרָפָה	7497	Rafa	approved	Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser.	2 Sam 21:16,18,20,22
 rehob	name	רְחוֹב	7340	Rehob	approved	Platsnamnet רְחוֹב återges 'Rehob'; בֵּית־רְחוֹב återges 'Bet-Rehob'.	2 Sam 10:6,8
 rizpa	name	רִצְפָּה	7532	Rizpa	approved	Namnformen Rizpa enligt projektets namnlista. Rizpa var Ajas dotter och Sauls bihustru.	2 Sam 3:7; 21:8,10,11
-sheva	name	וּשְׁוָא	7724	Sheva	approved	Namnet återges 'Sheva' enligt qere שׁוָא (ketiv ושיא). Sekreterare hos David.	2 Sam 20:25
+sheva	name	וּשְׁוָא	7724	Sheva	approved	Namnet återges 'Sheva' enligt qere שׁוָא (ketiv ושיא). Sekreterare hos David. I 1 Krön 2:49 återges samma namn också Sheva.	2 Sam 20:25; 1 Krön 2:49
 simea	name	שִׁמְעָה / שִׁמְעָא	8093	Simea	approved	Davids bror återges Simea konsekvent. FSB växlade mellan Simei och Simea.	2 Sam 13:3,32; 21:21; 1 Krön 2:13
 sobak	name	שׁוֹבַךְ	7731	Sobak	approved	Svensk form 'Sobak' för Hadadesers härförare.	2 Sam 10:16,18
 tob	name	טוֹב	2897	Tob	approved	Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'.	2 Sam 10:6,8
@@ -492,7 +492,7 @@ bealot	name	בְּעָלוֹת	1175	Bealot	approved	FSB-formen 'Bealot' i Jos 15
 parua	name	פָּרוּחַ	6515	Parua	approved	FSB-formen 'Parua' behålls.	1 Kung 4:17
 ela	name	אֵלָא / אֵלָה	414,425	Ela	approved	FSB-formen 'Ela' behålls. I 1 Kung 4:18 avses Ela, Simeis son (אֵלָא), och i 1 Kung 16 kungen Ela (אֵלָה).	1 Kung 4:18; 16:6,8,13–14
 geber	name	גֶּבֶר	1398	Geber	approved	FSB-formen 'Geber' behålls.	1 Kung 4:19
-uri	name	אֻרִי	221	Uri	approved	FSB-formen 'Uri' behålls.	1 Kung 4:19
+uri	name	אֻרִי	221	Uri	approved	FSB-formen 'Uri' behålls. I 1 Krön 2:20 normaliseras FSB:s 'Uriel' till Uri enligt hebreiskan.	1 Kung 4:19; 1 Krön 2:20
 sihon	name	סִיחוֹן	5511	Sihon	approved	Etablerad svensk form.	1 Kung 4:19
 og	name	עוֹג	5747	Og	approved	Etablerad svensk form.	1 Kung 4:19
 tifsah	name	תִּפְסַח	8607	Tifsah	approved	Transliteration av תִּפְסַח; FSB har 'Tifsa'.	1 Kung 4:24
@@ -604,6 +604,7 @@ chatsotserah	term	חֲצֹצְרוֹת	2689	trumpeter	proposed	Blåsinstrument a
 daniel	name	דָּנִיֵּאל	1840	Daniel	approved	Etablerad svensk form; Davids son i Hebron.	1 Krön 3:1
 delaja	name	דְּלָיָה	1806	Delaja	approved	Etablerad svensk form; Eljoenais son.	1 Krön 3:24; 24:18; Neh 6:10
 egla	name	עֶגְלָה	5698	Egla	approved	Namnform enligt FSB och hebreiskan; Davids hustru.	2 Sam 3:5; 1 Krön 3:3
+eleasa	name	אֶלְעָשָׂה	501	Eleasa	approved	Namnet återges Eleasa i 1 Krön 2:39–40. FSB har sidoformen 'Eleas' i 2:39; den normaliseras till Eleasa.	1 Krön 2:39–40
 eliel	name	אֱלִיאֵל	447	Eliel	proposed	Namnform enligt hebreiskan; hebronitisk ledare i 1 Krön 15.	1 Krön 15:9,11
 elieser	name	אֱלִיעֶזֶר	461	Elieser	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15.	1 Krön 15:24
 elifalehu	name	אֱלִיפְלֵהוּ	466	Elifalehu	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
@@ -630,6 +631,8 @@ hosama	name	הוֹשָׁמָע	1953	Hosama	approved	Namnform enligt FSB och hebr
 hubba	name	חֻבָּה	3160	Hubba	approved	Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'.	1 Krön 7:34
 husim	name	חוּשִׁים / חֻשִׁים / חֻשִׁם	2366	Husim	approved	Namnet återges Husim. FSB växlade mellan Husim och Huseim i 1 Krön 8:8 och 8:11.	1 Krön 7:12; 8:8,11
 jaasiel	name	יַעֲזִיאֵל	3268	Jaasiel	proposed	Namnform enligt hebreiskan; levit av andra ledet i 1 Krön 15:18. Skiljs från Asiel (עֲזִיאֵל) i 15:20.	1 Krön 15:18
+jada	name	יָדָע	3047	Jada	approved	Namnet återges Jada i 1 Krön 2:28 och 2:32. FSB har 'Ja' i 2:32, vilket har rättats. Skiljs från Jadai (יָהְדָּי, 3056).	1 Krön 2:28,32
+jadai	name	יָהְדָּי	3056	Jadai	approved	Namnet återges Jadai i 1 Krön 2:47. FSB:s form 'Jadais' normaliseras till Jadai. Skiljs från Jada (יָדָע, 3047).	1 Krön 2:47
 jafia	name	יָפִיעַ	3309	Jafia	approved	Namnform enligt hebreiskan, i linje med 2 Sam 5:15 och Josua 10:3; Davids son. Rättar FSB:s felöversatta 'Jämtland' i 1 Krön 3:7 och 14:6.	2 Sam 5:15; 1 Krön 3:7; 14:6
 jasub	name	יָשׁוּב	3437	Jasub	approved	Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24.	Num 26:24; 1 Krön 7:1
 jedutun	name	יְדוּתוּן	3038	Jedutun	approved	Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB.	1 Krön 25:1,3,6; 1 Krön 16:41–42
@@ -690,6 +693,7 @@ refaimsdalen	name	עֵמֶק רְפָאִים	7497	Refaimsdalen	approved	Dalnamn
 refaja	name	רְפָיָה	7509	Refaja	approved	Etablerad svensk form; i Hananjas släktled.	1 Krön 3:21; 4:42; Neh 3:9
 rodanim	name	רוֹדָנִים	1721	Rodanim	approved	Namn bland Javans söner i 1 Krön 1:7; motsvarande lista i Gen 10:4 har דֹּדָנִים (Dodanim).	1 Krön 1:7
 sallum	name	שַׁלּוּם	7967	Sallum	approved	Namnform enligt FSB och hebreiskan; Josias son.	1 Krön 3:15
+sammai	name	שַׁמַּי / שַׁמָּי	8060	Sammai	approved	Namnet återges Sammai i 1 Krön 2:28, 32, 44–45. FSB växlar mellan 'Sammai' och 'Samai'. Skiljs från Samma (שַׁמָּה, 8048).	1 Krön 2:28,32,44–45
 sasak	name	שָׁשָׁק	8349	Sasak	approved	Namnet återges Sasak i både 1 Krön 8:14 och 8:25. FSB växlade mellan Sasak och Sasas.	1 Krön 8:14,25
 sausa	name	שַׁוְשָׁא	7798	Sausa	approved	FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja.	1 Krön 18:16
 sealtiel	name	שְׁאַלְתִּיאֵל	7597	Sealtiel	approved	Etablerad svensk form; Serubbabels far.	Esra 3:2; 1 Krön 3:17
