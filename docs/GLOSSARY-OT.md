@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 804.
 
 ## Termer
 
@@ -30,6 +30,7 @@ Antal poster: 803.
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
+| chashmal | חַשְׁמַל | 2830 | glänsande malm | proposed | חַשְׁמַל är ett sällsynt ord med osäker betydelse och återges ’glänsande malm’ i Hesekiel. Möjliga tolkningar (metalllegering/elektron eller bärnsten) förklaras i not. | Hes 1:4,27; 8:2 |
 | chatsotserah | חֲצֹצְרוֹת | 2689 | trumpeter | proposed | Blåsinstrument av metall; återges trumpeter. | 1 Krön 13:8; 15:24,28; 16:6 |
 | cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
