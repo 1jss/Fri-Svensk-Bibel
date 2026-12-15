@@ -602,3 +602,5 @@ n13-028-018-01	13	28	18	culture	vagnen	Vagnen syftar på keruberna som bildar Gu
 n13-024-024-01	13	24	24	variant	Samir	Ketiv skriver שמור och qere läser שָׁמִיר. Löptexten följer qere, som återges Samir.	UXLC (Leningradcodex)	שָׁמִיר (qere); שמור (ketiv)	proposed
 n13-024-026-01	13	24	26	comment	Meraris son Jaasia	Hebreiskan בְנוֹ betyder 'hans son' och har ibland tagits som egennamnet Beno. Här återges ordet som 'son', och Jaasia räknas som Meraris son.	UXLC; BDB		proposed
 n13-024-023-01	13	24	23	comment	Jeriahs söner	Hebreiskan har ordagrant 'och Jeriahs söner'. Amarja kallas den andre, Jahasiel den tredje och Jekameam den fjärde. I parallellstället 23:19 står Jeria som den förste.	UXLC; jfr 1 Krön 23:19		proposed
+n14-025-006-01	14	25	6	coin	hundra talenter silver	En talent var ett viktmått för silver, omkring 30–34 kg. Hundra talenter motsvarar ungefär 3–3,4 ton silver.	UXLC; historiska mått		proposed
+n14-025-023-01	14	25	23	measure	fyrahundra alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Fyrahundra alnar motsvarar ungefär 180 meter.	UXLC; historiska mått		proposed

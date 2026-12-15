@@ -766,6 +766,14 @@
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. 10 000 dariker motsvarar ungefär 84 kg guld.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
  </NOTE>
+ <NOTE id="n14-025-006-01" book="14" chapter="25" verse="6" type="coin" status="proposed" anchor="hundra talenter silver">
+  <TEXT>En talent var ett viktmått för silver, omkring 30–34 kg. Hundra talenter motsvarar ungefär 3–3,4 ton silver.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n14-025-023-01" book="14" chapter="25" verse="23" type="measure" status="proposed" anchor="fyrahundra alnar">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Fyrahundra alnar motsvarar ungefär 180 meter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
