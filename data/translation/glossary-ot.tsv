@@ -581,7 +581,7 @@ jafia	name	יָפִיעַ	3309	Jafia	proposed	Namnform enligt hebreiskan, i linj
 kidon	name	כִּידֹן	3592	Kidon	approved	Ortnamn; tröskplatsen kallas Kidons tröskplats.	1 Krön 13:9
 nefeg	name	נֶפֶג	5298	Nefeg	proposed	Namnform enligt hebreiskan, i linje med 2 Sam 5:15. Rättar FSB:s felöversatta 'Nyaföre' i 1 Krön 3:7 och 14:6.	2 Sam 5:15; 1 Krön 3:7; 14:6
 noga	name	נֹגַהּ	5052	Noga	proposed	Namnform enligt hebreiskan. Rättar FSB:s felöversatta 'Noggrant' i 1 Krön 3:7 och 14:6.	1 Krön 3:7; 14:6
-obed-edom	name	עֹבֵד־אֱדֹם	5654	Obed-Edom	approved	Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'.	2 Sam 6:10–12; 1 Krön 13:13–14; 15:18–25
+obed-edom	name	עֹבֵד־אֱדֹם / עֹבֵד אֱדֹם	5654	Obed-Edom	approved	Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'. Gittiten förvarade arken och tjänstgjorde som levit.	2 Sam 6:10–12; 1 Krön 13:13–14; 15:18,21,24–25
 ov	term	אוֹב	178	ande	approved	אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'.	1 Krön 10:13; 1 Sam 28:8; jfr spakvinna
 peres-ussa	name	פֶּרֶץ עֻזָּא	6560	Peres-Ussa	approved	Platsnamn som återspeglar ordleken mellan פָּרַץ (bröt fram) och פֶּרֶץ (genombrott).	2 Sam 6:8; 1 Krön 13:11
 pul	name	פּוּל	6322	Pul	approved	Etablerad svensk form för Assyriens kung; identifieras med Tiglat-Pileser.	2 Kung 15:19; 1 Krön 5:26
@@ -589,3 +589,38 @@ sasak	name	שָׁשָׁק	8349	Sasak	approved	Namnet återges Sasak i både 1 Kr
 sihor	name	שִׁיחוֹר	7883	Sihor	approved	Namn enligt hebreiskan; gränsflod eller område i Egypten.	Jos 13:3; 1 Krön 13:5
 terebint	term	אֵלָה	424	terebint	approved	Trädet אֵלָה återges 'terebint' i linje med övriga GT-texter. FSB:s sidoform 'terebinth' i 1 Krön 10:12 och Jes 6:13 normaliseras till 'terebint'.	1 Krön 10:12; Jes 6:13; Dom 6:11; Jos 19:33
 tiglat-pileser	name	תִּלְּגַת פִּלְנֶסֶר	8407	Tiglat-Pileser	approved	Etablerad svensk form för Assyriens kung, i linje med 2 Kung 15:29; 16:7,10. Normaliserar FSB:s växlande former 'Tiglat-Pilneser' och 'Tillegat-Pilneser'.	2 Kung 15:29; 16:7,10; 1 Krön 5:6,26
+kehat	name	קְהָת	6955	Kehat	proposed	Namnform enligt hebreiskan; Levis son, stamfader för kehatiterna.	1 Krön 15:5
+merari	name	מְרָרִי	4847	Merari	proposed	Namnform enligt hebreiskan; Levis son, stamfader för merariterna.	1 Krön 6:1; 15:6,17
+gersom	name	גֵּרְשׁוֹם	1648	Gersom	proposed	Namnform enligt hebreiskan; Levis son.	1 Krön 6:1; 15:7
+elisafan	name	אֱלִיצָפָן	469	Elisafan	proposed	Namnform enligt hebreiskan; levit och ledare i 1 Krön 15.	1 Krön 15:8
+ussiel	name	עֻזִּיאֵל	5816	Ussiel	proposed	Namnform enligt hebreiskan; levit och ledare i 1 Krön 15.	1 Krön 15:10
+uriel	name	אוּרִיאֵל	222	Uriel	proposed	Namnform enligt hebreiskan; kehatitisk ledare i 1 Krön 15.	1 Krön 15:5,11
+asaja	name	עֲשָׂיָה	6222	Asaja	proposed	Namnform enligt hebreiskan; meraritisk ledare i 1 Krön 15.	1 Krön 15:6,11
+eliel	name	אֱלִיאֵל	447	Eliel	proposed	Namnform enligt hebreiskan; hebronitisk ledare i 1 Krön 15.	1 Krön 15:9,11
+berekja	name	בֶּרֶכְיָהוּ	1296	Berekja	proposed	Namnform enligt hebreiskan; förekommer som Asafs far (1 Krön 15:17) och som dörrvaktare (15:23).	1 Krön 15:17,23
+kusaja	name	קוּשָׁיָהוּ	6984	Kusaja	proposed	Namnform enligt hebreiskan; Etans far.	1 Krön 15:17
+jaasiel	name	יַעֲזִיאֵל	3268	Jaasiel	proposed	Namnform enligt hebreiskan; levit av andra ledet i 1 Krön 15:18. Skiljs från Asiel (עֲזִיאֵל) i 15:20.	1 Krön 15:18
+semiramot	name	שְׁמִירָמוֹת	8070	Semiramot	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
+jehiel	name	יְחִיאֵל	3171	Jehiel	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. Skiljs från Jehia (יְחִיָּה) i 15:24.	1 Krön 15:18,20
+unni	name	עֻנִּי	6042	Unni	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
+maaseja	name	מַעֲשֵׂיָהוּ	4641	Maaseja	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
+mattitja	name	מַתִּתְיָהוּ	4993	Mattitja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
+elifalehu	name	אֱלִיפְלֵהוּ	466	Elifalehu	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
+mikneja	name	מִקְנֵיָהוּ	4737	Mikneja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:18,21
+jegiel	name	יְעִיאֵל	3273	Jegiel	proposed	Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15.	1 Krön 15:18,21
+asiel	name	עֲזִיאֵל	5815	Asiel	proposed	Namnform enligt hebreiskan; levit och psaltspelare i 1 Krön 15:20. Skiljs från Jaasiel (יַעֲזִיאֵל) i 15:18.	1 Krön 15:20
+asasja	name	עֲזַזְיָהוּ	5812	Asasja	proposed	Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15.	1 Krön 15:21
+kenanja	name	כְּנַנְיָהוּ	3663	Kenanja	proposed	Namnform enligt hebreiskan; leviternas ledare i 1 Krön 15.	1 Krön 15:22,27
+sebanja	name	שְׁבַנְיָהוּ	7645	Sebanja	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15.	1 Krön 15:24
+josafat-prast	name	יְהוֹשָׁפָט	3146	Josafat	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15:24. Skiljs från kungen Josafat (Strongs 3092).	1 Krön 15:24
+netanel	name	נְתַנְאֵל	5417	Netanel	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15.	1 Krön 15:24
+amasai	name	עֲמָשַׂי	6022	Amasai	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15.	1 Krön 15:24
+elieser	name	אֱלִיעֶזֶר	461	Elieser	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15.	1 Krön 15:24
+jehia	name	יְחִיָּה	3174	Jehia	proposed	Namnform enligt hebreiskan; dörrvaktare i 1 Krön 15:24. Skiljs från Jehiel (יְחִיאֵל) i 15:18,20.	1 Krön 15:24
+ben-levit	name	בֵּן	1122	Ben	proposed	Namnform enligt hebreiskan; levit i 1 Krön 15:18.	1 Krön 15:18
+nebel	term	נֵבֶל / נְבָלִים	5035	psaltare	proposed	Stränginstrument; återges psaltare i linje med FSB.	1 Krön 13:8; 15:16,20,28; 16:5; 25:1
+kinnor	term	כִּנּוֹר / כִּנּוֹרוֹת	3658	harpa	proposed	Stränginstrument; återges harpa i linje med FSB.	1 Krön 13:8; 15:16,21,28; 16:5; 25:1
+metziltayim	term	מְצִלְתַּיִם	4700	cymbaler	proposed	Slagverk av metall; återges cymbaler. I 1 Krön 15:19 av koppar.	1 Krön 13:8; 15:16,19,28; 16:5; 25:1
+chatsotserah	term	חֲצֹצְרוֹת	2689	trumpeter	proposed	Blåsinstrument av metall; återges trumpeter.	1 Krön 13:8; 15:24,28; 16:6
+alamot	term	עֲלָמוֹת	5961	Alamót	proposed	Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB.	Ps 46:1; 1 Krön 15:20
+seminit	term	הַשְּׁמִינִית	8067	Seminit	proposed	Musikalisk beteckning, troligen 'den åttonde' eller en oktav; behålls som Seminit enligt FSB.	Ps 6:1; 1 Krön 15:21
