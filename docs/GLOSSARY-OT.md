@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 804.
 
 ## Termer
 
@@ -529,6 +529,7 @@ Antal poster: 803.
 | kiljon | כִּלְיוֹן |  | Kiljon | approved | Etablerad svensk form. | Rut 1:2,5 |
 | kinarot | כִּנְרוֹת | 3672 | Kinarot | approved | Områdesnamn vid Galileiska sjön; återges Kinarot enligt hebreiskan. | 1 Kung 15:20 |
 | kirjat-jearim | קִרְיַת יְעָרִים | 7157 | Kirjat-Jearim | approved | Etablerad svensk form. | 1 Sam 6:21; 7:1–2 |
+| kirjataim | קִרְיָתַיִם / קִרְיָתָיְמָה | 7156 | Kirjataim | proposed | Etablerad svensk form 'Kirjataim', i linje med Numeri 32:37, Josua 13:19 och Jeremia 48:1,23. FSB har 'Kirjatama' i Hesekiel 25:9; formen normaliseras här. | 4 Mos 32:37; Jos 13:19; Jer 48:1,23; Hes 25:9 |
 | kis | קִישׁ | 7027 | Kis | approved | Etablerad svensk form. Sauls far. | 1 Sam 9:1–3; 10:11,21; 14:51 |
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
 | kison | קִישׁוֹן | 7028 | Kison | approved | Bäcken Kison behåller den etablerade svenska namnformen Kison. | Dom 4:7,13; 5:21; 1 Kung 18:40 |
