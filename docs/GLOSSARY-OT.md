@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 860.
+Antal poster: 862.
 
 ## Termer
 
@@ -98,7 +98,7 @@ Antal poster: 860.
 | mutlabben | עַלְמוּת לַבֵּן | 5961,4192 | Mutlabbén | proposed | Musikalisk eller liturgisk beteckning i Ps 9:1; betydelsen är osäker. Translittereras Mutlabbén enligt guide §5 och FSB och översätts inte gissningsvis. Skiljs från עֲלָמוֹת (alamot). | Ps 9:1; guide §5 |
 | nagid | נָגִיד | 5057 | furste | approved | נָגִיד återges 'furste' om den av Herren smorde ledaren över Israel. | 1 Sam 9:16; 10:1; 13:14 |
 | nebel | נֵבֶל / נְבָלִים | 5035 | psaltare | approved | Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB. | 1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6 |
-| nefesh | נֶפֶשׁ / נַפְשִׁי | 5315 | själ / liv | approved | Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ. | Ps 23:3; 6:4–5; 16:10; 30:4; 35:9 |
+| nefesh | נֶפֶשׁ / נַפְשִׁי | 5315 | själ / liv | approved | Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ. I Ps 11:1 återges לְנַפְשִׁי idiomatiskt ”till mig”. | Ps 11:1,5; 23:3; 6:4–5; 16:10; 30:4; 35:9 |
 | neshekh-tarbit | נֶשֶׁךְ / תַּרְבִּית | 5392,8636 | ocker och ränta | proposed | נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning. | Ordspr 28:8 |
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
@@ -110,7 +110,7 @@ Antal poster: 860.
 | ormah | עָרְמָה | 6195 | klokhet | proposed | עָרְמָה återges ’klokhet’ i positiv bemärkelse om praktisk klokhet, inte ’list’. | Ordspr 1:4; 8:5,12 |
 | otsar | אוֹצָר / אֹצָרוֹת | 214 | skattkammare | proposed | אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'. | 1 Krön 26:20,22,24,26 |
 | ov | אוֹב | 178 | ande | approved | אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'. | 1 Krön 10:13; 1 Sam 28:8; jfr spakvinna |
-| pach | פַּח | 6341 | fälla | approved | Fälla (fågelfälla/snara). | Ps 91:3; 119:110; 124:7; 140:6; 141:9; 142:4 |
+| pach | פַּח | 6341 | fälla | approved | Fälla (fågelfälla/snara). | Ps 11:6; 91:3; 119:110; 124:7; 140:6; 141:9; 142:4 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). I vanlig och poetisk betydelse återges עֵץ ’träd’, t.ex. i Ps 1:3. Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4; Ps 1:3 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt / slända | approved | Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’. | Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19 |
@@ -171,9 +171,10 @@ Antal poster: 860.
 | torah | תּוֹרָה | 8451 | lag | approved | תּוֹרָה återges 'lag' om Herrens undervisning i Psaltarens bruk, i linje med FSB. | Ps 1:2; 19:8; 37:31; 40:9; 78:5; 119:1 |
 | tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
 | tsaddik | צַדִּיק / צַדִּיקִים | 6662 | rättfärdig / rättfärdiga | approved | צַדִּיק / צַדִּיקִים återges 'rättfärdig' / 'rättfärdiga' i Psaltaren, i linje med צֶדֶק 'rättfärdighet'. | Ps 1:5–6; 7:10; 11:7; 34:20; 37:16–17; 97:12; jfr tsedeq |
+| tsaddiq | צַדִּיק | 6662 | rättfärdig | approved | צַדִּיק återges ”rättfärdig” i Psaltaren och skiljs från יָשָׁר ”uppriktig”. | Ps 11:3,5,7 |
 | tsalmavet | צַלְמָוֶת | 6757 | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4 |
 | tsedaqah | צְדָקָה / צִדְקָתֶךָ | 6666 | rättfärdighet | approved | צְדָקָה återges 'rättfärdighet' om Guds rättfärdighet, som i Ps 5:9. Skiljs från צֶדֶק (tsedeq) men följer samma grundordval. | Ps 5:9; jfr guide Ps §6 |
-| tsedeq | צֶדֶק | 6664 | rättfärdighet / rätt | approved | I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. | Ps 23:3; 5:9; 9:9; 11:7 |
+| tsedeq | צֶדֶק / צְדָקוֹת | 6664,6666 | rättfärdighet / rätt | approved | I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. I Ps 11:7 återges pluralformen צְדָקוֹת som ”rättfärdiga gärningar”. | Ps 23:3; 5:9; 9:9; 11:7 |
 | tsel | צֵל | 6738 | skugga | approved | Konkret skugga, inte abstrakt skydd när hebreiskan har bilden. | Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5 |
 | tsemach | צֶמַח | 6780 | Skottet | approved | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt. | Sakarja 3:8; 6:12 |
 | tsinnah | צִנָּה | 6793 | sköld | approved | Stor sköld; Ps 91:4; 5:13; 35:2; jfr 2 Sam 22:3. | Ps 5:13; 35:2; 91:4; 2 Sam 22:3 |
@@ -182,6 +183,7 @@ Antal poster: 860.
 | yaqush | יָקוּשׁ | 3353 | fågelfängare / fångare | approved | Fågelfängarens fälla i Ps 91:3; konkret bild som hänger samman med fjädrar och vingar i v. 4. | Ps 91:3; Ordspr 6:5; Jer 5:26 |
 | yatom | יָתוֹם | 3490 | faderlös | approved | יָתוֹם återges ”faderlös” (substantiviskt ”den faderlöse”) i Psaltaren, i Ps 10:14 och 10:18. | Ps 10:14,18; Ps 68:6; 146:9 |
 | yeshuah | יְשׁוּעָה | 3444 | räddning | approved | I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord. | Ps 3:3,9; 9:15; 18:47; 91:16 |
+| yeter-strang | יֶתֶר | 3499 | sträng (bågsträng) | approved | יֶתֶר betyder här bågsträng (Ps 11:2). Skiljs från personnamnet Jeter (יֶתֶר, Strong 3500) och har därför eget id. | Ps 11:2 |
 | yirat-yhwh | יִרְאַת יְהוָה | 3374,3068 | fruktan för Herren | proposed | יִרְאַת יְהוָה återges ’fruktan för Herren’ och tetragrammet återges ’Herren’. Frasen är en nyckelterm i Ordspråksboken. Den absoluta formen יִרְאָה med preposition (בְּיִרְאָה) återges ’fruktan’ i Ps 2:11. | Ordspr 1:7,29; 2:5; 9:10; 10:27; 14:2,26,27; 15:16,33; 16:6; 19:23; 22:4; 23:17; 31:30; Ps 2:11 |
 
 ## Namn
