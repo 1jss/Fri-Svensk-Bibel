@@ -635,7 +635,7 @@ jada	name	יָדָע	3047	Jada	approved	Namnet återges Jada i 1 Krön 2:28 och 
 jadai	name	יָהְדָּי	3056	Jadai	approved	Namnet återges Jadai i 1 Krön 2:47. FSB:s form 'Jadais' normaliseras till Jadai. Skiljs från Jada (יָדָע, 3047).	1 Krön 2:47
 jafia	name	יָפִיעַ	3309	Jafia	approved	Namnform enligt hebreiskan, i linje med 2 Sam 5:15 och Josua 10:3; Davids son. Rättar FSB:s felöversatta 'Jämtland' i 1 Krön 3:7 och 14:6.	2 Sam 5:15; 1 Krön 3:7; 14:6
 jasub	name	יָשׁוּב	3437	Jasub	approved	Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24.	Num 26:24; 1 Krön 7:1
-jedutun	name	יְדוּתוּן	3038	Jedutun	approved	Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB.	1 Krön 25:1,3,6; 1 Krön 16:41–42
+jedutun	name	יְדוּתוּן / יְדִיתוּן	3038	Jedutun	approved	Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. Varianten יְדִיתוּן i 1 Krön 16:38 normaliseras till Jedutun.	1 Krön 16:38,41–42; 25:1,3,6; Ps 39:1; 62:1; 77:1
 jegiel	name	יְעִיאֵל	3273	Jegiel	proposed	Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15.	1 Krön 15:18,21
 jeguel	name	יְעִיאֵל / יְעוּאֵל	3273,3262	Jeguel	approved	Namnet återges Jeguel i linje med 11:44 och 2 Krön 29:13. I 9:35 följs qere יְעִיאֵל; FSB-formen 'Jaguel' normaliseras.	1 Krön 9:6,35; 11:44; 2 Krön 26:11; 29:13
 jehia	name	יְחִיָּה	3174	Jehia	proposed	Namnform enligt hebreiskan; dörrvaktare i 1 Krön 15:24. Skiljs från Jehiel (יְחִיאֵל) i 15:18,20.	1 Krön 15:24
@@ -720,3 +720,4 @@ tou	name	תֹּעוּ	8583	Tou	approved	Kungen i Hamat; återges Tou enligt hebr
 unni	name	עֻנִּי	6042	Unni	proposed	Namnform enligt hebreiskan; levit och sångare i 1 Krön 15.	1 Krön 15:18,20
 uriel	name	אוּרִיאֵל	222	Uriel	proposed	Namnform enligt hebreiskan; kehatitisk ledare i 1 Krön 15.	1 Krön 15:5,11
 ussiel	name	עֻזִּיאֵל	5816	Ussiel	proposed	Namnform enligt hebreiskan; levit och ledare i 1 Krön 15.	1 Krön 15:10
+mashiach	term	מָשִׁיחַ	4899	smord	proposed	מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'.	1 Krön 16:22; Ps 105:15

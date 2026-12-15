@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 721.
+Antal poster: 722.
 
 ## Termer
 
@@ -54,6 +54,7 @@ Antal poster: 721.
 | kinor | כִּנּוֹר / כִּנֹּרוֹת | 3658 | harpa | approved | Stränginstrumentet כִּנּוֹר återges 'harpa' i GT, i enlighet med FSB och etablerat svenskt bruk. | 1 Krön 25:1,3,6; 1 Krön 13:8; 15:16 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
+| mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | metsiltayim | מְצִלְתַּיִם | 4700 | cymbaler | approved | Slagverket מְצִלְתַּיִם återges 'cymbaler' i GT, i enlighet med FSB. | 1 Krön 25:1,6; 1 Krön 15:16,19 |
@@ -416,7 +417,7 @@ Antal poster: 721.
 | jakob | יַעֲקֹב | 3290 | Jakob | approved | Etablerad svensk form. | 1 Sam 12:8 |
 | jasub | יָשׁוּב | 3437 | Jasub | approved | Qere-läsningen יָשׁוּב återges Jasub. Ketiv har ישיב; FSB:s 'Jasib' följde ketiv. Samma svenska form som i Num 26:24. | Num 26:24; 1 Krön 7:1 |
 | javan | יָוָן | 3120 | Javan | proposed | Namnet יָוָן återges Javan enligt hebreiskan och svensk tradition. Namnet avser Grekland men översätts inte till Grekland i texten. | Dan 8:21; Dan 10:20; Dan 11:2 |
-| jedutun | יְדוּתוּן | 3038 | Jedutun | approved | Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. | 1 Krön 25:1,3,6; 1 Krön 16:41–42 |
+| jedutun | יְדוּתוּן / יְדִיתוּן | 3038 | Jedutun | approved | Etablerad svensk form för leviten och sångledaren יְדוּתוּן, i linje med FSB. Varianten יְדִיתוּן i 1 Krön 16:38 normaliseras till Jedutun. | 1 Krön 16:38,41–42; 25:1,3,6; Ps 39:1; 62:1; 77:1 |
 | jefta | יִפְתָּח | 3316 | Jefta | approved | Etablerad svensk form. | 1 Sam 12:11; Dom 11–12 |
 | jegiel | יְעִיאֵל | 3273 | Jegiel | proposed | Namnform enligt hebreiskan; levit och dörrvaktare i 1 Krön 15. | 1 Krön 15:18,21 |
 | jeguel | יְעִיאֵל / יְעוּאֵל | 3273,3262 | Jeguel | approved | Namnet återges Jeguel i linje med 11:44 och 2 Krön 29:13. I 9:35 följs qere יְעִיאֵל; FSB-formen 'Jaguel' normaliseras. | 1 Krön 9:6,35; 11:44; 2 Krön 26:11; 29:13 |
