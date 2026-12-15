@@ -1477,6 +1477,14 @@
       "notes_sha256": "312aede8804b710da2159fa590c00a9f29a5a58e7040cdcaeae608d9bd2cfc78",
       "status": "self_checked"
     },
+    "19:11": {
+      "date": "2026-12-15",
+      "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
+      "hebrew_sha256": "f1d0781b48b7e2dbbb4989abab908156f8e54c12e34f996d686e5bad16cadb84",
+      "note": "Ps 11 översatt mot UXLC. Val: För sångledaren, tillflykt, uppriktiga i hjärtat, hans själ som subjekt, fällor/brännande vind, rättfärdiga gärningar; not om perfektfrågan i 11:3.",
+      "notes_sha256": "de6a5da466820c07d04b0ac71a5928da4e0f904d39d4876f8c9f5d8f7d63f5e2",
+      "status": "self_checked"
+    },
     "19:23": {
       "date": "2026-12-15",
       "fsb_sha256": "1fe314f27f272069360cccf69d4a0f0dcb93a303f05633ea69e5aafc0ef4fa12",
