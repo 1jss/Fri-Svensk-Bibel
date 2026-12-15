@@ -602,3 +602,7 @@ n13-028-018-01	13	28	18	culture	vagnen	Vagnen syftar på keruberna som bildar Gu
 n13-024-024-01	13	24	24	variant	Samir	Ketiv skriver שמור och qere läser שָׁמִיר. Löptexten följer qere, som återges Samir.	UXLC (Leningradcodex)	שָׁמִיר (qere); שמור (ketiv)	proposed
 n13-024-026-01	13	24	26	comment	Meraris son Jaasia	Hebreiskan בְנוֹ betyder 'hans son' och har ibland tagits som egennamnet Beno. Här återges ordet som 'son', och Jaasia räknas som Meraris son.	UXLC; BDB		proposed
 n13-024-023-01	13	24	23	comment	Jeriahs söner	Hebreiskan har ordagrant 'och Jeriahs söner'. Amarja kallas den andre, Jahasiel den tredje och Jekameam den fjärde. I parallellstället 23:19 står Jeria som den förste.	UXLC; jfr 1 Krön 23:19		proposed
+n14-003-003-01	14	3	3	measure	sextio alnar	En aln var ett antikt längdmått på omkring 45 centimeter. Sextio alnar motsvarar ungefär 27 meter, och tjugo alnar ungefär 9 meter.	UXLC; historiska mått		proposed
+n14-003-008-01	14	3	8	coin	sexhundra talenter	En talent var ett viktmått på omkring 30–34 kg. Sexhundra talenter motsvarar ungefär 18–20 ton guld.	UXLC; historiska mått		proposed
+n14-003-009-01	14	3	9	measure	femtio siklar guld	En sikel var ett viktmått på omkring 11–12 gram. Femtio siklar guld motsvarar ungefär 0,55–0,6 kg.	UXLC; historiska mått		proposed
+n14-003-012-01	14	3	12	comment	Den ena kerubens vinge	I hebreiskan står ”den ena keruben” även här, men sammanhanget talar för att versen avser den andra keruben.	UXLC		proposed
