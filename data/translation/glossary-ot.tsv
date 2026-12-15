@@ -91,7 +91,7 @@ tirshata	term	תִּרְשָׁתָא	8660	ståthållare	approved	Persisk titel f
 netinim	term	נְתִינִים	5411	tempelslavar	approved	Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB.	Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20
 pelekh	term	פֶּלֶךְ	6418	distrikt / slända	approved	Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’.	Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19
 shofar	term	שׁוֹפָר	7782	basun	approved	Blåsinstrument; återges basun i linje med Josua 6.	Nehemja 4:18,20
-sikel	measure	שֶׁקֶל	8255	sikel	approved	Antikt viktmått för silver, omkring 11–12 gram. Behålls som sikel.	Nehemja 5:15; 10:32
+sikel	measure	שֶׁקֶל	8255	sikel	approved	Antikt viktmått för silver och guld, omkring 11–12 gram. Behålls som sikel.	Nehemja 5:15; 10:32; 1 Kung 10:16; 1 Kr 21:25
 dariker	coin	דַּרְכְּמוֹן	1871	dariker	approved	Persiskt guldmynt, omkring 8,4 gram. Återges dariker; gulddariker i Nehemja 7:70–72.	Nehemja 7:70–72; Esra 2:69; 8:27
 mina	measure	מָנֶה	4488	mina	approved	Antikt viktmått, omkring 500 gram. Behålls som mina.	Nehemja 7:71–72; Esra 2:69; 8:26
 ofel	name	עֹפֶל	6077	Ofel	approved	Stadsdel eller kulle i Jerusalem; behålls som Ofel.	Nehemja 3:26–27; 11:21
@@ -570,3 +570,5 @@ sebuda	name	זְבוּדָּה		Sebuda	proposed	Qere-läsningen זְבוּדָּ
 sefarvaim	name	סְפַרְוַיִם	5617	Sefarvaim	approved	Ortnamn enligt FSB.	2 Kung 17:24,31; 18:34; 19:13
 shalish	term	שָׁלִישׁ	7991	adjutant	proposed	שָׁלִישׁ betecknar en kunglig officer eller adjutant, nära knuten till kungen (jfr 2 Kung 7:2). Återges 'adjutant' i stället för FSB:s 'kämpe'.	2 Kung 7:2,17,19; 9:25; 15:25
 tartan	name	תַּרְתָּן	8661	Tartan	approved	Assyrisk titel som i FSB återges som namnform.	2 Kung 18:17
+satan-1kr	name	שָׂטָן	7854	Satan	proposed	Utan artikel i 1 Kr 21:1 betecknar שָׂטָן egennamnet Satan, i linje med NT-posten satan. Med artikel (הַשָּׂטָן) återges det Åklagaren enligt satan-ot.	1 Kr 21:1
+ornan	name	אָרְנָן	771	Ornan	proposed	Namnet återges Ornan enligt hebreiskan i 1 Kr 21, till skillnad från Arauna (אֲרַוְנָה) i 2 Sam 24. Formerna harmoniseras inte.	1 Kr 21:15,18,20–25,28
