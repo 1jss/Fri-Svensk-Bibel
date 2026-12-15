@@ -766,6 +766,14 @@
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. 10 000 dariker motsvarar ungefär 84 kg guld.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
  </NOTE>
+ <NOTE id="n14-002-010-01" book="14" chapter="2" verse="10" type="measure" status="proposed" anchor="20 000 kor krossat vete">
+  <TEXT>Ett kor (כֹּר) var ett antikt rymdmått för torra varor, omkring 220 liter. 20 000 kor motsvarar ungefär 4 400 kubikmeter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
+ <NOTE id="n14-002-010-02" book="14" chapter="2" verse="10" type="measure" status="proposed" anchor="20 000 bat vin">
+  <TEXT>Ett bat (בַּת) var ett antikt rymdmått för vätska på omkring 22 liter. 20 000 bat motsvarar ungefär 440 000 liter.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
