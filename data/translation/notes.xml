@@ -1240,6 +1240,11 @@
   <TEXT>Leviatan är ett namn på ett mäktigt havs- eller flododjur i Jobs bok. Vad namnet syftar på är omdiskuterat.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n18-041-003-01" book="18" chapter="41" verse="3" type="variant" status="proposed" anchor="tiger inte">
+  <TEXT>Den skrivna formen är לא, ”inte”. Den lästa formen är לוֹ, ”till honom” (eller ”om honom”). Översättningen följer ketiv.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>לֹא (ketiv); לוֹ (qere)</READING>
+ </NOTE>
  <NOTE id="n18-042-011-01" book="18" chapter="42" verse="11" type="coin" status="proposed" anchor="kesita">
   <TEXT>Kesita är en gammal vikt eller mynt; värdet är okänt.</TEXT>
   <SOURCE>UXLC</SOURCE>
@@ -2189,7 +2194,7 @@
   <TEXT>Med 'hedningarnas tider' avses den period då Jerusalem är under främmande folks herravälde.</TEXT>
  </NOTE>
  <NOTE id="n42-022-020-01" book="42" chapter="22" verse="20" type="variant" status="proposed">
-  <TEXT>En del handskrifter har en kortare text som saknar orden om kalken och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.</TEXT>
+  <TEXT>En del handskrifter har en kortare text som saknar orden om bägaren och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.</TEXT>
   <SOURCE>Nestle 1904</SOURCE>
   <READING>saknas i vissa handskrifter</READING>
  </NOTE>

@@ -383,7 +383,7 @@ n42-020-030-01	42	20	30	comment	Och den andre	I Nestle 1904 består vers 30 bara
 n42-021-002-01	42	21	2	coin	två kopparmynt	Ett lepton var det minsta judiska kopparmyntet. Två lepta motsvarade en kvadrans, den minsta romerska myntvalören.	Nestle 1904		proposed
 n42-021-019-01	42	21	19	comment	själar	Grundtextens ψυχή kan betyda både 'liv' och 'själ'. Här återges det som 'själar'.	Nestle 1904		proposed
 n42-021-024-01	42	21	24	comment	hedningarnas tider	Med 'hedningarnas tider' avses den period då Jerusalem är under främmande folks herravälde.			proposed
-n42-022-020-01	42	22	20	variant		En del handskrifter har en kortare text som saknar orden om kalken och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.	Nestle 1904	saknas i vissa handskrifter	proposed
+n42-022-020-01	42	22	20	variant		En del handskrifter har en kortare text som saknar orden om bägaren och det nya förbundet i 19b–20. Nestle 1904 har den längre texten.	Nestle 1904	saknas i vissa handskrifter	proposed
 n42-022-025-01	42	22	25	culture	välgörare	Välgörare (grekiska εὐεργέτης) var en hederstitel som kungar och härskare kunde få.			proposed
 n42-022-043-01	42	22	43	variant		Verserna 43–44 är textkritiskt omstridda. De saknas i flera tidiga handskrifter men finns i Nestle 1904.	Nestle 1904	ὤφθη … ἐπὶ τὴν γῆν (saknas i vissa handskrifter)	proposed
 n42-023-034-01	42	23	34	variant	Far, förlåt dem	Bönen 'Far, förlåt dem' saknas i en del tidiga handskrifter.	Nestle 1904	Πάτερ, ἄφες αὐτοῖς saknas	proposed
@@ -651,3 +651,4 @@ n14-034-009-01	14	34	9	variant	återvände	Ketiv läser וישבי, 'och Jerusal
 n14-028-019-01	14	28	19	comment	Israels kung	Grundtexten kallar Ahas ”Israels kung”, trots att han var kung i Juda.	UXLC		proposed
 n14-020-026-01	14	20	26	wordplay	Berakadalen	Namnet Beraka (hebr. בְּרָכָה) betyder 'välsignelse' och bildar en ordlek med verbet 'välsignade' (בֵּרֲכוּ) i samma vers.	UXLC; BDB		proposed
 n14-035-021-01	14	35	21	comment	den som jag ligger i krig mot	Hebreiska: 'mot mitt krigs hus', alltså mot den fiende som jag ligger i krig med.	UXLC		proposed
+n18-041-003-01	18	41	3	variant	tiger inte	Den skrivna formen är לא, ”inte”. Den lästa formen är לוֹ, ”till honom” (eller ”om honom”). Översättningen följer ketiv.	UXLC	לֹא (ketiv); לוֹ (qere)	proposed

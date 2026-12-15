@@ -1177,8 +1177,8 @@
       "status": "self_checked"
     },
     "17:9": {
-      "date": "2026-12-12",
-      "fsb_sha256": "adf1755a926d9ee2df3080111d295b8141ea995595afec74f3bb72400190ac2e",
+      "date": "2026-12-15",
+      "fsb_sha256": "6c159fa6dfbd6937b3cd70a978406f83f638c1658d02f83180c85817028b9f78",
       "hebrew_sha256": "b37b37889061a59fab3de1868e526caa095c81907341a283be79cacdf5d5b795",
       "notes_sha256": "7365712f5a47fc4c87b5bfa7be3f68b8ea1e102485285ecc2df2396fd0f8d889",
       "status": "self_checked"
@@ -1240,15 +1240,15 @@
       "status": "self_checked"
     },
     "18:17": {
-      "date": "2026-12-12",
-      "fsb_sha256": "9f48e5c195b92dc8a606ff979c46c18a491b43bd8d3615f148081e12132c92fc",
+      "date": "2026-12-15",
+      "fsb_sha256": "9a0d59869386db81071b1639ee11b734d179911e75af0358c22d9e0306a615c1",
       "hebrew_sha256": "7e557b199e84210fb29c066b21047030f0fefca5ae20a8bfdab4534c9f704e8b",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "18:18": {
-      "date": "2026-12-12",
-      "fsb_sha256": "2b921d4abaec926bb0dde8c8d317741ca8a48d6d83ccf6f15d1ed73aa4066478",
+      "date": "2026-12-15",
+      "fsb_sha256": "98e937aad51064767bafab438ddc87221a8345207ab8ac6d4882ae4423639a9d",
       "hebrew_sha256": "f41ed34ad526015376f6b723e500ad5aed2d2935b398423a96d2e2d616cde17b",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -1422,17 +1422,17 @@
       "status": "self_checked"
     },
     "18:40": {
-      "date": "2026-12-12",
-      "fsb_sha256": "1683869a2b15cd48bbc4a7ff5ac7cf8dae362b241dc7a6c537548a88188487dc",
+      "date": "2026-12-15",
+      "fsb_sha256": "e8d42294c16dadba61131af53aff0f031973b9cf66f11d9f9e2a4ad87d93ecad",
       "hebrew_sha256": "f3cb326d9c56c1af01f72cb56a9877d193cf43cfd044b8d26c5833d7707a5106",
       "notes_sha256": "64f58483eb54005d3cd858e823a95b5511a2b7a6092432f750f53d815db518ee",
       "status": "self_checked"
     },
     "18:41": {
-      "date": "2026-12-12",
-      "fsb_sha256": "08bf413bf948cd1ee59a9883f92fd037821d2aa03b128db4191bb692054f79cc",
+      "date": "2026-12-15",
+      "fsb_sha256": "978bf41e08cbe9da3184c2e86b1074a9aa064c778f590cd3308feff97f278dc2",
       "hebrew_sha256": "60b0646e5c4a6a051b89cdf662bc379aae7162e19a93885f5cad5f671c9316ba",
-      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "notes_sha256": "4dbcc88b947b46195a1357d9f772c839510956164aeb98c5779b572d0695eb68",
       "status": "self_checked"
     },
     "18:42": {
@@ -1555,8 +1555,8 @@
       "status": "self_checked"
     },
     "20:2": {
-      "date": "2026-12-12",
-      "fsb_sha256": "6df89b6c549bc695f00849edca245c2471dab25a938dd877aa323ce3875c9553",
+      "date": "2026-12-15",
+      "fsb_sha256": "c8a72e0555c5b2eeecdf10a5092bededdb0f2f4a1abc8df20e6505674571ef5d",
       "hebrew_sha256": "3eed778b5ee1df1292a102c12e31500b8bafc19b73e1c720ccf9e3c93b5ec3c3",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -1856,8 +1856,8 @@
       "status": "self_checked"
     },
     "25:4": {
-      "date": "2026-12-11",
-      "fsb_sha256": "dac89eeba1f335680aaa4f04b9b96850a3ae4719413b1859055c6a4a6af16957",
+      "date": "2026-12-15",
+      "fsb_sha256": "fd2c505ce2a1408b56a2ea9836c479ffd4f97588ec3e905051a56cdfdd8b10c8",
       "hebrew_sha256": "ad03ca42d19b64f1f20f6c973564187b36be57f496b6455458fdd3e57e4d04f4",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2276,8 +2276,8 @@
       "status": "self_checked"
     },
     "36:3": {
-      "date": "2026-12-11",
-      "fsb_sha256": "29830c7df633b40ef11aa991858f62d2920e0290484704fa0de2d631ea840d09",
+      "date": "2026-12-15",
+      "fsb_sha256": "7f7bb797832ebb1f9842cd7fc8c21dd5f6111e092db02f1aa80491ae63a6d665",
       "hebrew_sha256": "376b376a6020b9ec70cc601534ba53def5bf84197010536dea9ad9a94fed2403",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2346,8 +2346,8 @@
       "status": "self_checked"
     },
     "38:3": {
-      "date": "2026-12-11",
-      "fsb_sha256": "c92579c1415f992b081bad4fff39d5659969b332551626fe6e638d95b044dfc0",
+      "date": "2026-12-15",
+      "fsb_sha256": "23afc70043152bcb8cc27e5869fbd42b3ba9d07f00753ff48048d95772908fc3",
       "hebrew_sha256": "51dac584955c4ec75f4ab3bb69e22aaa5784900d08345ecdc89532dfac56e376",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2367,8 +2367,8 @@
       "status": "self_checked"
     },
     "38:6": {
-      "date": "2026-12-11",
-      "fsb_sha256": "963e216c010175dedb464fdd557bb2cbf39d0f741ffd5ca23e42ba5ce80f2e81",
+      "date": "2026-12-15",
+      "fsb_sha256": "a70aa575315f5a76daa88e8721713b44f2594ae85f4f80b25e154ca0ab57fd52",
       "hebrew_sha256": "41db8d602d5fba65651d1919fa38be0326097230f795befad0bd66a1b959614a",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2423,32 +2423,32 @@
       "status": "self_checked"
     },
     "40:1": {
-      "date": "2026-12-06",
-      "fsb_sha256": "2f2206c985c8c358851f82809333a99da364b6eeec2e91d1b4c476aea7997045",
+      "date": "2026-12-15",
+      "fsb_sha256": "5bb6be244284a09a7f0745138e48e56858bb3f62c39f3a7342b9866a4c68c1e9",
       "greek_sha256": "4687d68a3759ffe753e691daa3591cda23069b2792d15303604e23dad817bbdf",
       "note": "Språkliga val: släkttavla för, deportation (ordlista), gifta sig med, offentlig skam.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "40:10": {
-      "date": "2026-12-11",
-      "fsb_sha256": "a57e5c2febd1da857190fa5c26013c241869b3027e88b14662b3d029902b264e",
+      "date": "2026-12-15",
+      "fsb_sha256": "de23df9a420a035b87d740cad36778e87a58efd4ea5ca76c93233d016da48b94",
       "greek_sha256": "01ff21e747e8f3bbe1617284e92e9e88ebe97af82bdd4023cd1b60f03f71de22",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "098a0e0ae947fd09e58c489790059b2721ccb26b79327936fd8483bd767699e1",
       "status": "self_checked"
     },
     "40:11": {
-      "date": "2026-12-11",
-      "fsb_sha256": "2c094e076cbb9dbc355e844b56e7591f30e6ff90f660019ac1a78db6cc7fd3cf",
+      "date": "2026-12-15",
+      "fsb_sha256": "df901013e29146ec5e9403317f151cbda1afd5b174d8d2172d980d42b4e930f6",
       "greek_sha256": "d212562d2bd35205c10bb74b753c6aad6ab5cf235508f5c2154c57dd9416498f",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "d39ab0e927b283835c19279a715fcb6ff1beb525a9c727d45fba6de2b93ab503",
       "status": "self_checked"
     },
     "40:12": {
-      "date": "2026-12-13",
-      "fsb_sha256": "04bbf5427f36f16dec4231047f64320b9078c8f5b162eeb6e8cafc22f9d5efdb",
+      "date": "2026-12-15",
+      "fsb_sha256": "419597698121eee1bf9e1f479d3b82ae978dac0af9350ad0c20068fb2aa3e818",
       "greek_sha256": "50b19130f7442208128ef1d03d26f680dd69c0123a72f000d07aba8e4d6d9b03",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "78fe670f9af6d2171b1f6281d89c97250ed43ec47a52185c7bb99410218f6797",
@@ -2462,30 +2462,30 @@
       "status": "self_checked"
     },
     "40:14": {
-      "date": "2026-12-13",
-      "fsb_sha256": "17dc5bead1d2606498135f23ad05d1b14d24809918faa1dd8147be08e2d52308",
+      "date": "2026-12-15",
+      "fsb_sha256": "cd012e6f80c1cbf5aaf0912465f34c0bb8936cc3c889e5064fdd674dbac41ccb",
       "greek_sha256": "1d605359a8acd7dc9eb687217012d3226b395df7f61d18a8f3eb058004434e8a",
       "notes_sha256": "48cf344eee0781dc2ff4d91b92a56096aeee73db9cbc949cc38baa8d13ae7317",
       "status": "self_checked"
     },
     "40:15": {
-      "date": "2026-12-11",
-      "fsb_sha256": "e3dbeb1d43bde8901548956f1c7874385aa23eed8fd44c007b35aa1adc61d737",
+      "date": "2026-12-15",
+      "fsb_sha256": "d47bc1dab003b368ee663ac6e5b255b86dab90e8c811af9fe06cdd9bc55e8730",
       "greek_sha256": "a150bf7d90f52e3c3bba0f269a2a1b4adfcb27262a61709272fc05d32db8f923",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "08fdf7907df155d49e95750f0b7ce14aa0a61eb49dacc9d890fce72be3f7e1a2",
       "status": "self_checked"
     },
     "40:16": {
-      "date": "2026-12-11",
-      "fsb_sha256": "291ae99357b1812fd5cc59d0908c7cf064071e5d43d38cb69bc5cca4d3fc17d4",
+      "date": "2026-12-15",
+      "fsb_sha256": "4e48c381eb5a13d137032609d5053692476edeb668d473f2f3d6cccf2bf66fd6",
       "greek_sha256": "e1a5d8d00298fbe51c82fc5079aa3e1d2dcfdec2c81d247dd42d6c4e14851700",
       "notes_sha256": "5cec797932a73afcccffbb9fa2c68fde3a617bc4a5d8bfb6ac32f6a1d458ed26",
       "status": "self_checked"
     },
     "40:17": {
-      "date": "2026-12-13",
-      "fsb_sha256": "8b38ebf7ceb9f4cdfba6fce53f90814d7ad93b239ce3cadddc58c94d9b900573",
+      "date": "2026-12-15",
+      "fsb_sha256": "e09514edaa148215edde318d33f430b7bb3d45a0b11ba178ebb27ec6028d17db",
       "greek_sha256": "166631fcb5d34b269720d5964c2837485ed93a6643b51593154c7e83f942f5b7",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -2513,8 +2513,8 @@
       "status": "self_checked"
     },
     "40:20": {
-      "date": "2026-12-13",
-      "fsb_sha256": "f3f5b93af5bc79bca126b2aff33a71ad336c918d8f92ad9358928ba2dcca78f2",
+      "date": "2026-12-15",
+      "fsb_sha256": "223b0cd9e7d943803a2ee1703f0e72c5d3d28b6f10602c6c989659a14003fc0a",
       "greek_sha256": "1bef755e661fca11541aa1d829ea92c9247ceec9ac56d1611bd8760399ea3258",
       "notes_sha256": "fa931394ce572243a57eb2cd16ce2c75f0d0b876f73cdadeb73d8b5796723121",
       "status": "self_checked"
@@ -2527,8 +2527,8 @@
       "status": "self_checked"
     },
     "40:22": {
-      "date": "2026-12-10",
-      "fsb_sha256": "5055490fa5efeddc98e0546d3749a796d3d94f7b5f42bee2bbb4dcee626aeecb",
+      "date": "2026-12-15",
+      "fsb_sha256": "23484b9c79a8a79f106c26f2c88b3722b7e6ce5f4ad82b8c9bd61c3f42611c9a",
       "greek_sha256": "4da4eb42cdbcad4396c33380b42f5f310e6c895804765d810428fb234d4a7ac6",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2541,15 +2541,15 @@
       "status": "self_checked"
     },
     "40:24": {
-      "date": "2026-12-10",
-      "fsb_sha256": "eafe25e784e39c6603121880d848a5786364da726508e3c46ee5419ce865d07e",
+      "date": "2026-12-15",
+      "fsb_sha256": "4bf966a0d4886cd65d585aadf4b55ec9c7e938b30e3f80a9cb6f53854e20029b",
       "greek_sha256": "0d2efb703346da20c515cd6bb857b52abfe2a4a7887682e0da1182e6ad2cf612",
       "notes_sha256": "4ce85d35675bfbf7c8e3a2d789ebe405c6a0b69f7f30b34b3d83cb0d485ae55b",
       "status": "self_checked"
     },
     "40:25": {
-      "date": "2026-12-07",
-      "fsb_sha256": "9a73521dbd5bcaffc4086dbbb78b2c11344bbbb1493bce8b74ecd2c24877c266",
+      "date": "2026-12-15",
+      "fsb_sha256": "d07badbf07c81f66fe0c9f71ccb510fd3ab22a543f5b37c43a93798a5f94135b",
       "greek_sha256": "59319acdb4fbc7cb77d2fd7c1d9fa063fd6c5122e52e6f042c524e45e4484d50",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2569,15 +2569,15 @@
       "status": "self_checked"
     },
     "40:28": {
-      "date": "2026-12-10",
-      "fsb_sha256": "35e0a947fb80f2cdc58508dc0d7f7175b1022d8bc6a3086a2d05783d4b6956e7",
+      "date": "2026-12-15",
+      "fsb_sha256": "06328525a93d5cdd9a7c82d13b9843965b81976a6504d6a3fa1d5bb0c03e717a",
       "greek_sha256": "81997d2e24271acfba6b91cb64133526720d47883e5c2e61e73e5c0283af8629",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "40:3": {
-      "date": "2026-12-06",
-      "fsb_sha256": "13d4c402c11e157e992a14a2aa02ba31ea9d17b8a63e6149f2741206051a653a",
+      "date": "2026-12-15",
+      "fsb_sha256": "2993988cbfe9da86e41d374943b53bb8da81c30e84b651394e815d9a50f86cdf",
       "greek_sha256": "22eee37e0539e15be7819d09d40d55cd5188b02b15fa34bde20506eab008b50c",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -2591,15 +2591,15 @@
       "status": "self_checked"
     },
     "40:5": {
-      "date": "2026-12-10",
-      "fsb_sha256": "e199706c06474472062aadecad91868324171a339cc032ee24ca3cd51c929043",
+      "date": "2026-12-15",
+      "fsb_sha256": "61764d3891fb4fcebe6a0cf4c6b902380fb395f8ec1850c2c6362c1016a4a5d6",
       "greek_sha256": "0ab263564a4713b542ff684c997890647c63a8dc403de6ee3d0bd082352745e8",
       "notes_sha256": "93a379fca65495e033dc88c1acc81492e198181e47a4f806eeb455896c4b42da",
       "status": "self_checked"
     },
     "40:6": {
-      "date": "2026-12-13",
-      "fsb_sha256": "0e4e6ea54a59ac0e09882a2e672208333f6c257eb4f1965ee351bf97bac594da",
+      "date": "2026-12-15",
+      "fsb_sha256": "339e3cbb2e6439a82765d22696d6516a47f4032a44d464fb97f99b13c140a4b1",
       "greek_sha256": "aff9642783694ca5ecb936ebe0f0163098a0d4f6175f2051c6f72ed333baa80e",
       "notes_sha256": "7aa03b9be28c67e406fd4da555b664a372903bea437982b04081be31d96f6770",
       "status": "self_checked"
@@ -2613,8 +2613,8 @@
       "status": "self_checked"
     },
     "40:8": {
-      "date": "2026-12-13",
-      "fsb_sha256": "1e4fefa0cf990843029cbb7f8161f2851e229ff76b2bdb06d35390fcb5658b5b",
+      "date": "2026-12-15",
+      "fsb_sha256": "c88058a082c2cbaa372c22d6b55008f5fb75a370d04bae86e6a46dc8bbaaa070",
       "greek_sha256": "647358fb7c8c73234d972d7534913c5eb1ca3029fcb641db5503dffeaf798cd5",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -2629,16 +2629,16 @@
       "status": "self_checked"
     },
     "41:1": {
-      "date": "2026-12-11",
-      "fsb_sha256": "b4dc25f0c09ab819fcf9b01ad8158acfacd2d8de73651feab62fc91eebb9a204",
+      "date": "2026-12-15",
+      "fsb_sha256": "056fd3a9846b5df8a7328529da5cbd67f368d0bfa6d86837071a7e1134e33ca5",
       "greek_sha256": "28f8fea302e01a82f9f7b2e79a9ff0a70da7353ae0c403aa1ea79659dcb54929",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "c34a0dce170d33e13cbf0bc243834ae0c06ebb96f7374a1e027952603584eded",
       "status": "self_checked"
     },
     "41:10": {
-      "date": "2026-12-10",
-      "fsb_sha256": "96971885c1b02c4a853ac8b2ac252fe2bd49528cb9d01ce13301f12441c5e2e2",
+      "date": "2026-12-15",
+      "fsb_sha256": "8d16a73ed246d3358eb00a39b8aad162377c9126707374da7fa947f202ae08a1",
       "greek_sha256": "8f16749fbcf5e646a3fcd6a4e4fee5d0b3910eea6a7e320ca7d75361702e209f",
       "notes_sha256": "314acba26edc7042b6b7be187b99fcd6ce8d9dc1aa0e54a24636d0bcd41ea4e0",
       "status": "self_checked"
@@ -2651,8 +2651,8 @@
       "status": "self_checked"
     },
     "41:12": {
-      "date": "2026-12-10",
-      "fsb_sha256": "e52d7e14d3c79118518c806968b14cf5fce8174aa54e840b3b1cbb22dfad6cc8",
+      "date": "2026-12-15",
+      "fsb_sha256": "858c70ff1585fbe5aa5f5fd91ef029587754ca503cbffd27156002cc9dd473ec",
       "greek_sha256": "c7436209d4e7cb0c193bd1fc8b72d7845a1e9f624fdb37b5f2e6f35a4c12db32",
       "notes_sha256": "1072004a0357359155573065f5505859d29e7a2261f7488a0c44d197e1b86ceb",
       "status": "self_checked"
@@ -2665,8 +2665,8 @@
       "status": "self_checked"
     },
     "41:14": {
-      "date": "2026-12-13",
-      "fsb_sha256": "92ec96483af509bf2431167c1c01b05c1956bf52c7e9e1eb07bbf16ee3c4a5f3",
+      "date": "2026-12-15",
+      "fsb_sha256": "04beb6db7029a2fa0c871b64a994e27645bdd69504e08a4c6badd8be25706c54",
       "greek_sha256": "26df89d78ad398ec41257b63154ee342ea2b93b790cd9e6cb6f621228b271dbd",
       "notes_sha256": "0e14982e22709555753bb7bc3b2c102314f54324e1e4ba912e6e39a8ba362bf1",
       "status": "self_checked"
@@ -2717,8 +2717,8 @@
       "status": "self_checked"
     },
     "41:6": {
-      "date": "2026-12-13",
-      "fsb_sha256": "1895ae7e02a3d5ada312291b058de6cd549c2f582d7f6db8701c4ff813ff10a0",
+      "date": "2026-12-15",
+      "fsb_sha256": "067d9b8706ddff6c1ae2bc06c5ec80cf5202ce89a863a94e4ae8e518c845c1e8",
       "greek_sha256": "2685286b82b35aa67984f419a8893b3adf99ec3080e4a02354d78c0b97d1373f",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "92061b000e7e06eab95c6b6786763e005e34064aef9b3c4e923c6a49915d1e97",
@@ -2755,8 +2755,8 @@
       "status": "self_checked"
     },
     "42:10": {
-      "date": "2026-12-11",
-      "fsb_sha256": "4af956916f0d334f8342cfd9b5d45205fd9ae74738d7d7c29d9eb72c283008a1",
+      "date": "2026-12-15",
+      "fsb_sha256": "2355b8d7f9863a189d11215393daecd1f918ed3a8b3c0156da098a1d0fdc92d9",
       "greek_sha256": "7de498a3159a340884988aca0b7dfe377c09054e5c953cca2e4923824a2e2453",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "34f9b35a67562d7551263e5c2af2069ac1dd53a66983000bb1cd6f3315ab5928",
@@ -2778,8 +2778,8 @@
       "status": "self_checked"
     },
     "42:13": {
-      "date": "2026-12-11",
-      "fsb_sha256": "6cf242706462abf8ec015a99da7dbc390e7ab69e99140e1cfe6f781e423d06bf",
+      "date": "2026-12-15",
+      "fsb_sha256": "73027f2ede4ffca9f078bbfe815bb572479d4567f6a27bc537b3462888031ac7",
       "greek_sha256": "ddb7912fac4da5846a771fd55dede184ca68462f375226dc985d69d1640511e2",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
       "notes_sha256": "b88d82fa71deded6d6690a41d7ce2f48ac001a7be837af65f6e01546c89d13c4",
@@ -2807,8 +2807,8 @@
       "status": "self_checked"
     },
     "42:17": {
-      "date": "2026-12-13",
-      "fsb_sha256": "1c7349df3d8bd919386d814c4ebd8f744767d8b78f39dfb4cc9eca1f5c11f6d0",
+      "date": "2026-12-15",
+      "fsb_sha256": "bcd42bca9a4bb48d77973dbf3b8978b776306f416efbca8c614e1e85e301a576",
       "greek_sha256": "8fe85a8e9a3641c7c5adbada852b6d8175d2dc57dfe6bf4b70f1c0de6a842d7d",
       "notes_sha256": "66e2a3c1b3011af851a1fe8bcdbd789f11583b2b53a00d97f38079c6f5ed159a",
       "status": "self_checked"
@@ -2828,8 +2828,8 @@
       "status": "self_checked"
     },
     "42:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "b06d7835fd73ab81f79142ca5146aad8470ac4b0b8055599b3f8d787ded70606",
+      "date": "2026-12-15",
+      "fsb_sha256": "349b8b9ac4a73adcbd980b5243c6d3db82f62167a2ec987c5a8b2850cf1d5aa6",
       "greek_sha256": "28295a4fde322ec58af50a4b89e0824f534c00f842dbaf32fc9de8277d0fcd88",
       "notes_sha256": "8b86afccf17039f5db6689f62c3d35c28537de3ab0b0b1d739b1fa581ab62663",
       "status": "self_checked"
@@ -2849,17 +2849,17 @@
       "status": "self_checked"
     },
     "42:22": {
-      "date": "2026-12-13",
-      "fsb_sha256": "a5857de4dc81d5178d35f4076dee5bd03d46695ad69250fa317f3cbc6bd89af8",
+      "date": "2026-12-15",
+      "fsb_sha256": "bb2492a0fcbe1e60349288b0e4581b70fddf7551f6180d4ff10f331fa406da08",
       "greek_sha256": "978ec5fc83b8a4ad5528c82a27a817ac82e2bc22af2668e55a4dd38612750413",
-      "notes_sha256": "a42bf25cb3854b99967bf5f76301d19da733ee9edd59490d079b4d347f68f2d4",
+      "notes_sha256": "3299156b2d9744b13fcc49de25ba6cbc6daf7e315c05097a55908ced7a508677",
       "status": "self_checked"
     },
     "42:23": {
-      "date": "2026-12-13",
-      "fsb_sha256": "3db83c8526f3af1a54dd3ae41fa5b82877456a3f943809da9306e4ab759bbdbd",
+      "date": "2026-12-15",
+      "fsb_sha256": "af806e7746d384666f6eaba2c71198af102f5d2cc3ca1f389c7b6f06ef627f84",
       "greek_sha256": "313a558ddbb4ffe27479f0a9f65214304a9fe5418a07b5b8b7052702121968c6",
-      "notes_sha256": "7f7edded3632960db3ebc89d936089c2adb345b38a9777a737fb03c36ac04fb3",
+      "notes_sha256": "1d7eacc7d45eaf025e06f14e4d4c58a44bc0787e80eed51ef09fcbb394ca5113",
       "status": "self_checked"
     },
     "42:24": {
@@ -2899,11 +2899,11 @@
       "status": "self_checked"
     },
     "42:7": {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "fsb_sha256": "96fcb24c98412b4b1281149dd3f832d2e5c176906cddf599348a0db3dca72994",
       "greek_sha256": "6e5b9a494a3ca5600360ef7735ee1be0ae8631e85ddf45d1d6389cf383d33dc4",
       "note": "Terminologipass NT: δαιμόνιον→demon, δαιμονίζομαι→demoniserad, πνεῦμα πονηρόν→ond ande.",
-      "notes_sha256": "8a8d22a3ce0719b4b7b4c14ebce673a1035aa0b2255cb1d0da1eab031170c5a0",
+      "notes_sha256": "601542dfa4ef009d5d05d61a422f481bd0c49714e12ce892568720103c2d84d3",
       "status": "self_checked"
     },
     "42:8": {
@@ -2987,8 +2987,8 @@
       "status": "self_checked"
     },
     "43:18": {
-      "date": "2026-12-10",
-      "fsb_sha256": "4b39f06dcdabd70fc638dd7dbad3e76c407b2ce6ccf1536cd0724a06b586fd0a",
+      "date": "2026-12-15",
+      "fsb_sha256": "9a57fc5c16efeb547d563fb6e4298b5e4e5c29f9b81b2fba217e6eafd1a992d1",
       "greek_sha256": "9b3a6a182b51ec0dcb6ce1eb9d2e61c56ddcd10353951a555e799a4a196a00bf",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3008,8 +3008,8 @@
       "status": "self_checked"
     },
     "43:20": {
-      "date": "2026-12-10",
-      "fsb_sha256": "f0729a85013f1257aa53626c8f917a9cf7ffed64e6a6221c64471990cd0e51b5",
+      "date": "2026-12-15",
+      "fsb_sha256": "96e8bab37e869839ecabd49a2d0b1972d752ce7f7ab3abfba417d513d2c20ebc",
       "greek_sha256": "80b4ec3a174d58b39d9ed59a7aa28f62d9f3bea498e017fe9372737ffcfc86b9",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3022,8 +3022,8 @@
       "status": "self_checked"
     },
     "43:3": {
-      "date": "2026-12-08",
-      "fsb_sha256": "f802543745e771e132215e6ba7cf802b3527d9a5bd50360db463b4754a1ea2d8",
+      "date": "2026-12-15",
+      "fsb_sha256": "a6154ae4535f757c9ece46e953e6bfc495bdb46c6b8365797697c9cee01150cd",
       "greek_sha256": "5f6efbfb9959c0a397542cb6cd7300b5c4f5d119cc44174e78f0f59e4ee35d24",
       "notes_sha256": "b83aeb1d7c968d77bb9d149a13e044d4fcef1b3044415d86bfb2d7f5318e3f54",
       "status": "self_checked"
@@ -3115,8 +3115,8 @@
       "status": "self_checked"
     },
     "44:15": {
-      "date": "2026-12-13",
-      "fsb_sha256": "81f4179685dbc5eac60c85dc15ac737e62792943f6e0bc9ac0c1c2f60f155834",
+      "date": "2026-12-15",
+      "fsb_sha256": "775c937cea7785eb9fb165fd19bd29ab1f3100c5774ec8f8a6d598531a85abad",
       "greek_sha256": "962601ce77211b86429fba7537f7b01d67f17e40d6a3e5658ad93fbc77154171",
       "notes_sha256": "63e5341cf5d9dfebc96794653edc75d7e174b9bbefdcf9f3fbaa17aad657a95c",
       "status": "self_checked"
@@ -3171,15 +3171,15 @@
       "status": "self_checked"
     },
     "44:22": {
-      "date": "2026-12-13",
-      "fsb_sha256": "ba42b6ac46b05e9dc59a1554ce514c13fb27da4e350853d94325f058c6e25e6d",
+      "date": "2026-12-15",
+      "fsb_sha256": "13e297f8c1fd9ee76a5fe76b098971b1bbcdef3f0fb0e77f56c01c82eb8fa2c3",
       "greek_sha256": "37cc90e2f8f0e49cae113f33af1ea92a4570441b0e6db3c3a0c4436b56f52eb0",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "44:23": {
-      "date": "2026-12-08",
-      "fsb_sha256": "c0a872f0a4d4f31b0abdc4cf0cdf08798f0f46fcd85fecdf687d735cfd3accf5",
+      "date": "2026-12-15",
+      "fsb_sha256": "71ab1fe315b6fc2f4344ce73e8aea146eb4dfdc52163acfd30c5309aecf5b7d0",
       "greek_sha256": "098066078694483068f69e876363d823dfcc85e234ea59a47411f177930ac5d0",
       "notes_sha256": "f795f1416714899f7ae4f878f26fc060f960b9947770706e6ec0dfa3a59efc38",
       "status": "self_checked"
@@ -3206,8 +3206,8 @@
       "status": "self_checked"
     },
     "44:27": {
-      "date": "2026-12-13",
-      "fsb_sha256": "58e868a48eda3de0da1c269f0c19d16851afbb2b9ac998b985343a299ee8cff1",
+      "date": "2026-12-15",
+      "fsb_sha256": "147175a9b256f4722684758ba909e28eeabad2c319c03c1e8b5d0b38498981e1",
       "greek_sha256": "7a835face550537fbb9ff7701f1aa0a065cf1093c086299130ad596caccedb4a",
       "notes_sha256": "46ab232792b3ca64201800363a5415678bb904f1ce10c2d3779a771d2ca9fde9",
       "status": "self_checked"
@@ -3255,8 +3255,8 @@
       "status": "self_checked"
     },
     "44:8": {
-      "date": "2026-12-13",
-      "fsb_sha256": "d2938c8cb65c9e1e80ebf01d15cf32028f7343d8e559fa9bac123ccd077587b5",
+      "date": "2026-12-15",
+      "fsb_sha256": "0a666a05261e34f1a90b989a620fe4c130081c589cbbb08d016bff029b400808",
       "greek_sha256": "bfb2d5da5f7d631ea57f7a12f00dc03f894de83cfb10955ee5083c94afd04264",
       "notes_sha256": "cb65618444f05f749f8bbac25f5adf93d44b5f96b2069bf2de76d0e183c47ee1",
       "status": "self_checked"
@@ -3276,8 +3276,8 @@
       "status": "self_checked"
     },
     "45:10": {
-      "date": "2026-12-09",
-      "fsb_sha256": "a1541e3242e17e52918b2e8b932d80cc5b67d9dada96e97bf88d5b8de64cf910",
+      "date": "2026-12-15",
+      "fsb_sha256": "560ad12bea814a3c298fa6b91d1f6d0a5d26cb009325f1ccb16d946af938397b",
       "greek_sha256": "4259a805ed525d7c93ae46aeb8d15044e6563297e7a24cee6c1b4c40a91f4294",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3325,22 +3325,22 @@
       "status": "self_checked"
     },
     "45:2": {
-      "date": "2026-12-09",
-      "fsb_sha256": "44e8b888abdb3ffebb55163bf2d77b221fe0e2c13aa52fc002cd548e2542f0bb",
+      "date": "2026-12-15",
+      "fsb_sha256": "3867bf4140d4b5e309c6f243d4a0ce59da0c7ea3306d7a20a47f48747e4bdaf3",
       "greek_sha256": "1f81406bcd803b9d6485d156fd604ac6f603cefb26e29b30c5383de2ab66c2f4",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "45:3": {
-      "date": "2026-12-09",
-      "fsb_sha256": "acb09f85ea075311557ef08f2a8c5e7e947c3d17bd9e4b8cd99cae14e07c1fd5",
+      "date": "2026-12-15",
+      "fsb_sha256": "fcfb97db463cad054179d0af372e61b217dd61e84ed84608a8f6cb50be7a5921",
       "greek_sha256": "8247771037f768b1d9480bcbdfa5b356fdee0a3ba44430a16284ba412c0de958",
       "notes_sha256": "0fc52e7c3995dafbd8703a3d4c293b280e28f8bf0343cb1ebe289f52285656fe",
       "status": "self_checked"
     },
     "45:4": {
-      "date": "2026-12-09",
-      "fsb_sha256": "ab8feffe6c164f4e034217be652af4feee62ff5aff7dc6a45d547739e9cb06ce",
+      "date": "2026-12-15",
+      "fsb_sha256": "3fdba6db2483fdbe66d3842748532357b50149fcb374c92edc80b9ab4aaef204",
       "greek_sha256": "4bc81a8a17fa9bc745419f8687e2da98cb1743bfd17f29800206a392ead6f363",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3360,15 +3360,15 @@
       "status": "self_checked"
     },
     "45:7": {
-      "date": "2026-12-09",
-      "fsb_sha256": "6e69470f81d498705cdda86af2e71ce77d2acfca74f267535b2d42c7034d45d9",
+      "date": "2026-12-15",
+      "fsb_sha256": "c804725b0b9596fea899fc902109c06ab0538b8b40d5a5ad146b5aa4b587829b",
       "greek_sha256": "b3ace878a13ae6594e1712dba2aabf112d3de5b7c685038d2417ff77a1fc743e",
       "notes_sha256": "5907ec17c0f385f377eb97d0c2c4d2e096ddc40ca799009b8a66cb236da8a2b7",
       "status": "self_checked"
     },
     "45:8": {
-      "date": "2026-12-10",
-      "fsb_sha256": "a97b8698a660f72eee22db2f1e01197d389320beaf4abc722be1538c3307d9b9",
+      "date": "2026-12-15",
+      "fsb_sha256": "8f2a343bae8bf9c5eb390f89eca3cd3794d1a2a6438b5af811439564c5f694e8",
       "greek_sha256": "1b5a551d1ece0965479f167933ee39d2c8baab8b1fe414f40b3b4d86dc36316d",
       "notes_sha256": "56297de11511f9128fa40bcdad6a4d9530a6c76ce81c5cc9588b13257b849c47",
       "status": "self_checked"
@@ -3424,8 +3424,8 @@
       "status": "self_checked"
     },
     "46:15": {
-      "date": "2026-12-10",
-      "fsb_sha256": "587c5ad87270643f5f72a604bca41041e90cd68209f90a7e28815114a6ea55e1",
+      "date": "2026-12-15",
+      "fsb_sha256": "8d990df38038a3ed745e5689df81866d05c3c448c260b04abaeb7feb19aa01a3",
       "greek_sha256": "6647cb5c6f2247395d6883eadbbb1cde3cdb8b9e33564b6075e18e8553465374",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3438,15 +3438,15 @@
       "status": "self_checked"
     },
     "46:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "bd82654aa0f8946f0f2ff5c7260b199a1598e2a03d9aa8a53c74d63548234c01",
+      "date": "2026-12-15",
+      "fsb_sha256": "34fadb74fbbb349586de1bb60bad4d59fa479c62e72afea985cbf43c9e951b04",
       "greek_sha256": "9e957b4734050667719b0921c3536c365dab25bff08546d875f4dbe77f3f7103",
       "notes_sha256": "923d901b1012b7af718564fe52d1b0ebe6564489cc009714ede171088ead665f",
       "status": "self_checked"
     },
     "46:3": {
-      "date": "2026-12-10",
-      "fsb_sha256": "225bfe5876632ddf132375c71ba16e85f39e0fcb3aba07106afe6df21c77ce63",
+      "date": "2026-12-15",
+      "fsb_sha256": "ecaea0f2fa7bcede7368e6f908cdc1f34fa3731264f7b3fc95581ec42fe516a1",
       "greek_sha256": "83233223e8bb56712a024abd3180e94a6b68b42c5bd3d42e86fd1536d673f0ef",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3466,8 +3466,8 @@
       "status": "self_checked"
     },
     "46:6": {
-      "date": "2026-12-09",
-      "fsb_sha256": "77a559f850bc222c33f52b459aac6e297fadaa42e2b362727d4a2a70ad59dfdb",
+      "date": "2026-12-15",
+      "fsb_sha256": "0f3372920c01c1aa764acefa86c95ea82fa05ec25804ef9f19ddeb6400fa0d05",
       "greek_sha256": "edf47c32aac42c18768e9fc2b706c7d0c1d50abc22491c629d2039e8f391425d",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3487,8 +3487,8 @@
       "status": "self_checked"
     },
     "46:9": {
-      "date": "2026-12-09",
-      "fsb_sha256": "b224bb74a908782fcb682dd480a4d8200d227c3e68ef605573a4f2678341f97b",
+      "date": "2026-12-15",
+      "fsb_sha256": "6d4fd44f4f6ed4d963e96bcb81b8fe63070843eb2bdaba26c8c20af701547f6d",
       "greek_sha256": "df34fadd36587acb4b8979b4f0027fe08b63fc5724d0ba77a5073e80b688780c",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3529,8 +3529,8 @@
       "status": "self_checked"
     },
     "47:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "7d319afd49c40fb32a3f00d4ca31303c3623f7c373ebbb378a0b71ec935e98a5",
+      "date": "2026-12-15",
+      "fsb_sha256": "cee2976a5b37075facd43eefac5ea570d791d04616e413fe67f9911af43695c4",
       "greek_sha256": "cada26014dadf562bdd6a60f34a75e3883820327cd25639f3d48f569cd66becd",
       "notes_sha256": "09bde754ac4c9f76ac36ea63a89ffb5a4a9295056e84ef77a3674cd1c83fbd1c",
       "status": "self_checked"
@@ -3571,8 +3571,8 @@
       "status": "self_checked"
     },
     "47:8": {
-      "date": "2026-12-10",
-      "fsb_sha256": "19d4221144bd0a389683dbd3cc99b8ee3662e8e7d5b2bbcaf36cdec05bfbc91d",
+      "date": "2026-12-15",
+      "fsb_sha256": "b1b88a0fd8437ac17ece43d4254836aa99772fc3ee4444304bad9bc9953115b7",
       "greek_sha256": "39195123e874d41b7dde8a5df362b36f27cb8e458115b1dae8dfaadbab1596aa",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3627,15 +3627,15 @@
       "status": "self_checked"
     },
     "49:1": {
-      "date": "2026-12-13",
-      "fsb_sha256": "499d6d5f2e99c337b50a3ed08a82f90c1b8503dcff7cdebacc4cb481161c25db",
+      "date": "2026-12-15",
+      "fsb_sha256": "7ce47f0065f240704eb4f3e68a9c86ad39e2ab7808a50cd1453b7f764c1fb538",
       "greek_sha256": "de6de341c85962bfb59627f116b537a3ed5dfe9b78f36dc28ae90903c7c720c1",
       "notes_sha256": "5f55170d1b66a2250d836b3c6ed733aa0614df750443cf2b347996404f9bd349",
       "status": "self_checked"
     },
     "49:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "3843002a387dacaa68b49386485656fc80e88621d0b750038decf275613f2996",
+      "date": "2026-12-15",
+      "fsb_sha256": "eb1524d9acd469cd5b81415843eb2f11f098567cb87117358875fb91a4bb4ff4",
       "greek_sha256": "f708cf3a4b54d59e6a715e7fd10a879ee4e07cb2dcd324c66ff6a5effed8929c",
       "notes_sha256": "0d2f1b6ed00a1c72d7bd4b25d4a27f7e3dfb446e47f7c92fbda19d604a739b4b",
       "status": "self_checked"
@@ -3648,8 +3648,8 @@
       "status": "self_checked"
     },
     "49:4": {
-      "date": "2026-12-10",
-      "fsb_sha256": "9e1bfc516e9dffd37bb8899c832c33c6eecc39c9e3899a980cf67c09f12b3005",
+      "date": "2026-12-15",
+      "fsb_sha256": "a1425fe73a54e5a242518a42e2e43c317650cd6ebe04d277259178fd0e3dd2b7",
       "greek_sha256": "248a668125109ae4d6c9439b1e0ba90a92cf9fe09ac591487b30d0012d8e57d0",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3662,8 +3662,8 @@
       "status": "self_checked"
     },
     "49:6": {
-      "date": "2026-12-13",
-      "fsb_sha256": "05495c12878a047da42cbe43625383b7bc8c2576270c5b131dba75e445db4b09",
+      "date": "2026-12-15",
+      "fsb_sha256": "8217804ba5d554176176274210db225c3cda5192ef5a99ed50e4d58aff3e4ebd",
       "greek_sha256": "0f301988756d3c40fb20ecfb6c878f60894fc94b7d486a37e0e0feb6f588b6c6",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3676,15 +3676,15 @@
       "status": "self_checked"
     },
     "50:2": {
-      "date": "2026-12-09",
-      "fsb_sha256": "f0c7effb7aaff0d6247fc464e0e41d877844ac8267872df02bbfd253472a33cb",
+      "date": "2026-12-15",
+      "fsb_sha256": "49e8ada661255d9e4ad1fa779e5da2b332822339e6f1a302152abdaeea27101a",
       "greek_sha256": "117ab7cd7e7233568c359a10dd5e05637594f48da807434824faa86841b36d6d",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "50:3": {
-      "date": "2026-12-13",
-      "fsb_sha256": "7a2f48e320b30a410e7d6c23959f082a95ff07d685f982d95333214d189153ba",
+      "date": "2026-12-15",
+      "fsb_sha256": "bcb241ba16b7cc817fb8fddf6d272dca9dfce281256454d4f0cb170b611fc400",
       "greek_sha256": "15d907eb3a766b9660255fde5f2c2ebb39c26d9595c8e9730f94250b6fb3b0a5",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3697,22 +3697,22 @@
       "status": "self_checked"
     },
     "51:1": {
-      "date": "2026-12-13",
-      "fsb_sha256": "bb3a80710aa17d90bc8ce762154a54ae022ddab7973fd2d9518fbe0c8a3f64a8",
+      "date": "2026-12-15",
+      "fsb_sha256": "aef7710ddb7d6868f92fe019519533215c13ae4380bfc79cc5e1630d82de6ce8",
       "greek_sha256": "ab8e091d489127d58cd62ed23fa72783b8ad1d7470d5d02397eca399ebc819c8",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "51:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "8f3a48ca944d7b2e809ed66a66a9c4e36017a35924a2508588b6bc3b07286ec2",
+      "date": "2026-12-15",
+      "fsb_sha256": "73ca0b194daa6d0e45571d06540c05340b2d045f89ca9a9fc3f36967119ec722",
       "greek_sha256": "25c4e5fadab4365e92b17489b93e2475f350c492465ee91ee2c40309553805dd",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "51:3": {
-      "date": "2026-12-09",
-      "fsb_sha256": "cb5e1dd228483185f6081b8043d1add264cbd5f008e88cdaa5b45cb233ae0a60",
+      "date": "2026-12-15",
+      "fsb_sha256": "755c318109fdcb9f3f2e48ea1ddae70e28606187ea96acb0a47da5e9086c44c8",
       "greek_sha256": "1830bee932a62275b6c4693ad6759eea96376899814d8c5d6a4f66ef3d6b0d92",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3774,8 +3774,8 @@
       "status": "self_checked"
     },
     "53:3": {
-      "date": "2026-12-09",
-      "fsb_sha256": "bcce9172bd08cf513cd89682b41a777695f29db9c99d86edce50069a6216b747",
+      "date": "2026-12-15",
+      "fsb_sha256": "832493b425ca51addec0ac50895c42882770a5ff6c3fb94a7541d8048bfa9848",
       "greek_sha256": "2ff7757e5a6f5f902e46a0e9772b5fad7aa83d5620106735493c9a30c9af4c0f",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3788,8 +3788,8 @@
       "status": "self_checked"
     },
     "54:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "ef32d3d40148fc41e50ae28f8f963bcc14fdab44e128baee9d21c155ba6ef403",
+      "date": "2026-12-15",
+      "fsb_sha256": "e0890f88a9aee1475ff6505ad5eb24ee56d8df12293577971cb5b8a04ca52da8",
       "greek_sha256": "07db546faec1445f7c5a1d5c76bd1ac801c007fbeb050f5c9103eb4b834d5ac6",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3831,8 +3831,8 @@
       "status": "self_checked"
     },
     "55:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "fee8c20fd4fac02776d9483bced118079566b685695c16b72be37eb3c610718b",
+      "date": "2026-12-15",
+      "fsb_sha256": "69aa1b5d8173ed451ffe836fbb435d530b13b29f8f351c5a8635c72ee5b9f43c",
       "greek_sha256": "dd3bbc681ba53bc80cd78c29f18db0de2b252e8ac18e7f05a8033555a7d67e51",
       "note": "Språklig förenkling i 2:4: 'till glädje för den som har värvat honom'.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -3853,22 +3853,22 @@
       "status": "self_checked"
     },
     "56:1": {
-      "date": "2026-12-09",
-      "fsb_sha256": "27d938fe43e9ac516e6b024d3303469ed5870a6b85ad52dde7f719b332cd467e",
+      "date": "2026-12-15",
+      "fsb_sha256": "f3c83c841407027b42dd4458124dd4fa010b10a1169766600bb23563c1a8b864",
       "greek_sha256": "b950b072db7a4c5750f9bfa237c08408c29495380aa783a9497a20ad6a4a8b15",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "56:2": {
-      "date": "2026-12-09",
-      "fsb_sha256": "c8ba91e4e481ba02a8169d029f77aa62b66e2fdfb35f851afac73ac88c7178a9",
+      "date": "2026-12-15",
+      "fsb_sha256": "457cba6733e151f7b42c215c75de2d7a1e69b0fcaee263ad198738f89432113b",
       "greek_sha256": "4709a0d32d2a37179e204e12ec0f445d628cfaf5910215bf52b08df583c4a881",
       "notes_sha256": "dc23523ea44b8f8c6c3b9318f74525042d587ae66aa8d3139ab7c33d9215a7c1",
       "status": "self_checked"
     },
     "56:3": {
-      "date": "2026-12-13",
-      "fsb_sha256": "6b112daa8e939b77c09e82dd11258f72a0e461a3d941b998fdc464a6f96a47df",
+      "date": "2026-12-15",
+      "fsb_sha256": "e11b90192079c499d5ec6d5ef32a1bf077f613d8b661b65e8c5253fa0a1ecb31",
       "greek_sha256": "9947153cf7aaf2b5142edfed56cc1322c928729e9c4847a58fd3831230a8d517",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3909,8 +3909,8 @@
       "status": "self_checked"
     },
     "58:13": {
-      "date": "2026-12-13",
-      "fsb_sha256": "a8083c448313a7eb63ce0592220c9d04410bd6b846e6e3744c063d7dc00b9bc0",
+      "date": "2026-12-15",
+      "fsb_sha256": "e514c9e5bbeb542c55b5c74501c23f5ebe0fbf452a726827f403a2d7e1c0a67d",
       "greek_sha256": "3f50bbe3662bac5cd81772a9a9fb9cee1c09d0cb22291466d61ff1a416e420c0",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3951,8 +3951,8 @@
       "status": "self_checked"
     },
     "58:7": {
-      "date": "2026-12-10",
-      "fsb_sha256": "b9b479b8deb2238d436813d3dcf775497b4da5e04b271919f343bd65bf2922e0",
+      "date": "2026-12-15",
+      "fsb_sha256": "d1de0d6ca031d6a8d618ed55cf252d8e40ac3ac70b70f440fd52a77dd3198c9f",
       "greek_sha256": "fd1d5ac00a89f818aa4ace80a6e77b32d74dfa2d5761a3aae35754f683e958a8",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -3987,15 +3987,15 @@
       "status": "self_checked"
     },
     "59:3": {
-      "date": "2026-12-13",
-      "fsb_sha256": "7ff2b13e22e941dd46c9325dd88f2af80caabae0f4890741f889aba9d4b52ec5",
+      "date": "2026-12-15",
+      "fsb_sha256": "e26729bcc15e4f40367a5cb20c720cb1ee99039d2adb3a0d784d2d5fe2e9bb15",
       "greek_sha256": "0e68cc1a5bd64d39885ec45125bf52d59d09bfac0da98eee8bdc89a331fa754c",
       "notes_sha256": "47378925bb5cad93c2964565055320d766dad6259c97ff16a4f5f834a95774fc",
       "status": "self_checked"
     },
     "59:4": {
-      "date": "2026-12-10",
-      "fsb_sha256": "e8f7ba2ca02e0e71a2fa5b3ebd0183ba102b226568d5836af0db9cc2f863707d",
+      "date": "2026-12-15",
+      "fsb_sha256": "3779cbca3f2c98920218533ba4809712663a99b4f0037a7f0277942ae30ee248",
       "greek_sha256": "fa7234e2087ca53f425f9bbe0bc3965bda87995ae582304ea370fce0a9a65f1d",
       "notes_sha256": "c09538854a19faade73a15ae15b6c86e82acc84f114c56ce346c905bca6e905b",
       "status": "self_checked"
@@ -4008,8 +4008,8 @@
       "status": "self_checked"
     },
     "60:1": {
-      "date": "2026-12-06",
-      "fsb_sha256": "d382ce309c5fecee65b41208ee8f1edeb7cff5cc54d0c897ed12c6220c35c626",
+      "date": "2026-12-15",
+      "fsb_sha256": "aedec766bcb31a0342c368551545a7ca1887c400292a8abf074457fce18b7a92",
       "greek_sha256": "d892e194310b54544d2685f1c385f7bd96465f0ed1e1a0f2553a174175375953",
       "notes_sha256": "b5263b131d6e48a56aaf13df9c8b7b5d341e7dfaf2f06ec9a499ea9b7abf7b1b",
       "status": "self_checked"
@@ -4036,29 +4036,29 @@
       "status": "self_checked"
     },
     "60:5": {
-      "date": "2026-12-13",
-      "fsb_sha256": "992db08a4e64914b46f55d7d56ab7b4c31d67b6bad3363949f27362dd3d88fe8",
+      "date": "2026-12-15",
+      "fsb_sha256": "38781b54fbd292a1166ff17dc62561588c2e283ba7e6b74e61b5f469f2f17b0e",
       "greek_sha256": "2ed9a539d04d507bd6f6fb475043ed89645ab761ad1277b846e2fd1f7a8c3392",
       "notes_sha256": "7ac40c8ee9c3e03824d005c5e512b5de23cc57570f719b81801a19422a27349e",
       "status": "self_checked"
     },
     "61:1": {
-      "date": "2026-12-10",
-      "fsb_sha256": "d0fc337ea8747a7c4c8e857057bcb4a1f78ff3ec1537964875fb08d23f887cd6",
+      "date": "2026-12-15",
+      "fsb_sha256": "34ab7cb6b79d63054131e720a5269dcabeb5d66cbe7fb8f144d4a9092f4b8fae",
       "greek_sha256": "4fa1cab28ee3a644748faa2f641840f74532a1dd0cbb2dcb8b4fdf881c3ce231",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "61:2": {
-      "date": "2026-12-13",
-      "fsb_sha256": "e34a4a36cc784b91c0b7e34bfc4850205c6b902e072f8933926287ed094810cc",
+      "date": "2026-12-15",
+      "fsb_sha256": "bbef2dd475766b998973212fdbb500ecfb062f819c54d938ce715140f1043dec",
       "greek_sha256": "42a097a99cce7d6d58aca86aee2e5732219ee3efbe47fd5f5eb35b9e9ff9fee4",
       "notes_sha256": "ea382ad19b84dd870d73bc83ca8abdd49e50d6e53b49283f0719c976f75d992f",
       "status": "self_checked"
     },
     "61:3": {
-      "date": "2026-12-06",
-      "fsb_sha256": "ca73ece7f85f939a49e439d79aac0528aabe5633e90338d0a5ccc39031fd8f46",
+      "date": "2026-12-15",
+      "fsb_sha256": "d98520ef80bd0c1c165720a96371ba28131b3ff01354dd9cc59a60fd0a49d325",
       "greek_sha256": "23e9c44ca1f12e3d3cb1b5d807c31aaa7a2681dd92c58cb74388a2ee4a050df0",
       "notes_sha256": "94a014239b4bf1e07cdd58fdd25dbc73c2740c3a783387fec91d82575d9722ad",
       "status": "self_checked"
@@ -4071,8 +4071,8 @@
       "status": "self_checked"
     },
     "62:2": {
-      "date": "2026-12-06",
-      "fsb_sha256": "fc52c53c83f9005c96ef1e1826c1b2dc05ed1bcec60d787427452c028d6097d1",
+      "date": "2026-12-15",
+      "fsb_sha256": "9b77e7fc9988b9734ee1da5fc2d0f27e0809dea6127d5e84959d8518d5e5cc71",
       "greek_sha256": "449917337889698594845b1934a3191beb18e9f81b0f353d1ac051ef06953e09",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -4092,8 +4092,8 @@
       "status": "self_checked"
     },
     "62:5": {
-      "date": "2026-12-06",
-      "fsb_sha256": "ea88daadecc5740ecdc5137a9134e80ea827e4c32a9b68e11a850bda32a1d7fd",
+      "date": "2026-12-15",
+      "fsb_sha256": "e51d447a9532da93ec647356a6c6bd4842e257fd4055e140b4975124eaef24c3",
       "greek_sha256": "a3996215c6a2796899e03819c3a25b9ad7e4647e0654cfbe1060875f456c3d27",
       "notes_sha256": "10394cafd5a5600635f003f2f18f5cf43335aa6200583ac282c1214a4ef6def1",
       "status": "self_checked"
@@ -4106,15 +4106,15 @@
       "status": "self_checked"
     },
     "64:1": {
-      "date": "2026-12-06",
-      "fsb_sha256": "bb118d080de1e5a451a9768999da719efbd3560088ed4538c386f285b5fd9b46",
+      "date": "2026-12-15",
+      "fsb_sha256": "e10a2bf0074714ae8f875cb0f9adcab3d65767da584a2b81528c9b816356f5c6",
       "greek_sha256": "b9cb9b8830738ce499cd6bb13aea6d580ea6eb847be187b6019e4ba01f9ccb32",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "65:1": {
-      "date": "2026-12-13",
-      "fsb_sha256": "aad4e068d91166844044f69951ce80f681a1bb26f49ce256abda42fb3d673715",
+      "date": "2026-12-15",
+      "fsb_sha256": "6f0f955b856e61799d38d6d138e5a62a4d5acf639db2cad4b9927b0cbcd592fc",
       "greek_sha256": "9689d64b797bc6cd7676b8375c7d49f7c968d40f39a5a1011f8a6892a708c871",
       "note": "Modernisering av besudla/smäda enligt ordlistan.",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -4149,15 +4149,15 @@
       "status": "self_checked"
     },
     "66:13": {
-      "date": "2026-12-13",
-      "fsb_sha256": "ed5617ce65387754959c7dec836a83136d7c5781bc2c2010d6d4f05d6b66ae19",
+      "date": "2026-12-15",
+      "fsb_sha256": "c01d10cb6a5f846877e0ab2215507a97f32f7aa8ddf99a6bc14834f69b9ea6b5",
       "greek_sha256": "5d06fd9df8c7fc53cc0081f9b9ab7ee70fd5c821787a8a1a885c7cc66d5fabf3",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
     "66:14": {
-      "date": "2026-12-10",
-      "fsb_sha256": "af08cb20df7626232ee06eebef992bf1a2f080e21b6442929bf63019c55b6ba4",
+      "date": "2026-12-15",
+      "fsb_sha256": "c1d43b9060e44b5f13f2bfd447a1004b3d99729623973a96d84614bc3c002134",
       "greek_sha256": "3d39f0397caccfedc3e0eac8e6e126e201ee878f612847b52c9d4b4028086f91",
       "notes_sha256": "a054c9e4b172b7256cac7dc5d60ec7a18988230ce22f1a8d4b02546900e1cb13",
       "status": "self_checked"
@@ -4227,8 +4227,8 @@
       "status": "self_checked"
     },
     "66:3": {
-      "date": "2026-12-10",
-      "fsb_sha256": "f45c1bdb5c1677f14f9a29289494331339fcc2a74e6fb11a898f756255093b15",
+      "date": "2026-12-15",
+      "fsb_sha256": "f695cf325f1f84ab8787388745bba9999eef4668b8ca6514f617c02d2768c826",
       "greek_sha256": "81a2532741b6401324e4880d5282b53dc52c339b3484783f7e46b9a2a669c674",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -4585,8 +4585,8 @@
       "status": "self_checked"
     },
     "7:9": {
-      "date": "2026-12-12",
-      "fsb_sha256": "32b155d9642ccba3ad73c89c0d859f0db61bba6babb54a2327bd07e37c01b675",
+      "date": "2026-12-15",
+      "fsb_sha256": "b02d41f2fbec3deccfc44c5261135d6bd6787ae87e4bc7e7db28382d9327885a",
       "hebrew_sha256": "30570bdc7c40e2e302050b1dbd30d659805a3ada6765c20944e786af925e419c",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
