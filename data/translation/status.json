@@ -1537,6 +1537,14 @@
       "notes_sha256": "56224b6b954101931397971496bc45812e083a4c34ac116ecb0fd1204f936e6f",
       "status": "self_checked"
     },
+    "19:17": {
+      "date": "2026-12-15",
+      "fsb_sha256": "1e1b8b0521581f163a0c2d6660416a919dca8de900dd742ac955f5e9b8f3853c",
+      "hebrew_sha256": "f0888fa688687ca7b95e5b39f08d914bc7644c013979a0c08acb55d354819f77",
+      "note": "Översatt mot UXLC, validerad",
+      "notes_sha256": "ff2dfe228d5f16782ff5c2ea6935cf41a45fef85fbc30e1e99101f60ee7c0369",
+      "status": "self_checked"
+    },
     "19:2": {
       "date": "2026-12-15",
       "fsb_sha256": "81c1407b41af81c0f5806d42c7c7f916f8a0756a747e40e18edcf3990c1a1f44",
