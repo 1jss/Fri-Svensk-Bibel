@@ -1484,6 +1484,14 @@
       "notes_sha256": "eed52db0201becf98581370ab9db0fe99b40e5023016d4502e33a119213b0139",
       "status": "self_checked"
     },
+    "19:6": {
+      "date": "2026-12-15",
+      "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
+      "hebrew_sha256": "eed00802236617f9537cbd810a0f421ade0aee0000ec58a18cfbedbeb22c428a",
+      "note": "Modern, källnära översättning mot UXLC; bevarade paralleller (tillrättavisa/straffa, ben/själ, säng/bädd, vädjan/bön). Nya ordlisteposten lamnatseach (För sångledaren).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:91": {
       "date": "2026-12-15",
       "fsb_sha256": "ef208621c062073a9c2a3ced79a888152178a6cbdeb700eed72dc5724049a636",

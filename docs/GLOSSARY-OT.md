@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 836.
+Antal poster: 837.
 
 ## Termer
 
@@ -64,6 +64,7 @@ Antal poster: 836.
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
 | kinnor | כִּנּוֹר / כִּנּוֹרוֹת | 3658 | harpa | approved | Stränginstrumentet כִּנּוֹר återges 'harpa' i GT, i enlighet med FSB och etablerat svenskt bruk. | 1 Krön 13:8; 15:16,21,28; 16:5; 25:1,3,6 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
+| lamnatseach | לַמְנַצֵּחַ | 5329 | För sångledaren | proposed | לַמְנַצֵּחַ i psalmöverskrifter normaliseras till 'För sångledaren' enligt TRANSLATION_GUIDE_PSALMS §5. Ersätter FSB:s 'För sångmästaren'. | Ps 6:1; Ps 4:1; 5:1; 8:1; 9:1; 11:1; 12:1; 13:1; 14:1; 18:1; 19:1; 20:1; 21:1; 22:1; 31:1; 36:1; 39:1; 40:1; 41:1; 42:1; 44:1; 45:1; 46:1; 47:1; 49:1; 51:1; 52:1; 53:1; 54:1; 55:1; 56:1; 57:1; 58:1; 59:1; 60:1; 61:1; 62:1; 64:1; 65:1; 66:1; 67:1; 68:1; 69:1; 70:1; 75:1; 76:1; 77:1; 80:1; 81:1; 84:1; 85:1; 88:1; 89:1; 109:1; 139:1; 140:1 |
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
 | machaseh | מַחְסֶה / מַחְסִי | 4268 | tillflykt | approved | Återges konsekvent tillflykt (substantiv och suffixformer) i Psaltaren. I Ps 91:2 och 91:9 samma ord; använd inte skydd i v. 9. | Ps 14:6; 46:2; 61:4; 62:8–9; 71:7; 73:28; 91:2,9; 94:22; 142:6 |
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
