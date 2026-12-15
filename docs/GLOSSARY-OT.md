@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 804.
 
 ## Termer
 
@@ -702,6 +702,7 @@ Antal poster: 803.
 | sefarvaim | סְפַרְוַיִם | 5617 | Sefarvaim | approved | Ortnamn enligt FSB. | 2 Kung 17:24,31; 18:34; 19:13 |
 | sefatja | שְׁפַטְיָה | 8203 | Sefatja | approved | Namnform enligt FSB och hebreiskan; Davids son. | 2 Sam 3:4; 1 Krön 3:3 |
 | segub | שְׂגוּב | 7687 | Segub | approved | Namnet följer qere (שְׂגוּב) och normaliseras till Segub i linje med 1 Krön 2:21–22. FSB har Segib i 1 Kung 16:34. | 1 Kung 16:34; 1 Krön 2:21–22 |
+| seir | שֵׂעִיר | 8165 | Seir | proposed | Etablerad svensk form för området och berget i Edom; berget kallas Seirs berg (הַר שֵׂעִיר). | Hes 35:2–15; 1 Mos 36:8; 5 Mos 1:2 |
 | sekanja | שְׁכַנְיָה | 7935 | Sekanja | approved | Etablerad svensk form; Semajas far. | 1 Krön 3:21,22; Neh 3:29 |
 | seku | שֶׂכוּ | 7906 | Seku | approved | Etablerad svensk form. Plats i Rama, känd för den stora cisternen. | 1 Sam 19:22 |
 | sela-hammahlekot | סֶלַע הַמַּחְלְקוֹת | 5555 | Sela Hammahlekot | approved | Klippa i Maons öken; namnet återges 'Sela Hammahlekot' (FSB: 'Sela-Hammalekot'). | 1 Sam 23:28 |
