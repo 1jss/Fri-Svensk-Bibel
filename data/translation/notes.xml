@@ -1254,6 +1254,22 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>וְשַׁבְתִּי</READING>
  </NOTE>
+ <NOTE id="n19-091-001-01" book="19" chapter="91" verse="1" type="comment" status="approved" anchor="skydd">
+  <TEXT>סֵתֶר betyder egentligen ”fördold plats” och används här bildligt om Guds beskydd.</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+ </NOTE>
+ <NOTE id="n19-091-006-01" book="19" chapter="91" verse="6" type="comment" status="approved" anchor="förödelsen">
+  <TEXT>Det sällsynta hebreiska ordet קֶטֶב (även 5 Mos 32:24; Jes 28:2) betyder ungefär ”förödelse” eller ”farsot”.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n19-091-009-01" book="19" chapter="91" verse="9" type="comment" status="approved" anchor="min tillflykt">
+  <TEXT>Hebreiskans ordföljd är ovanlig: ”ty du har gjort Herren, min tillflykt, den Högste, till din boning”. ”Min tillflykt” kan höra till talarens röst, medan ”du” är den som tar sin tillflykt. En annan tolkning är: ”Du har gjort Herren till din tillflykt, den Högste till din boning.”</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n19-091-013-01" book="19" chapter="91" verse="13" type="culture" status="approved" anchor="drakar">
+  <TEXT>תַּנִּין är ett mytiskt havsodjur, en drake, som här står parallellt med lejon och huggormar som bild för fara.</TEXT>
+  <SOURCE>UXLC; jfr Job 7:12</SOURCE>
+ </NOTE>
  <NOTE id="n20-001-022-01" book="20" chapter="1" verse="22" type="wordplay" status="proposed" anchor="naivitet">
   <TEXT>Hebreiskan använder samma rot för ’de naiva’ (פְּתָיִם) och ’naivitet’ (פֶּתִי). Ordleken är bevarad i svenskan.</TEXT>
   <SOURCE>UXLC</SOURCE>
