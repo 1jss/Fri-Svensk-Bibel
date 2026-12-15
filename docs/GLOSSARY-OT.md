@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 574.
 
 ## Termer
 
@@ -320,6 +320,7 @@ Antal poster: 571.
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
 | husai | חוּשָׁי | 2365 | Husai | approved | FSB-formen 'Husai' behålls. | 1 Kung 4:16 |
+| husatiten | חֻשָׁתִי | 2843 | husatiten | approved | Beteckningen för Sibbekai återges enhetligt husatiten, i linje med 2 Sam 21:18 och 1 Krön 20:4, i stället för FSB:s avvikande 'husariten' i 1 Krön 27:11. | 2 Sam 21:18; 1 Krön 20:4; 27:11 |
 | i-kabod | אִי־כָבוֹד | 350 | I-Kabod | approved | Namnet återges 'I-Kabod'. Det förklaras i 4:21 som 'Härligheten är borta från Israel' och anspelar på kavod, 'härlighet'. | 1 Sam 4:21 |
 | iddo | עִדֹּא | 5714 | Iddo | approved | FSB-formen 'Iddo' behålls. | 1 Kung 4:14 |
 | ijon | עִיּוֹן | 5859 | Ijon | approved | Ortnamn; återges Ijon enligt hebreiskan. | 1 Kung 15:20; 2 Kung 15:29 |
@@ -350,6 +351,7 @@ Antal poster: 571.
 | jezreel | יִזְרְעֶאל | 3157 | Jisreel | approved | Ortnamnet återges 'Jisreel' enligt FSB. | 1 Sam 25:43; 27:3; 29:1,11; 30:5 |
 | jimla | יִמְלָה | 3229 | Jimla | approved | Namnform enligt hebreiskan; Mikas far. | 1 Kung 22:8,9 |
 | jisbi-benob | יִשְׁבִּי בְּנֹב | 3430 | Jisbi-Benob | approved | Namnet translittereras Jisbi-Benob efter hebreiskan. FSB hade formen Jisbo-Benob. | 2 Sam 21:16 |
+| jisrahiten | יִּזְרָחִי | 3155 | jisrahiten | approved | Beteckningen för Samhut i 1 Krön 27:8 återges jisrahiten efter hebreiskan. FSB hade felaktigt 'juden'. | 1 Krön 27:8 |
 | jisreeliten | יִּזְרְעֵאלִי / יִזְרְעֵאלִי | 3158 | jisreeliten | approved | Beteckningen för Nabot återges 'jisreeliten' med gemen enligt FSB, i linje med ortnamnet Jisreel. | 1 Kung 21:1,4,6,7,15,16; 2 Kung 9:21,25 |
 | jisvi | יִשְׁוִי | 3440 | Jisvi | approved | Sauls son återges 'Jisvi' enligt etablerad svensk form. | 1 Sam 14:49 |
 | joa | יוֹאָח | 3098 | Joa | approved | Namnform enligt hebreiskan; Asafs son, kansler. | 2 Kung 18:18,26,37 |
@@ -526,6 +528,7 @@ Antal poster: 571.
 | simei | שִׁמְעִי | 8096 | Simei | approved | Namnet återges Simei. Geras son, benjaminiten från Bahurim. Skiljs från Davids bror Simea. | 1 Kung 1:8; 1 Kung 4:18; 1 Kung 2:8,36,38,39,40,42,44 |
 | simri | זִמְרִי | 2174 | Simri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:9–12,15–16,18,20; 2 Kung 9:31 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
+| sirtai | שִׁרְטַי | 7861 | Sirtai | approved | Namnet följer UXLC:s qere שִׁרְטַי i 1 Krön 27:29. FSB hade 'Sitrai' efter ketiv שטרי. | 1 Krön 27:29 |
 | sisa | שִׁישָׁא | 7894 | Sisa | approved | FSB-formen 'Sisa' behålls. | 1 Kung 4:3 |
 | sisak | שִׁישַׁק | 7895 | Sisak | approved | Namnet återges 'Sisak' enligt FSB. Kung i Egypten. | 1 Kung 11:40 |
 | sisera | סִיסְרָא | 5516 | Sisera | approved | Etablerad svensk form. Hasors härförare. | 1 Sam 12:9; Dom 4 |
