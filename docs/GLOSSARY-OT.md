@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 578.
 
 ## Termer
 
@@ -21,6 +21,7 @@ Antal poster: 571.
 | ash | עָשׁ / עַיִשׁ |  | Karlavagnen | approved | Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild. | Job 9:9; 38:32 |
 | bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33 |
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
+| bekaim | בְּכָאִים | 1057 | balsamträd | proposed | Den osäkra växtarten בְּכָאִים återges 'balsamträd' i linje med 2 Sam 5:23–24. Ordet kan möjligen avse mullbärsträd. | 2 Sam 5:23–24; 1 Krön 14:14–15 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
@@ -173,6 +174,7 @@ Antal poster: 571.
 | astarte | עַשְׁתֹּרֶת | 6252 | Astarte | approved | Gudinnan återges 'Astarte'; plural 'Astarterna'. | 1 Sam 7:3–4; 12:10; 31:10 |
 | asuba | עֲזוּבָה | 5806 | Asuba | approved | Namnform enligt hebreiskan; Josafats mor. | 1 Kung 22:42 |
 | baal | בַּעַל | 1168 | Baal | approved | Guden återges 'Baal'; plural 'Baalerna'. | 1 Sam 7:4; 12:10 |
+| baal-perasim | בַּעַל־פְּרָצִים | 1188 | Baal-Perasim | proposed | Platsnamnet återges Baal-Perasim. Namnet förknippas med verbet פָּרַץ, 'bryta igenom', och פֶּרֶץ, 'genombrott', i 2 Sam 5:20 och 1 Krön 14:11. | 2 Sam 5:20; 1 Krön 14:11 |
 | baalat | בַּעֲלָת | 1191 | Baalat | approved | Platsnamnet återges Baalat. | 1 Kung 9:18 |
 | baana | בַּעֲנָא | 1195 | Baana | approved | Enhetlig svensk form 'Baana' för båda förekomsterna i kapitlet, i linje med FSB 4:12. FSB 4:16 har 'Banan'. | 1 Kung 4:12,16 |
 | baesa | בַּעְשָׁא | 1201 | Baesa | approved | Etablerad svensk form 'Baesa' enligt FSB. | 1 Kung 15:16–16:13; 1 Kung 15:16,17,19,21,22,27,28,32,33; 16:1,3,4,6,7,11,12; 21:22; 2 Kung 3:3; 9:9; 1 Kung 15:16–22,27–34; 16:1–13 |
@@ -184,6 +186,7 @@ Antal poster: 571.
 | bat-seba | בַּת־שֶׁבַע | 1339 | Bat-Seba | approved | Etablerad svensk form med bindestreck. Salomos mor. | 2 Sam 11:3; 12:24; 1 Kung 1:11,15–16,28,31; 2:13,18,19 |
 | bealot | בְּעָלוֹת | 1175 | Bealot | approved | FSB-formen 'Bealot' i Jos 15:24 behålls. FSB 1 Kung 4:16 har 'Alot'. | 1 Kung 4:16 |
 | bedan | בְּדָן | 917 | Bedan | approved | Formen följer UXLC. Namnet är textkritiskt svårt; Septuaginta, syriskan och arabiskan läser 'Barak'. | 1 Sam 12:11; 1 Krön 7:17 |
+| beeljada | בְּעֶלְיָדָע | 1182 | Beeljada | proposed | Namnform enligt hebreiskan. Skiljs från Eljada (אֶלְיָדָע) i 2 Sam 5:16. | 1 Krön 14:7 |
 | beer-seba | בְּאֵר שֶׁבַע | 884 | Beer-Seba | approved | Etablerad svensk form med bindestreck. | 1 Sam 3:20; 8:2 |
 | behemot | בְּהֵמוֹת |  | Behemot | approved | Behåll translittereringen Behemot som egennamn för det stora urdjuret i Job 40. Översätt inte till ”vilddjur”; identiteten är omdiskuterad. | Job 40:10 (FSB; UXLC 40:15) |
 | ben-abinadab | בֶּן־אֲבִינָדָב | 1125 | Ben-Abinadab | approved | FSB-formen 'Ben-Abinadab' behålls. | 1 Kung 4:11 |
@@ -240,6 +243,7 @@ Antal poster: 571.
 | elkana | אֶלְקָנָה | 511 | Elkana | approved | Etablerad svensk form. Efraimit från Ramataim-Sofim, Samuels far. | 1 Sam 1:1–23; 2:11,20 |
 | elon-bet-hanan | אֵילוֹן בֵּית חָנָן | 358 | Elon-Bet-Hanan | approved | Ortnamnet återges som ett sammanhållet namn, 'Elon-Bet-Hanan', i linje med hebreiskans avsaknad av konjunktion. FSB delar upp det som 'Elon, Bet-Hanan'. | 1 Kung 4:9 |
 | elot | אֵלוֹת | 359 | Elot | approved | Platsnamnet återges Elot. | 1 Kung 9:26 |
+| elpelet | אֶלְפָּלֶט | 467 | Elpelet | proposed | Namnform enligt hebreiskan. Skiljs från Elifelet (אֱלִיפָלֶט), som också förekommer i kapitlet. | 1 Krön 14:5 |
 | elul | אֱלוּל | 435 | elul | approved | Månadsnamn; behålls. | Nehemja 6:15 |
 | endor | עֵין דּוֹר | 5874 | Endor | approved | Ortnamn; återges 'Endor'. | 1 Sam 28:7 |
 | engedi | עֵין גֶּדִי | 5872 | En-Gedi | approved | Ortnamn; återges 'En-Gedi'. | 1 Sam 23:29; 24:1 |
@@ -332,6 +336,7 @@ Antal poster: 571.
 | iva | עִוָּה | 5755 | Iva | approved | Ortnamn enligt FSB. | 2 Kung 18:34; 19:13 |
 | jaare-oregim | יַעְרֵי אֹרְגִים | 3296 | Jaare-Oregim | approved | Namnet återges Jaare-Oregim enligt UXLC. I 1 Krön 20:5 står Jair och Lami, Goljats bror. | 2 Sam 21:19 |
 | jabes-gilead | יָבֵישׁ גִּלְעָד | 3003,1568 | Jabes i Gilead | approved | Staden återges 'Jabes i Gilead' (också 'Jabes-Gilead' där sammansatt form behövs). | 1 Sam 11:1–11; 31:11–13 |
+| jafia | יָפִיעַ | 3309 | Jafia | proposed | Namnform enligt hebreiskan, i linje med 2 Sam 5:15 och Josua 10:3. Rättar FSB:s felöversatta 'Jämtland' i 1 Krön 3:7 och 14:6. | 2 Sam 5:15; 1 Krön 3:7; 14:6 |
 | jafo | יָפוֹ | 3305 | Jafo | approved | Hamnstad enligt hebreiskan; svensk form 'Jafo' (NT: Joppe). | Jona 1:3 |
 | jair | יָאִיר | 2971 | Jair | approved | Etablerad svensk form. | 1 Kung 4:13 |
 | jake | יָקֶה | 3348 | Jake | proposed | Namnet återges ’Jake’ och genitiven skrivs ’son till Jake’. | Ordspr 30:1 |
@@ -435,6 +440,7 @@ Antal poster: 571.
 | najot | נָיוֹת | 5121 | Najot | approved | Etablerad svensk form. Ort/plats i Rama där Samuel och profeterna höll till. | 1 Sam 19:18–23; 20:1 |
 | natan | נָתָן | 5416 | Natan | approved | Etablerad svensk form. Profet under David och Salomo. | 1 Kung 1:8,10–11,22–24,32,34,38–39,44–45; 2 Sam 7:2; 1 Kung 4:5 |
 | nebat | נְבָט | 5028 | Nebat | approved | Etablerad svensk form; följer FSB. Genitivformen skrivs 'Nebats'. | 1 Kung 11:26; 1 Kung 12:2,15; 12:2,15; 15:1,34; 16:3,26,31; 21:22; 22:52; 2 Kung 3:3; 9:9; 10:29; 13:2; 14:24; 15:9,18,24,28; 1 Kung 22:53; 1 Kung 16:3,26,31 |
+| nefeg | נֶפֶג | 5298 | Nefeg | proposed | Namnform enligt hebreiskan, i linje med 2 Sam 5:15. Rättar FSB:s felöversatta 'Nyaföre' i 1 Krön 3:7 och 14:6. | 2 Sam 5:15; 1 Krön 3:7; 14:6 |
 | negev | נֶגֶב | 5045 | Sydlandet | approved | Regionen נֶגֶב återges 'Sydlandet' enligt FSB. I konstruktioner med folkgrupper används uttryck som 'Judas del av Sydlandet'. | 1 Sam 27:10; 30:1,14; Gen 13:1; Num 13:29 |
 | nehemja | נְחֶמְיָה | 5166 | Nehemja | approved | Huvudpersonen i boken; etablerad svensk form. | Nehemja 1:1; 3:16; 7:7; 8:9; 10:1; 12:26 |
 | nehustan | נְחֻשְׁתָּן | 5180 | Nehustan | approved | Namnet på kopparormen; behålls enligt FSB. Namnet anspelar på hebreiskans נְחֹשֶׁת (koppar/brons) och נָחָשׁ (orm). | 2 Kung 18:4 |
@@ -443,6 +449,7 @@ Antal poster: 571.
 | nineve | נִינְוֵה | 5210 | Nineve | approved | Ortnamn enligt hebreiskan. Svensk form 'Nineve' i både GT och NT. Folket kallas nineviter (jfr NT-posten ninevit). | Jona 1:2; 3:2–7; 4:11 |
 | nisan | נִיסָן | 5212 | nisan | approved | Månadsnamn; behålls i stället för april. | Nehemja 2:1 |
 | nob | נֹב | 5011 | Nob | approved | Präststaden i Benjamin; återges 'Nob'. | 1 Sam 21:1–11; 22:9–19 |
+| noga | נֹגַהּ | 5052 | Noga | proposed | Namnform enligt hebreiskan. Rättar FSB:s felöversatta 'Noggrant' i 1 Krön 3:7 och 14:6. | 1 Krön 3:7; 14:6 |
 | noomi | נָעֳמִי |  | Noomi | approved | Etablerad svensk form. Namnet förknippas med no'am, 'ljuvlighet', i ordleken i Rut 1:20. | Rut 1:2–22 |
 | nun | נוּן | 5126 | Nun | approved | Etablerad svensk form; följer FSB. | Josua; 1 Kung 16:34 |
 | obadja | עֹבַדְיָהוּ | 5662 | Obadja | approved | Etablerad svensk form. Föreståndare för kung Ahabs hushåll. | 1 Kung 18:3–16 |
