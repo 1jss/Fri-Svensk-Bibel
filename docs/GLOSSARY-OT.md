@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 742.
+Antal poster: 744.
 
 ## Termer
 
@@ -575,6 +575,7 @@ Antal poster: 742.
 | obadja | עֹבַדְיָהוּ | 5662 | Obadja | approved | Etablerad svensk form. Föreståndare för kung Ahabs hushåll. | 1 Kung 18:3–16 |
 | obed | עוֹבֵד | 5744 | Obed | approved | Namn enligt hebreiskan; son till Boas och Rut, far till Isai. I 1 Krön 2:38 normaliseras FSB:s 'Obad' till Obed. | Rut 4:17, 21–22; 1 Krön 2:12,37–38 |
 | obed-edom | עֹבֵד־אֱדֹם / עֹבֵד אֱדֹם | 5654 | Obed-Edom | approved | Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'. Gittiten förvarade arken och tjänstgjorde som levit. | 2 Sam 6:10–12; 1 Krön 13:13–14; 15:18,21,24–25 |
+| oded | עוֹדֵד | 5752 | Oded | proposed | Namnform enligt hebreiskan; Oded, Asarjas far (15:1) och profeten Oded (15:8). | 2 Krön 15:1,8 |
 | ofel | עֹפֶל | 6077 | Ofel | approved | Stadsdel eller kulle i Jerusalem; behålls som Ofel. | Nehemja 3:26–27; 11:21 |
 | ofir | אוֹפִיר |  | Ofir | approved | Platsnamnet återges Ofir konsekvent på svenska. | Job 28:16 |
 | og | עוֹג | 5747 | Og | approved | Etablerad svensk form. | 1 Kung 4:19 |
@@ -682,6 +683,7 @@ Antal poster: 742.
 | silo | שִׁלֹה | 7887 | Silo | approved | Etablerad svensk form. Platsen för helgedomen där arken förvarades och Samuel tjänade. | 1 Sam 1:3,9,24; 2:14; 3:21; 4:3–4,12 |
 | simea | שִׁמְעָה / שִׁמְעָא | 8093 | Simea | approved | Davids bror återges Simea konsekvent. FSB växlade mellan Simei och Simea. | 2 Sam 13:3,32; 21:21; 1 Krön 2:13 |
 | simei | שִׁמְעִי | 8096 | Simei | approved | Namnet återges Simei. Geras son, benjaminiten från Bahurim, och far till Adaja, Beraja och Simrat i 1 Krön 8:21. Skiljs från Davids bror Simea. | 1 Kung 1:8; 1 Kung 4:18; 1 Kung 2:8,36,38,39,40,42,44; 1 Krön 8:21 |
+| simeon | שִׁמְעוֹן | 8095 | Simeon | proposed | Etablerad svensk form för stam och område. | 2 Krön 15:9 |
 | simri | זִמְרִי | 2174 | Simri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:9–12,15–16,18,20; 2 Kung 9:31 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
 | sirtai | שִׁרְטַי | 7861 | Sirtai | approved | Namnet följer UXLC:s qere שִׁרְטַי i 1 Krön 27:29. FSB hade 'Sitrai' efter ketiv שטרי. | 1 Krön 27:29 |
