@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 836.
+Antal poster: 842.
 
 ## Termer
 
@@ -23,6 +23,7 @@ Antal poster: 836.
 | ariel | אֲרִיאֵל | 739 | Ariel | approved | Ordet kan betyda 'Guds lejon' och kan i 1 Krön 11:22 och 2 Sam 23:20 vara ett namn eller en beteckning på Moabs kämpar. Pluralformen återges 'Arielerna' i texten och förklaras i not. | 1 Krön 11:22; 2 Sam 23:20 |
 | asera | אֲשֵׁרָה / אֲשֵׁרִים / אֲשֵׁרֵיהֶם | 842 | Asera | approved | Gudinnan och hennes kultföremål återges 'Asera' (plural 'Aseror'). Avser kultföremål, ofta stoder eller pålar, tillägnade gudinnan Asera. Termen behålls som etablerat svenskt bibelord. | Dom 6:25–30; 1 Kung 14:15,23; 15:13; 16:33; 18:19; 2 Kung 21:3,7; 23:4,6–7 |
 | ash | עָשׁ / עַיִשׁ |  | Karlavagnen | approved | Samma hebreiska konstellation (עַיִשׁ) återges Karlavagnen i Job 9:9. I Job 38:32, där bilden uttryckligen talar om honan med sina ungar, behålls Björnhonan. Båda formerna avser samma stjärnbild. | Job 9:9; 38:32 |
+| ashre | אַשְׁרֵי | 835 | lycklig | approved | אַשְׁרֵי återges 'lycklig' i Psaltaren som modern motsvarighet till den traditionella formeln 'salig är'. Uttrycket betecknar den som är lyckligt lottad. | Ps 1:1; 32:1–2; 40:5; 84:5,13; 119:1–2; 128:1 |
 | asuppim | הָאֲסֻפִּים | 624 | förrådshuset | proposed | הָאֲסֻפִּים i 1 Krön 26:15,17 kan vara ett egennamn (Asuppim) eller beteckna förrådshus. Det återges 'förrådshuset' i löptexten och förklaras i en not. | 1 Krön 26:15,17 |
 | bamah | בָּמָה / בָּמוֹת | 1116 | offerhöjd | approved | בָּמָה återges 'offerhöjd' (plural 'offerhöjder') om lokala kultplatser på höjder. Uttrycket בֵּית בָּמוֹת i 1 Kung 12:31 återges helgedomar på offerhöjderna. | 1 Kung 3:2,3,4; 1 Kung 12:31,32; 1 Kung 13:2,32,33 |
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
@@ -33,6 +34,7 @@ Antal poster: 836.
 | chasah | חוּס | 2347 | förbarma sig över / förbarma | approved | Verbet חוּס återges 'förbarma sig över' i Jona 4:10–11 (med böjningsformen 'förbarma'), så att Jonas medlidande med plantan och Guds medlidande med Nineve knyts samman. | Jona 4:10–11 |
 | chasah-tillflykt | חָסָה | 2620 | ta sin tillflykt / söka skydd | approved | Verbet חָסָה återges ta sin tillflykt eller söka skydd. Viktigt: befintliga chasah gäller חוּס (H2347, Jona), så denna post har eget id. | Ps 2:12; 5:12; 7:2; 11:1; 16:1; 17:7; 18:3,31; 25:20; 31:2; 57:2; 91:4 |
 | chatsotserah | חֲצֹצְרוֹת | 2689 | trumpeter | proposed | Blåsinstrument av metall; återges trumpeter. | 1 Krön 13:8; 15:24,28; 16:6 |
+| chatta | חַטָּא / חַטָּאִים | 2400 | syndare | approved | חַטָּאִים återges 'syndare' i Psaltaren och skiljs från רְשָׁעִים 'ogudaktiga'. | Ps 1:1,5; 25:8; 26:9; 51:15; 104:35 |
 | cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
 | chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6 |
@@ -64,7 +66,7 @@ Antal poster: 836.
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
 | kinnor | כִּנּוֹר / כִּנּוֹרוֹת | 3658 | harpa | approved | Stränginstrumentet כִּנּוֹר återges 'harpa' i GT, i enlighet med FSB och etablerat svenskt bruk. | 1 Krön 13:8; 15:16,21,28; 16:5; 25:1,3,6 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
-| lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
+| lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ps 1:1; Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
 | machaseh | מַחְסֶה / מַחְסִי | 4268 | tillflykt | approved | Återges konsekvent tillflykt (substantiv och suffixformer) i Psaltaren. I Ps 91:2 och 91:9 samma ord; använd inte skydd i v. 9. | Ps 14:6; 46:2; 61:4; 62:8–9; 71:7; 73:28; 91:2,9; 94:22; 142:6 |
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord' i pluralformerna 'mina smorda' (1 Krön 16:22; Ps 105:15). Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 105:15 |
@@ -78,6 +80,7 @@ Antal poster: 836.
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5 |
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. | 1 Krön 28:7; jfr mesharim |
+| mishpat-dom | מִשְׁפָּט | 4941 | dom | approved | I juridisk betydelse, som i Ps 1:5 בַּמִּשְׁפָּט, återges מִשְׁפָּט 'dom'. Skiljs från mishpat 'föreskrifter / rättvisa' i andra sammanhang. | Ps 1:5; 9:5,8; 96:13; 98:9; jfr mishpat |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
 | mizmor | מִזְמוֹר | 4210 | psalm | approved | Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 23:1; 3:1; 4:1; 48:1 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
@@ -97,7 +100,7 @@ Antal poster: 836.
 | otsar | אוֹצָר / אֹצָרוֹת | 214 | skattkammare | proposed | אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'. | 1 Krön 26:20,22,24,26 |
 | ov | אוֹב | 178 | ande | approved | אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'. | 1 Krön 10:13; 1 Sam 28:8; jfr spakvinna |
 | pach | פַּח | 6341 | fälla | approved | Fälla (fågelfälla/snara). | Ps 91:3; 119:110; 124:7; 140:6; 141:9; 142:4 |
-| pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4 |
+| pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). I vanlig och poetisk betydelse återges עֵץ ’träd’, t.ex. i Ps 1:3. Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4; Ps 1:3 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt / slända | approved | Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’. | Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19 |
 | pesach | פֶּסַח | 6453 | påsk | approved | Festen återges 'påsk' även i GT, i linje med det nytestamentliga bruket. Skiljs inte från den nytestamentliga posten pascha utan har egen grundformsuppgift. | Ex 12; Jos 5:10–11 |
@@ -111,6 +114,7 @@ Antal poster: 836.
 | qedeshim | קְדֵשִׁים |  | tempelprostituerade | approved | Används om personer vigda till kultprostitution vid en helgedom. Återges ”tempelprostituerade” i Job 36:14 och 1 Kung 22:47. | Job 36:14; 1 Kung 22:47 |
 | qetev | קֶטֶב | 6986 | förödelse | approved | Sällsynt ord (Ps 91:6; 5 Mos 32:24; Jes 28:2) med betydelsen förödelse eller farsot. Använd förödelse; valfri kommentarsnot om ordets sällsynthet. | Ps 91:6; 5 Mos 32:24; Jes 28:2 |
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
+| rasha | רָשָׁע / רְשָׁעִים | 7563 | ogudaktig / ogudaktiga | approved | רָשָׁע / רְשָׁעִים återges 'ogudaktig' / 'ogudaktiga' i Psaltaren enligt de psalmspecifika instruktionerna. | Ps 1:1,4–6; 91:8; jfr guide §6 |
 | reem | רְאֵם |  | vildoxe | approved | Behålls som ”vildoxe”. Ordet betecknar sannolikt uroxen (aurochs) och har ibland återgetts med ”enhörning”. | Job 39:12 |
 | refaim | רְפָאִים |  | skuggor | approved | I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang. | Job 26:5 |
 | roeh | רֹעֶה / רֹעִי | 7462 | herde | approved | Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”. | Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3 |
@@ -150,7 +154,9 @@ Antal poster: 836.
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
+| torah | תּוֹרָה | 8451 | lag | approved | תּוֹרָה återges 'lag' om Herrens undervisning i Psaltarens bruk, i linje med FSB. | Ps 1:2; 19:8; 37:31; 40:9; 78:5; 119:1 |
 | tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
+| tsaddik | צַדִּיק / צַדִּיקִים | 6662 | rättfärdig / rättfärdiga | approved | צַדִּיק / צַדִּיקִים återges 'rättfärdig' / 'rättfärdiga' i Psaltaren, i linje med צֶדֶק 'rättfärdighet'. | Ps 1:5–6; 7:10; 11:7; 34:20; 37:16–17; 97:12; jfr tsedeq |
 | tsalmavet | צַלְמָוֶת | 6757 | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4 |
 | tsedeq | צֶדֶק | 6664 | rättfärdighet / rätt | approved | I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. | Ps 23:3; 5:9; 9:9; 11:7 |
 | tsel | צֵל | 6738 | skugga | approved | Konkret skugga, inte abstrakt skydd när hebreiskan har bilden. | Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5 |
