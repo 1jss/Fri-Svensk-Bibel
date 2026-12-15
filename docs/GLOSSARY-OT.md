@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 846.
+Antal poster: 850.
 
 ## Termer
 
@@ -38,7 +38,7 @@ Antal poster: 846.
 | chatta | חַטָּא / חַטָּאִים | 2400 | syndare | approved | חַטָּאִים återges 'syndare' i Psaltaren och skiljs från רְשָׁעִים 'ogudaktiga'. | Ps 1:1,5; 25:8; 26:9; 51:15; 104:35 |
 | cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
-| chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6 |
+| chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 23:6; 5:8 |
 | chokmah | חָכְמָה | 2451 | vishet | proposed | חָכְמָה återges ’vishet’ och är vishetslitteraturens huvudterm. Skiljs från בִּינָה ’insikt’, תְּבוּנָה ’förstånd’ och דַּעַת ’kunskap’. | Ordspr 1:2,7,20; 2:2,6,10; 3:13,19; 4:5,7; 8:1,11; 9:1,10; 10:31; 14:33 |
 | daat | דַּעַת | 1847 | kunskap | proposed | דַּעַת återges ’kunskap’ och skiljs från חָכְמָה ’vishet’, בִּינָה ’insikt’ och תְּבוּנָה ’förstånd’. | Ordspr 1:4,7,22,29; 2:5,6,10; 3:20; 5:2; 8:9,10,12; 10:14; 12:1 |
 | dever | דֶּבֶר | 1698 | pest | approved | Pest i både Ps 91:3 och 91:6; הַוּוֹת i v. 3 ger nyansen förödande pest. | Ps 78:50; 91:3,6; jfr 2 Sam 24:13–15 |
@@ -67,6 +67,7 @@ Antal poster: 846.
 | kikkar-lechem | כִּכַּר לֶחֶם | 3603 | brödlimpa | proposed | כִּכַּר לֶחֶם återges ’brödlimpa’ (Ordspr 6:26; 1 Sam 2:36). Homonymen כִּכָּר betyder annars ’talent’ som viktmått. | Ordspr 6:26; 1 Sam 2:36 |
 | kinnor | כִּנּוֹר / כִּנּוֹרוֹת | 3658 | harpa | approved | Stränginstrumentet כִּנּוֹר återges 'harpa' i GT, i enlighet med FSB och etablerat svenskt bruk. | 1 Krön 13:8; 15:16,21,28; 16:5; 25:1,3,6 |
 | kopher | כֹּפֶר |  | lösesumma | approved | Behåll lösesumma för כֹּפֶר i betydelsen lösen vid livshot. | Job 33:24; 4 Mos 3:51; Ps 49:8 |
+| lamnazeach | לַמְנַצֵּחַ | 5329 | För sångledaren | approved | Psalmöverskriftens לַמְנַצֵּחַ normaliseras till 'För sångledaren' enligt de psalmspecifika instruktionerna. Överskriften hör till vers 1. | Ps 5:1; 11:1; 12:1; guide Ps §5 |
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ps 1:1; Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
 | machaseh | מַחְסֶה / מַחְסִי | 4268 | tillflykt | approved | Återges konsekvent tillflykt (substantiv och suffixformer) i Psaltaren. I Ps 91:2 och 91:9 samma ord; använd inte skydd i v. 9. | Ps 14:6; 46:2; 61:4; 62:8–9; 71:7; 73:28; 91:2,9; 94:22; 142:6 |
 | magen | מָגֵן | 4043 | sköld | approved | מָגֵן återges 'sköld' som konkret bild för Guds beskydd. Skilj från צִנָּה (stor sköld) i tsinnah-posten. | Ps 3:4; 18:3; 28:7; 33:20; guide §1 |
@@ -117,6 +118,7 @@ Antal poster: 846.
 | qetev | קֶטֶב | 6986 | förödelse | approved | Sällsynt ord (Ps 91:6; 5 Mos 32:24; Jes 28:2) med betydelsen förödelse eller farsot. Använd förödelse; valfri kommentarsnot om ordets sällsynthet. | Ps 91:6; 5 Mos 32:24; Jes 28:2 |
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
 | rasha | רָשָׁע / רְשָׁעִים | 7563 | ogudaktig / ogudaktiga | approved | רָשָׁע / רְשָׁעִים återges 'ogudaktig' / 'ogudaktiga' i Psaltaren enligt de psalmspecifika instruktionerna. | Ps 1:1,4–6; 91:8; jfr guide §6 |
+| rason | רָצוֹן | 7522 | välvilja / behag | approved | רָצוֹן återges 'välvilja' om Guds gunst och goda vilja mot den rättfärdige i Ps 5:13, för att skilja det från חֶסֶד 'nåd'. I andra sammanhang kan 'behag' eller 'vilja' krävas. | Ps 5:13 |
 | reem | רְאֵם |  | vildoxe | approved | Behålls som ”vildoxe”. Ordet betecknar sannolikt uroxen (aurochs) och har ibland återgetts med ”enhörning”. | Job 39:12 |
 | refaim | רְפָאִים |  | skuggor | approved | I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang. | Job 26:5 |
 | roeh | רֹעֶה / רֹעִי | 7462 | herde | approved | Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”. | Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3 |
@@ -137,7 +139,7 @@ Antal poster: 846.
 | shalish | שָׁלִישׁ | 7991 | adjutant | proposed | שָׁלִישׁ betecknar en kunglig officer eller adjutant, nära knuten till kungen (jfr 2 Kung 7:2). Återges 'adjutant' i stället för FSB:s 'kämpe'. | 2 Kung 7:2,17,19; 9:25; 15:25 |
 | shalishim-tre | הַשָּׁלִישִׁים |  | de tre | approved | I 1 Krön 11:11 läser qere הַשָּׁלִישִׁים, 'de tre', medan ketiv har הַשְּׁלוֹשִׁים, 'de trettio'. Löptexten följer qere och återger uttrycket 'de tre' (jfr 2 Sam 23:8). | 1 Krön 11:11; 2 Sam 23:8 |
 | shelamim | שְׁלָמִים | 8002 | gemenskapsoffer | approved | שְׁלָמִים återges ’gemenskapsoffer’. Termen betecknar freds- eller gemenskapsoffret, vars kött åts vid helgedomen. ’Tackoffer’ reserveras för תּוֹדָה. | Ordspr 7:14 |
-| shem | שֵׁם / שְׁמוֹ | 8034 | namn | approved | Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”. | Ps 23:3; 106:8; 5 Mos 16:2 |
+| shem | שֵׁם / שְׁמוֹ | 8034 | namn | approved | Behåll det konkreta ”namn” och den fasta frasen ”för sitt namns skull” (לְמַעַן שְׁמוֹ). Byt inte till ”ära” eller ”rykte”. | Ps 23:3; 106:8; 5 Mos 16:2; Ps 5:12 |
 | sheol | שְׁאוֹל | 7585 | dödsriket | approved | שְׁאוֹל återges 'dödsriket', i linje med NT-posten hades (ᾅδης). Avser de dödas rike, inte graven i allmänhet. | Jona 2:3 |
 | shevet | שֵׁבֶט | 7626 | käpp (herdestav) | approved | I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam”. I kunglig domskontext (Ps 2:9) återges בְּשֵׁבֶט בַּרְזֶל ”med järnstång”. Övriga sammanhang kräver kontextstyrd hantering. | Ps 23:4; 3 Mos 27:32; Ps 45:7; Ps 2:9 |
 | shillumat | שִׁלֻּמַת | 8011 | vedergällning / lön | approved | Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas. | Ps 91:8 |
@@ -161,6 +163,7 @@ Antal poster: 846.
 | tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
 | tsaddik | צַדִּיק / צַדִּיקִים | 6662 | rättfärdig / rättfärdiga | approved | צַדִּיק / צַדִּיקִים återges 'rättfärdig' / 'rättfärdiga' i Psaltaren, i linje med צֶדֶק 'rättfärdighet'. | Ps 1:5–6; 7:10; 11:7; 34:20; 37:16–17; 97:12; jfr tsedeq |
 | tsalmavet | צַלְמָוֶת | 6757 | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4 |
+| tsedaqah | צְדָקָה / צִדְקָתֶךָ | 6666 | rättfärdighet | approved | צְדָקָה återges 'rättfärdighet' om Guds rättfärdighet, som i Ps 5:9. Skiljs från צֶדֶק (tsedeq) men följer samma grundordval. | Ps 5:9; jfr guide Ps §6 |
 | tsedeq | צֶדֶק | 6664 | rättfärdighet / rätt | approved | I Ps 23:3 מַעְגְּלֵי־צֶדֶק återges idiomatiskt ”rätta vägar”. Ordlistan bör slå fast att ”rättfärdighet” används där sammanhanget kräver det, men att konkreta väguttryck får idiomatisk svensk form. | Ps 23:3; 5:9; 9:9; 11:7 |
 | tsel | צֵל | 6738 | skugga | approved | Konkret skugga, inte abstrakt skydd när hebreiskan har bilden. | Ps 17:8; 36:8; 57:2; 63:8; 91:1; 121:5 |
 | tsemach | צֶמַח | 6780 | Skottet | approved | Messiansk titel i Sakarja 3:8 och 6:12. Återges 'Skottet' i båda verserna; hebreiskan צֶמַח betyder 'skott, framväxt'. 'Telning' undviks som ålderdomligt. | Sakarja 3:8; 6:12 |
@@ -643,6 +646,7 @@ Antal poster: 846.
 | nearja | נְעַרְיָה | 5294 | Nearja | approved | Namnform enligt hebreiskan; Semajas son. | 1 Krön 3:22,23; 4:42 |
 | nebat | נְבָט | 5028 | Nebat | approved | Etablerad svensk form; följer FSB. Genitivformen skrivs 'Nebats'. | 1 Kung 11:26; 1 Kung 12:2,15; 12:2,15; 15:1,34; 16:3,26,31; 21:22; 22:52; 2 Kung 3:3; 9:9; 10:29; 13:2; 14:24; 15:9,18,24,28; 1 Kung 22:53; 1 Kung 16:3,26,31 |
 | nebukadnessar | נְבוּכַדְנֶאצַּר | 5019 | Nebukadnessar | proposed | Etablerad svensk form enligt FSB och hebreiskan; kung i Babel. | 2 Kung 24–25; 2 Krön 36:6–7,10; Esra 1:7 |
+| nechilot | הַנְּחִילוֹת | 5155 | Nehilót | approved | Musikalisk term i Ps 5:1, translittererad som namnterm enligt de psalmspecifika instruktionerna. Betydelsen är osäker; FSB:s form Nehilót behålls. | Ps 5:1 |
 | nedabja | נְדַבְיָה | 5072 | Nedabja | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:18 |
 | nefeg | נֶפֶג | 5298 | Nefeg | approved | Namnform enligt hebreiskan, i linje med 2 Sam 5:15; Davids son. Rättar FSB:s felöversatta 'Nyaföre' i 1 Krön 3:7 och 14:6. | 2 Sam 5:15; 1 Krön 3:7; 14:6 |
 | negev | נֶגֶב | 5045 | Sydlandet | approved | Regionen נֶגֶב återges 'Sydlandet' enligt FSB. I konstruktioner med folkgrupper används uttryck som 'Judas del av Sydlandet'. | 1 Sam 27:10; 30:1,14; Gen 13:1; Num 13:29 |
