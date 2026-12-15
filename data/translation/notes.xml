@@ -790,6 +790,22 @@
   <TEXT>I hebreiskan står ”den ena keruben” även här, men sammanhanget talar för att versen avser den andra keruben.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n14-004-001-01" book="14" chapter="4" verse="1" type="measure" status="proposed" anchor="tjugo alnar långt">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 centimeter. Tjugo alnar motsvarar ungefär 9 meter och tio alnar ungefär 4,5 meter.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n14-004-005-01" book="14" chapter="4" verse="5" type="measure" status="proposed" anchor="en handsbredd">
+  <TEXT>En handsbredd var ett antikt längdmått på omkring 7–8 centimeter.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n14-004-005-02" book="14" chapter="4" verse="5" type="measure" status="proposed" anchor="tre tusen bat">
+  <TEXT>Ett bat var ett antikt rymdmått för vätska på omkring 22 liter. Tre tusen bat motsvarar ungefär 66 000 liter.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n14-004-016-01" book="14" chapter="4" verse="16" type="comment" status="proposed" anchor="hans far">
+  <TEXT>Grundtexten säger ordagrant 'hans far' (אָבִיו), vilket här kan förstås som en hedersbeteckning för en mästare.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n14-010-011-01" book="14" chapter="10" verse="11" type="culture" status="proposed" anchor="skorpionpiskor">
   <TEXT>I grundtexten står ordagrant 'med skorpioner'. Här avses troligen piskor med vassa metallspetsar.</TEXT>
   <SOURCE>UXLC; BDB (עַקְרָב)</SOURCE>
