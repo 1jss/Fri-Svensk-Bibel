@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 571.
+Antal poster: 572.
 
 ## Termer
 
@@ -254,6 +254,7 @@ Antal poster: 571.
 | farao | פַּרְעֹה | 6547 | Farao | approved | Egyptisk kungatitel; återges Farao med versal enligt etablerat svenskt bruk. | 1 Kung 3:1; 1 Kung 9:16,24 |
 | farporten | שַׁעַר הַצֹּאן | 8179,6629 | Fårporten | approved | Portnamn; återges Fårporten. | Nehemja 3:1,32; 12:39 |
 | filisteer | פְּלִשְׁתִּים | 6430 | filistéer | approved | Folket återges 'filistéer' (singular 'filisté') i hela Första Samuelsboken. Formen följer FSB och undviker varianten 'filisteer'. | 1 Sam 4–7; 13–14; 17–18; 21; 23; 27–31 |
+| gad | גָּד | 1410 | Gad | approved | Etablerad svensk form för profeten och siaren Gad. Skiljs från stamfadern Gad. | 1 Krön 21:9; 29:29; 2 Krön 29:25 |
 | gai | גַּיְא | 1516 | Gai | approved | Ortnamn i 1 Sam 17:52. Hebreiskan גַּיְא kan också betyda 'dal'; här återges det som ortnamnet Gai. | 1 Sam 17:52 |
 | galileen | גָּלִיל | 1551 | Galileen | approved | Områdesnamnet återges Galileen. | 1 Kung 9:11 |
 | gallim | גַּלִּים | 1554 | Gallim | approved | Ortnamn; återges 'Gallim'. | 1 Sam 25:44 |
