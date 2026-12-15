@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 748.
+Antal poster: 751.
 
 ## Termer
 
@@ -180,6 +180,7 @@ Antal poster: 748.
 | alva | עַלְוָה | 5933 | Alva | approved | Edoms stamhövding. Löptexten följer qere עַלְוָה (Alva); ketiv läser עליה. | 1 Krön 1:51; Gen 36:40 |
 | amalek | עֲמָלֵק | 6002 | Amalek | approved | Folket återges 'amalekiter'; landet/personen 'Amalek'. | 1 Sam 15:1–32; 27:8; 30:1–18 |
 | amana | אֲמָנָה |  | Amana | approved | Följer UXLC:s qere (ketiv: אֲבָנָה, Abana) i 2 Kung 5:12. | 2 Kung 5:12 |
+| amarja | אֲמַרְיָהוּ | 568 | Amarja | proposed | Namnform enligt hebreiskan och FSB; överstepräst i 2 Krön 19:11. | 2 Krön 19:11 |
 | amasa | עֲמָשָׂא | 6021 | Amasa | approved | Namnet återges Amasa enligt etablerat svenskt bruk. | 1 Kung 2:5,32 |
 | amasai | עֲמָשַׂי | 6022 | Amasai | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15. | 1 Krön 15:24 |
 | amasja | אֲמַצְיָהוּ | 558 | Amasja | approved | Etablerad svensk form; kung i Juda, Joas son. | 2 Kung 14; 1 Krön 3:12 |
@@ -411,6 +412,7 @@ Antal poster: 748.
 | isai | יִשַׁי | 3448 | Isai | approved | Namn enligt hebreiskan; far till David. | Rut 4:17, 22 |
 | isaskar | יִשָּׂשכָר | 3485 | Isaskar | approved | Enhetlig svensk form 'Isaskar', i linje med FSB i Moseböckerna. FSB 1 Kung 4:17 har 'Issaskar'. | 1 Mos 30:18; 1 Kung 15:27; 1 Kung 4:17 |
 | isebel | אִיזֶבֶל | 348 | Isebel | approved | Etablerad svensk form 'Isebel' enligt FSB. | 1 Kung 19:1,2; 1 Kung 16:31; 18:4,13,19; 19:1,2; 21; 19:1–2; 2 Kung 9 |
+| ismael | יִשְׁמָעֵאל | 3458 | Ismael | proposed | Etablerad svensk form enligt hebreiskan och FSB; far till Sebadja i 2 Krön 19:11. | 2 Krön 19:11 |
 | israel | יִשְׂרָאֵל | 3478 | Israel | approved | Etablerad svensk form. | 1 Kung 4:1,7,20,25 |
 | itiel | אִיתִיאֵל | 384 | Itiel | proposed | Namnet återges ’Itiel’ konsekvent i 30:1. | Ordspr 30:1 |
 | iva | עִוָּה | 5755 | Iva | approved | Ortnamn enligt FSB. | 2 Kung 18:34; 19:13 |
@@ -649,6 +651,7 @@ Antal poster: 748.
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
 | sausa | שַׁוְשָׁא | 7798 | Sausa | approved | FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja. | 1 Krön 18:16 |
 | sealtiel | שְׁאַלְתִּיאֵל | 7597 | Sealtiel | approved | Etablerad svensk form; Serubbabels far. | Esra 3:2; 1 Krön 3:17 |
+| sebadja | זְבַדְיָהוּ | 2069 | Sebadja | proposed | Namnform enligt hebreiskan och FSB; levit i 2 Krön 17:8 och ledare för Juda hus i 19:11. | 2 Krön 17:8; 19:11 |
 | sebanja | שְׁבַנְיָהוּ | 7645 | Sebanja | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15. | 1 Krön 15:24 |
 | sebna | שֶׁבְנָה | 7644 | Sebna | approved | Namnform enligt hebreiskan; sekreterare. | 2 Kung 18:18,26,37; 19:2 |
 | sebuda | זְבוּדָּה |  | Sebuda | proposed | Qere-läsningen זְבוּדָּה i 2 Kung 23:36 återges Sebuda. Ketiv läser זבידה (Sebida). | 2 Kung 23:36 |
