@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 757.
+Antal poster: 758.
 
 ## Termer
 
@@ -398,6 +398,7 @@ Antal poster: 757.
 | hofni | חָפְנִי | 2652 | Hofni | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17 |
 | horeb | חֹרֵב | 2722 | Horeb | approved | Etablerad svensk form för Guds berg. | 1 Kung 19:8 |
 | hores | חֹרְשָׁה | 2793 | Hores | approved | Ort/område i Sifs öken; återges 'Hores' enligt FSB. | 1 Sam 23:15,16,18,19 |
+| hornporten | שַׁעַר הַפּוֹנֶה | 8179,6437 | Hörnporten | proposed | Portnamnet שַׁעַר הַפּוֹנֶה återges Hörnporten i linje med 2 Kung 14:13, 2 Krön 26:9, Jer 31:38 och Sak 14:10. FSB har Poneporten i 2 Krön 25:23; formen normaliseras. | 2 Kung 14:13; 2 Krön 26:9; Jer 31:38; Sak 14:10 |
 | hosama | הוֹשָׁמָע | 1953 | Hosama | approved | Namnform enligt FSB och hebreiskan; Jekonjas son. | 1 Krön 3:18 |
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
 | hubba | חֻבָּה | 3160 | Hubba | approved | Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'. | 1 Krön 7:34 |
