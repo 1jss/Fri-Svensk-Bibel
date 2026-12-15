@@ -766,6 +766,16 @@
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram. 10 000 dariker motsvarar ungefär 84 kg guld.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
  </NOTE>
+ <NOTE id="n14-034-006-01" book="14" chapter="34" verse="6" type="variant" status="proposed" anchor="ruiner">
+  <TEXT>Ketiv har בהר בתיהם, 'på berget, deras hus'. Qere har בְּחַרְבֹתֵיהֶם, 'i deras ruiner'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>בְּחַרְבֹתֵיהֶם (qere); בהר בתיהם (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n14-034-009-01" book="14" chapter="34" verse="9" type="variant" status="proposed" anchor="återvände">
+  <TEXT>Ketiv läser וישבי, 'och Jerusalems invånare'. Qere läser וַיָּשֻׁבוּ, 'och de återvände'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>וַיָּשֻׁבוּ (qere); וישבי (ketiv)</READING>
+ </NOTE>
  <NOTE id="n15-002-069-01" book="15" chapter="2" verse="69" type="coin" status="proposed" anchor="gulddariker">
   <TEXT>En dariker var ett persiskt guldmynt som vägde omkring 8,4 gram.</TEXT>
   <SOURCE>UXLC; historiska mynt</SOURCE>
