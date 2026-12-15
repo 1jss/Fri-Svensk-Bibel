@@ -806,6 +806,10 @@
   <TEXT>Grundtexten säger ordagrant 'hans far' (אָבִיו), vilket här kan förstås som en hedersbeteckning för en mästare.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n14-008-018-01" book="14" chapter="8" verse="18" type="coin" status="proposed" anchor="fyrahundrafemtio talenter">
+  <TEXT>En talent var ett viktmått för guld på omkring 30–34 kg. Fyrahundrafemtio talenter motsvarar ungefär 13,5–15,3 ton guld.</TEXT>
+  <SOURCE>UXLC; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n14-009-009-01" book="14" chapter="9" verse="9" type="measure" status="proposed" anchor="hundratjugo talenter guld">
   <TEXT>En talent var ett viktmått för guld, omkring 30–34 kg. Hundratjugo talenter motsvarar ungefär 3,6–4 ton.</TEXT>
   <SOURCE>UXLC; historiska mått</SOURCE>

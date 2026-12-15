@@ -400,7 +400,7 @@ Antal poster: 748.
 | hosea | הוֹשֵׁעַ | 1954 | Hosea | approved | Etablerad svensk form för Elas son, kung över Israel. Skiljs från profeten Hosea. | 2 Kung 15:30; 17:1,3,4; 18:1,9,10 |
 | hubba | חֻבָּה | 3160 | Hubba | approved | Qere-läsningen וְחֻבָּה återges Hubba. Ketiv har יחבה; FSB hade 'Jaba'. | 1 Krön 7:34 |
 | hundratornet | מִגְדַּל הַמֵּאָה | 4026,3968 | Hundratornet | approved | Tornnamn; återges Hundratornet i stället för FSB:s Hammeatornet. | Nehemja 3:1; 12:39 |
-| huram | חוּרָם | 2361 | Huram | approved | Namnet på kopparsmeden i Andra Krönikeboken återges 'Huram' enligt hebreiskan חוּרָם och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. I 2 Krön 9:10 normaliseras FSB:s växlande form Hirams till Huram. | 2 Krön 2:3,11–13; 4:11,16; 8:2,18; 9:10,21 |
+| huram | חוּרָם | 2361 | Huram | approved | Namnet חוּרָם återges 'Huram' i Andra Krönikeboken för både kungen i Tyrus (2:3,11–13) och kopparsmeden (4:11,16), enligt hebreiskan och FSB, till skillnad från 'Hiram' i Första Kungaboken (חִירָם). I 4:11 följs qere חוּרָם; ketiv skriver חירם. I 2 Krön 8:2,18 och 9:10,21 normaliseras FSB:s växlande former till Huram. | 2 Krön 2:3,11–13; 4:11,16; 8:2,18; 9:10,21 |
 | husai | חוּשָׁי | 2365 | Husai | approved | FSB-formen 'Husai' behålls. | 1 Kung 4:16 |
 | husatiten | חֻשָׁתִי | 2843 | husatiten | approved | Beteckningen för Sibbekai återges enhetligt husatiten, i linje med 2 Sam 21:18 och 1 Krön 20:4, i stället för FSB:s avvikande 'husariten' i 1 Krön 27:11. | 2 Sam 21:18; 1 Krön 20:4; 27:11 |
 | husim | חוּשִׁים / חֻשִׁים / חֻשִׁם | 2366 | Husim | approved | Namnet återges Husim. FSB växlade mellan Husim och Huseim i 1 Krön 8:8 och 8:11. | 1 Krön 7:12; 8:8,11 |
