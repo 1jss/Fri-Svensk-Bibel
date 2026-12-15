@@ -7,13 +7,14 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 871.
+Antal poster: 873.
 
 ## Termer
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | abaddon | אֲבַדּוֹן | 11 | avgrunden | proposed | אֲבַדּוֹן återges ’avgrunden’ som beteckning för dödsrikets fördärvsmakt, parallellt med שְׁאוֹל ’dödsriket’. | Ordspr 15:11; 27:20 |
+| ajelet-hashachar | אַיֶּלֶת הַשַּׁחַר | 355,7837 | Morgonrodnadens hind | proposed | Musikalisk beteckning i psalmöverskriften Ps 22:1. Återges enligt FSB som 'Morgonrodnadens hind' (ordagrant 'gryningens hind') och hålls som fast titel. | Ps 22:1 |
 | alamot | עֲלָמוֹת | 5961 | Alamót | proposed | Musikalisk beteckning; betydelsen är osäker. Behålls som Alamót enligt FSB. | Ps 46:1; 1 Krön 15:20 |
 | algumtra | אַלְגּוּמִּים | 418 | algumträ | proposed | Okänt träslag. I 2 Krön 2:8 och 9:10–11 återges אַלְגּוּמִּים som algumträ enligt FSB, skilt från almugträ (אַלְמֻגִּים, Strong 484) i 1 Kung 10:11–12. | 2 Krön 2:8; 9:10–11 |
 | alluf | אַלּוּף / אַלּוּפֵי | 441 | stamhövding | approved | אַלּוּף betecknar en ledare för en stam eller släkt i Edom. Återges 'stamhövding' i 1 Krön 1:51–54 och skiljs från israelitiska furstar (נָגִיד) och filistéiska hövdingar (סֶרֶן). | 1 Krön 1:51–54; Gen 36:15–43 |
@@ -872,6 +873,7 @@ Antal poster: 871.
 |---|---|---|---|---|---|---|
 | adonai | אֲדֹנָי | 136 | Herren | proposed | אֲדֹנָי återges Herren som Gudsbeteckning i Ps 2:4. Grundtextens åtskillnad mellan אֲדֹנָי och tetragrammet יהוה (också återgivet Herren) bevaras i ordlistan; formen Herre används i direkt tilltal. | Ps 2:4; guide §5 |
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
+| el | אֵל / אֵלִי | 410 | Gud | proposed | אֵל återges 'Gud' som Gudsbeteckning; suffixformen אֵלִי återges 'min Gud'. Skiljs från elohim (אֱלֹהִים, 430). | Ps 22:2,11 |
 | elohim | אֱלֹהִים | 430 | Gud | approved | אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7. | Ps 20:2,6,8; Ps 91:2; guide §7 |
 | elyon | עֶלְיוֹן | 5945,5946 | den Högste | approved | Gudsbeteckning; återges ’den Högste’ med versal som titel. Hebreiskt Strong 5945 används i Psaltaren, arameiska 5946 i Daniel. | Dan 3:26; Dan 4:14; Dan 7:18; Ps 7:18; 9:3; 21:8; 46:5; 50:14; 57:3; 91:1,9; Ps 18:14 |
 | netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
