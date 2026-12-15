@@ -91,7 +91,7 @@ tirshata	term	תִּרְשָׁתָא	8660	ståthållare	approved	Persisk titel f
 netinim	term	נְתִינִים	5411	tempelslavar	approved	Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB.	Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20
 pelekh	term	פֶּלֶךְ	6418	distrikt / slända	approved	Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’.	Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19
 shofar	term	שׁוֹפָר	7782	basun	approved	Blåsinstrument; återges basun i linje med Josua 6.	Nehemja 4:18,20
-sikel	measure	שֶׁקֶל	8255	sikel	approved	Antikt viktmått för silver, omkring 11–12 gram. Behålls som sikel.	Nehemja 5:15; 10:32
+sikel	measure	שֶׁקֶל	8255	sikel	approved	Antikt viktmått för silver och guld, omkring 11–12 gram. Behålls som sikel.	Nehemja 5:15; 10:32; 1 Kung 10:16; 1 Kr 21:25
 dariker	coin	דַּרְכְּמוֹן	1871	dariker	approved	Persiskt guldmynt, omkring 8,4 gram. Återges dariker; gulddariker i Nehemja 7:70–72.	Nehemja 7:70–72; Esra 2:69; 8:27
 mina	measure	מָנֶה	4488	mina	approved	Antikt viktmått, omkring 500 gram. Behålls som mina.	Nehemja 7:71–72; Esra 2:69; 8:26
 ofel	name	עֹפֶל	6077	Ofel	approved	Stadsdel eller kulle i Jerusalem; behålls som Ofel.	Nehemja 3:26–27; 11:21
@@ -681,6 +681,7 @@ nevel	term	נֵבֶל / נְבָלִים	5035	psaltare	approved	Stränginstrumen
 noga	name	נֹגַהּ	5052	Noga	approved	Namnform enligt hebreiskan; Davids son. Rättar FSB:s felöversatta 'Noggrant' i 1 Krön 3:7 och 14:6.	1 Krön 3:7; 14:6
 obed-edom	name	עֹבֵד־אֱדֹם / עֹבֵד אֱדֹם	5654	Obed-Edom	approved	Namn enligt hebreiskan. Beteckningen הַגִּתִּי återges 'från Gat'. Gittiten förvarade arken och tjänstgjorde som levit.	2 Sam 6:10–12; 1 Krön 13:13–14; 15:18,21,24–25
 ohel	name	אֹהֶל	169	Ohel	approved	Namnform enligt hebreiskan; Serubbabels son.	1 Krön 3:20
+ornan	name	אָרְנָן	771	Ornan	proposed	Namnet återges Ornan enligt hebreiskan i 1 Kr 21, till skillnad från Arauna (אֲרַוְנָה) i 2 Sam 24. Formerna harmoniseras inte.	1 Kr 21:15,18,20–25,28
 ov	term	אוֹב	178	ande	approved	אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'.	1 Krön 10:13; 1 Sam 28:8; jfr spakvinna
 pedaja	name	פְּדָיָה	6305	Pedaja	approved	Namnform enligt FSB och hebreiskan; Jekonjas son och Serubbabels far.	1 Krön 3:18,19
 pelaja	name	פְּלָיָה	6411	Pelaja	approved	Namnform enligt FSB och hebreiskan; Eljoenais son.	1 Krön 3:24; Neh 8:7; 10:10
@@ -695,6 +696,7 @@ rodanim	name	רוֹדָנִים	1721	Rodanim	approved	Namn bland Javans söner i
 sallum	name	שַׁלּוּם	7967	Sallum	approved	Namnform enligt FSB och hebreiskan; Josias son.	1 Krön 3:15
 sammai	name	שַׁמַּי / שַׁמָּי	8060	Sammai	approved	Namnet återges Sammai i 1 Krön 2:28, 32, 44–45. FSB växlar mellan 'Sammai' och 'Samai'. Skiljs från Samma (שַׁמָּה, 8048).	1 Krön 2:28,32,44–45
 sasak	name	שָׁשָׁק	8349	Sasak	approved	Namnet återges Sasak i både 1 Krön 8:14 och 8:25. FSB växlade mellan Sasak och Sasas.	1 Krön 8:14,25
+satan-1kr	name	שָׂטָן	7854	Satan	proposed	Utan artikel i 1 Kr 21:1 betecknar שָׂטָן egennamnet Satan, i linje med NT-posten satan. Med artikel (הַשָּׂטָן) återges det Åklagaren enligt satan-ot.	1 Kr 21:1
 sausa	name	שַׁוְשָׁא	7798	Sausa	approved	FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja.	1 Krön 18:16
 sealtiel	name	שְׁאַלְתִּיאֵל	7597	Sealtiel	approved	Etablerad svensk form; Serubbabels far.	Esra 3:2; 1 Krön 3:17
 sebanja	name	שְׁבַנְיָהוּ	7645	Sebanja	proposed	Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15.	1 Krön 15:24
