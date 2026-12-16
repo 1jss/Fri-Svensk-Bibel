@@ -3036,6 +3036,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:11": {
+      "date": "2026-12-16",
+      "fsb_sha256": "8f84cda9a20280ea5f9eeb8b93b80b24f9181ab930384ed4d366071ceda6ead4",
+      "hebrew_sha256": "04db53344a9e60c6020f744a05ea4e65e530b75e102b0003c02c23d6d8e05d0c",
+      "note": "Jesaja 11 reviderad mot UXLC: Herrens Ande (v2), med rättfärdighet (v4), singularbilder (v6-8), kvarleva och banér (v10-12), motståndare och fientlig (v13-14), glödhet andedräkt och sandaler (v15), Assyrien (v11,16).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:2": {
       "date": "2026-12-16",
       "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
