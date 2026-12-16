@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:57": {
+      "date": "2026-12-16",
+      "fsb_sha256": "fb51ca8450a7ce75ea5709e052b3475d380c7a406a34e77e8ecd2e16b37d9900",
+      "hebrew_sha256": "90765a8a7db41a67032ae57a0b1ca0dead7a0f9b13fa93a816315cf9ef46ae00",
+      "note": "Översatt mot UXLC. Rättade bl.a. v3, v5–6, v8–9, v11–12, v14–16, v19–21; följer qere i v19; noter för ordspel i v6 och oklara uttryck i v8–9.",
+      "notes_sha256": "1ae7c262c15e1a404ccc7930cd90854dbb6a6944c82ef3b0dc57a1d3a770f73c",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
