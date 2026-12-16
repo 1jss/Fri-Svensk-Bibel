@@ -1882,6 +1882,14 @@
       "notes_sha256": "987f3cf9b50b2dc7f6062ece50ad45492659be8243862158a6f7b46ac6abf49c",
       "status": "self_checked"
     },
+    "19:149": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a77b8ecde59700578c3e3fc1315abcf8b67774a9aeb14f6c4cfcd999380ff4ff",
+      "hebrew_sha256": "15fbe40401d2fed77fe4c2fadc3673edec46800da7610232acb06fe2a3cd80eb",
+      "note": "Källval: חֲסִידִים → trogna, יְשׁוּעָה → räddning, מִשְׁכְּבוֹת → bäddar, גָּרוֹן → strupe, הָדָר → ära (ej välsignelse), לַעֲשׂוֹת-kedjan v6–9 bevarad över versgränser.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:15": {
       "date": "2026-12-15",
       "fsb_sha256": "76e2cfdc545e69af8964ba3f0662af8a6bb46a53d477c8422ec8f036979dfb49",
