@@ -3052,6 +3052,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:5": {
+      "date": "2026-12-16",
+      "fsb_sha256": "cba42b37ca5871f9e85f814b7d1505cf392476c49c4c75490e03ed0500987d8b",
+      "hebrew_sha256": "f9a12d529b35ce491da46241c5f88dbab81874442323f3218609c1a2f1d9f8dd",
+      "note": "Översatt mot UXLC: återställda ve-rop (5:8,11,18,20–22), rättade bilder och detaljer (v7 ordlek, v10 mått, v12 lyror, v13 kunskap, v17 främlingar, v19 veta, v24 halm/låga, v26 fana/vissling, v27 sandalrem, v28–29 singular). Noter: ordlek v7, mått v10.",
+      "notes_sha256": "3498e4b24959632e7141226f4b6ffdc12bff872a239dbd3e7a908587f5d0b8c6",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
