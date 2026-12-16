@@ -1952,6 +1952,14 @@
       "notes_sha256": "5fa302a5a3e3e67d03cf02359f817dcc15e25622ad75b74edcd94f244dda4aa8",
       "status": "self_checked"
     },
+    "19:70": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c2d990c7e1acb8c711e7f853406b23e069d3c3a04bb8e67535279ca76a22f26c",
+      "hebrew_sha256": "6ab2f6f213de942244b5631fb7337d278d83f5b09db05cf51a4ebf308b43d1e0",
+      "note": "Psalmöverskrift och sex verser mot UXLC. För sångledaren enligt ordlistan. Rättade Aha i v.4 och älskar i v.5 mot hebreiskan. Betryckt och dröj enligt Ps 40. Inga nya ordlisteposter eller noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:8": {
       "date": "2026-12-15",
       "fsb_sha256": "189f62860928b8bf902b27c84129ff7a48ea42d58c1998600abcfe0a0dbeb8ec",
