@@ -3036,6 +3036,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:16": {
+      "date": "2026-12-16",
+      "fsb_sha256": "87b96bf0985c9e61395b81c849535333d45e575a352f293adf5101101b99ab58",
+      "hebrew_sha256": "1c6fdf65082ab63fa6936fc4d90b01c4fdf3d9ef2e3496d02806fd0e978893f1",
+      "note": "Översatt mot UXLC: rättade v1–10,12,14 (bl.a. Moab v4, nåd/trohet/Davids tält v5, russinkakor v7, subjekt/objekt v8, vinträd v9, daglönare v14); v11 och v13 behållna.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:2": {
       "date": "2026-12-16",
       "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
