@@ -2040,6 +2040,14 @@
       "notes_sha256": "cc8795d687576a12f17ee8dd81b391560ba45dc21c0d3ef88f8f6864588de4a7",
       "status": "self_checked"
     },
+    "19:80": {
+      "date": "2026-12-16",
+      "fsb_sha256": "8453918cfc1fd117d610f0e098a2075c1b7855633389624f3de596751e2c630b",
+      "hebrew_sha256": "4a2ff0faf11fa4b859b4254b900ca2eded9071f31112a74ca48ad7f77e2149f8",
+      "note": "Moderniserad mot UXLC: enhetlig refräng (återställ oss), 'Liljorna' och 'För sångledaren', återställda konkreta bilder (Guds cedrar, grenar, plantan) och två comment-noter om שָׁלִישׁ och מָדוֹן.",
+      "notes_sha256": "def231545c4cc586bc6b733495f94d30e2a28eeccac82a38838783b04d7abede",
+      "status": "self_checked"
+    },
     "19:9": {
       "date": "2026-12-15",
       "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
