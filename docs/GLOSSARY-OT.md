@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 904.
+Antal poster: 905.
 
 ## Termer
 
@@ -462,6 +462,7 @@ Antal poster: 904.
 | hasabja | חֲשַׁבְיָהוּ | 2811 | Hasabja | proposed | Namnform enligt FSB; levit och ledare, bland annat i 2 Krön 35:9. | 1 Krön 6:45; 25:3,19; 2 Krön 35:9; Esra 8:19,24; Neh 12:24 |
 | hasadja | חֲסַדְיָה | 2619 | Hasadja | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
 | hasael | חֲזָאֵל | 2371 | Hasael | approved | Etablerad svensk form. | 1 Kung 19:15,17 |
+| hasar-hattikon | חָצֵר הַתִּיכוֹן | 2694 | Hasar-Hattikon | approved | Ortnamn i Hesekiels gränsbeskrivning. Translittereras 'Hasar-Hattikon' efter hebreiskan חָצֵר הַתִּיכוֹן i stället för att översätta תִּיכוֹן ('mellersta') som FSB gör. | Hes 47:16 |
 | hasor | חָצוֹר | 2674 | Hasor | approved | Etablerad svensk form. | 1 Sam 12:9; Jos 11; Dom 4 |
 | hasra | חַסְרָה | 2641 | Hasra | proposed | Namnform enligt hebreiskan och FSB; Tokehats far. | 2 Krön 34:22 |
 | hasuba | חֲשֻׁבָה | 2807 | Hasuba | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
