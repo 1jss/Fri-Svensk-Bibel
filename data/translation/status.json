@@ -1945,6 +1945,14 @@
       "notes_sha256": "a627e419241fcafef5191e1003cb2a838a41803253996a2b0f2f9e637a00501d",
       "status": "self_checked"
     },
+    "19:64": {
+      "date": "2026-12-16",
+      "fsb_sha256": "deb4b7cd451a6fa50c04e74d7de2829ce8f1e4db12d3b9b721850cb3d872045c",
+      "hebrew_sha256": "f55edc49bf6639610ee5e8f0f5eed77b0c4e308f4e0f880cbd241b85d9f14f1b",
+      "note": "Följde UXLC: שיח 'klagar', מסוד 'hemliga råd', מפחד אויב 'skräcken för fienden', למו 'dem' (inte 'oss'), חפש/מחפש som ordlek, יתנדדו 'viker undan', ישרי לב 'rättsinniga'. Tre comment-noter (v6, v7, v9).",
+      "notes_sha256": "eb30b66a76acad28e50daef1b33b844f6e13092a3757bfcacb9b8767b0be2fe7",
+      "status": "self_checked"
+    },
     "19:67": {
       "date": "2026-12-16",
       "fsb_sha256": "7fe3cb46e309652acd0d3a43433af2b69f73cc9af0027ea4a6c734dbd2f54b54",
