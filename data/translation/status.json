@@ -1706,6 +1706,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:127": {
+      "date": "2026-12-16",
+      "fsb_sha256": "0b95983c72d0286fa17286cd73cc81159534072a67542852c691e6b00a8eb200",
+      "hebrew_sha256": "90147d8989c8647c245b07374fb8eec0f80186030f3aa43bd4c6e724255795a5",
+      "note": "Källtroget: förgäves (שוא) tre gånger, sömn åt den han älskar (singular), arvslott och moderlivets frukt, krigare för גבור, talar med fiender i porten. Noter 127:2 och 127:5.",
+      "notes_sha256": "213b4f193bec24e182e6831198d5ddcf2c5ccc471f6bbd2e49ff5fd2dd8038d9",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
