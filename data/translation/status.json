@@ -1547,6 +1547,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:114": {
+      "date": "2026-12-16",
+      "fsb_sha256": "d82705be056cf458b7fce6c652b8cdc5d93d85c0962e807bbfebd6fc671f17d7",
+      "hebrew_sha256": "9c2d56c7c996d1ad116160d174b270ccb5170c27618fce7cda432000229212d0",
+      "note": "Jakobs hus i v.1, rike för ממשלות i v.2, imperativ 'Bäva, jord' och 'Jakobs Gud' utan tillagt 'ansikte' i v.7–8, 'vattenfylld damm' för אגם och 'flintstenen' för חלמיש i v.8; ordlistepost adon tillagd, inga noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:12": {
       "date": "2026-12-15",
       "fsb_sha256": "f8e7f9e25bd20b1b7bc0280591bfd884719558f7e2465e9594286a52323e77c4",
