@@ -2064,6 +2064,14 @@
       "notes_sha256": "f66d415191f90b54740651076370576485220ee780b780c6fe570cfeb62806f9",
       "status": "self_checked"
     },
+    "19:78": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c38a816c8cab350b48c9530979b4d3e3936f0380ed1ad169d74d288394b23c49",
+      "hebrew_sha256": "c60f1c5873456d919559475792550c96dced399a91a241cd7dbcf643d48cd5f8",
+      "note": "Översatt mot UXLC. Maskil enligt överskriftstraditionen, återlösare och friköpte enligt ordlistan/Ps 19, gräshoppor/vandringsgräshoppor för חסיל/ארבה, sykomorer för שקמה. En comment-not om den svåra bilden i v.65. Inga nya ordlisteposter.",
+      "notes_sha256": "7ef1fd2e44cdf5954633fa8efa18d998b74899c104959491e35cb4bf0acdc7ac",
+      "status": "self_checked"
+    },
     "19:79": {
       "date": "2026-12-16",
       "fsb_sha256": "1753c6d03f1610f695e5c1934b3568baee27cf82bcd6334f75628a3bc275dd13",
