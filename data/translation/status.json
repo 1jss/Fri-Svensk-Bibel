@@ -1794,6 +1794,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:138": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a0f9f23a6d5b6f07148a8354a502a137eeb01930328ba036926fb7308da47bba",
+      "hebrew_sha256": "277d47d1af114001a9a623cc004551246c39f61772946fe859f47f767ae8017c",
+      "note": "Följer UXLC: 'av hela mitt hjärta', 'ditt ord större än ditt namn', 'orden från din mun', 'den ödmjuke / den högmodige', 'mitt i nöden', tar bort FSB:s tillägg 'som en mur'. Not om syntaktisk ambiguitet i 138:2.",
+      "notes_sha256": "63205c6ee16d940105211c04f8242204f87d18ae7b1fcda780634c8cb5dd5e1b",
+      "status": "self_checked"
+    },
     "19:14": {
       "date": "2026-12-15",
       "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",
