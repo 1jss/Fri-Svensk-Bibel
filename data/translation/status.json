@@ -3316,6 +3316,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:45": {
+      "date": "2026-12-16",
+      "fsb_sha256": "106e246eea550d9657314ef1ef1be478eafc8a156b2f489ffc04c4554b92e5b5",
+      "hebrew_sha256": "6ff7fd8302980d0f0caeb19a1c72c7773d82b96171a21456a0458fa9ae982d13",
+      "note": "Översatt mot UXLC; rättat Kores, ketiv/qere, bildspråk, namn (Kush, Seba) och tillagt en kort kommentar om det ovisa ordet i 45:2.",
+      "notes_sha256": "f0ea9e592dee44a4805aaca3ff5263c5799818d6a33d1b17cb0e2bf5021f0bd1",
+      "status": "self_checked"
+    },
     "23:46": {
       "date": "2026-12-16",
       "fsb_sha256": "4b5844cbcb7bb7f0f06b300e34d972865c510576e75b53e43b03c980ae06d677",
