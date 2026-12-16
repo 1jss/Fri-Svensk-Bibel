@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 879.
+Antal poster: 880.
 
 ## Termer
 
@@ -894,6 +894,7 @@ Antal poster: 879.
 | amah | אַמָּה | 520 | aln | approved | Antikt längdmått, omkring 45 cm. Behålls som ’aln’ i texten och förklaras i not. | Ester 5:14; 7:9; Nehemja 3:13; Esra 6:3 |
 | bat | בַּת | 1324 | bat | approved | Antikt rymdmått för vätska, omkring 22 liter. Behålls som 'bat' i texten och förklaras i not. | 1 Kung 7:26,38 |
 | efah | אֵיפָה | 374 | efa | proposed | אֵיפָה återges ’efa’ som mått för torra varor. I Ordspr 20:10 står två efa-mått för oärliga dubbla mått. | Ordspr 20:10 |
+| hin | הִין | 1969 | hin | approved | Ett hin (הִין) är ett antikt rymdmått för vätska, omkring 3,7 liter. Behålls som 'hin' i texten och förklaras i not. | Hes 4:11 |
 | kab | קַב | 6894 | kab | approved | Ett kab (קַב) är ett antikt rymdmått för torra varor, omkring 1,2 liter, en sjättedel av ett seah. Behålls som 'kab' i texten och förklaras i not. | 2 Kung 6:25 |
 | kor | כֹּר | 3734 | kor | approved | Ett antikt rymdmått för torra varor. Behålls som 'kor' i texten och förklaras i not. | 1 Kung 5:11; 1 Kung 4:22 |
 | mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72; Esra 2:69; 8:26 |
