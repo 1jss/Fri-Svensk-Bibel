@@ -1794,6 +1794,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:136": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c15a0fc521aa3b803b8bcdd732d764aa46738817240cf25d0f79071fe5a9af0b",
+      "hebrew_sha256": "c7028c905d855cdb2ddae2aab1ea67a82ddc7ba9a3fd775670a4f7793beae1e6",
+      "note": "Ps 136 mot UXLC: gudarnas Gud och herrarnas Herre (v.2–3), עשה→gjort (v.5,7), רקע→brett ut (v.6), נפע→störtade (v.15), i öknen (v.16), bort från ovänner (v.24), himlens Gud (v.26); adon utökad med 136:3; inga nya noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:137": {
       "date": "2026-12-16",
       "fsb_sha256": "69fcde8792f26a9e4446bd37109a8d6744170fa91806ec797b51737319166225",
