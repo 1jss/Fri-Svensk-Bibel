@@ -1855,6 +1855,10 @@
   <TEXT>I grundtexten saknas måttenhet i denna vers. Den underförstås från v. 16–19, där mätningen anges i stänger.</TEXT>
   <SOURCE>UXLC</SOURCE>
  </NOTE>
+ <NOTE id="n26-043-013-01" book="26" chapter="43" verse="13" type="measure" status="proposed" anchor="en span">
+  <TEXT>En aln var ett antikt längdmått på omkring 45 cm. Här är alnen en handsbredd längre än en vanlig aln. En span var ett antikt längdmått på omkring 22 cm, det vill säga en halv aln.</TEXT>
+  <SOURCE>UXLC; BDB; historiska mått</SOURCE>
+ </NOTE>
  <NOTE id="n27-002-004-01" book="27" chapter="2" verse="4" type="culture" status="proposed" anchor="arameiska">
   <TEXT>Från och med här och till 7:28 är Daniels bok skriven på arameiska.</TEXT>
   <SOURCE>UXLC</SOURCE>
