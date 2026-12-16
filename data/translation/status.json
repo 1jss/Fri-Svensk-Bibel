@@ -3036,6 +3036,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:18": {
+      "date": "2026-12-16",
+      "fsb_sha256": "df296854fcfc9b42d08c0aaffeeec70a30850482cd34ab9744005a03062c568f",
+      "hebrew_sha256": "8d13549735c84302fa1c0a0383457f03fcf4daf22d58ea127da0e9ecef73ba0a",
+      "note": "Översatt mot UXLC: Ve/Kush, papyrusbåtar, signal/basun, sommar/vinter, en gåva; noter inga, ordlista följd (Kush, Sebaot, basun).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:2": {
       "date": "2026-12-16",
       "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
