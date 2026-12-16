@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 909.
+Antal poster: 910.
 
 ## Termer
 
@@ -111,6 +111,7 @@ Antal poster: 909.
 | naval-dare | נָבָל | 5036 | dåre | proposed | Common noun נָבָל (Strong 5036) återges 'dåre' i Ps 14:1 och 53:2, skilt från personnamnet Nabal (נָבָל, Strong 5037). | Ps 14:1; 53:2 |
 | nebel | נֵבֶל / נְבָלִים | 5035 | psaltare | approved | Stränginstrumentet נֵבֶל återges 'psaltare' i GT, i enlighet med FSB. | 1 Krön 13:8; 15:16,20,28; 16:5; 25:1,6 |
 | nefesh | נֶפֶשׁ / נַפְשִׁי | 5315 | själ / liv | approved | Kontextstyrd term, parallell med NT-post psyche (”liv / själ”). I Ps 23:3 ”min själ”. Används om hela personen och livet, inte bara en abstrakt själ. I Ps 11:1 återges לְנַפְשִׁי idiomatiskt ”till mig”. | Ps 7:3,6; Ps 11:1,5; Ps 23:3; 6:4–5; 16:10; 30:4; 35:9 |
+| neginah | נְגִינָה / נְגִינַת / נְגִינוֹת | 5058 | stränginstrument / strängaspel | proposed | Om stränginstrument och strängaspel. I psalmöverskrifter med בִּנְגִינוֹת och עַל־נְגִינַת återges ordet med stränginstrument enligt Ps 4:1, 6:1 och 61:1. Fristående om musik i Ps 77:7 återges det strängaspel. | Ps 4:1; 6:1; 54:1; 55:1; 61:1; 67:1; 76:1; 77:7 |
 | neshekh-tarbit | נֶשֶׁךְ / תַּרְבִּית | 5392,8636 | ocker och ränta | proposed | נֶשֶׁךְ och תַּרְבִּית återges ’ocker och ränta’ som tekniska termer för räntetagning. | Ordspr 28:8 |
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
