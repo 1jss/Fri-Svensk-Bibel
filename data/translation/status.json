@@ -1706,6 +1706,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:125": {
+      "date": "2026-12-16",
+      "fsb_sha256": "481c0849de7db929aad1e0fcf3e277c46bde4de6ab941664e80342dd2f586bf3",
+      "hebrew_sha256": "42d15b4bc7e9f28dd960d52df97248e5c367ef2bf1ce947a6f8ef87e78de517b",
+      "note": "Översättningen följer UXLC; 'är som Sions berg' i v. 1, 'ogudaktighetens spira' och 'arvslott' i v. 3, 'sina krokiga vägar' och 'dem som gör det onda' i v. 5. Ordlisteposten shevet kompletterad med Ps 125:3. Inga nya noter behövdes.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
