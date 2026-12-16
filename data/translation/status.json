@@ -2135,6 +2135,14 @@
       "notes_sha256": "e0351050789d11e51c4f109d991342e012c428d3401f21ed814c073a6cebd752",
       "status": "self_checked"
     },
+    "19:93": {
+      "date": "2026-12-16",
+      "fsb_sha256": "e30164b982113a06f0507b3dd5a7f322b14f197604e77f5c39e036a7c3dcd1b4",
+      "hebrew_sha256": "641121fd5ddd53c7496a689e7bce3f6302ac773940aedf566ae2e7f4a2404d6d",
+      "note": "Källtroget: Herren är kung (ej 'min kung'), behåller upprepad klättring och 'spänt på sig makt', 'i höjden' för במרום (ej titeln den Höge), 'pålitliga' för נאמנו, 'för alltid' för לארך ימים. Not om sällsynta דכים.",
+      "notes_sha256": "46e3fc93c93ba9f6238c1744ed420363b3b1960d998ab2bd88237a96e9f4d438",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",
