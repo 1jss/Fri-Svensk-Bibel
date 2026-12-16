@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:54": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f6710c8d2f84bded039509f9180b8c8a7605b0e60aa2e0f6242ee806627eaeb8",
+      "hebrew_sha256": "13484f298c0c82644d3202baa1f9a5728fd95bb590d52b5b09b57fa024c9a4cd",
+      "note": "17 verser reviderade mot UXLC. Återlösare för gאל, barmhärtighet/nåd skilda, rättade missar i 54:8, 54:9, 54:11, 54:14, 54:17. Noter om antimon (54:11) och שִׁמְשֹׁתַיִךְ (54:12).",
+      "notes_sha256": "d7d0d1061812e4632069e7750b5e627fd98d81ec5b8f6efc396ba4a8725a6405",
+      "status": "self_checked"
+    },
     "23:55": {
       "date": "2026-12-16",
       "fsb_sha256": "fe1feb66117ee48901ce84dc52e9162d9c8333a59c8f60e2ee8d4a4c1842dfb5",
