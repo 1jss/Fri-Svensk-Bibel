@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:56": {
+      "date": "2026-12-16",
+      "fsb_sha256": "9832baee3b1fa5c6be78c7e6ed9909b7526891e571b321ab6da274c55bb89700",
+      "hebrew_sha256": "0614e89f8dc66ac6c79d65dcb51ac4500e2cf3d17b82c528c61d04424598166c",
+      "note": "Översatt mot UXLC: rättvisa/rättfärdighet i v1, eunuck i v3–4, minnesmärke och evigt namn i v5, Herren Gud i v8, qere hans väktare i v10, rättat v12 till större dag.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
