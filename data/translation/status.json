@@ -1683,6 +1683,14 @@
       "notes_sha256": "1622fc45a5bc9e984e9e99cd41910d8697a67bd16b66472ab41e5f652d1cfe1c",
       "status": "self_checked"
     },
+    "19:34": {
+      "date": "2026-12-16",
+      "fsb_sha256": "1200bf85da4c4fc85625dc7504d2d792a67d4bb76346ee8aa6efa54fe41a99d1",
+      "hebrew_sha256": "5a71749e036f17914b68398b4a6a39d6d53e351abbdfb98b8d43cfeb3bad36e6",
+      "note": "Vers 1 förtydligar Abimelek som subjekt för bortdrivandet; v. 10, 11 och 23 följer ordlistans termer för skydd/sakna; v. 19 behåller 'krossad' för både hjärta och ande; v. 22-23 'bli skyldiga' i stället för 'få skuld'; 'förlossar' moderniserat till 'befriar'.",
+      "notes_sha256": "2cb58a21f4976a91a9511a50c909f9918d615c0c0ce0d9ea56e67d1054bfbe2c",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",
