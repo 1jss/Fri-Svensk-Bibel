@@ -3148,6 +3148,14 @@
       "notes_sha256": "d1129e31eed897cfc5822ead2b5c18ed90855c8f6feb57a22611e3ecf418c013",
       "status": "self_checked"
     },
+    "23:29": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c441ce44731dd4bf29c02c250a1b331de6926d53550db7c03072a2cc699be573",
+      "hebrew_sha256": "9e438e11a149a569e4156cf42b2eec0bc3e0b52e6937e7223bb763c5d48e32a7",
+      "note": "Reviderat mot UXLC: Ariel/ordlek, syntax och betydelsefel i 1-24, moderniserad stil; not om Ariel.",
+      "notes_sha256": "a81642c7b8b7e2d9fc932bfda1e842490a83db3b468f7a0433f7e4edf5f08aee",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
