@@ -1961,6 +1961,14 @@
       "notes_sha256": "92fa156211f50c500b0a521b3fe49fceb89aa3ae602142f259f8cda5092f72ff",
       "status": "self_checked"
     },
+    "19:66": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c8a84c8d52bb72f7f0590d9de6d799f7648526f982309632e4ed5e1032e7f7fc",
+      "hebrew_sha256": "3626d08ac2af018e60e993919b9a73af5b5dda498eff27534f02781506919b54",
+      "note": "Modern översättning enligt ordlistan: För sångledaren, Herren/Gud, Sela, brännoffer. יכּחשו återges 'kryper' (comment-not), מצודה 'nätet', רויה 'överflöd' (comment-not). Vers 13–14 fortsätter över versgränsen med gemen inledning. Inga nya ordlisteposter.",
+      "notes_sha256": "bd2c670fc6697e224b579d4d79f3c874526a215dd0c7f6bb1840a7e07b1be45d",
+      "status": "self_checked"
+    },
     "19:67": {
       "date": "2026-12-16",
       "fsb_sha256": "7fe3cb46e309652acd0d3a43433af2b69f73cc9af0027ea4a6c734dbd2f54b54",
