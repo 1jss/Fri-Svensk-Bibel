@@ -1587,6 +1587,15 @@
   <TEXT>Hebreiskan har ordagrant 'din belägrares ben' (singular), det vill säga benen tillhörande den som belägrar dig. Övergången till 'du' och 'dem' i slutet av versen är plötslig också i grundtexten.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
  </NOTE>
+ <NOTE id="n19-059-010-01" book="19" chapter="59" verse="10" type="comment" status="proposed" anchor="hans makt">
+  <TEXT>Grundtexten har עֻזּוֹ, ”hans makt” (singular). Vissa översättningar har i stället ”min styrka”, jämför v. 18 där grundtexten har עֻזִּי, ”min styrka”.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
+ <NOTE id="n19-059-011-01" book="19" chapter="59" verse="11" type="variant" status="proposed" anchor="Min nåds">
+  <TEXT>Ketiv läser חַסְדּוֹ, ”hans nåd”, medan qere läser חַסְדִּי, ”min nåd”. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>חַסְדִּי (qere); חסדו (ketiv)</READING>
+ </NOTE>
  <NOTE id="n19-091-001-01" book="19" chapter="91" verse="1" type="comment" status="approved" anchor="skydd">
   <TEXT>סֵתֶר betyder egentligen ”fördold plats” och används här bildligt om Guds beskydd.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>

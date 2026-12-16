@@ -1857,6 +1857,14 @@
       "notes_sha256": "c0d5924f9435fa44e1d8800c782da2e68e24259f018c77501464caf859b7e403",
       "status": "self_checked"
     },
+    "19:59": {
+      "date": "2026-12-16",
+      "fsb_sha256": "de7fa306415c39e59c428676eb0a5fb002c710a9c8372d0835c5da90775ff7cc",
+      "hebrew_sha256": "e6f72f70623f8b16c73954298161ba997b4ec452b86e48320baccebabb956226",
+      "note": "Följde qere i v. 11 (חַסְדִּי) och v. 16; rättade v. 16 till 'morrar' enligt H3885B; återgav מִשְׂגָּב som 'borg'; lade till variantnot v. 11, kommentar v. 10 och ordlisteposten misgav.",
+      "notes_sha256": "ee4e1031e5f1a4fd47614675b65b7f6535e816548820e96df20953256e1df0d9",
+      "status": "self_checked"
+    },
     "19:6": {
       "date": "2026-12-15",
       "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
