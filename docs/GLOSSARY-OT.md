@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 890.
+Antal poster: 891.
 
 ## Termer
 
@@ -847,6 +847,7 @@ Antal poster: 890.
 | tafat | טָפַת | 2955 | Tafat | approved | FSB-formen 'Tafat' behålls. | 1 Kung 4:11 |
 | talmai | תַּלְמַי | 8526 | Talmai | approved | Etablerad svensk form; kungen i Gesur, Maakas far. | 2 Sam 3:3; 1 Krön 3:2 |
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
+| tapanhes | תַּחְפַּנְחֵס / תְּחַפְנְחֵס | 8471 | Tapanhes | proposed | Staden i Egypten återges 'Tapanhes' enhetligt, i linje med FSB i Jeremia. Normaliserar FSB:s 'Tehafnehes' i Hes 30:18. Skiljs från drottningen Tapenes (H8472). | Jer 43:7–9; 44:1; 46:14; Hes 30:18 |
 | tapenes | תַּחְפְּנֵיס / תַּחְפְּנֵס | 8472 | Tapenes | approved | Namnet återges 'Tapenes' enligt FSB. Drottning hos Farao. | 1 Kung 11:19–20 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
 | tartan | תַּרְתָּן | 8661 | Tartan | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17 |
