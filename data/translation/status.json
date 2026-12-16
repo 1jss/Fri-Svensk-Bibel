@@ -3212,6 +3212,14 @@
       "notes_sha256": "8e40a4716075a199e31349372cc67b4ea9d8d520e23c9e2f7be4ba13b196f43e",
       "status": "self_checked"
     },
+    "23:32": {
+      "date": "2026-12-16",
+      "fsb_sha256": "386c330bd635789e715950ed86863708de756064f82813bf1876c9740ff5d535",
+      "hebrew_sha256": "f4bc4b519110a09d72a2be0d59f4f77a3c7a0a7363efe240dabf3885fafb4778",
+      "note": "Översatt mot UXLC. Rättat bl.a. Jes 32:1 furstar/styra, 32:6 'mot Herren', 32:12 vinstock, 32:15 skog, 32:16 meningsfragment, 32:19 hagla/falla/sjunka, 32:20 andra personen och såningsbilden. Moderniserat participformer, utgöts, fridshus, folktäta m.fl.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:39": {
       "date": "2026-12-16",
       "fsb_sha256": "a79921b798db15ad062da2a277a93bc7852d57dc6dfa3f15101f6052caa622f7",
