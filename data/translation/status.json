@@ -1770,6 +1770,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:48": {
+      "date": "2026-12-16",
+      "fsb_sha256": "749c5d7d8d29b1ec98a8eb8cb01f062012f10bad90915d6b2bc5f1fa5b08ba53",
+      "hebrew_sha256": "1f7ec3a4996ea20119dca3991607215eeff38f93f77a73e36833b65b97ce8312",
+      "note": "UXLC-styrt: moderniserat vokativerna och bildspråket, 'prisad', 'vånda', 'Tarsis-skepp', 'Herren Sebaot', 'rättfärdighet', 'Sela'. En kommentarsnot om עַל־מוּת i v. 15. Inga nya ordlisteposter.",
+      "notes_sha256": "ce47327b8f29f664f3b9ecf8773be7a64b5626b638f6dbeeda2e7b4abf013db8",
+      "status": "self_checked"
+    },
     "19:5": {
       "date": "2026-12-15",
       "fsb_sha256": "cd8adbc9b22786258bdb8911d8f3db60d3d9b12233c5ec968b355e2aa8261cd3",
