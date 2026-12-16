@@ -33,7 +33,7 @@ Antal poster: 905.
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bekaim | בְּכָאִים | 1057 | balsamträd | proposed | Den osäkra växtarten בְּכָאִים återges 'balsamträd' i linje med 2 Sam 5:23–24. Ordet kan möjligen avse mullbärsträd. | 2 Sam 5:23–24; 1 Krön 14:14–15 |
 | belial-ot | בְּלִיַּעַל | 1100 | fördärv | proposed | I Ps 18:5 i parallellism med döden om fördärv och undergång, inte om egennamnet Belial. Återges 'fördärvets strömmar'. | Ps 18:5; jfr 2 Sam 22:5 |
-| ben-adam | בֶּן־אָדָם | 1121,120 | människobarn | proposed | Som tilltalsord till Hesekiel återges בֶּן־אָדָם 'människobarn' enhetligt i Hes 2, i linje med FSB:s vanligaste form. FSB:s växling mellan 'människa' och 'människobarn' normaliseras. | Hes 2:1,3,6,8; 3:1 |
+| ben-adam | בֶּן־אָדָם | 1121,120 | människobarn | proposed | Som tilltalsord till Hesekiel återges בֶּן־אָדָם 'människobarn' enhetligt i Hesekiel, i linje med FSB:s vanligaste form. FSB:s växling mellan 'människa' och 'människobarn' normaliseras. | Hes 2:1,3,6,8; 3:1; 14:3,13; 16:2; 22:2,18,24; 28:2,12,21; 34:2 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | bet-yhwh | בֵּית יְהוָה | 1004,3068 | Herrens hus | approved | Bevara den konkreta husbilden. I Ps 23:6 ”Herrens hus”. Byt bara till ”templet” där sammanhanget uttryckligen avser byggnaden och bilden inte bärs av ”hus”. | Ps 23:6; 27:4; 36:9; 65:5 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
@@ -918,7 +918,7 @@ Antal poster: 905.
 | bat | בַּת | 1324 | bat | approved | Antikt rymdmått för vätska, omkring 22 liter. Behålls som 'bat' i texten och förklaras i not. | 1 Kung 7:26,38 |
 | efah | אֵיפָה | 374 | efa | proposed | אֵיפָה återges ’efa’ som mått för torra varor. I Ordspr 20:10 står två efa-mått för oärliga dubbla mått. | Ordspr 20:10 |
 | gerah | גֵּרָה | 1626 | gera | approved | Ett antikt viktmått, en tjugondel av en sikel. Behålls som 'gera' i texten. Skiljs från namnet Gera (גֵּרָא). | 2 Mos 30:13; 3 Mos 27:25; 4 Mos 3:47; Hes 45:12 |
-| hin | הִין | 1969 | hin | approved | Ett hin (הִין) är ett antikt rymdmått för vätska, omkring 3,7 liter. Behålls som 'hin' i texten och förklaras i not. | Hes 4:11 |
+| hin | הִין | 1969 | hin | approved | Ett hin (הִין) är ett antikt rymdmått för vätska, en sjättedel av ett bat, omkring 3,6–3,7 liter. Behålls som 'hin' i texten och förklaras i not. | 2 Mos 29:40; 30:24; 3 Mos 23:13; 4 Mos 15:4–10; Hes 4:11; 45:24; 46:5,7,11,14 |
 | homer | חֹמֶר | 2563 | homer | approved | Ett antikt rymdmått för torra varor, omkring 220 liter, tio bat. Behålls som 'homer' i texten. | 3 Mos 27:16; 4 Mos 11:32; Jes 5:10; Hes 45:11,14; Hos 3:2 |
 | kab | קַב | 6894 | kab | approved | Ett kab (קַב) är ett antikt rymdmått för torra varor, omkring 1,2 liter, en sjättedel av ett seah. Behålls som 'kab' i texten och förklaras i not. | 2 Kung 6:25 |
 | kor | כֹּר | 3734 | kor | approved | Ett antikt rymdmått för torra varor. Behålls som 'kor' i texten och förklaras i not. | 1 Kung 5:11; 1 Kung 4:22 |
