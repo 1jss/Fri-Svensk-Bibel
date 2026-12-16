@@ -3476,6 +3476,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:62": {
+      "date": "2026-12-16",
+      "fsb_sha256": "d44b00b009d4c6d05ac886e44f3a3bcc165f9c14ad482b8a175b112542e3249e",
+      "hebrew_sha256": "d345761f587345192186af4073a853c0d134cbd434957c7ff773ceac5d623b70",
+      "note": "Fullständig revision mot UXLC: rättade bl.a. 62:1 (tiga/vila, rättfärdighet), 62:4 (Hefsiba/glädje), 62:5 (söner, giftermål), 62:6 (påminna Herren), 62:7 (upprätta, lovsång), 62:8 (nytt vin), 62:9 (För, samla in), 62:10 (portarna, färdväg, baner över folken), 62:11 (förkunna, lön/verk som 40:10) och 62:12 (du ska kallas, eftertraktad, övergiven). Inga noter eller ordlistetillägg.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:7": {
       "date": "2026-12-16",
       "fsb_sha256": "55d1cb4afdb948c1add5317939e6e03cc464628b946ee40549b6963c28e6075f",
