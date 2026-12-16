@@ -1794,6 +1794,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:135": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7a27964ca7e10b755ec905635bbac9b01e723535caebb333d7eb6667ab8550e5",
+      "hebrew_sha256": "ed5e7f806a5b4a7bf927653690add7e12cc41f01da5b76a7107ac273cabd761b",
+      "note": "Viktiga val: יָהּ = Herren/Halleluja, ברך = välsigna (19–21), עצבים = avgudar, מעשה ידי אדם = verk av människohänder, רוח = andedräkt. Rättat v4 (utan Se), v6 (perfekt, himlen), v9 (mitt ibland dig), v10 (många folk), v18 mot 115:8. Inga noter eller nya ordlisteposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:136": {
       "date": "2026-12-16",
       "fsb_sha256": "c15a0fc521aa3b803b8bcdd732d764aa46738817240cf25d0f79071fe5a9af0b",
