@@ -3308,6 +3308,14 @@
       "notes_sha256": "3498e4b24959632e7141226f4b6ffdc12bff872a239dbd3e7a908587f5d0b8c6",
       "status": "self_checked"
     },
+    "23:50": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5401526c762108ba01196bd2d78558caf59e4d67800d2baea65225ef83b2244e",
+      "hebrew_sha256": "b90fd719c73393e15ad454878bb1ba0bb0dc3db3b2ac4b6708f3b0e35a364eb7",
+      "note": "Översatt mot UXLC: Adonai YHWH = Herren Gud, skilsmässobrev/fordringsägare, lärjunges tunga, flinta, motpart; 11 verser reviderade.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
