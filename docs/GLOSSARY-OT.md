@@ -157,6 +157,7 @@ Antal poster: 935.
 | sar-hameot | שָׂרֵי הַמֵּאוֹת | 8269,3967 | befälhavare över hundra | proposed | Uttrycket återges 'befälhavare över hundra' i stället för FSB:s 'underhövitsmän' och 'underlöjtnanter'. | 2 Kung 11:4,10,14,15,19; 2 Krön 23:1,9,14,20 |
 | sar-medinot | שָׂרֵי הַמְּדִינוֹת | 8269,4082 | provinsernas furstar | approved | Uttrycket återges 'provinsernas furstar' (jfr Ester 1:3), inte 'landshövdingar'. Det följer beslutet för מְדִינָה → provins och skiljs från פֶּחָה → ståthållare i 20:24. | 1 Kung 20:14,15,17,19 |
 | saris | סָרִיס | 5631 | hovman | approved | סָרִיס återges ’hovman’ i Ester, eftersom orden avser kungliga hovtjänare. ’Eunuck’ används inte i löptexten där hebreiskan inte kräver det. | Ester 1:10,12,15; 2:3,14–15,21; 4:4–5; 6:14; 7:9 |
+| satan-1kr | שָׂטָן | 7854 | Satan / åklagare | proposed | Utan artikel betecknar שָׂטָן i 1 Kr 21:1 egennamnet Satan, i linje med NT-posten satan. I Ps 109:6, i en rättslig kontext och parallellt med רָשָׁע, betecknar samma form en mänsklig anklagare och återges ’åklagare’ (jfr FSB), inte egennamnet Satan. Med artikel (הַשָּׂטָן) återges det Åklagaren enligt satan-ot. | 1 Kr 21:1; Ps 109:6 |
 | satan-ot | שָׂטָן |  | Åklagaren | approved | הַשָּׂטָן med artikel återges som beteckningen Åklagaren med versal i Job 1–2 och Sakarja 3. Gemen form används inte som namn i löptexten. | Job 1:6–12; 2:1–7; Sakarja 3:1–2 |
 | satrap | אֲחַשְׁדַּרְפָּן | 323 | satrap | approved | Persisk länsfurste. Återges ’satrap’ och skiljs från ’ståthållare’ (פֶּחָה). | Ester 3:12; 8:9; 9:3; Esra 8:36 |
 | seirim | שָׂעִיר / שְׂעִירִים | 8163 | bockdemoner | proposed | שְׂעִירִים (H8163C) betecknar demoniska väsen förknippade med getter. Återges bockdemoner i 2 Krön 11:15; FSB har onda andar även i 3 Mos 17:7. | 3 Mos 17:7; 2 Krön 11:15 |
@@ -799,7 +800,6 @@ Antal poster: 935.
 | saretan | צָרְתָן / צָרְתַנָה | 6891 | Saretan | approved | Ortnamnet återges 'Saretan' enligt etablerad svensk form. | 1 Kung 4:12; 7:46 |
 | saron | שָׁרוֹן | 8289 | Saron | approved | Slättens namn återges 'Saron'. FSB-formen 'Lassaron' i Jos 12:18 är en felläsning av hebreiskans artikulerade לַשָּׁרוֹן. | Jos 12:18; 1 Krön 5:16; 27:29; Höga v 2:1; Jes 33:9; 35:2; 65:10 |
 | sasak | שָׁשָׁק | 8349 | Sasak | approved | Namnet återges Sasak i både 1 Krön 8:14 och 8:25. FSB växlade mellan Sasak och Sasas. | 1 Krön 8:14,25 |
-| satan-1kr | שָׂטָן | 7854 | Satan | proposed | Utan artikel i 1 Kr 21:1 betecknar שָׂטָן egennamnet Satan, i linje med NT-posten satan. Med artikel (הַשָּׂטָן) återges det Åklagaren enligt satan-ot. | 1 Kr 21:1 |
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
 | sausa | שַׁוְשָׁא | 7798 | Sausa | approved | FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja. | 1 Krön 18:16 |
 | sealtiel | שְׁאַלְתִּיאֵל | 7597 | Sealtiel | approved | Etablerad svensk form; Serubbabels far. | Esra 3:2; 1 Krön 3:17 |

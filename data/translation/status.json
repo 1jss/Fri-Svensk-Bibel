@@ -1563,6 +1563,14 @@
       "notes_sha256": "66425923a246c9519cf388fb002c096be22943dcd0806b1e78da17c3ee900079",
       "status": "self_checked"
     },
+    "19:109": {
+      "date": "2026-12-16",
+      "fsb_sha256": "2f7cf8d0cfc98015a4d0c6d5c101997cd664332b48f1f9c781b3feb1294790e1",
+      "hebrew_sha256": "a821906b7d4a2ddffb208eb2782f21cccef65ff3adba51967e48e2a049515d04",
+      "note": "Mot UXLC: För sångledaren; ogudaktig/åklagare i 109:6; betryckt/fattig; moderniserade uttryck och v26–27 som fortsatt mening.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
