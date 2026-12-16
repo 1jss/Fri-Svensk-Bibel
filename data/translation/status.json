@@ -1683,6 +1683,14 @@
       "notes_sha256": "1622fc45a5bc9e984e9e99cd41910d8697a67bd16b66472ab41e5f652d1cfe1c",
       "status": "self_checked"
     },
+    "19:39": {
+      "date": "2026-12-16",
+      "fsb_sha256": "becd504a1ce53cae4be44dda733cfc86bbbda2f153be2db10915f86c79300f3c",
+      "hebrew_sha256": "571f1a47bb9ae01f7a039cabf6c22cbe736d8f7279674a1eca48e1b77642d426",
+      "note": "Följer UXLC: överskrift 'För sångledaren', ack återgivet 'Ja', konkreta bilder behållna (munkorg, skuggbild, mal), FSB-felen i v8 och v11 rättade. Nya noter v3 och v7, ny ordlistepost toshav.",
+      "notes_sha256": "83381a2a8281d72396ad6f4f9c80dee9fe230bb1d9e32feffe82e53d959b0083",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",

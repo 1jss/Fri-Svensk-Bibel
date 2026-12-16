@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 875.
+Antal poster: 876.
 
 ## Termer
 
@@ -179,6 +179,7 @@ Antal poster: 875.
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
 | tom | תֹּם / תֻּמִּי | 8537 | integritet / uppriktighet | proposed | תֹּם / תֻּמִּי betecknar moralisk helhet och oskyldighet. I Ps 7:9 återges וּכְתֻמִּי 'och den integritet som finns i mig'. I Ps 26:1 och 26:11 återges בְּתֻמִּי 'min integritet'. | Ps 7:9; 25:21; 26:1,11; 41:13 |
 | torah | תּוֹרָה | 8451 | lag | approved | תּוֹרָה återges 'lag' om Herrens undervisning i Psaltarens bruk, i linje med FSB. | Ps 1:2; 19:8; 37:31; 40:9; 78:5; 119:1 |
+| toshav | תּוֹשָׁב | 8453 | gäst | proposed | תּוֹשָׁב återges 'gäst' i Ps 39:13 och skiljs från גֵּר 'främling' (ger). Ordet betecknar en som bor hos en annan utan att äga marken. | Ps 39:13 |
 | tov-godhet | טוֹב | 2896 | gott / godhet | approved | Skilj från ortnamnet tob (Strong 2897). Adjektiviskt ”god”, substantiviskt ”gott” eller ”godhet”. I Ps 23:6 ”godhet”. | Ps 23:6; 34:9; 119:68 |
 | tsaddiq | צַדִּיק / צַדִּיקִים | 6662 | rättfärdig / rättfärdiga | approved | צַדִּיק / צַדִּיקִים återges 'rättfärdig' / 'rättfärdiga' i Psaltaren, i linje med צֶדֶק 'rättfärdighet', och skiljs från יָשָׁר 'uppriktig'. | Ps 1:5–6; 7:10; 11:3,5,7; 34:20; 37:16–17; 97:12; jfr tsedeq |
 | tsalmavet | צַלְמָוֶת | 6757 | dödsskugga | approved | צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT. | Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4 |
