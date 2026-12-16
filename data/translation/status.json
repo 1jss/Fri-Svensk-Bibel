@@ -1667,6 +1667,14 @@
       "notes_sha256": "87fad35c12d1e18abe852ad15be34e4f3dbfb756f6191d38d3d6fecdc7928b89",
       "status": "self_checked"
     },
+    "19:33": {
+      "date": "2026-12-16",
+      "fsb_sha256": "33dc15d3cead55ad26cb84efe1f8237e771eb355caf454caaa675498f0c46bb9",
+      "hebrew_sha256": "86574dde4bbc0c3bcca404923263e1f30f54efc5e9f18916d8f8ebec77f6c0e8",
+      "note": "Modern, källtrogen översättning. Andedräkt för רוח פיו (33:6), armé för חיל (33:16), sköld för מגן enligt ordlistan (33:20), nation/folk för גוי/עם (33:12). Not om יחד i 33:15; otsar uppdaterad med förråd (33:7).",
+      "notes_sha256": "1622fc45a5bc9e984e9e99cd41910d8697a67bd16b66472ab41e5f652d1cfe1c",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",
