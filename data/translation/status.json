@@ -3300,6 +3300,14 @@
       "notes_sha256": "b4c24cdc7a0e5b8c39851e11d906b63dd7b5058f129fbbed5b478a7f7ac99e99",
       "status": "self_checked"
     },
+    "23:42": {
+      "date": "2026-12-16",
+      "fsb_sha256": "39a9424793dd141a2151c4e8e6775b3ead1bbb75bd172abd4d4264f0d2dc77c9",
+      "hebrew_sha256": "a25c8b4a86fe1f38d5df88c8f63d0afa18b44d21f19712e35667b69c066e8e5d",
+      "note": "Mot UXLC: rättade genomgående feltolkningar (bl.a. 42:8, 13, 15-17, 19, 20, 22-25), moderniserade stil och lade en kort comment-not om כִּמְשֻׁלָּם i 42:19.",
+      "notes_sha256": "d73e838cfeb45d0a36195d0fe732e0eb92b9d6bc900bb45ec76c8fe15a78c78d",
+      "status": "self_checked"
+    },
     "23:47": {
       "date": "2026-12-16",
       "fsb_sha256": "b03604f78946b5ef5bef9fc0afcfdf6af02a469b7ac8d951ae4363f86b28031a",
