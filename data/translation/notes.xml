@@ -2247,6 +2247,10 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>לוֹ (qere); לא (ketiv)</READING>
  </NOTE>
+ <NOTE id="n23-014-004-01" book="23" chapter="14" verse="4" type="comment" status="proposed" anchor="förtrycket">
+  <TEXT>Det hebreiska ordet i andra parallellraden (מַדְהֵבָה) förekommer bara här och har osäker betydelse. Här återges det som ”förtrycket”; andra förslag är ”övermodet” eller ”den gyllene staden”.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n23-017-009-01" book="23" chapter="17" verse="9" type="comment" status="proposed">
   <TEXT>Hebreiska כַּעֲזוּבַת הַחֹרֶשׁ וְהָאָמִיר i 9 a är svårtolkat. Här återges orden med 'övergiven skog och trädtopp'.</TEXT>
   <SOURCE>UXLC</SOURCE>

@@ -3060,6 +3060,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:14": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f80137e3879195b91a24a598e4264724485da178f53e645ad3e899498ab51573",
+      "hebrew_sha256": "9d2346f64a95759e8352238b79d0b561fc3d3d739fbbb9e3ad048d55a2b0c4e9",
+      "note": "Översatt mot UXLC. Rättade negationer och syntax i bl.a. v4, v12, v25 och v31; sammanhängande citat v4–21; not om מַדְהֵבָה i v4.",
+      "notes_sha256": "ea7197799a527404e22e5d7e26b21ac63c5d00fade0d2cac3765516b2be2ae83",
+      "status": "self_checked"
+    },
     "23:15": {
       "date": "2026-12-16",
       "fsb_sha256": "245cdf479b2c43900f66c74e3f9413a68dca7a9585a6fcd43c171fbb571f166d",
