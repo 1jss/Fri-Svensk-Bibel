@@ -2223,6 +2223,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:98": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c6d64aea8eea8e1550e4b118086c65090d99a42ac461815351869945c3f8d68c",
+      "hebrew_sha256": "16ab9f8fbc4c52f7d423865b6bd380bcdb343f7934082e1be64e48e3b68a7d6c",
+      "note": "UXLC: hans heliga arm och handens seger (v1), världen för תבל (v7,9), rättrådighet för מֵישָׁרִים enligt mesharim (v9), inför kungen, Herren (v6).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",
