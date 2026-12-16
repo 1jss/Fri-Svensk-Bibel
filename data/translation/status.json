@@ -1898,6 +1898,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:148": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5fbe124b64e9632627487cab43b2b0da1886e5ea50b4161b373681b6c459fe9e",
+      "hebrew_sha256": "4b1ecf698a3680e311b4b7d689b5421624498df09f86d00a408b35055ee2911c",
+      "note": "Lova/Herren, qere härar, havsvidunder och stadga enligt ordlistan, trogna för chasid, sista raden som sammanhängande uppräkning v7-12, not om hornet i v14.",
+      "notes_sha256": "b7f1e370a22d58541d0054ae441945eab4b964d92105c25a381ba46e406b647c",
+      "status": "self_checked"
+    },
     "19:149": {
       "date": "2026-12-16",
       "fsb_sha256": "a77b8ecde59700578c3e3fc1315abcf8b67774a9aeb14f6c4cfcd999380ff4ff",
