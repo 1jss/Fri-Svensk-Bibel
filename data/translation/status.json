@@ -3036,6 +3036,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:12": {
+      "date": "2026-12-16",
+      "fsb_sha256": "03d38eeef92a0c9d151673b23c222e21ddbdf45e593266244c1dca74a9e0f5cb",
+      "hebrew_sha256": "9f85eeafc1bea34aceb2503a5024b747a83244307c25b72bd7da947cb5a5b734",
+      "note": "Moderniserat och korrigerat mot UXLC: räddning för יְשׁוּעָה, vatten i 12:3, qere i 12:4, rätt subjekt/kön i 12:6, citat v4–6.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:16": {
       "date": "2026-12-16",
       "fsb_sha256": "87b96bf0985c9e61395b81c849535333d45e575a352f293adf5101101b99ab58",
