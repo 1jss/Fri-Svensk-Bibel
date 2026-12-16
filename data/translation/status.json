@@ -3500,6 +3500,14 @@
       "notes_sha256": "3e5e9df923b259b540b487f48e3ef7525920c11cf130b7eacd51cebc13b392dd",
       "status": "self_checked"
     },
+    "23:65": {
+      "date": "2026-12-16",
+      "fsb_sha256": "9f5bfa6da15438028947cdb8ec8e9b224979e1c03a4d495be8e4ffb5c331b471",
+      "hebrew_sha256": "9f700e3b774c783bcc0e67d7deb2feb80e24fd3fe0e70b412892ad781798d3ba",
+      "note": "Jesaja 65 reviderad mot UXLC: rättade participkedjor och syntax (v. 2–5, 7, 12, 20–23, 25), ordval och bildspråk (bl.a. nytt vin i druvklase, blandad dryck, tegelstenarna, hemliga platser, den trofaste Guden), normaliserade Herren Gud enligt ordlistan och moderniserade stilen. Lade till två korta noter (v. 11 Gad/Meni, v. 16 Guden amen).",
+      "notes_sha256": "c55ced38346656e9e87ff23a290ffee6f13fa194481abc8c345680d9cd6ea256",
+      "status": "self_checked"
+    },
     "23:66": {
       "date": "2026-12-16",
       "fsb_sha256": "6f66a0dd9ba80c5e7bad4fa7814d9d9ffb9137add6d004af6c70b1ebf30f9b8b",
