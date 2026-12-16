@@ -1627,6 +1627,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:116": {
+      "date": "2026-12-16",
+      "fsb_sha256": "ad4f50e4d2137c07cc0efcbebeec8b78e1da845640e6bb6dfc88579871b78232",
+      "hebrew_sha256": "9f60e3b2ee223301559473b9e4cf43e54182830b2c26242a88c908c3676aee62",
+      "note": "Moderniserad och kontrollerad mot UXLC: 'böjt sitt öra', 'de naiva' enligt pethi, 'räddningens bägare' enligt yeshuah, 'tackoffer' enligt todah, 'Herren' för יהוה, tog bort ack/åsyn/välgärningar, en kommentar om כִּי אֲדַבֵּר i 116:10.",
+      "notes_sha256": "0bcfadafb21d2c38381a128fff59ef2e1beb63f717901bf4a6d6c7078485d14b",
+      "status": "self_checked"
+    },
     "19:117": {
       "date": "2026-12-16",
       "fsb_sha256": "28c7441bf0c519411ca22ac5890c130bb090f4af608c4b40cbfbc87d35006754",
