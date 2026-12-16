@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 870.
+Antal poster: 872.
 
 ## Termer
 
@@ -572,6 +572,7 @@ Antal poster: 870.
 | jotam | יוֹתָם | 3147 | Jotam | approved | Etablerad svensk form; kung i Juda, Asarjas son. | 2 Kung 15; 1 Krön 3:12 |
 | juda | יְהוּדָה | 3063 | Juda | approved | Etablerad svensk form för stam och område; kungen betecknas kungen av Juda. | 1 Kung 13:1,2,12,14,21; 1 Kung 12:17,21,23,27,32; 1 Kung 4:20,25 |
 | jusab-hesed | יוּשַׁב חֶסֶד | 3142 | Jusab-Hesed | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
+| kades | קָדֵשׁ | 6946 | Kades | approved | Platsnamnet återges Kades. I Ps 29:8 om öknen מִדְבַּר קָדֵשׁ. | Ps 29:8; 4 Mos 13:26; 20:1 |
 | kaleb | כָלֵב | 3612 | Kaleb | approved | Etablerad svensk form; används konsekvent i GT, även om släktbeteckningen כָּלִבִּי i 1 Sam 25:3 återges 'av Kalebs släkt'. | 1 Sam 25:3; Num 13:6; Jos 14:6 |
 | kalkol | כַּלְכֹּל | 3633 | Kalkol | approved | FSB-formen 'Kalkol' behålls. | 1 Kung 4:31 |
 | kananja | כָּנַנְיָהוּ | 3562 | Kananja | proposed | Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv; formen normaliseras till Kananja även i 2 Krön 35:9. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15. | 2 Krön 31:12–13; 35:9 |
@@ -801,6 +802,7 @@ Antal poster: 870.
 | simeon | שִׁמְעוֹן | 8095 | Simeon | proposed | Etablerad svensk form för stam och område. | 2 Krön 15:9 |
 | simri | זִמְרִי | 2174 | Simri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:9–12,15–16,18,20; 2 Kung 9:31 |
 | sion-issaskar | שִׁיאֹן | 7866 | Sion | approved | Staden i Isaskar återges 'Sion'. Skiljs från Sion (berget i Jerusalem) genom id och referens. | Jos 19:19 |
+| sirjon | שִׂרְיֹן | 8303 | Sirjon | approved | Namnet avser berget Hermon (jfr 5 Mos 3:9) och återges Sirjon enligt hebreiskan och FSB. | Ps 29:6; 5 Mos 3:9 |
 | sirtai | שִׁרְטַי | 7861 | Sirtai | approved | Namnet följer UXLC:s qere שִׁרְטַי i 1 Krön 27:29. FSB hade 'Sitrai' efter ketiv שטרי. | 1 Krön 27:29 |
 | sis | הַצִּיץ | 6732 | Sis | proposed | Platsnamn vid uppstigningen från Tekoas öken i 2 Krön 20:16. Hebr. הַצִּיץ translittereras 'Sis' enligt svenskt bruk (jfr Sion, Sisera); höjden återges 'Sishöjden'. FSB:s 'Hassis' normaliseras. | 2 Krön 20:16 |
 | sisa | שִׁישָׁא | 7894 | Sisa | approved | FSB-formen 'Sisa' behålls. | 1 Kung 4:3 |

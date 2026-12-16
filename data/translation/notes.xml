@@ -1391,6 +1391,14 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>וְשַׁבְתִּי</READING>
  </NOTE>
+ <NOTE id="n19-029-001-01" book="19" chapter="29" verse="1" type="culture" status="proposed" anchor="Guds söner">
+  <TEXT>Hebreiska בְּנֵי אֵלִים, ”Guds söner”, betecknar himmelska väsen i Guds tjänst.</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+ </NOTE>
+ <NOTE id="n19-029-010-01" book="19" chapter="29" verse="10" type="comment" status="proposed" anchor="floden">
+  <TEXT>Hebreiska מַבּוּל, ”floden”, är samma ord som används om syndfloden i Första Moseboken (jfr 1 Mos 6–9).</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+ </NOTE>
  <NOTE id="n19-030-013-01" book="19" chapter="30" verse="13" type="comment" status="proposed" anchor="min ära">
   <TEXT>Hebreiska כָּבוֹד betyder ordagrant ”ära” och används här om hela personen, ungefär ”mitt jag”.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
