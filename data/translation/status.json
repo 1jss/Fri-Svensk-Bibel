@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:51": {
+      "date": "2026-12-16",
+      "fsb_sha256": "100793fb5e7899a71bd2de191936a1b87924482197e3df3abf687ab75e88f706",
+      "hebrew_sha256": "c30f0743a7ddfce304e5503bfe8b70d80051843f8b3581663881653c7c14a753",
+      "note": "Översatt mot UXLC; rättat bl.a. Jes 51:3, 7, 19, 20, 22 och versavslutningen 15–16; lade till kultur-not om Rahab i 51:9.",
+      "notes_sha256": "67f2e4fe29d1cc757edc301ed779ffdec3f18b13aeed10d4bd5e2420888c7fd1",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
