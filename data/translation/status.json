@@ -1857,6 +1857,14 @@
       "notes_sha256": "c0d5924f9435fa44e1d8800c782da2e68e24259f018c77501464caf859b7e403",
       "status": "self_checked"
     },
+    "19:58": {
+      "date": "2026-12-16",
+      "fsb_sha256": "2f9adfddcc8eea7c671423cf1eac11a99c6ae7d31453a3746383596fd0b20de8",
+      "hebrew_sha256": "91276ffd2bcf449d72806e24e4dd29036abef9d1b1b4c99b63e0ceea22789718",
+      "note": "Moderniserad mot UXLC: sångledaren, miktam, människobarn, rättrådigt, väger ut våld, uddlösa pilar. Kommentarer för אֵלֶם, יתמללו och grytor/taggen.",
+      "notes_sha256": "f1bb6ecc774d265e3c4fdd53dff2f8ce6533502c14ddf7ef58368bc5525ea8c9",
+      "status": "self_checked"
+    },
     "19:6": {
       "date": "2026-12-15",
       "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
