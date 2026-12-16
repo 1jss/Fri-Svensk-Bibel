@@ -3476,6 +3476,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:61": {
+      "date": "2026-12-16",
+      "fsb_sha256": "3848ee0b8715d3d66a620d19d12bd570172db4affb458f9101a580c5d596719c",
+      "hebrew_sha256": "1e165cac98d85ca18b1d206687171977106cb406a511703a55548b73de5bbb50",
+      "note": "Granskad mot UXLC. Herren Gud för אֲדָנָי יְהוִה, välvilja för רָצוֹן, rättvisa för מִשְׁפָּט, rån med brännoffer för גָזֵל בְּעֹלָה; meningsflöde över 1–3 justerat. Två comment-noter (6, 8).",
+      "notes_sha256": "2b67b7a29bad186e337c082e17d9f3b946aa18243083199c3da7103670fbd6fd",
+      "status": "self_checked"
+    },
     "23:7": {
       "date": "2026-12-16",
       "fsb_sha256": "55d1cb4afdb948c1add5317939e6e03cc464628b946ee40549b6963c28e6075f",
