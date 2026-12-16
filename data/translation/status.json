@@ -1857,6 +1857,14 @@
       "notes_sha256": "c0d5924f9435fa44e1d8800c782da2e68e24259f018c77501464caf859b7e403",
       "status": "self_checked"
     },
+    "19:56": {
+      "date": "2026-12-16",
+      "fsb_sha256": "bd04e14f441f18e2c043f2966e581beb6b7f227713d299ca8bff436e854b3923",
+      "hebrew_sha256": "21844abaa1e189f30850b450e77713e31db83f418ef902391e89135910d600a8",
+      "note": "Moderniserad mot UXLC: För sångledaren/miktam, slukar/strider/du Höge i 56:2–3, gamla ord moderniserade (prisar, litar, rädd, tackoffer enligt ordlistan), fyra korta comment-noter (miktam, melodianvisning, מָרוֹם, 56:8) och ordlisteposten marom-hoge.",
+      "notes_sha256": "4828e30b0126fbebd31c5d1e312bf27cfcd172ec4676ef823700cc116f8a267c",
+      "status": "self_checked"
+    },
     "19:6": {
       "date": "2026-12-15",
       "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
