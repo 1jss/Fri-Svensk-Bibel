@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 909.
+Antal poster: 910.
 
 ## Termer
 
@@ -168,6 +168,7 @@ Antal poster: 909.
 | shillumat | שִׁלֻּמַת | 8011 | vedergällning / lön | approved | Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas. | Ps 91:8 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | shoshannim | שֹׁשַׁנִּים | 7799 | Liljorna | proposed | Melodiangivelse i psalmöverskrifter (Ps 45:1; 69:1; 80:1) som återges 'Liljorna' i linje med FSB och Ps 22:1. | Ps 45:1; 69:1; 80:1 |
+| shushan-edut | שׁוּשַׁן עֵדוּת | 7799 | Vittnesbördets lilja | proposed | Musikalisk beteckning i psalmöverskriften Ps 60:1 (שׁוּשַׁן עֵדוּת, tillsammans med עֵדוּת Strong 5715). Återges 'Vittnesbördets lilja' i linje med 'Liljorna' (shoshannim) och översätts inte gissningsvis. | Ps 60:1 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
 | skadebrod | לֶחֶם הַפָּנִים / לֶחֶם הַמַּעֲרֶכֶת | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33; 1 Krön 23:29 |
 | skorpionpiska | עַקְרַבִּים | 6137 | skorpionpiska | approved | Pluralformen בָּעַקְרַבִּים i 1 Kung 12:11,14 återges med skorpionpiskor. Ordet betyder ordagrant skorpioner och avser troligen piskor med vassa metallspetsar. | 1 Kung 12:11,14; 2 Krön 10:11,14 |
