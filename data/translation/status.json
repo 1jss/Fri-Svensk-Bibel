@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:26": {
+      "date": "2026-12-16",
+      "fsb_sha256": "57e777701b26cc78246df53a3503fd1dc5d4b619a9e22a56310c11592ca7ac9b",
+      "hebrew_sha256": "f65975c9078db54594be35a68ebe235fb29170c9cb956e23aaea175e1b31c3b2",
+      "note": "Rättade betydelsefel i v1, v3, v5–8, v10–15 och v18–21 mot UXLC, bl.a. 'bevarar i fullkomlig frid', 'väntar på dig' och 'vi födde vind'. Moderniserade arkaisk och stel svenska (v3, v7, v11–13, v16, v20), följde qere i v20 (din dörr) och ordlistans räddning/skuggor. La till kommentarer om רִחַקְתָּ (v15) och יִפְּלוּ (v18).",
+      "notes_sha256": "0b49c17898dac83f1a87acbc713bb59f5402790629286d8c1afe998b306039f2",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
