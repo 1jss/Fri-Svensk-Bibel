@@ -3204,6 +3204,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:30": {
+      "date": "2026-12-16",
+      "fsb_sha256": "573dc271820323c7f885f90795fc24a577482fdd5b5532020ac9a4de14f76cce",
+      "hebrew_sha256": "9343e7a277bebc40a48ffb3194ec92f7dc48e801917a5b996876496e6b698cd5",
+      "note": "Översatt mot UXLC; moderniserad stil, citat och fortsättningar kontrollerade. 5 korta noter för svårtolkade ord/namn (v1, 7, 22, 27, 33).",
+      "notes_sha256": "8e40a4716075a199e31349372cc67b4ea9d8d520e23c9e2f7be4ba13b196f43e",
+      "status": "self_checked"
+    },
     "23:4": {
       "date": "2026-12-16",
       "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
