@@ -1818,6 +1818,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:141": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a06b7a9e57af94924c8766204cf6336847ceaba3dcb8d98c9470f2b742488ce9",
+      "hebrew_sha256": "3f5d06bfde99079b8a49ca8633262186d2d654d0521daca3ae8d198422f92bdc",
+      "note": "Rökelse och kvällens matoffer (v. 2), konkreta bilder bevarade (läpparnas dörr, klippans sidor, dödsrikets gap), Herre, Herre i v. 8. Kommentarsnoter för svårtolkade partier i v. 5, 6 och 10; ordlistepost qetoret tillagd och chesed/mincha uppdaterade.",
+      "notes_sha256": "fd4afa5cc7f10236093adaa1d7e99c5fe153a04f23b08bbac7ae3b436b8b0619",
+      "status": "self_checked"
+    },
     "19:142": {
       "date": "2026-12-16",
       "fsb_sha256": "df571cb109803ca83d109687b498e480893e83575281196783fd137be69c4631",

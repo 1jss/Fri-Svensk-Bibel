@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 943.
+Antal poster: 944.
 
 ## Termer
 
@@ -46,7 +46,7 @@ Antal poster: 943.
 | cheiva | חֵיוָה | 2423 | odjur | proposed | חֵיוָה återges odjur om de fyra visionsodjuren i Dan 7. | Dan 7:3; Dan 7:5; Dan 7:6; Dan 7:7 |
 | chelekha | חֵלְכָה | 2489 | hjälplös | approved | חֵלְכָה (Ps 10:8,14; jfr ketiv חלכאים i 10:10) återges ”hjälplös”. Sällsynt ord för den utblottade eller hjälplöse. | Ps 10:8,10,14 |
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
-| chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 5:8; Ps 18:51; Ps 23:6 |
+| chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). I Ps 141:5, om en rättfärdig människas tillrättavisning, återges ordet ’godhet’. Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 5:8; Ps 18:51; Ps 23:6; Ps 141:5 |
 | chokmah | חָכְמָה | 2451 | vishet | proposed | חָכְמָה återges ’vishet’ och är vishetslitteraturens huvudterm. Skiljs från בִּינָה ’insikt’, תְּבוּנָה ’förstånd’ och דַּעַת ’kunskap’. | Ordspr 1:2,7,20; 2:2,6,10; 3:13,19; 4:5,7; 8:1,11; 9:1,10; 10:31; 14:33 |
 | choq | חֹק / חֻקִּים / חֻקֶּיךָ / חֻקּוֹתֶיךָ | 2706,2708 | stadga / stadgar | proposed | חֹק och חֻקִּים återges 'stadga/stadgar' i Psaltaren och övrig GT, i linje med FSB. Skiljs från תּוֹרָה 'lag' och מִשְׁפָּט 'dom'. | Ps 119; jfr Ps 105:45; 111:7 |
 | daat | דַּעַת | 1847 | kunskap | proposed | דַּעַת återges ’kunskap’ och skiljs från חָכְמָה ’vishet’, בִּינָה ’insikt’ och תְּבוּנָה ’förstånd’. | Ordspr 1:4,7,22,29; 2:5,6,10; 3:20; 5:2; 8:9,10,12; 10:14; 12:1 |
@@ -105,7 +105,7 @@ Antal poster: 943.
 | migrash | מִגְרָשׁ / מִגְרָשֶׁיהָ | 4054 | utmarker | approved | מִגְרָשׁ återges utmarker konsekvent, i linje med FSB i Josua 21. FSB växlade i 1 Krön 6 mellan utmarker, omgivningar, områden och kringliggande områden. | 1 Krön 6:55–81; Jos 21 |
 | miklat | מִקְלָט / עָרֵי הַמִּקְלָט | 4733 | fristad / fristäder | approved | עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder. | 1 Krön 6:57,67 |
 | miktam | מִכְתָּם | 4387 | miktam | proposed | מִכְתָּם är en osäker beteckning i psalmöverskrifter (Ps 16; 56–60). Translittereras 'miktam' och översätts inte gissningsvis. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 16:1; 56:1; 57:1; 58:1; 59:1; 60:1 |
-| mincha | מִנְחָה | 4503 | matoffer / gåva | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. I Ps 45:13, där ordet betecknar en gåva till kungen, återges det 'gåva'. | Ps 20:4; 45:13 |
+| mincha | מִנְחָה | 4503 | matoffer / gåva | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. I Ps 45:13, där ordet betecknar en gåva till kungen, återges det 'gåva'. I Ps 141:2 återges מִנְחַת־עָרֶב 'kvällens matoffer'. | Ps 20:4; Ps 45:13; Ps 141:2 |
 | misgav | מִשְׂגָּב / מִשְׂגַּבִּי | 4869 | borg / bergfäste | proposed | מִשְׂגָּב återges 'borg' i Ps 9:10; 46:8,12; 59:10,17–18; 62:3,7 och 'bergfäste' i Ps 18:3, i linje med FSB. Skiljs från מְצוּדָה (metsuda, H4686) trots samma svenska ord. | Ps 9:10; 18:3; 46:8,12; 48:4; 59:10,17–18; 62:3,7; 94:22; 144:2 |
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. I Ps 26:8 återges מְקוֹם מִשְׁכַּן כְּבוֹדֶךָ idiomatiskt 'platsen där din härlighet bor', eftersom det där gäller Guds härlighets boning. I pluralformen מִשְׁכְּנוֹתֶיךָ i Ps 43:3 återges uttrycket 'dina boningar'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5; Ps 26:8; Ps 43:3 |
@@ -151,6 +151,7 @@ Antal poster: 943.
 | purim | פּוּרִים |  | purim | approved | Festens namn. Återges ’purim’ med gemen begynnelsebokstav enligt svenskt bruk; formen ’purimsdagarna’ används i 9:28. | Ester 9:26,28,31,32 |
 | qedeshim | קְדֵשִׁים |  | tempelprostituerade | approved | Används om personer vigda till kultprostitution vid en helgedom. Återges ”tempelprostituerade” i Job 36:14 och 1 Kung 22:47. | Job 36:14; 1 Kung 22:47 |
 | qetev | קֶטֶב | 6986 | förödelse | approved | Sällsynt ord (Ps 91:6; 5 Mos 32:24; Jes 28:2) med betydelsen förödelse eller farsot. Använd förödelse; valfri kommentarsnot om ordets sällsynthet. | Ps 91:6; 5 Mos 32:24; Jes 28:2 |
+| qetoret | קְטֹרֶת | 7004 | rökelse | proposed | קְטֹרֶת återges ’rökelse’, inte ’rökoffer’, i Ps 141:2 och i offerlagstiftningen (t.ex. 2 Mos 30:7–8). Skiljs från עֹלָה ’brännoffer’ och מִנְחָה ’matoffer’. | Ps 141:2; 2 Mos 30:1,7–8; 3 Mos 2:1–2 |
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
 | rasha | רָשָׁע / רְשָׁעִים | 7563 | ogudaktig / ogudaktiga | approved | רָשָׁע / רְשָׁעִים återges ’ogudaktig’ / ’ogudaktiga’ i Psaltaren enligt de psalmspecifika instruktionerna, om inte sammanhanget kräver annat. | Ps 1:1,4–6; 3:8; 7:10; 9:6,17–18; 10:2–4,13,15; 91:8; guide §6 |
 | rason | רָצוֹן | 7522 | välvilja / behag | approved | רָצוֹן återges 'välvilja' om Guds gunst och goda vilja mot den rättfärdige i Ps 5:13, för att skilja det från חֶסֶד 'nåd'. I andra sammanhang kan 'behag' eller 'vilja' krävas. | Ps 5:13 |
