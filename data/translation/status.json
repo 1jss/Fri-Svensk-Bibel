@@ -1707,6 +1707,14 @@
       "notes_sha256": "fdcd2caee537b8077bdc261eef01242786494ffff76ef7e59ea885bcf54f950e",
       "status": "self_checked"
     },
+    "19:37": {
+      "date": "2026-12-16",
+      "fsb_sha256": "07a5547308d432a3210093cfba13c622d314cdebd172110a21789cfd71763586",
+      "hebrew_sha256": "92b31023254381874904cbe4e7d25c2be2471a76d6a9e20cadf37febdac76574",
+      "note": "Val: ärva landet, livnär dig av trohet (emunah), oklanderlig/oförvitlig och uppriktig, går upp i rök; noter v3, v20, v23; ordlistan emunah uppdaterad.",
+      "notes_sha256": "de66db592afa58a68ed3c785089d46560a9489fc00b2b812074733be7333c062",
+      "status": "self_checked"
+    },
     "19:38": {
       "date": "2026-12-16",
       "fsb_sha256": "96c45b601d13bf414bc4e79a3161330509908e6445a1f60301a0681c0df6493c",
@@ -1728,6 +1736,14 @@
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",
       "hebrew_sha256": "38e4591e4a307807eece07e910b71ba113307c921cb96d10e1ad1cad6def481d",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
+    "19:40": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5c1a223a8c631c6ebde61e2ebe88eaea1d267c0be1903329336f423906494ffe",
+      "hebrew_sha256": "84592eccc6097752e65d8e921823b85357ab128adcd08c9ce8b40702d2b84f82",
+      "note": "Moderniserat språk mot UXLC; rättfärdighet, räddning, nåd och pålitlighet enligt ordlistan; överskrift normaliserad till 'För sångledaren'; not om 'öron har du grävt åt mig'.",
+      "notes_sha256": "b732849644488d9a59e397f4d1419ce155cb342f1e539f581dae8b07c13610cb",
       "status": "self_checked"
     },
     "19:41": {

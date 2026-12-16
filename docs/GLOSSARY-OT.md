@@ -53,7 +53,7 @@ Antal poster: 905.
 | dorrvaktare | שֹׁעֲרִים | 7778 | dörrvaktare | approved | Tempelvakt vid portarna; återges dörrvaktare. | Nehemja 7:1,3,45,73; 10:28,39; 12:25,45,47; 13:5 |
 | efod | אֵפוֹד | 646 | efod | proposed | Prästplagg som bärs över axlarna; behålls som ’efod’ i texten. | 2 Mos 28:4; 1 Sam 2:18, 28 |
 | emet | אֱמֶת | 571 | pålitlighet / trohet | approved | I Ps 91:4 återges אֱמֶת pålitlighet, vilket är modernt och klart; i andra kontexter kan trohet eller sanning krävas. | Ps 25:5; 31:6; 40:11; 57:4; 91:4 |
-| emunah | אֱמוּנָה | 530 | trohet / trofast / trogen | approved | אֱמוּנָה återges med former av 'trohet' eller 'trogen/trofast' i 1 Krön 9:22,26,31 i stället för FSB:s 'heder och tro'. | 1 Krön 9:22,26,31 |
+| emunah | אֱמוּנָה | 530 | trohet / trofast / trogen | approved | אֱמוּנָה återges med former av 'trohet' eller 'trogen/trofast' i 1 Krön 9:22,26,31 i stället för FSB:s 'heder och tro'. I Ps 37:3 återges רעה אמונה 'livnär dig av trohet'. | 1 Krön 9:22,26,31; Ps 37:3 |
 | etz-chayyim | עֵץ חַיִּים | 6086,2416 | livets träd | proposed | עֵץ חַיִּים återges ’livets träd’ som fast bild i vishetslitteraturen. Skiljs från עֵץ i avrättningssammanhang, som återges ’påle’. | Ordspr 3:18; 11:30; 13:12; 15:4 |
 | evra | אֶבְרָה | 84 | fjäder / vingfjäder | approved | Fjädrar i Ps 91:4; står parallellt med כָּנָף vingar. Undvik att återge båda med vingar. | Ps 91:4; jfr 55:7; 68:14 |
 | fordbundsark | אֲרוֹן בְּרִית | 727,1285 | förbundsark | approved | אֲרוֹן בְּרִית återges 'förbundsark'. När sammanhanget redan gör klart att det är Herrens ark kan 'arken' användas. | 1 Sam 4:3–5; 5:1–11; 6:1–21; 7:1–2 |
