@@ -1557,6 +1557,14 @@
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
   <READING>הֵן־אֱמֶת חָפַצְתָּ בַטֻּחוֹת וּבְסָתֻם חָכְמָה תוֹדִיעֵנִי</READING>
  </NOTE>
+ <NOTE id="n19-052-001-01" book="19" chapter="52" verse="1" type="comment" status="proposed" anchor="maskil">
+  <TEXT>מַשְׂכִּיל är en osäker beteckning i psalmöverskrifterna. Den translittereras här som ”maskil” i stället för att översättas.</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+ </NOTE>
+ <NOTE id="n19-052-009-01" book="19" chapter="52" verse="9" type="comment" status="proposed" anchor="begär">
+  <TEXT>Det hebreiska ordet בְּהַוָּתוֹ kan betyda ”begär, girighet” men också ”undergång, fördärv”. Här återges det som ”begär”.</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+ </NOTE>
  <NOTE id="n19-053-006-01" book="19" chapter="53" verse="6" type="comment" status="proposed" anchor="den som slog läger mot dig">
   <TEXT>Hebreiskan har ordagrant 'din belägrares ben' (singular), det vill säga benen tillhörande den som belägrar dig. Övergången till 'du' och 'dem' i slutet av versen är plötslig också i grundtexten.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
