@@ -3220,6 +3220,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:33": {
+      "date": "2026-12-16",
+      "fsb_sha256": "327181268981ac6b4ccf02ab96e7914dda967bf32b533eb022bd74cba83fc24e",
+      "hebrew_sha256": "bb73d4e83ada463ec392f7d09856f961492a44a5cbdbd440feae20c2c162211a",
+      "note": "Översatt mot UXLC; 24 verser reviderade för syntax, bildspråk och ordval. En comment-not om אֶרְאֶלָּם i v7.",
+      "notes_sha256": "f92842414f58c351da740a4d06438ae43bdd877cbfd487a900b1658716bdd9e3",
+      "status": "self_checked"
+    },
     "23:39": {
       "date": "2026-12-16",
       "fsb_sha256": "a79921b798db15ad062da2a277a93bc7852d57dc6dfa3f15101f6052caa622f7",
