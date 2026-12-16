@@ -2000,6 +2000,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:71": {
+      "date": "2026-12-16",
+      "fsb_sha256": "45e5bf3af59855af066581dc4e3315f3fc93f5df14dd5b3a7bf426a0f70266b4",
+      "hebrew_sha256": "f9409bdde4e69ad53150269112e0c6e3ab884d6aa5ac001a5cfe7922549fc935",
+      "note": "Följt UXLC och qere i 71:20 (mig, inte oss). Herre Gud i 5:16, räddning i 15, köpa loss i 23 enligt ordlistan. Noter om גּוֹזִי (6), ketiv/qere (20) och תסב (21).",
+      "notes_sha256": "0349f4cec85f4ec6eb461dbdee45dad462f6fd3b5e6316fda78efc4a95f590d8",
+      "status": "self_checked"
+    },
     "19:72": {
       "date": "2026-12-16",
       "fsb_sha256": "350759a8fb9e1f271510a44fed8df2104c0eefd9454bc7d09d462e3812e89aa2",

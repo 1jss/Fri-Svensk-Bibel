@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 914.
+Antal poster: 915.
 
 ## Termer
 
@@ -65,6 +65,7 @@ Antal poster: 914.
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
 | goel-haddam | גֹּאֵל הַדָּם | 1350 | blodshämnare | approved | גֹּאֵל הַדָּם återges 'blodshämnare'. Skiljs från goel (lösköpare, Rut) och goel-gud (återlösare, Ordspr 23:11). Termen betecknar den närmaste mannen med ansvar att hämnas dråp. | Num 35:12,19,21,24,25,27; Deut 19:6; Jos 20:3,5,9 |
+| govzi | גּוֹזִי | 1491 | den som drog ut | proposed | גּוֹזִי i Ps 71:6 förekommer bara här i Gamla testamentet och är svårtolkat. Här återges det som 'den som drog mig ut' ur moderlivet, i linje med födelsebilden i versen. FSB har 'räddat'. | Ps 71:6 |
 | gudsman | אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים | 376,430 | gudsman | approved | אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term. | 1 Kung 17:18,24; 13:1; 2 Kung 1:9–13; 1 Kung 13:1,4,5,6,7,8,11,14,21,26,29,31 |
 | herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
