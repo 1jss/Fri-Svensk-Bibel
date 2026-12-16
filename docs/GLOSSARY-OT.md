@@ -930,7 +930,7 @@ Antal poster: 941.
 
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
-| adon | אָדוֹן | 113 | Herren | proposed | אָדוֹן som gudsbeteckning återges 'Herren' i Ps 114:7. Skiljs från tetragrammet יהוה och från אֲדֹנָי (adonai), som också återges Herren; i direkt tilltal används 'Herre'. | Ps 114:7; guide §4–§5 |
+| adon | אָדוֹן | 113 | Herren | proposed | אָדוֹן som gudsbeteckning återges 'Herren' i Ps 114:7. Skiljs från tetragrammet יהוה och från אֲדֹנָי (adonai), som också återges Herren; i direkt tilltal används 'Herre'. I sammansättningen אֲדֹנֵי הָאֲדֹנִים (Ps 136:3) återges pluralformen som en överordnad titel: 'herrarnas Herre', parallellt med 'gudarnas Gud' i Ps 136:2. | Ps 114:7; Ps 136:3; guide §4–§5 |
 | adonai | אֲדֹנָי | 136 | Herren | proposed | אֲדֹנָי återges Herren som Gudsbeteckning i Ps 2:4. Grundtextens åtskillnad mellan אֲדֹנָי och tetragrammet יהוה (också återgivet Herren) bevaras i ordlistan; formen Herre används i direkt tilltal. | Ps 2:4; guide §5 |
 | adonai-yhwh | אֲדֹנָי יְהוִה | 136,3069 | Herre Gud / Herren Gud | proposed | Förbindelsen אֲדֹנָי יְהוִה återges 'Herre Gud', i subjekt- och objektställning 'Herren Gud'. Den skiljer sig från tetragrammet יהוה (Herren) och från אֲדֹנָי (Herren) genom att båda beteckningarna förs samman. | Hes 9:8; jfr 1 Krön 17:16–17; 2 Krön 6:41–42; Ps 73:28; guide §5, §7 |
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
