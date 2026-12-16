@@ -1683,6 +1683,14 @@
       "notes_sha256": "1622fc45a5bc9e984e9e99cd41910d8697a67bd16b66472ab41e5f652d1cfe1c",
       "status": "self_checked"
     },
+    "19:35": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7d089a0d2c22a378d25581817ef44dc2c63f22f869ea46afa72930fa74740dd0",
+      "hebrew_sha256": "16bedcc686bb9a72322f20ed2f5f54b1c977460fbb2fe21978279fa9d93a69ee",
+      "note": "Följde UXLC: rättade jaga i v6, grop/nät i v7, säcktyg och bönens återvändande i v13, unga lejon i v17, slukat i v25. Moderniserade ordval och behöll parallellism. Tre kommentarsnoter (v12, v13, v16).",
+      "notes_sha256": "b3f2903d8407297760c4861b1cc0933270a8952031dd7c6612cf787ad7a0eebe",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",
