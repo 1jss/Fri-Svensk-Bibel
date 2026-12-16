@@ -1659,6 +1659,14 @@
       "notes_sha256": "b7dbe9b3297851669acd9a882fbe3eff745fb9cf4c87c1b49116b1f074733441",
       "status": "self_checked"
     },
+    "19:31": {
+      "date": "2026-12-16",
+      "fsb_sha256": "9e2dd9b4b7b1b6a347626f6e3e16f8c99e6cdf5a6c2439a01d86e66a366a5182",
+      "hebrew_sha256": "6eab50fcc7baffb62c03baa280202b54bbb9425d1bf1afc0477d18fb792f3628",
+      "note": "Översatt mot UXLC. Val: פלט/הציל skilda åt som befria/rädda där kontexten kräver det; metsuda 'borg' och maoz 'styrka' enligt Ps 18 och ordlistan; 'öppen plats' för מרחב; 'belägrad stad' för עיר מצור med not; 'intriger' för hapax רֻכְסֵי med not; 'förmätet' för עתק med not; 'trofasta' för אמונים och 'trogna' för חסידיו; väntar på Herren i v25.",
+      "notes_sha256": "02079d8e708d80b4e728f4449d541d03fbc42f275e8268d512719e4ab2edc6a2",
+      "status": "self_checked"
+    },
     "19:32": {
       "date": "2026-12-16",
       "fsb_sha256": "5f27d1f35de54e1d47ea926c116a5d453244c12551fbe64ca56a77dc86377e3b",
