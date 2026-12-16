@@ -2088,6 +2088,14 @@
       "notes_sha256": "117b4f6d2cf3eb01b07625f0543b045e56899f00f32f4aafff7d5e80948b5e16",
       "status": "self_checked"
     },
+    "19:83": {
+      "date": "2026-12-16",
+      "fsb_sha256": "fd30801df8587c8b2009b1724aae097207f0d3321e0b233dfb7a913a676314b4",
+      "hebrew_sha256": "547703d20d8a4de00b9b1310dba6de5a78cca1dd773c5d90d433fc2cbad47529",
+      "note": "Källnära modernisering: 'stum/tyst/stilla' i v.2, hemliga planer och skydd i v.4, 'en arm för Lots barn' i v.9, 'virvlande stoft' i v.14, bäcken Kison och Endor enligt ordlistan. Namnformerna Oreb och Seba dokumenterade; noter till v.4 och v.14.",
+      "notes_sha256": "7a31864e7d2db357c8958f03848ccfc7da9482acd16a1ed23d68726cef8ad32a",
+      "status": "self_checked"
+    },
     "19:9": {
       "date": "2026-12-15",
       "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
