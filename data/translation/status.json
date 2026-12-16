@@ -1770,6 +1770,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:44": {
+      "date": "2026-12-16",
+      "fsb_sha256": "4aea5f92f16f07263234408d694eeded338149beac7a54fb0d2fba95932c0cb5",
+      "hebrew_sha256": "f6a87394be62a53b40327a05abd79022dcab0456bc5c9542d5c4fb12907e9af4",
+      "note": "Moderniserad mot UXLC: För sångledaren/maskil, räddning för yeshuah, schakaler i 44:20 med not; bevara parallellism och dödsskugga.",
+      "notes_sha256": "1747eb4fbe70aafafdc19313a67626f1dbf92166e40362431a6d4f42d7f5560f",
+      "status": "self_checked"
+    },
     "19:46": {
       "date": "2026-12-16",
       "fsb_sha256": "d9d1fe58bdd1eb1926017329091b670c1187be6df6b761997ccc90e7fa215b4c",
