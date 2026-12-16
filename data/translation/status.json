@@ -3236,6 +3236,14 @@
       "notes_sha256": "f92842414f58c351da740a4d06438ae43bdd877cbfd487a900b1658716bdd9e3",
       "status": "self_checked"
     },
+    "23:34": {
+      "date": "2026-12-16",
+      "fsb_sha256": "8655182f715e6b5e94636e00656797e9c63d0377dd1cfc648200e3ddfe1e4319",
+      "hebrew_sha256": "19b0d256a52b2b0172a99f2745e5dd32e4d8f4457455a58d3a16d9f0e985a742",
+      "note": "Hela kapitlet nyöversatt mot UXLC. Följer ordlistans 'ge till spillo' för החרים, 'bockdemoner' för שעיר och 'vildoxe'. Moderniserar bl.a. v1, v16 och v17. Fem korta noter om svårtolkade uttryck och Lilith.",
+      "notes_sha256": "501a5770d3fed4a2850b62b18871988a01ade0a49b2f2cc30b80debc90cd2d79",
+      "status": "self_checked"
+    },
     "23:35": {
       "date": "2026-12-16",
       "fsb_sha256": "af510feae179ce432c6fea42f3744dcaeec04cfb08761a877e55c66a2f5cd244",
