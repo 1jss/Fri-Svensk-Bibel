@@ -1730,6 +1730,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:130": {
+      "date": "2026-12-16",
+      "fsb_sha256": "cfbe16f52d7493ec89efcbd65b76dcda54849c8b8beda123f213a52bc035e12c",
+      "hebrew_sha256": "01a55410ccf9db834ee38139911ff836210a95bedf937965b530361c2ced086a",
+      "note": "Källtroget mot UXLC: bevarar יָהּ och אֲדֹנָי som två Herre-tilltal i v. 3, upprepningen i v. 5–6 och parallelismen i v. 7. פדות återges räddning (jfr Ps 111:9) och padah återges friköpa i v. 8. Inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:134": {
       "date": "2026-12-16",
       "fsb_sha256": "6f8b37557d06a1f3df661ca60782d18146af726144856eedddf98ef618fb61b6",
