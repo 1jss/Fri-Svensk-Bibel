@@ -2000,6 +2000,14 @@
       "notes_sha256": "f8bb8e915f52849373ff5e10bb63e9050cf141a8334e627f758ace74bbc1782c",
       "status": "self_checked"
     },
+    "19:73": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5ac3609abe43c220dfecdc8641f866b7a009030a4adc941aafe82c820100ab18",
+      "hebrew_sha256": "52bdb6e4d266400e73432afa9ac21f045fedebdab90adf8db4dba6187234350d",
+      "note": "Guds helgedom i v. 17 (i stället för FSB:s 'heliga beslut'), 'Herren Gud' i v. 28 för אדני יהוה, konkreta bilder bevarade (njurar, halsband, klippa). Kommentarnoter till svåra v. 10 och 20. Ordlistan adonai-yhwh uppdaterad.",
+      "notes_sha256": "861f55ce61d7589608dca497d20ca802ca91a9db63d9e22410a2d383fac4fed9",
+      "status": "self_checked"
+    },
     "19:8": {
       "date": "2026-12-15",
       "fsb_sha256": "189f62860928b8bf902b27c84129ff7a48ea42d58c1998600abcfe0a0dbeb8ec",
