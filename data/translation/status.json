@@ -1595,6 +1595,14 @@
       "notes_sha256": "eed52db0201becf98581370ab9db0fe99b40e5023016d4502e33a119213b0139",
       "status": "self_checked"
     },
+    "19:24": {
+      "date": "2026-12-16",
+      "fsb_sha256": "98d40474a3c132e08dd3bef211800d39fb282a9b280a6aec1111cba877928258",
+      "hebrew_sha256": "21f6fa0df677d606e6c36488fdd95de0ea5124de41e8776d344b1b58d587eef1",
+      "note": "Moderniserad enligt guide: världen, grundat/stadig, helig plats, räddnings Gud, Jakob som tilltal, höj/lyft er. Bevarade 'min själ' enligt UXLC med kommentar om äldre lässätt; qere דֹּרְשָׁיו följd i v. 6.",
+      "notes_sha256": "600683f60aa027db9d500667bb923ed1a12dcadf7dd556841b6742d7533c1219",
+      "status": "self_checked"
+    },
     "19:3": {
       "date": "2026-12-15",
       "fsb_sha256": "e6a65c2acb74f2885c51356927b6f120c2eeb63350bff19686b4f3f866f46d86",

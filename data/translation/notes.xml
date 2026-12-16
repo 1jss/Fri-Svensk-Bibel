@@ -1391,6 +1391,14 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>וְשַׁבְתִּי</READING>
  </NOTE>
+ <NOTE id="n19-024-004-01" book="19" chapter="24" verse="4" type="comment" status="proposed" anchor="min själ">
+  <TEXT>På hebreiska står ordagrant ”min själ”. Flera gamla översättningar läser ”sin själ”, och uttrycket förstås ofta som att den rene inte har vänt sitt begär mot det falska.</TEXT>
+  <SOURCE>UXLC, Septuaginta</SOURCE>
+ </NOTE>
+ <NOTE id="n19-024-006-01" book="19" chapter="24" verse="6" type="comment" status="proposed" anchor="Jakob">
+  <TEXT>Jakob står här som tilltal till Guds folk. Hebreiskan kan också förstås som ”Jakobs generation”.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+ </NOTE>
  <NOTE id="n19-091-001-01" book="19" chapter="91" verse="1" type="comment" status="approved" anchor="skydd">
   <TEXT>סֵתֶר betyder egentligen ”fördold plats” och används här bildligt om Guds beskydd.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
