@@ -1626,6 +1626,14 @@
       "notes_sha256": "f5c1436784a2bb046d0fc21a2ed2d08c814b5d64b832bd09769a648d58ee3084",
       "status": "self_checked"
     },
+    "19:122": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f394331d6c85d7d3799bc5d138dde05025063e1639410dae64f9767da6e8dd81",
+      "hebrew_sha256": "429a153006b534f687a9f74967bb2e516161b0018d2278e0a5875b9c64d19e77",
+      "note": "Översatt mot UXLC: bevarad parallellism och konkreta bilder (portar, murar, palats, troner). 'Låt oss gå' för cohortativen, 'står i dina portar', 'fogad samman till en enhet' och 'vittnesbörd' med kommentarnoter, 'mishpat' som 'domen' enligt ordlistan. Ny ordlistepost shir-hamaalot (vallfartssång).",
+      "notes_sha256": "4b91734c8ffd1cb11a77c9db286caf2b95590df98e4c46ff95226e8986f60039",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",

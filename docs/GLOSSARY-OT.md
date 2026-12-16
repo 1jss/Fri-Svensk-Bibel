@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 935.
+Antal poster: 936.
 
 ## Termer
 
@@ -175,6 +175,7 @@ Antal poster: 935.
 | shevet | שֵׁבֶט | 7626 | käpp (herdestav) | approved | I herdesammanhang ”käpp”, inte ”spö”. I stamsammanhang återges samma ord ”stam”. I kunglig domskontext (Ps 2:9) återges בְּשֵׁבֶט בַּרְזֶל ”med järnstång”. Övriga sammanhang kräver kontextstyrd hantering. | Ps 23:4; 3 Mos 27:32; Ps 45:7; Ps 2:9 |
 | shiggaion | שִׁגָּיוֹן | 7692 | sång | proposed | Osäker beteckning i psalmöverskrift (jfr שִׁגְיֹנוֹת i Hab 3:1). I Ps 7:1 återges ordet 'sång' i linje med FSB; innebörden är osäker. | Ps 7:1; Hab 3:1 |
 | shillumat | שִׁלֻּמַת | 8011 | vedergällning / lön | approved | Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas. | Ps 91:8 |
+| shir-hamaalot | שִׁיר הַמַּעֲלוֹת | 7892,4609 | En vallfartssång | proposed | Psalmöverskriftens שִׁיר הַמַּעֲלוֹת återges 'En vallfartssång' enligt den form som används i Ps 120–130. Formen 'vallfärdssång' i FSB:s Ps 133–134 harmoniseras inte här. Skiljs från מִזְמוֹר 'psalm' och לַמְנַצֵּחַ 'För sångledaren'. | Ps 120:1; 121:1; 122:1; 123:1; 133:1; 134:1 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
 | shoshannim | שֹׁשַׁנִּים | 7799 | Liljorna | proposed | Melodiangivelse i psalmöverskrifter (Ps 45:1; 69:1; 80:1) som återges 'Liljorna' i linje med FSB och Ps 22:1. | Ps 45:1; 69:1; 80:1 |
 | shushan-edut | שׁוּשַׁן עֵדוּת | 7799 | Vittnesbördets lilja | proposed | Musikalisk beteckning i psalmöverskriften Ps 60:1 (שׁוּשַׁן עֵדוּת, tillsammans med עֵדוּת Strong 5715). Återges 'Vittnesbördets lilja' i linje med 'Liljorna' (shoshannim) och översätts inte gissningsvis. | Ps 60:1 |
