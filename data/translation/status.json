@@ -2040,6 +2040,14 @@
       "notes_sha256": "3a3920716276c13d415a82eefc409beb11d113652a339a74f650dcec1dd90701",
       "status": "self_checked"
     },
+    "19:75": {
+      "date": "2026-12-16",
+      "fsb_sha256": "b5f6846c4aa45872cb8401cee40a319771f8ed68cdecc8da5c4839945ce14477",
+      "hebrew_sha256": "2fbb425b605fccf7969a509384cc85adfa1affd58cea44f2e1f9d1f10718f537",
+      "note": "Ps 75:1 För sångledaren enligt ordlistan. 75:3-4 Guds tal i citat: מוֹעֵד 'bestämmer tiden', מֵישָׁרִים 'rättrådigt'. 75:6 'trotsig nacke' för עָתָק. 75:7 הָרִים förstått som 'upphöjelsen' (H7311A, jfr v. 8) med not. 75:9 kryddat vin och drägg. 75:11 horn och upphöjas.",
+      "notes_sha256": "7de9564115763b7685a15d914522165bae127e71c1df1b074b67586ddd282b32",
+      "status": "self_checked"
+    },
     "19:76": {
       "date": "2026-12-16",
       "fsb_sha256": "3cec0cd5bbd5c8205eb7dc41dcec26ffaa362135ac66813df8dcfc53a6f7b0f9",
