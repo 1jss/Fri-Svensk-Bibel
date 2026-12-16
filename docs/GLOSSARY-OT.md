@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 933.
+Antal poster: 935.
 
 ## Termer
 
@@ -310,6 +310,7 @@ Antal poster: 933.
 | atalja | עֲתַלְיָהוּ / עֲתַלְיָה | 6271 | Atalja | proposed | Etablerad svensk form; drottning i Juda, Ahasjas mor. Hebreiskan växlar mellan עֲתַלְיָהוּ och עֲתַלְיָה. Återges Atalja enligt FSB. | 2 Kung 8:26; 11:1–20; 2 Krön 22:2,10–12; 23:12–15,21 |
 | attai | עַתַּי | 6262 | Attai | approved | Namnform enligt FSB och hebreiskan. | 2 Krön 11:20 |
 | baal | בַּעַל | 1168 | Baal | approved | Guden återges 'Baal'; plural 'Baalerna'. | 1 Sam 7:4; 12:10 |
+| baal-peor | בַּעַל פְּעוֹר |  | Baal-Peor | proposed | Gudsnamnet återges Baal-Peor med bindestreck enligt etablerat svenskt bruk. | Ps 106:28 |
 | baal-perasim | בַּעַל־פְּרָצִים | 1188 | Baal-Perasim | proposed | Platsnamnet återges Baal-Perasim. Namnet förknippas med verbet פָּרַץ, 'bryta igenom', och פֶּרֶץ, 'genombrott', i 2 Sam 5:20 och 1 Krön 14:11. | 2 Sam 5:20; 1 Krön 14:11 |
 | baala | בַּעֲלָתָה | 1173 | Baala | approved | Ortnamnet återges Baala, en annan benämning på Kirjat-Jearim i Juda. Skiljs från Baalat. | Jos 15:9; 1 Krön 13:6 |
 | baalat | בַּעֲלָת | 1191 | Baalat | approved | Platsnamnet återges Baalat. | 1 Kung 9:18 |
@@ -365,6 +366,7 @@ Antal poster: 933.
 | daniel | דָּנִיֵּאל | 1840 | Daniel | approved | Etablerad svensk form; Davids son i Hebron. | 1 Krön 3:1 |
 | darda | דַּרְדַּע | 1862 | Darda | approved | FSB-formen 'Darda' behålls. | 1 Kung 4:31 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
+| datan | דָּתָן |  | Datan | proposed | Personnamnet translittereras Datan. | Ps 106:17 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22; Ps 7:1; Ps 18:1,51; Ps 20:1; Ps 23:1 |
 | dedan | דְּדָן | 1719 | Dedan | proposed | Namnform enligt hebreiskan och FSB. Arabiskt folk/handelsfolk i Hes 38:13. | Hes 38:13 |
 | delaja | דְּלָיָה | 1806 | Delaja | approved | Etablerad svensk form; Eljoenais son. | 1 Krön 3:24; 24:18; Neh 6:10 |
