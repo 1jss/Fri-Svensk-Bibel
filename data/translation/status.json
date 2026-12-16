@@ -3300,6 +3300,14 @@
       "notes_sha256": "b4c24cdc7a0e5b8c39851e11d906b63dd7b5058f129fbbed5b478a7f7ac99e99",
       "status": "self_checked"
     },
+    "23:41": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5fb13411ee6d4ad2bdb5c4ad221b26e9033cff32754222065f9c91e535213efe",
+      "hebrew_sha256": "92b2f4ae0fb790f3ed7c29e20170d7f0d61902e6002231fb18ca56f165925c45",
+      "note": "Granskad mot UXLC; korrigerade bl.a. v.2, 7, 14, 17, 22-23, 27-29; lade till kultur-not om tröskvagn (41:15).",
+      "notes_sha256": "a40925208107d40b2431ba0b4d3ec6d7a67fcb317f7713e0daa9d61cf2427d09",
+      "status": "self_checked"
+    },
     "23:42": {
       "date": "2026-12-16",
       "fsb_sha256": "39a9424793dd141a2151c4e8e6775b3ead1bbb75bd172abd4d4264f0d2dc77c9",
