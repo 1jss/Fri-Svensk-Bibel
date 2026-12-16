@@ -3324,6 +3324,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:44": {
+      "date": "2026-12-16",
+      "fsb_sha256": "09613ed4e51b157410a8787c27086c2bb3413774474eeab3b1a478a7d02a97b2",
+      "hebrew_sha256": "3c9218b4326bb51287213cdea858e4102e6d0651b124db15dea152d0b9209ada",
+      "note": "Moderniserad och rättad mot UXLC. Viktiga val: avgudabilderna (44:9–20), hälften/glöden (44:16,19), moln/sky (44:22), befriare/friköpt (44:6,22–24), korserande ketiv/qere (44:17,24) samt rättad citatstruktur och 'din grund ska läggas' (44:24–28).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:45": {
       "date": "2026-12-16",
       "fsb_sha256": "106e246eea550d9657314ef1ef1be478eafc8a156b2f489ffc04c4554b92e5b5",
