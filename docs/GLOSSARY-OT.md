@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 882.
+Antal poster: 887.
 
 ## Termer
 
@@ -604,6 +604,7 @@ Antal poster: 882.
 | kisleu | כִּסְלֵו | 3691 | kisleu | approved | Månadsnamn; behålls och skrivs med gemen begynnelsebokstav. | Nehemja 1:1 |
 | kison | קִישׁוֹן | 7028 | Kison | approved | Bäcken Kison behåller den etablerade svenska namnformen Kison. | Dom 4:7,13; 5:21; 1 Kung 18:40 |
 | kittim | כִּתִּים | 3794 | Kittim | approved | Namn bland Javans söner (1 Krön 1:7) och namn på kustfolk och ö i väster; återges 'Kittim' (jfr Dan 11:30). | 1 Krön 1:7; Dan 11:30 |
+| koa | קוֹעַ | 6970 | Koa | proposed | Återges som egennamn i stället för FSB:s avledda folkform koéer. | Hes 23:23 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
 | kun | כּוּן | 3560 | Kun | approved | Ortnamn hos Hadadeser; återges Kun enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Berotai. | 1 Krön 18:8 |
@@ -698,6 +699,8 @@ Antal poster: 882.
 | ofir | אוֹפִיר |  | Ofir | approved | Platsnamnet återges Ofir konsekvent på svenska. | Job 28:16 |
 | og | עוֹג | 5747 | Og | approved | Etablerad svensk form. | 1 Kung 4:19 |
 | ohel | אֹהֶל | 169 | Ohel | approved | Namnform enligt hebreiskan; Serubbabels son. | 1 Krön 3:20 |
+| ohola | אָהֳלָה | 170 | Ohola | proposed | Namnet återges med etablerad svensk form enligt FSB och UXLC. | Hes 23:4,5,10,36,44 |
+| oholiba | אָהֳלִיבָה | 172 | Oholiba | proposed | Namnet återges med etablerad svensk form enligt FSB och UXLC. | Hes 23:4,11,22,36,44 |
 | omri | עָמְרִי | 6018 | Omri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:16–17,21–23,25–29 |
 | ornan | אָרְנָן | 771 | Ornan | proposed | Namnet återges Ornan enligt hebreiskan i 1 Kr 21, till skillnad från Arauna (אֲרַוְנָה) i 2 Sam 24. Formerna harmoniseras inte. | 1 Kr 21:15,18,20–25,28 |
 | orpa | עָרְפָּה |  | Orpa | approved | Etablerad svensk form. | Rut 1:4,14 |
@@ -706,6 +709,7 @@ Antal poster: 882.
 | parbar | פַּרְבָּר | 6503 | Parbar | proposed | Namnet återges Parbar enligt hebreiskan. Rättar FSB:s 'Pärbo' i 1 Krön 26:18. Jfr pluralformen Parvarim i 2 Kung 23:11. | 1 Krön 26:18; 2 Kung 23:11 |
 | parua | פָּרוּחַ | 6515 | Parua | approved | FSB-formen 'Parua' behålls. | 1 Kung 4:17 |
 | pedaja | פְּדָיָה | 6305 | Pedaja | approved | Namnform enligt FSB och hebreiskan; Jekonjas son och Serubbabels far. | 1 Krön 3:18,19 |
+| pekod | פְּקוֹד | 6489 | Pekod | proposed | Återges som egennamn i stället för FSB:s avledda folkform pekodéer. | Hes 23:23 |
 | pelaja | פְּלָיָה | 6411 | Pelaja | approved | Namnform enligt FSB och hebreiskan; Eljoenais son. | 1 Krön 3:24; Neh 8:7; 10:10 |
 | pelatja | פְּלַטְיָה | 6410 | Pelatja | approved | Etablerad svensk form; Hananjas son. | 1 Krön 3:21 |
 | peleti | פְּלֵתִי |  | peletéer | approved | Folket återges peletéer (singular peleté), parallellt med keretéer. | 1 Kung 1:38,44; 2 Sam 8:18; 20:23 |
@@ -795,6 +799,7 @@ Antal poster: 882.
 | seruja | צְרוּיָה | 6870 | Seruja | approved | Etablerad svensk form. Abisais och Joabs mor. | 1 Sam 26:6; 2 Sam 2:13 |
 | sesbassar | שֵׁשְׁבַּצַּר | 8339 | Sesbassar | approved | Hövdingen för Juda som fick tillbaka tempelkärlen; etablerad svensk form. | Esra 1:8,11; 5:14–16 |
 | sheva | וּשְׁוָא | 7724 | Sheva | approved | Namnet återges 'Sheva' enligt qere שׁוָא (ketiv ושיא). Sekreterare hos David. I 1 Krön 2:49 återges samma namn också Sheva. | 2 Sam 20:25; 1 Krön 2:49 |
+| shoa | שׁוֹעַ | 7772 | Shoa | proposed | Återges som egennamn i stället för FSB:s avledda folkform soéer. | Hes 23:23 |
 | shur | שׁוּר | 7793 | Sur | approved | Platsnamn som återges 'Sur' enligt etablerat bruk i FSB. | 1 Sam 15:7; Gen 16:7; 20:1; 25:18; Ex 15:22 |
 | sidkia | צִדְקִיָּהוּ | 6667 | Sidkia | approved | Etablerad svensk form; profeten Sidkia, Kenaanas son. | 1 Kung 22:11,24 |
 | sidon | צִידוֹן | 6721 | Sidon | approved | Staden återges 'Sidon' och invånarna 'sidonier' enligt etablerat svenskt bruk. | 1 Kung 5:6; 11:1,5,33; 17:9 |
