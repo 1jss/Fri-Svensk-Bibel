@@ -1865,6 +1865,14 @@
       "notes_sha256": "96231ba65f46cd7c6de174163d929c81f4b8157dda67fd26a42c2600a2d43b0d",
       "status": "self_checked"
     },
+    "19:57": {
+      "date": "2026-12-16",
+      "fsb_sha256": "4be3a5ce57a1f85cb7865dbda4cee87ea12366b1b11a716ea8e387a8ef988d01",
+      "hebrew_sha256": "7b10b7fb02946bf9769aed6b9b75bd067dbb88361810492f412423f5be7a366a",
+      "note": "Moderniserad stil: För sångledaren, miktam, himlen, vars, nådig. Följer UXLC i v. 4 (Gud förebrår den som står efter mig) och v. 5 (dem som sprutar eld); två korta kommentarsnoter för svårtolkade ord. Bevarar Sela, parallellism och refrängen i v. 6/12.",
+      "notes_sha256": "7391ebf234cdb624d9f2326f9ad79d5ac0ca270c7eb279d59995f05d56205163",
+      "status": "self_checked"
+    },
     "19:6": {
       "date": "2026-12-15",
       "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
