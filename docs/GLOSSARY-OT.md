@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 888.
+Antal poster: 890.
 
 ## Termer
 
@@ -723,6 +723,7 @@ Antal poster: 888.
 | rab-sake | רַב־שָׁקֵה | 7262 | Rab-Sake | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17,19,26,27,28,37; 19:2,4,8 |
 | rab-saris | רַב־סָרִיס | 7249 | Rab-Saris | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17 |
 | rabba | רַבָּה | 7237 | Rabba | approved | Ortnamn; återges Rabba enligt etablerad svensk form. | 2 Sam 12:26–29; 1 Krön 20:1 |
+| raema | רַעְמָה | 7484 | Raema | proposed | Namnet רַעְמָה återges 'Raema' i linje med Gen 10:7 och 1 Krön 1:9. FSB:s 'Raem' i Hes 27:22 normaliseras. | Hes 27:22; Gen 10:7; 1 Kr 1:9 |
 | rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
 | rahab-ot | רָהַב |  | Rahab | approved | Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab. | Job 9:13; 26:12 |
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
@@ -872,6 +873,7 @@ Antal poster: 888.
 | unni | עֻנִּי | 6042 | Unni | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. | 1 Krön 15:18,20 |
 | uri | אֻרִי | 221 | Uri | approved | FSB-formen 'Uri' behålls. I 1 Krön 2:20 normaliseras FSB:s 'Uriel' till Uri enligt hebreiskan. | 1 Kung 4:19; 1 Krön 2:20 |
 | uriel | אוּרִיאֵל | 222 | Uriel | proposed | Namnform enligt hebreiskan; kehatitisk ledare i 1 Krön 15. | 1 Krön 15:5,11 |
+| usal | מְאוּזָּל | 187 | Usal | proposed | Platsnamnet i Hes 27:19 återges 'Usal' (jfr Gen 10:27; 1 Krön 1:21). Hebreiskan מְאוּזָּל förstås som 'från Usal'. | Hes 27:19; jfr Gen 10:27; 1 Kr 1:21 |
 | ussa | עֻזָּא |  | Ussa | approved | Följer FSB och etablerat svenskt bruk i arkberättelsen (2 Sam 6, 1 Kr 13). | 2 Sam 6; 1 Krön 13 |
 | ussiel | עֻזִּיאֵל | 5816 | Ussiel | proposed | Namnform enligt hebreiskan; levit och ledare i 1 Krön 15. | 1 Krön 15:10 |
 | vasti | וַשְׁתִּי | 2060 | Vasti | approved | Etablerad svensk form. FSB:s sidoform ’Västis’ normaliseras till Vasti. | Ester 1:9–19; 2:1,4,17 |
