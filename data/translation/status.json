@@ -2215,6 +2215,14 @@
       "notes_sha256": "76aeee4ece88481544a8f808bdf9fe0943c135cadd45113495fd97d67cdbbf47",
       "status": "self_checked"
     },
+    "19:96": {
+      "date": "2026-12-16",
+      "fsb_sha256": "e0f48c25e962d75bb45c5631288e5942a0cb7835e00090b22fdf643f0a9d4890",
+      "hebrew_sha256": "087fa6af424971f646eae33ffaf1bcd7f5dc4b64de06bf81746caef05821230c",
+      "note": "Modern svenska: till Herren (inte till Herrens ära), hela jorden/folken; folkens släkter och en gåva enligt UXLC; מֵישָׁרִים=rättrådighet, תֵּבֶל=världen, אֱמוּנָה=trofasthet enligt ordlistan; inga noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",
