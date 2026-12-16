@@ -3260,6 +3260,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:37": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7abc4bc4663c3df0f9aad1516a18e9843b4dee2cb2a254bca66fe267eebe7ed1",
+      "hebrew_sha256": "61a197e690355efe0d3329f3a5b3eacc6babe0cd66a29cac7da3b82a13f41455",
+      "note": "Översatt mot UXLC; säcktyg, Rab-Sake, kungen i Kush, nitälskan (v32), rot/frukt (v31), Herren Sebaots nitälskan, för min skull (v35). Validering grön.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:39": {
       "date": "2026-12-16",
       "fsb_sha256": "a79921b798db15ad062da2a277a93bc7852d57dc6dfa3f15101f6052caa622f7",
