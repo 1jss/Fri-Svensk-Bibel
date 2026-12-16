@@ -1809,6 +1809,14 @@
       "notes_sha256": "39d7488df7272744b9fd698f374e5c5213d4b7b1fdfc0099c21e5f45a8f0d550",
       "status": "self_checked"
     },
+    "19:50": {
+      "date": "2026-12-16",
+      "fsb_sha256": "2c835a410a79d68e360309feefe3232aa43cb28e4c44769a68f401d6e13f2e19",
+      "hebrew_sha256": "c6f3f714d88954c45f339ddb9b881f99d7386cd35ab1ba6682b07561fd79a1d6",
+      "note": "Gudsbeteckningarna i Ps 50:1 återges 'Den Väldige, Gud, Herren' (ordlistan el uppdaterad). תודה återges 'tackoffer' även i v. 23. Kommentar till v. 23 om וְשָׂם דֶּרֶךְ. Moderniserade ordval och rättade v. 22 ('ingen räddar er').",
+      "notes_sha256": "44b967061846cfc2329e2b45051f839a822814da5955c90e23f714cf1954e477",
+      "status": "self_checked"
+    },
     "19:51": {
       "date": "2026-12-16",
       "fsb_sha256": "86b6dbb525b192ec0526be646ee0c249ea9baf88f26a0574c72ceba37933ff53",
