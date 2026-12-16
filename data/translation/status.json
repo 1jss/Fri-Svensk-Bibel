@@ -3492,6 +3492,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:63": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f38bce60d473027af983347dc0c79bcc494caa770685f874d246eb8b93756601",
+      "hebrew_sha256": "7936bf574699d3d41e911cc904175e1f2eeacf7db50a8ffa9ba60146f3a19fa5",
+      "note": "Översatt mot UXLC; qere i 63:9 följd med variantnot. FSB-versifiering 63:19/64:1 bevarad.",
+      "notes_sha256": "241d4bdb588c9e679f8a284e987851e903813500183783921b87861f58b832b4",
+      "status": "self_checked"
+    },
     "23:64": {
       "date": "2026-12-16",
       "fsb_sha256": "bdfda9a51112a769bcba9af69e81448b287e5778c268459fbc7758115f0d2f24",
