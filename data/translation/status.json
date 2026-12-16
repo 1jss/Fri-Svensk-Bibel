@@ -2120,6 +2120,14 @@
       "notes_sha256": "7a31864e7d2db357c8958f03848ccfc7da9482acd16a1ed23d68726cef8ad32a",
       "status": "self_checked"
     },
+    "19:88": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c5bf6121074bf59861c983d62ed5ff4114c768cd8024005d3af4843846563b07",
+      "hebrew_sha256": "eff63a5f1535465d3236a8b0eb2cfaf6707171b49d1beb3f704d8437dce7e4af",
+      "note": "Modern, källnära översättning mot UXLC. Rubrik enligt ordlistan (För sångledaren, Mahalát-leannót, maskil, esraiten Heman). Räddning, nåd, trofasthet, skuggor, dödsriket och Sela enligt ordlistan. Två kommentarsnoter om svårtolkade חָפְשִׁי (v6) och אָפוּנָה (v16), ny term leannót i ordlistan.",
+      "notes_sha256": "ed7fe60b97c204bbb2569f62810a22125c2daa601993a5c4879a993eb19a3e91",
+      "status": "self_checked"
+    },
     "19:9": {
       "date": "2026-12-15",
       "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
