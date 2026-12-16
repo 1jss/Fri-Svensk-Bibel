@@ -1690,6 +1690,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:41": {
+      "date": "2026-12-16",
+      "fsb_sha256": "fe0e53e8bf75d66d715db75dfe27f4e95a6c8f88e1908b600c8873302b2cbed8",
+      "hebrew_sha256": "f5090ca4d0df9f2024f97fcf71500e318d2cadb6375d50a7383230be82e38de3",
+      "note": "Moderniserad mot UXLC: räddning/stöd, bota, citattecken kring talen, integritet enligt ordlistan (tom), konkreta bilder bädd och häl bevarade. Två comment-noter om svåra uttryck i v4 och v9.",
+      "notes_sha256": "0c5d65b6223d144ba1fe4808dad04321e1b9ffa13379c91ba416129218fe58eb",
+      "status": "self_checked"
+    },
     "19:43": {
       "date": "2026-12-16",
       "fsb_sha256": "aafa3648cdcb845a9a9124f9fccaf394b01fa4e810f1255100c65bc02f824c99",
