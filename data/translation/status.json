@@ -1882,6 +1882,14 @@
       "notes_sha256": "987f3cf9b50b2dc7f6062ece50ad45492659be8243862158a6f7b46ac6abf49c",
       "status": "self_checked"
     },
+    "19:146": {
+      "date": "2026-12-16",
+      "fsb_sha256": "405277878816e5583d6f1eb6f4bc8809417052e51849bb0f1a13a8f2601ae4cc",
+      "hebrew_sha256": "464e7a19e55474b1f2763fbdb4eeade7a772189914734704da5da99b0b0bf33b",
+      "note": "Källtroget: תשועה→räddning, בן־אדם→en människa, ogudaktigas väg→krokig, שמר אמת→bevarar trohet; inga noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:15": {
       "date": "2026-12-15",
       "fsb_sha256": "76e2cfdc545e69af8964ba3f0662af8a6bb46a53d477c8422ec8f036979dfb49",
