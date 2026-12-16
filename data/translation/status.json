@@ -3500,6 +3500,14 @@
       "notes_sha256": "3e5e9df923b259b540b487f48e3ef7525920c11cf130b7eacd51cebc13b392dd",
       "status": "self_checked"
     },
+    "23:66": {
+      "date": "2026-12-16",
+      "fsb_sha256": "6f66a0dd9ba80c5e7bad4fa7814d9d9ffb9137add6d004af6c70b1ebf30f9b8b",
+      "hebrew_sha256": "8718da02905e8dc59878a870a30643c24a50b8d346ace977d8cbed47a33f3d7b",
+      "note": "Reviderad mot UXLC: rättade bl.a. offertjur/jämförelser (3), hån/skräck (4), födelsen (7-9), tröstande bröst (11), Guds dom (14-16), social/reningskult (17), folksamling (18-19), mulor (20) och mask (24). Noter till 3, 4, 17, 18.",
+      "notes_sha256": "65f2a16f15e26151f88b9e6201a381a61e48f7c852bfe7da032d1a07ae9c4022",
+      "status": "self_checked"
+    },
     "23:7": {
       "date": "2026-12-16",
       "fsb_sha256": "55d1cb4afdb948c1add5317939e6e03cc464628b946ee40549b6963c28e6075f",
