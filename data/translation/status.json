@@ -3308,6 +3308,14 @@
       "notes_sha256": "d73e838cfeb45d0a36195d0fe732e0eb92b9d6bc900bb45ec76c8fe15a78c78d",
       "status": "self_checked"
     },
+    "23:43": {
+      "date": "2026-12-16",
+      "fsb_sha256": "72c302e9e9d58b364156221c1f854e3d80c9f4deb29feec93f71b689a7dd068a",
+      "hebrew_sha256": "d5fe1c7acfe2be6003c7bfdd8ef87e2538c5dffdcc3177fe8fb188c90427a3c6",
+      "note": "Rättad mot UXLC: För ut (v8), Herren (v11), Kush (v3), ersatt arkaismer/parafraser och följt glossar.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:47": {
       "date": "2026-12-16",
       "fsb_sha256": "b03604f78946b5ef5bef9fc0afcfdf6af02a469b7ac8d951ae4363f86b28031a",
