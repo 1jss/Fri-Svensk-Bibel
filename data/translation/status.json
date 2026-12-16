@@ -1595,6 +1595,14 @@
       "notes_sha256": "eed52db0201becf98581370ab9db0fe99b40e5023016d4502e33a119213b0139",
       "status": "self_checked"
     },
+    "19:26": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a90f291eb60ee98d3ed603504b4c60be74355c391e6a32ae9851be6dfea4b303",
+      "hebrew_sha256": "922d74a63ee31d3294540ecbb294309feb12f25c819f2f6e754ec8385ec85dae",
+      "note": "Översatt mot UXLC. Val: Döm mig, integritet (תֹּם), njurar (כליות), Rena (צרפה qere), boning (מעון), Befria (פדה), samling/församlingar (קהל/מקהלים). Not om njurar; ordlistan tom och mishkan uppdaterade.",
+      "notes_sha256": "265860a467df6f77ed5e4c4b2518aaf32f2ba8d262553184903f0ae74ac1070d",
+      "status": "self_checked"
+    },
     "19:3": {
       "date": "2026-12-15",
       "fsb_sha256": "e6a65c2acb74f2885c51356927b6f120c2eeb63350bff19686b4f3f866f46d86",
