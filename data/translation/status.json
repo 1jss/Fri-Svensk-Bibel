@@ -1626,6 +1626,14 @@
       "notes_sha256": "f5c1436784a2bb046d0fc21a2ed2d08c814b5d64b832bd09769a648d58ee3084",
       "status": "self_checked"
     },
+    "19:121": {
+      "date": "2026-12-16",
+      "fsb_sha256": "4ccf20d61df8fba0ce7ad5a8ff163f029e027dc008a04540956aa7962fc662d7",
+      "hebrew_sha256": "527e55f220309b34fc6cea1e3af84297e38f5e785ddea404d68b23009ccca4e6",
+      "note": "En vallfartssång enligt grannpsalmerna; שׁמר konsekvent som skydda/beskyddare; utgång/ingång idiomatiskt: när du går ut och när du kommer in; inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
