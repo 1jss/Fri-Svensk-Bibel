@@ -1619,6 +1619,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:117": {
+      "date": "2026-12-16",
+      "fsb_sha256": "28c7441bf0c519411ca22ac5890c130bb090f4af608c4b40cbfbc87d35006754",
+      "hebrew_sha256": "26b3c9729cfeb01ca303900a1778946b1068bdfa2b7d3c0cab0feff03edb9640",
+      "note": "גּוֹיִם → folk, אֻמִּים → nationer för att behålla parallellismens variation; אֱמֶת → trohet enligt ordlistan; הַלְלוּ־יָהּ → Halleluja! enligt yah-posten. Inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:12": {
       "date": "2026-12-15",
       "fsb_sha256": "f8e7f9e25bd20b1b7bc0280591bfd884719558f7e2465e9594286a52323e77c4",
