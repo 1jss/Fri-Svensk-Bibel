@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 935.
+Antal poster: 939.
 
 ## Termer
 
@@ -48,9 +48,11 @@ Antal poster: 935.
 | chen | חֵן | 2580 | nåd / gunst | approved | חֵן återges ’gunst’ när det gäller kunglig välvilja (5:2) och ’nåd’ i den fasta formeln ’finna nåd’ (2:15,17; 5:8). I ornament- och lovprisningssammanhang (Ordspr 1:9; 4:9; 31:30) återges ordet ’behag’ eller ’charm’. | Ester 2:15,17; 5:2,8; Ordspr 1:9; 4:9; 31:30 |
 | chesed | חֶסֶד | 2617 | nåd | approved | חֶסֶד återges ’nåd’ när det gäller Guds trofasta godhet (Jona 2:9; 4:2; Mika 7:18,20). I Mika 6:8, där ordet beskriver mänsklig barmhärtighet, återges det ’barmhärtighet’ eftersom ’älska nåd’ inte är naturlig svenska. I Ordspråksboken återges mänsklig חֶסֶד ’barmhärtighet’ eller ’godhet’ (14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26). Termen får inte reduceras till en allmän känsla. | Jona 2:9; 4:2; Mika 6:8; Mika 7:18,20; Ordspr 14:22; 16:6; 19:22; 20:6,28; 21:21; 31:26; Ps 5:8; Ps 18:51; Ps 23:6 |
 | chokmah | חָכְמָה | 2451 | vishet | proposed | חָכְמָה återges ’vishet’ och är vishetslitteraturens huvudterm. Skiljs från בִּינָה ’insikt’, תְּבוּנָה ’förstånd’ och דַּעַת ’kunskap’. | Ordspr 1:2,7,20; 2:2,6,10; 3:13,19; 4:5,7; 8:1,11; 9:1,10; 10:31; 14:33 |
+| choq | חֹק / חֻקִּים / חֻקֶּיךָ / חֻקּוֹתֶיךָ | 2706,2708 | stadga / stadgar | proposed | חֹק och חֻקִּים återges 'stadga/stadgar' i Psaltaren och övrig GT, i linje med FSB. Skiljs från תּוֹרָה 'lag' och מִשְׁפָּט 'dom'. | Ps 119; jfr Ps 105:45; 111:7 |
 | daat | דַּעַת | 1847 | kunskap | proposed | דַּעַת återges ’kunskap’ och skiljs från חָכְמָה ’vishet’, בִּינָה ’insikt’ och תְּבוּנָה ’förstånd’. | Ordspr 1:4,7,22,29; 2:5,6,10; 3:20; 5:2; 8:9,10,12; 10:14; 12:1 |
 | dever | דֶּבֶר | 1698 | pest | approved | Pest i både Ps 91:3 och 91:6; הַוּוֹת i v. 3 ger nyansen förödande pest. | Ps 78:50; 91:3,6; jfr 2 Sam 24:13–15 |
 | dorrvaktare | שֹׁעֲרִים | 7778 | dörrvaktare | approved | Tempelvakt vid portarna; återges dörrvaktare. | Nehemja 7:1,3,45,73; 10:28,39; 12:25,45,47; 13:5 |
+| edut | עֵדוּת / עֵדוֹת / עֵדְוֺתֶיךָ | 5713,5715 | vittnesbörd | proposed | עֵדוּת/עֵדוֹת återges 'vittnesbörd' i Psaltaren, t.ex. Ps 119, i linje med FSB. Skiljs från שׁוּשַׁן עֵדוּת som musikalisk beteckning. | Ps 119; jfr Ps 25:10; 60:1 |
 | efod | אֵפוֹד | 646 | efod | proposed | Prästplagg som bärs över axlarna; behålls som ’efod’ i texten. | 2 Mos 28:4; 1 Sam 2:18, 28 |
 | emet | אֱמֶת | 571 | pålitlighet / trohet | approved | I Ps 91:4 återges אֱמֶת pålitlighet, vilket är modernt och klart; i andra kontexter kan trohet eller sanning krävas. | Ps 25:5; 31:6; 40:11; 57:4; 91:4 |
 | emunah | אֱמוּנָה | 530 | trohet / trofast / trogen | approved | אֱמוּנָה återges med former av 'trohet' eller 'trogen/trofast' i 1 Krön 9:22,26,31 i stället för FSB:s 'heder och tro'. I Ps 37:3 återges רעה אמונה 'livnär dig av trohet'. | 1 Krön 9:22,26,31; Ps 37:3 |
@@ -109,6 +111,7 @@ Antal poster: 935.
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa / dom | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. I Ps 7:7 מִשְׁפָּט צִוִּיתָ återges 'domen' i 'den dom du har befallt'. | 1 Krön 28:7; Ps 7:7; Ps 18:23; jfr mesharim |
 | mishpat-dom | מִשְׁפָּט | 4941 | dom | approved | I juridisk betydelse, som i Ps 1:5 בַּמִּשְׁפָּט, återges מִשְׁפָּט 'dom'. Skiljs från mishpat 'föreskrifter / rättvisa' i andra sammanhang. | Ps 1:5; 9:5,8; 96:13; 98:9; jfr mishpat |
 | mishteh | מִשְׁתֶּה | 4960 | fest | approved | מִשְׁתֶּה återges ’fest’ i Ester, i linje med Daniel 5:1 och Jesaja 25:6. När vinet nämns uttryckligen (מִשְׁתֵּה הַיַּיִן) används ’vinmåltid’. | Ester 1:3,5,9; 2:18; 5:4–8,12,14; 6:14; 7:2,7–8 |
+| mitsvah | מִצְוָה / מִצְוֹת / מִצְוֺתֶיךָ | 4687 | bud | proposed | מִצְוָה/מִצְוֹת återges 'bud' i Ps 119 och GT, i linje med FSB och NT:s entole 'bud'. Skiljs från פִּקּוּדִים 'befallningar'. | Ps 119; jfr Ps 112:1 |
 | mizmor | מִזְמוֹר | 4210 | psalm | approved | Psalmbeteckning i överskrifter. מִזְמוֹר לְדָוִד återges ”En psalm av David” i Ps 23:1. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 23:1; 3:1; 4:1; 48:1 |
 | munskank | מַשְׁקֶה | 4945 | munskänk | approved | Kunglig munskänk, en förtroendepost vid hovet. Skiljs från hovmästare. | Nehemja 1:11 |
 | musar | מוּסָר | 4148 | fostran | proposed | מוּסָר återges ’fostran’ i Ordspråksboken, i betydelsen fostran och tillrättavisning. Skiljs från תּוֹכַחַת ’tillrättavisning’. | Ordspr 1:2,3,7,8; 3:11; 5:12,23; 8:10,33; 10:17; 13:1; 15:5,10,32,33 |
@@ -140,6 +143,7 @@ Antal poster: 935.
 | peten | פֶּתֶן | 6620 | huggorm | approved | Giftorm/kobra; huggorm är etablerat och begripligt. | Ps 58:5; 91:13; Job 20:14,16; Jes 11:8 |
 | pethi | פֶּתִי / פְּתָאיִם / פְּתַיּוּת | 6612,6615 | naiv / naivitet | proposed | פֶּתִי återges ’naiv’ och פְּתַיּוּת ’naivitet’ genomgående i Ordspråksboken för att bevara ordstammens upprepning. Betecknar den lättledde och oerfarne, inte bara den intellektuellt okunnige. | Ordspr 1:4,22,32; 7:7; 9:4,6,13,16; 14:15,18; 21:11; 22:3; 27:12 |
 | pilegesh | פִּילֶגֶשׁ | 6370 | bihustru | approved | Återges ’bihustru’ i Ester 2:14, enligt FSB-bruk. | Ester 2:14 |
+| piqqud | פִּקּוּד / פִּקּוּדִים / פִּקּוּדֶיךָ | 6490 | befallning / befallningar | proposed | פִּקּוּדִים återges 'befallningar' i Ps 119, i linje med FSB, och skiljs från מִצְוֹת 'bud' och חֻקִּים 'stadgar'. | Ps 119 |
 | pirdah | פִּרְדָּה |  | mulåsna | approved | פִּרְדָּה betecknar en mulåsna; återges mulåsna. | 1 Kung 1:33,38,44 |
 | provins | מְדִינָה | 4082 | provins | approved | מְדִינָה återges ’provins’ genomgående i Ester. FSB:s växlande ’hövdingdöme’, ’högdomäne’, ’högdom’, ’område’ och ’län’ undviks. | Ester 1:1,3,16,22; 2:3,18; 3:8,12–14; 4:3,11; 8:5,9,12–13,17; 9:2–4,12,16,20,28,30; Esra 2:1; 5:8; 6:2; 7:16 |
 | pur | פּוּר | 6332 | pur | approved | Lånord som betyder ’lott’. Återges ’pur’ och förklaras i 3:7 och 9:24–26; festnamnet purim bygger på ordet. | Ester 3:7; 9:24,26 |

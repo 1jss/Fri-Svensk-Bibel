@@ -934,3 +934,7 @@ adon	divine-title	אָדוֹן	113	Herren	proposed	אָדוֹן som gudsbeteckni
 baal-peor	name	בַּעַל פְּעוֹר		Baal-Peor	proposed	Gudsnamnet återges Baal-Peor med bindestreck enligt etablerat svenskt bruk.	Ps 106:28
 datan	name	דָּתָן		Datan	proposed	Personnamnet translittereras Datan.	Ps 106:17
 melkisedek	name	מַלְכִּי־צֶדֶק		Melkisedek	approved	Etablerad svensk namnform, samma form som i Hebreerbrevet. Används i stället för FSB:s Melki-Sedek.	Ps 110:4; Heb 5:6; 7:1
+edut	term	עֵדוּת / עֵדוֹת / עֵדְוֺתֶיךָ	5713,5715	vittnesbörd	proposed	עֵדוּת/עֵדוֹת återges 'vittnesbörd' i Psaltaren, t.ex. Ps 119, i linje med FSB. Skiljs från שׁוּשַׁן עֵדוּת som musikalisk beteckning.	Ps 119; jfr Ps 25:10; 60:1
+piqqud	term	פִּקּוּד / פִּקּוּדִים / פִּקּוּדֶיךָ	6490	befallning / befallningar	proposed	פִּקּוּדִים återges 'befallningar' i Ps 119, i linje med FSB, och skiljs från מִצְוֹת 'bud' och חֻקִּים 'stadgar'.	Ps 119
+choq	term	חֹק / חֻקִּים / חֻקֶּיךָ / חֻקּוֹתֶיךָ	2706,2708	stadga / stadgar	proposed	חֹק och חֻקִּים återges 'stadga/stadgar' i Psaltaren och övrig GT, i linje med FSB. Skiljs från תּוֹרָה 'lag' och מִשְׁפָּט 'dom'.	Ps 119; jfr Ps 105:45; 111:7
+mitsvah	term	מִצְוָה / מִצְוֹת / מִצְוֺתֶיךָ	4687	bud	proposed	מִצְוָה/מִצְוֹת återges 'bud' i Ps 119 och GT, i linje med FSB och NT:s entole 'bud'. Skiljs från פִּקּוּדִים 'befallningar'.	Ps 119; jfr Ps 112:1
