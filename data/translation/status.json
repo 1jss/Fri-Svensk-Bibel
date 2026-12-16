@@ -3020,6 +3020,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:4": {
+      "date": "2026-12-16",
+      "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
+      "hebrew_sha256": "b0259119096cec7b1fbec2c596c32624020939b8a5b09cb6b1a9b64875b2e831",
+      "note": "Mot UXLC: konkreta bilder (bröd/kläder, Herrens skott, landets frukt, moln/rök, hydda), rättad syntax v3-5 och arkaismer (samt, lågande, väl) samt blod/blodsskuld och domens/brinnande ande.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "25:1": {
       "date": "2026-12-11",
       "fsb_sha256": "ccd1666bb92a222f26c97bf79994f8b6ce6d28a4a1ffb098a108c85b3d0aeaeb",
