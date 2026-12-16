@@ -3212,6 +3212,14 @@
       "notes_sha256": "8e40a4716075a199e31349372cc67b4ea9d8d520e23c9e2f7be4ba13b196f43e",
       "status": "self_checked"
     },
+    "23:35": {
+      "date": "2026-12-16",
+      "fsb_sha256": "af510feae179ce432c6fea42f3744dcaeec04cfb08761a877e55c66a2f5cd244",
+      "hebrew_sha256": "be8eb35d5470d928c49c09a8b4a050db52cce95dd11056f7931fe35225357e09",
+      "note": "Översatt mot UXLC. Räknade upp glädje- och blomstringsverben i v. 1–2, rättade 'bli fria' till 'öppnas' (v. 5), tog bort tillägg i v. 6–7 och 9, klargjorde v. 8 enligt hebreiskan med kommentarsnot, och harmoniserade v. 10 med Sion/Herrens förlossade. Behåller hedmarken och lilja.",
+      "notes_sha256": "57ee4e002790fbb545422ed3476dad1a15d2ad685feb15170d5711fd2fea7d35",
+      "status": "self_checked"
+    },
     "23:4": {
       "date": "2026-12-16",
       "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
