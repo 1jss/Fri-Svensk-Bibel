@@ -1531,6 +1531,14 @@
       "notes_sha256": "61da3a31087c90a7bcb9179b4db298d5c97e810bc166a12b6f7820f6e435a2a0",
       "status": "self_checked"
     },
+    "19:107": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a9dfc9628691f44d3d15353e798fc31b9b9a73fc1fc3f7f2e17ed3ffce3eda90",
+      "hebrew_sha256": "57167d7698c6065b555f08d7ee010cbbc833b10412933f5a5ce4fa151caae63a",
+      "note": "Moderniserad och källtrogen översättning mot UXLC: versmönster med 'Då ropade de', 'söder' för יָם med kommentarsnot i v. 3, bevarade bilder (dödens portar, järnbojor, slukad vishet) och rättade versfortsättningar i v. 21–22 och 31–32.",
+      "notes_sha256": "b392d4489b16a32fcc5c33c3c8e7a17a8cebfaf18a4388753567bb831726b339",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
