@@ -2191,6 +2191,14 @@
       "notes_sha256": "46e3fc93c93ba9f6238c1744ed420363b3b1960d998ab2bd88237a96e9f4d438",
       "status": "self_checked"
     },
+    "19:94": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7913ff55f9cf01afaf37fdbd051dc77dbd6140ab831d6a3a2f8849b23ea3a90c",
+      "hebrew_sha256": "402504e1d5c492e0f839bcf379e214cc9db9420dbc201aafa1b5df0be8cebff4",
+      "note": "Modern, enkel svenska; 'Herre' utan 'o', parallellism och bilder bevarade. Följer ordlistan (arvedel, tillflykt, dom, rättfärdighet, tomhet, kunskap). Kommentar på Ps 94:20 om עֲלֵי־חֹק.",
+      "notes_sha256": "76aeee4ece88481544a8f808bdf9fe0943c135cadd45113495fd97d67cdbbf47",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",
