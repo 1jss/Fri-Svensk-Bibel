@@ -1897,6 +1897,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:60": {
+      "date": "2026-12-16",
+      "fsb_sha256": "9d2b67e0e98db86df66c4a1e29a2e255764a9eb3deccfecf8ba7bd5438d84839",
+      "hebrew_sha256": "cf42d02123c7da5ccbbdd9fd725ded7e48c8ef6657891c8db784a4baf21c27cc",
+      "note": "Moderniserad stil; för sångledaren, miktam, Vittnesbördets lilja; qere 'svara mig'; v6 följer UXLC קֹשֶׁט 'sanning' med not om Septuaginta; v10 'över mig' med tolkningsnot.",
+      "notes_sha256": "bab631c2f0695d0339eb8c1f45c130a7ba6d4bdebcca992b0b096cd7f1d4bee6",
+      "status": "self_checked"
+    },
     "19:61": {
       "date": "2026-12-16",
       "fsb_sha256": "2265707f3165e6e8064c8020b2146b0e52c327488f62cad5b285a09f7d0fa877",
