@@ -1683,6 +1683,14 @@
       "notes_sha256": "1622fc45a5bc9e984e9e99cd41910d8697a67bd16b66472ab41e5f652d1cfe1c",
       "status": "self_checked"
     },
+    "19:38": {
+      "date": "2026-12-16",
+      "fsb_sha256": "96c45b601d13bf414bc4e79a3161330509908e6445a1f60301a0681c0df6493c",
+      "hebrew_sha256": "888c3a44412ea1136ae10ad2c8484aa06a2d6305d2a43744dfe6b22b0d7b16a4",
+      "note": "Psalmöverskrift och 23 verser mot UXLC. Skilde עָוֹן (missgärning) från חַטָּאת (synd), rättade v.13 och v.21 mot hebreiskan. Inga nya ordlisteposter eller noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",
