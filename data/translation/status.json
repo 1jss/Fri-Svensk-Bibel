@@ -1603,6 +1603,14 @@
       "notes_sha256": "600683f60aa027db9d500667bb923ed1a12dcadf7dd556841b6742d7533c1219",
       "status": "self_checked"
     },
+    "19:25": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5ec4a42b165dc563af61fed6f27f131eed094b4d606cfc272f9edf6873fcef10",
+      "hebrew_sha256": "4eacfe2b06d472372cb580a66db06bce2c5c68068c8eba70567b3b38e765a0a1",
+      "note": "Moderniserad och kontrollerad mot UXLC. Ordval enligt ordlistan: nåd (chesed), pålitlighet (emet), räddning (yesha), uppriktighet (tom), söker skydd (chasah). Frågan i v12 bevarad, ärva landet i v13, förtroligt råd (sod) i v14 med not och ny ordlistepost.",
+      "notes_sha256": "4b787553b65447f75953a65049650b0916b9917c6c82fe5b049a1da243e142c3",
+      "status": "self_checked"
+    },
     "19:29": {
       "date": "2026-12-16",
       "fsb_sha256": "63239394624fa93c7903411b91dce602d2bbe16273d7bb0ec54a1658e8c3ad8b",
