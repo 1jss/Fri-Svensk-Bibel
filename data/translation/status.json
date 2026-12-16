@@ -3020,6 +3020,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:8": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f033b68aa9183cf0da9902dcf45db98c2f114f4e557c72fcc3324379ca8f90bd",
+      "hebrew_sha256": "bcc87a571230c5c23ee628a98e71cc98cb987cc72aa26194a071ecea97a86809",
+      "note": "Reviderad mot UXLC: rättade felöversättningar (bl.a. 8:12, 8:14, 8:16, 8:17, 8:20, 8:21-22), anpassade citattecken över versgränser, moderniserade ordval och lade till comment-not för 8:22.",
+      "notes_sha256": "3a103cb378f66487d93a4da901bf7ecca07f45a3011d129a0dc6321aad52d23c",
+      "status": "self_checked"
+    },
     "25:1": {
       "date": "2026-12-11",
       "fsb_sha256": "ccd1666bb92a222f26c97bf79994f8b6ce6d28a4a1ffb098a108c85b3d0aeaeb",
