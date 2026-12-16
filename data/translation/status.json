@@ -3132,6 +3132,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:27": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7c428c7953b08a91a853e88df822958e72122099bfddd48e5a54f75138452e6a",
+      "hebrew_sha256": "40459d9767efe7a9277f51633e784fc60cfb515f6abaa5b064ad615af9a2ab2e",
+      "note": "Reviderad mot UXLC: rättade v.2, 4, 7, 8, 9, 10, 12, 13; moderna ord; en kommentar om בְּסַאסְּאָה i v.8.",
+      "notes_sha256": "d1129e31eed897cfc5822ead2b5c18ed90855c8f6feb57a22611e3ecf418c013",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
