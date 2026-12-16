@@ -1882,6 +1882,14 @@
       "notes_sha256": "987f3cf9b50b2dc7f6062ece50ad45492659be8243862158a6f7b46ac6abf49c",
       "status": "self_checked"
     },
+    "19:147": {
+      "date": "2026-12-16",
+      "fsb_sha256": "d06f3387d4b7f3614b6efbc484d9ee198aff9e123698cb48ef9a1a6f0821d97d",
+      "hebrew_sha256": "8f4a31c18b2ad67c31138ef04eb276299ec007374a805ed445f94f401d8f37ce",
+      "note": "Källjusterad mot UXLC: räknar stjärnorna, för ner de ogudaktiga till jorden, is i stället för hagel (147:17), qere sina ord (147:19), imperativ till Jerusalem och Sion (147:12). Följer ordlistan (tacksägelse, stöttar, gläds åt).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:15": {
       "date": "2026-12-15",
       "fsb_sha256": "76e2cfdc545e69af8964ba3f0662af8a6bb46a53d477c8422ec8f036979dfb49",
