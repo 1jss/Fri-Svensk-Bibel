@@ -2168,6 +2168,14 @@
       "notes_sha256": "d33afdf9922a7ca2abdd72db55ccb4f5a549e81b84d1089ce19c05f25451698f",
       "status": "self_checked"
     },
+    "19:90": {
+      "date": "2026-12-16",
+      "fsb_sha256": "cbc277eb703614d8cb58c203dddcda27fe39bc7607a9efa949a0673f10b0191b",
+      "hebrew_sha256": "ee244b313bce8b6421832a8c8b356be2af9db72fc7c5234214999bfe910cb2ec",
+      "note": "Terminologi enligt ordlistan: gudsmannen Mose, boning för מָעוֹן, nåd för חֶסֶד, vishet för חָכְמָה. Ny ordlistepost noam → välbehag. Kommentarer till רָהְבָּם (90:10) och וּכְיִרְאָתְךָ (90:11).",
+      "notes_sha256": "502dfb0f77ac73c8a37ebac986f63fea23e28ce067528c88f39608ee8bb90006",
+      "status": "self_checked"
+    },
     "19:91": {
       "date": "2026-12-15",
       "fsb_sha256": "ef208621c062073a9c2a3ced79a888152178a6cbdeb700eed72dc5724049a636",

@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 925.
+Antal poster: 926.
 
 ## Termer
 
@@ -120,6 +120,7 @@ Antal poster: 925.
 | neter | נָתֶר | 5427 | soda/natron | proposed | נֶתֶר återges ’soda’ som rengöringsmedel i bilden ’ättika på soda’. | Ordspr 25:20 |
 | netinim | נְתִינִים | 5411 | tempelslavar | approved | Tempelpersonal; återges tempelslavar i Nehemja, i linje med FSB. | Nehemja 3:26,31; 7:46,60,73; 10:28; 11:3,21; Esra 2:43–58; 7:7,24; 8:17,20 |
 | netsach-alltid | נֶצַח | 5331 | för alltid | proposed | Adverbiel betydelse av נֶצַח: 'för alltid, ständigt' i Ps 16:11. Skiljs från den homonyma titeln נֵצַח 'Israels härlighet' (id netsach, 1 Sam 15:29) trots samma Strong-nummer 5331. | Ps 16:11; 49:9; 74:3; 79:5; 89:47; 103:9 |
+| noam | נֹעַם | 5278 | välbehag | proposed | נֹעַם betyder 'ljuvlighet, behag' och återges 'välbehag' i Ps 90:17 i stället för FSB:s ålderdomliga 'ljuvhet'. Ordet skiljs från רָצוֹן (rason). | Ps 90:17; jfr Ps 27:4 |
 | nokhriyyah | נָכְרִיָּה | 5237 | främmande kvinna | proposed | נָכְרִיָּה återges ’främmande kvinna’. Uttrycket betecknar en kvinna utanför den egna familjen eller förbundet, ofta en annan mans hustru. ’Otrogen’ är en tolkning som inte står i grundtexten. | Ordspr 2:16; 5:20; 6:24; 7:5; 20:16; 22:14; 23:27; 27:13 |
 | ofan | אוֹפָן | 212 | tröskhjul | proposed | אוֹפָן återges ’tröskhjul’ i bilden av kungens straff över de onda. | Ordspr 20:26 |
 | ohel-talt | אֹהֶל | 168 | tält | approved | Vanligt substantiv tält i Ps 91:10 och på många andra ställen. Skilt från personnamnet ohel (Ohel, Strong 169). | Ps 91:10 |
