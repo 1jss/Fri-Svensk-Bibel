@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 941.
+Antal poster: 942.
 
 ## Termer
 
@@ -197,6 +197,7 @@ Antal poster: 941.
 | tehorim | טְחֹרִים | 2914 | bölder | approved | טְחֹרִים (ketiv עֳפָלִים) återges 'bölder' i 1 Sam 5:6,9,12. Samma återgivning används i 1 Sam 6:5 och bör hållas enhetlig när 1 Sam 6 revideras. | 1 Sam 5:6,9,12; 6:4–5,11,17 |
 | terafim | תְּרָפִים | 8655 | terafim | approved | Husgudar/avgudsbilder återges 'terafim' (plural); singular 'teraf' används bara om sammanhanget kräver det. | 1 Sam 19:13,16 |
 | terebint | אֵלָה | 424 | terebint | approved | Trädet אֵלָה återges 'terebint' i linje med övriga GT-texter. FSB:s sidoform 'terebinth' i 1 Krön 10:12 och Jes 6:13 normaliseras till 'terebint'. | 1 Krön 10:12; Jes 6:13; Dom 6:11; Jos 19:33 |
+| teshuah | תְּשׁוּעָה | 8668 | räddning | proposed | תְּשׁוּעָה (H8668) återges 'räddning' i Ps 144:10 i linje med yeshuah (H3444). Skiljs från denna genom Strong-numret. | Ps 144:10 |
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
 | todah | תּוֹדָה | 8426 | tacksägelse / tackoffer | approved | תּוֹדָה återges tacksägelse i lovsångssammanhang (Ps 100:1,4) och tackoffer där offret avses (t.ex. Ps 50:14). | Ps 100:1,4; Ps 50:14 |
