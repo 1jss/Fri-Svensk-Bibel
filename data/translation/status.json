@@ -1865,6 +1865,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:61": {
+      "date": "2026-12-16",
+      "fsb_sha256": "2265707f3165e6e8064c8020b2146b0e52c327488f62cad5b285a09f7d0fa877",
+      "hebrew_sha256": "8e1b53352cbcd27bacd9c87659b9e104d05672af0ae1215ad068fea7e2c0625c",
+      "note": "Följer UXLC: klippa/leda i v3, tält och skydd under vingar i v5, imperativen i v8 utan 'tron', 'lägga dagar till' i v7; moderniserad överskrift med stränginstrument.",
+      "notes_sha256": "3e1c6e1631519b2f4d05e04e34a4a2be699cb9f4573cbedb20cc9476f1bbd740",
+      "status": "self_checked"
+    },
     "19:7": {
       "date": "2026-12-15",
       "fsb_sha256": "9c2ef7969d455385b661afc1b175cd45541dd14a54ca2fb17e54b45b922d386d",
