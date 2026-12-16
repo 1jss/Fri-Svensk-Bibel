@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:25": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7897301cf5a6b0658243c8d3078b55154ebc573dc25760455c1df24f137af2af",
+      "hebrew_sha256": "ad7a53eb93f610cc7c06f9d214703a765ec6257a3f0e8b83de0db297221bece4",
+      "note": "Rättade förkände→väntat (קוה) i 25:9, Herren Gud för אדני יהוה, storm/undan-hetta-bilderna i 25:4–5, festmåltid/vin i 25:6, uppsluka-slöjan/döden i 25:7–8 samt moderniserade arkaismer (underfulla, stadfasta, intet, göra om intet m.fl.).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
