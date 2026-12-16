@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 881.
+Antal poster: 882.
 
 ## Termer
 
@@ -60,6 +60,7 @@ Antal poster: 881.
 | forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
 | ger | גֵּר / גֵּרִים | 1616 | främling | approved | גֵּר betecknar en främling som är bosatt bland Israels folk. Återges 'främling' (plural 'främlingar'). | 1 Mos 15:13; 2 Mos 12:49; 3 Mos 19:34; 1 Krön 22:2 |
 | gibbor-chayil | גִּבּוֹרֵי חַיִל / בְּנֵי־חַיִל | 1368,2428 | dugliga män | proposed | Om tempeltjänare i 1 Krön 26 återges גִּבּוֹרֵי חַיִל och בְּנֵי־חַיִל enhetligt som 'dugliga män' i stället för FSB:s växlande 'skickliga', 'duktiga' och 'dugliga'. | 1 Krön 26:6–9,30–32 |
+| gillulim | גִּלּוּלִים | 1544 | eländiga avgudar | approved | גִּלּוּלִים är en nedsättande beteckning för avgudar. Återges konsekvent 'eländiga avgudar' i Hesekiel, i linje med FSB. | Hes 14:3,4,5,6,7 |
 | gittit | הַגִּתִּית | 1665 | Gittít | proposed | Musikalisk beteckning i psalmöverskrifter; translittereras konsekvent som 'Gittít' och översätts inte. | Ps 8:1; Ps 81:1; Ps 84:1 |
 | goel | גֹּאֵל |  | lösköpare | approved | גֹּאֵל återges 'lösköpare' och verbet גאל 'lösa ut'. Termen betecknar den närmaste släktingen med ansvar att lösa ut familjens egendom och föra släkten vidare. Används konsekvent i Rut 3 och ska följas i Rut 2 och 4. | Rut 2:20; Rut 3:9,12,13 |
 | goel-gud | גֹּאֵל | 1350 | återlösare | proposed | גֹּאֵל återges ’återlösare’ när Gud försvarar de faderlösas rätt. Skiljs från goel i Rut, som återges ’lösköpare’ och gäller en mänsklig släkting. | Ordspr 23:11 |
