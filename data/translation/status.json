@@ -2120,6 +2120,14 @@
       "notes_sha256": "7a31864e7d2db357c8958f03848ccfc7da9482acd16a1ed23d68726cef8ad32a",
       "status": "self_checked"
     },
+    "19:84": {
+      "date": "2026-12-16",
+      "fsb_sha256": "fec85c6f1b74db9844f6d059820bebd82a1dfeb4a1f9b616296663ba0e3d4318",
+      "hebrew_sha256": "f4f52e8d8a9ffc4c9e854b529d7faee8dab43464dd99b5b71cb9d07e48382eaa",
+      "note": "Moderniserad mot UXLC: boningar, tynar bort, en källa, tröskeln/tält, nekar; Gud Sebaot-former följer Ps 79-83/91; nya termer: taredalen; två kommentarsnoter (v7, v10).",
+      "notes_sha256": "366fc7a9db3a04335b058d665a641be08d8f88b1412fb853a56d934119b114a0",
+      "status": "self_checked"
+    },
     "19:9": {
       "date": "2026-12-15",
       "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
