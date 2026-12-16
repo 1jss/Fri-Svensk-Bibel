@@ -3300,6 +3300,14 @@
       "notes_sha256": "b4c24cdc7a0e5b8c39851e11d906b63dd7b5058f129fbbed5b478a7f7ac99e99",
       "status": "self_checked"
     },
+    "23:47": {
+      "date": "2026-12-16",
+      "fsb_sha256": "b03604f78946b5ef5bef9fc0afcfdf6af02a469b7ac8d951ae4363f86b28031a",
+      "hebrew_sha256": "85e177c458bb0ba96a15c4939de75b7238572bf1cc2147dcb057c2b0276851c7",
+      "note": "Översatt mot UXLC. Rättade bl.a. 'utan tron' (אין כסא), kaldéer, nakenhet/skam, Herren Sebaot, domsprofetiorna och astrologerna i v13; moderniserade språk och enhetliga citattecken. Inga noter tillagda.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:5": {
       "date": "2026-12-16",
       "fsb_sha256": "cba42b37ca5871f9e85f814b7d1505cf392476c49c4c75490e03ed0500987d8b",
