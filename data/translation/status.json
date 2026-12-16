@@ -3428,6 +3428,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:59": {
+      "date": "2026-12-16",
+      "fsb_sha256": "b891cefc6e1c2287496cca1cf519cec1b7fbbb11996860c59a8a5c11588b07d4",
+      "hebrew_sha256": "7e2c0ad22d35cd56f5022171e574012cce494b9a987e3a0d03760c20b583f75e",
+      "note": "Översatt mot UXLC; enhetlig terminologi (rättvisa/rättfärdighet, räddning, förbund), moderniserad stil och en förtydligande not till v. 10.",
+      "notes_sha256": "a0484a2bf7450aa3fab2de7810225fac064bfa0b4ae9490877e38514a2053ca5",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
