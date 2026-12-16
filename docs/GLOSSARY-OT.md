@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 876.
+Antal poster: 877.
 
 ## Termer
 
@@ -80,6 +80,7 @@ Antal poster: 876.
 | lets | לֵץ | 3887 | hånare | proposed | Substantivet לֵץ återges ’hånare’ och verbet ’hånar’. Termen skiljs från כְּסִיל ’dåre’ och פֶּתִי ’naiv’. | Ps 1:1; Ordspr 9:7,8; 13:1; 19:25,29; 22:10; 24:9; 29:8 |
 | machaseh | מַחְסֶה / מַחְסִי | 4268 | tillflykt | approved | Återges konsekvent tillflykt (substantiv och suffixformer) i Psaltaren. I Ps 91:2 och 91:9 samma ord; använd inte skydd i v. 9. | Ps 14:6; 46:2; 61:4; 62:8–9; 71:7; 73:28; 91:2,9; 94:22; 142:6 |
 | magen | מָגֵן | 4043 | sköld | approved | מָגֵן återges 'sköld' som konkret bild för Guds beskydd. Skiljs från צִנָּה, stor sköld, i t.ex. Ps 91:4. | Ps 3:4; 7:11; 18:3; 28:7; 33:20; 84:12; 115:9–11 |
+| mahalat-term | מָחֲלַת | 4257 | Mahalát | proposed | Musikalisk beteckning i psalmöverskrifterna Ps 53:1 och 88:1 (Strong 4257); betydelsen är osäker. Translittereras 'Mahalát' enligt FSB och övriga musiktermer, och skiljs från personnamnet Mahalat (Strong 4258). | Ps 53:1; Ps 88:1 |
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
 | maoz | מָעוֹז / מָעוּזִּי | 4581 | styrka / fast klippa | approved | מָעוֹז återges ’styrka’ i Ps 28:8 och Ps 31:5. I konstruktionen צוּר־מָעוֹז (Ps 31:3) återges uttrycket ’en fast klippa’. | Ps 28:8; Ps 31:3,5 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15), suffixformerna מְשִׁיחוֹ 'hans/sin smorde' (Ps 2:2; 20:7; 28:8) och pluralformen i Ps 18:51 följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 2:2; Ps 18:51; Ps 20:7; Ps 28:8; Ps 105:15 |
