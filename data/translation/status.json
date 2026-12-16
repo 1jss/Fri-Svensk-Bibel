@@ -1690,6 +1690,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:42": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c2ff8944b381dc2d6210c192f6f97b5ea374a6568bcd04d2a7ab5a60c7a95f60",
+      "hebrew_sha256": "e81caee5cde99d0ec7eaeb09c27e2945758052b917c9d0ae3514d743a765e606",
+      "note": "UXLC-styrt: För sångledaren/En maskil; moderniserat o Gud, törstar, bedrövad; rättat וַתֶּהֱמִי och יְשׁוּעוֹת פָּנָיו; tre kommentarsnoter (maskil, tågade, hans ansikte).",
+      "notes_sha256": "46554fe283a8667fc3121375c3e31bfe42cae8a1c0e727681c4d56681b42da6c",
+      "status": "self_checked"
+    },
     "19:5": {
       "date": "2026-12-15",
       "fsb_sha256": "cd8adbc9b22786258bdb8911d8f3db60d3d9b12233c5ec968b355e2aa8261cd3",
