@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 948.
+Antal poster: 949.
 
 ## Termer
 
@@ -656,6 +656,7 @@ Antal poster: 948.
 | leviatan | לִוְיָתָן |  | Leviatan | approved | Behåll Leviatan som egennamn för det stora havs- eller flododjuret i Job 40–41. Identiteten är omdiskuterad. | Job 3:8; 40:20 (FSB; UXLC 40:25); Job 41 |
 | libanon | לְבָנוֹן | 3844 | Libanon | approved | Bergsområde norr om Israel. Följer etablerad svensk form. | 1 Kung 5:6, 5:9, 5:14; 1 Kung 9:19; 1 Kung 4:33 |
 | lubim | לוּבִים | 3864 | libyer | proposed | Folket לוּבִים återges 'libyer' enligt FSB och etablerat svenskt bruk. | 2 Krön 12:3; 16:8; Dan 11:43 |
+| luhit | לוּחִית | 3872 | Luhit | proposed | Namnform normaliserad enligt hebreiskan. FSB:s 'Halluhit' har införlivat den hebreiska artikeln; här återges הַלּוּחִית som 'Luhit' i linje med etablerat svenskt bruk. | Jes 15:5; Jer 48:5 |
 | maaka | מַעֲכָה | 4601 | Maaka | approved | Namnet מַעֲכָה återges 'Maaka' både som personnamn och rike; invånarna återges 'maakatéer'. | 2 Sam 3:3; 10:6,8; 1 Kung 15:2,10,13; 2 Krön 11:20–21 |
 | maaseja | מַעֲשֵׂיָהוּ | 4641 | Maaseja | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. | 1 Krön 15:18,20 |
 | magog | מָגוֹג | 4031 | Magog | proposed | Namn enligt hebreiskan och FSB. Landet Magog; skrivs 'landet Magog' i Hes 38:2. | Hes 38:2; 39:6 |

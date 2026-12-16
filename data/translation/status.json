@@ -3036,6 +3036,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:15": {
+      "date": "2026-12-16",
+      "fsb_sha256": "245cdf479b2c43900f66c74e3f9413a68dca7a9585a6fcd43c171fbb571f166d",
+      "hebrew_sha256": "ccd45cb8733e2bf3bcf7bad4935d8e611b1ffc60166d6cbf9854b3c1829736b5",
+      "note": "Översatt mot UXLC: budskapsrubriken i v1, templet i v2, säcktyg enligt ordlistan, rättade törnen till grönska i v6, Luhit normaliserat i v5 och lejonbilden i v9.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:2": {
       "date": "2026-12-16",
       "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
