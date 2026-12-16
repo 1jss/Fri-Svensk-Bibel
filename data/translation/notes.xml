@@ -1391,6 +1391,10 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>וְשַׁבְתִּי</READING>
  </NOTE>
+ <NOTE id="n19-030-013-01" book="19" chapter="30" verse="13" type="comment" status="proposed" anchor="min ära">
+  <TEXT>Hebreiska כָּבוֹד betyder ordagrant ”ära” och används här om hela personen, ungefär ”mitt jag”.</TEXT>
+  <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
+ </NOTE>
  <NOTE id="n19-091-001-01" book="19" chapter="91" verse="1" type="comment" status="approved" anchor="skydd">
   <TEXT>סֵתֶר betyder egentligen ”fördold plats” och används här bildligt om Guds beskydd.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
