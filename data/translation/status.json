@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:28": {
+      "date": "2026-12-16",
+      "fsb_sha256": "4dd736253693d66f8df081ea99738d44bba758dbd6e704d1a16380542b25f2ca",
+      "hebrew_sha256": "f3b02db64a363ac6f860165ba98ffaf7cdc8e649fff7a2a650a1a299f882c2fb",
+      "note": "Översatt mot UXLC. Rättat vers 14 och 18, behållit bildspråk och parallellism; ordlek i v. 10/13 med not.",
+      "notes_sha256": "d73169e0a158549adf22858f230e04c12ca9350aa0257d2ad7bc08f116c42874",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
