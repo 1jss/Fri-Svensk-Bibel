@@ -1810,6 +1810,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:143": {
+      "date": "2026-12-16",
+      "fsb_sha256": "de663ca1f644a7cfb60e68ec1980117208a9916690f2f03353e1d2773310be13",
+      "hebrew_sha256": "35efdf853579e14fad94af9e056a7bd28ba6a6516ab99ebf5f669cf7edcb8ddd",
+      "note": "Rättade betydelsen i v. 1 (trohet/rättfärdighet), v. 3–6, v. 8 (nåd), v. 10 (goda Ande), v. 11 (nöd) och v. 12 (nåd/utplånar). 'för då blir jag lik dem som går ner i graven' följer Ps 28:1. Inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:144": {
       "date": "2026-12-16",
       "fsb_sha256": "f725c2246fdbbab01909db4b72542a8bc89179fc6a76903f7d509d11cc14ee8e",
