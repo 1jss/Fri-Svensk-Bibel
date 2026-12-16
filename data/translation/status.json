@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:22": {
+      "date": "2026-12-16",
+      "fsb_sha256": "3c11fc36672f8d83d8ec0584707914168d504d3823b48ec8758a8cbb1e89a19a",
+      "hebrew_sha256": "d661c8a1961cc19ad1abbfdefffda20e4c6b872ce0188d3d6b04f5a489138aac",
+      "note": "Reviderat mot UXLC: inledande massa, rättat felöversättningar i bl.a. v6, 8, 11, 14, 17–19, 21–25 och moderniserat stilen. Tre noter (v1, 8, 24).",
+      "notes_sha256": "47b72a0d15b17b0e0029c231c5b69434d2df47139e2aee6aeb0f855e2b0cfc2c",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
