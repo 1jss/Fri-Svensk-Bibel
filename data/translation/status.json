@@ -2032,6 +2032,14 @@
       "notes_sha256": "861f55ce61d7589608dca497d20ca802ca91a9db63d9e22410a2d383fac4fed9",
       "status": "self_checked"
     },
+    "19:74": {
+      "date": "2026-12-16",
+      "fsb_sha256": "692b837ce8c4cf1bd8372ad26e7b7486d7cec337a5dadc372e6cb291ef96afc9",
+      "hebrew_sha256": "1767f71b1a10dce0d155e083d6c663f6b4bbac66dfe71655df74ea9358b389ce",
+      "note": "Maskil enligt ordlistan; Sions berg och arvedels stam, eviga ruiner, mötesplatser, klövt hav och drakar/Leviatan, boning där Guds namn bor; arkaismer som 'o Gud', 'vilja', 'barm', 'såsom' borttagna. 3 förklarande noter (maskil, v5, v8).",
+      "notes_sha256": "3a3920716276c13d415a82eefc409beb11d113652a339a74f650dcec1dd90701",
+      "status": "self_checked"
+    },
     "19:76": {
       "date": "2026-12-16",
       "fsb_sha256": "3cec0cd5bbd5c8205eb7dc41dcec26ffaa362135ac66813df8dcfc53a6f7b0f9",
