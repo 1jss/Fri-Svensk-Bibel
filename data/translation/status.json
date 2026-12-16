@@ -1714,6 +1714,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:134": {
+      "date": "2026-12-16",
+      "fsb_sha256": "6f8b37557d06a1f3df661ca60782d18146af726144856eedddf98ef618fb61b6",
+      "hebrew_sha256": "6d471de0681e8318d66215fca6c513c46c5c7c7d5ab45b38169c5e506f1dc2b3",
+      "note": "En vallfartssång enligt ordlistan; Se återger hinnēh; Lyft upp för śe'ū; jussiv Må Herren välsigna; helgedomen för qodesh.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:14": {
       "date": "2026-12-15",
       "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",
