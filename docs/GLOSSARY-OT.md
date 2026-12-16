@@ -933,7 +933,7 @@ Antal poster: 931.
 | nora | נוֹרָא / מוֹרָא | 3372,4172 | fruktansvärd / den Fruktansvärde | proposed | נוֹרָא (particip av ירא) återges ’fruktansvärd’ om Gud och substantiverat med versal ’den Fruktansvärde’ som epitet i Ps 76:8,12–13 (jfr Ps 89:8; 99:3). מוֹרָא i Ps 76:12 återges också ’den Fruktansvärde’. | Ps 76:8,12–13; Ps 89:8; Ps 99:3 |
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; Ps 91:1; guide §5, §7 |
-| yah | יָהּ | 3050 | Herren | proposed | Kortform av tetragrammet (יהוה). Återges Herren, i Ps 68:5 som 'Hans namn är Herren' och i Ps 68:19 tillsammans med אֱלֹהִים som 'Herren Gud'. | Ps 68:5,19 |
+| yah | יָהּ | 3050 | Herren | proposed | Kortform av tetragrammet (יהוה). Återges Herren, i Ps 68:5 som 'Hans namn är Herren' och i Ps 68:19 tillsammans med אֱלֹהִים som 'Herren Gud'. Den fasta liturgiska formeln הַלְלוּ־יָהּ återges 'Halleluja!' i psalmernas början och slut, i linje med Ps 104:35. | Ps 68:5,19; 104:35; 113:1,9; guide §5 |
 | yhwh | יהוה | 3068 | Herren | approved | Tetragrammet återges alltid Herren i enlighet med guide § 5; inte HERREN eller Jehova. Skilj från אֲדֹנָי (Herre/Herren) och אֱלֹהִים (Gud). | Ps 91:2,9; hela GT |
 
 ## Mått

@@ -1539,6 +1539,14 @@
       "notes_sha256": "de6a5da466820c07d04b0ac71a5928da4e0f904d39d4876f8c9f5d8f7d63f5e2",
       "status": "self_checked"
     },
+    "19:113": {
+      "date": "2026-12-16",
+      "fsb_sha256": "144157c1e8e6a3edb55e57b81dc2b959559c140a7f2a300db43be6fdf0ee90df",
+      "hebrew_sha256": "11a6ef13789db2406790860b54fe5ade356aaa935b918afd506fa79645e631f4",
+      "note": "Halleluja för הַלְלוּ־יָהּ enligt etablerad psalmformel. Sitta/bo bevarar יָשַׁב i v. 5, 8, 9. Furstar för נְדִיבִים, askhögen för אַשְׁפֹּת, böjer sig ner för הַשְׁפִּיל.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:12": {
       "date": "2026-12-15",
       "fsb_sha256": "f8e7f9e25bd20b1b7bc0280591bfd884719558f7e2465e9594286a52323e77c4",
