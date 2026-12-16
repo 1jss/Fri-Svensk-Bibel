@@ -1777,6 +1777,14 @@
       "notes_sha256": "39d7488df7272744b9fd698f374e5c5213d4b7b1fdfc0099c21e5f45a8f0d550",
       "status": "self_checked"
     },
+    "19:51": {
+      "date": "2026-12-16",
+      "fsb_sha256": "86b6dbb525b192ec0526be646ee0c249ea9baf88f26a0574c72ceba37933ff53",
+      "hebrew_sha256": "6e686e42551ab8ced5f595ed66f3cae08ba9fada42d48aa82053ceee18d26d1a",
+      "note": "Modern och källtrogen översättning mot UXLC. Följer ordlistan: nåd för chesed, räddning för yesha, välvilja för rason, slaktoffer/brännoffer. Bevarar ketiv/qere-formen הֶרֶב som 'grundligt', skillnaden mellan עון/פשע/חטא och parallellismen. En kommentarsnot för de svåra orden i 51:8.",
+      "notes_sha256": "9df8e8a9d8164ffcea03306d293cf1aa7eeed175d204583dcc19eef59c71b71c",
+      "status": "self_checked"
+    },
     "19:6": {
       "date": "2026-12-15",
       "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
