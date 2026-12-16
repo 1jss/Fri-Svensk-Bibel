@@ -3212,6 +3212,14 @@
       "notes_sha256": "8e40a4716075a199e31349372cc67b4ea9d8d520e23c9e2f7be4ba13b196f43e",
       "status": "self_checked"
     },
+    "23:31": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5bffeb2492e98ac7566b8922d50e291445c5a0e9140db0d7366aca76be6f4401",
+      "hebrew_sha256": "a9da575252dd15618622a32c2a03a7a66403ab8874093ccacb8758564e436d3d",
+      "note": "Översatt mot UXLC; moderniserad stil, versgränser och citat kontrollerade. Inga noter eller ordlistetillägg.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:32": {
       "date": "2026-12-16",
       "fsb_sha256": "386c330bd635789e715950ed86863708de756064f82813bf1876c9740ff5d535",
