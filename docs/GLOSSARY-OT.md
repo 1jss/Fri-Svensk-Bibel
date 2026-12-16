@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 947.
+Antal poster: 948.
 
 ## Termer
 
@@ -171,6 +171,7 @@ Antal poster: 947.
 | seirim | שָׂעִיר / שְׂעִירִים | 8163 | bockdemoner | proposed | שְׂעִירִים (H8163C) betecknar demoniska väsen förknippade med getter. Återges bockdemoner i 2 Krön 11:15; FSB har onda andar även i 3 Mos 17:7. | 3 Mos 17:7; 2 Krön 11:15 |
 | sela | סֶלָה | 5542 | Sela | approved | סֶלָה behålls som etablerad liturgisk markör i Psaltaren och översätts inte. Skiljs från ortnamnet סֶלַע, 'klippa' (jfr sela-hammahlekot). Lägg inte in tomma verser. | Ps 3:3,5,9; 7:6; 9:17,21; 20:4; guide §5 |
 | seminit | הַשְּׁמִינִית | 8067 | Seminit | proposed | Musikalisk beteckning, troligen 'den åttonde' eller en oktav; behålls som Seminit enligt FSB. | Ps 6:1; 1 Krön 15:21 |
+| seraf | שְׂרָפִים | 8314 | seraf / serafer | proposed | שְׂרָפִים återges 'serafer' (singular 'seraf'). FSB:s växlande former 'Seraper' och 'serafimerna' normaliseras till 'serafer' och 'seraferna'. | Jes 6:2,6 |
 | seren | סֶרֶן / סַרְנֵי | 5633 | hövding | approved | Filistéernas ledare (סַרְנֵי פְלִשְׁתִּים) återges 'hövdingar'. Termen är en filistéisk titel för de fem stadsledarna och hålls åtskild från israelitiska 'furstar' och 'stamhövdingar'. | 1 Sam 5:8,11; 6:12,16,18; 7:7; 29:2,6 |
 | seter | סֵתֶר | 5643 | skydd / fördolt rum | approved | I Ps 91:1 återges בְּסֵתֶר עֶלְיוֹן i den Högstes skydd. Grundbetydelsen är fördold plats eller hemlighet; om skydd används kan en kort kommentarsnot förklara bilden. | Ps 18:12; 27:5; 31:21; 81:8; 91:1 |
 | shachad | שֹׁחַד | 7810 | muta | approved | שֹׁחַד återges ’muta’, inte allmän ’gåva’. Ordet är en teknisk term för muta i rättsliga sammanhang. | Ordspr 6:35; 17:8,23; 21:14; 1 Kung 15:19 |
