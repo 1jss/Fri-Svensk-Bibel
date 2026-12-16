@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:23": {
+      "date": "2026-12-16",
+      "fsb_sha256": "fbd5c21ff65ea0ebd70993c46f62f3706b35977180c8cb8a323374d95948c900",
+      "hebrew_sha256": "b2b4c8a37b5ab7091016a74463c08575507137acd9a6019e3df9e22c4a17ab15",
+      "note": "Översatt mot UXLC: korrigerat הילילו (jämra er), Kittim/Tyrus enligt ordlistan, sjuttio utskrivet, prostituerad konsekvent, noter för ordleken i v8 och osäkra ord i v10 och v13.",
+      "notes_sha256": "ca47e90433cf1dc423b35ae6c658d38a0a98d40f64730c43d4a7b3fae4a2aa93",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
