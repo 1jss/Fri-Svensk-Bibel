@@ -1992,6 +1992,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:72": {
+      "date": "2026-12-16",
+      "fsb_sha256": "350759a8fb9e1f271510a44fed8df2104c0eefd9454bc7d09d462e3812e89aa2",
+      "hebrew_sha256": "5fd6465ac6d18cee23c703172e0a108a2b9fbc8f2883194fd1ad78c62a7ff702",
+      "note": "Ps 72 mot UXLC: rättvisa/rättfärdighet enligt ordlistan, ani=fattig och evyon=nödställd, nefesh=liv i v.13–14, hela dagen i v.15, jussiver med låt, Seba tillagt i ordlistan, två korta kommentarsnoter (v.16 ordbilder, v.17 qere/ketiv).",
+      "notes_sha256": "f8bb8e915f52849373ff5e10bb63e9050cf141a8334e627f758ace74bbc1782c",
+      "status": "self_checked"
+    },
     "19:8": {
       "date": "2026-12-15",
       "fsb_sha256": "189f62860928b8bf902b27c84129ff7a48ea42d58c1998600abcfe0a0dbeb8ec",
