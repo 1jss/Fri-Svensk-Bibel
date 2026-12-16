@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 907.
+Antal poster: 908.
 
 ## Termer
 
@@ -612,6 +612,7 @@ Antal poster: 907.
 | kison | קִישׁוֹן | 7028 | Kison | approved | Bäcken Kison behåller den etablerade svenska namnformen Kison. | Dom 4:7,13; 5:21; 1 Kung 18:40 |
 | kittim | כִּתִּים | 3794 | Kittim | approved | Namn bland Javans söner (1 Krön 1:7) och namn på kustfolk och ö i väster; återges 'Kittim' (jfr Dan 11:30). | 1 Krön 1:7; Dan 11:30 |
 | koa | קוֹעַ | 6970 | Koa | proposed | Återges som egennamn i stället för FSB:s avledda folkform koéer. | Hes 23:23 |
+| korah | קֹרַח | 7141 | Kora | approved | Namnet קֹרַח återges Kora enligt etablerad svensk form. I psalmöverskrifterna används genitivformen i uttrycket 'Av Koras söner', i linje med Ps 42:1. | Ps 42:1; 44:1; 45:1; 46:1; 47:1; 48:1; 49:1; 84:1; 85:1; 87:1; 88:1 |
 | kores | כּוֹרֶשׁ | 3566 | Kores | approved | Persisk kung; etablerad svensk form. Genitiv Kores. | Esra 1:1–8; 3:7; 4:3–5; 5:13–17; 6:3–14 |
 | kue | מִקְוֵה / קְוֵה | 4723 | Kue | approved | Platsnamn i Kilikien i sydöstra Lillaasien, känt för hästhandel. Hebreiskan מִקְוֵה återges 'Kue'. | 1 Kung 10:28 |
 | kun | כּוּן | 3560 | Kun | approved | Ortnamn hos Hadadeser; återges Kun enligt hebreiskan i 1 Krön 18. I 2 Sam 8:8 kallas platsen Berotai. | 1 Krön 18:8 |
