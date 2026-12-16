@@ -2048,6 +2048,14 @@
       "notes_sha256": "cc8795d687576a12f17ee8dd81b391560ba45dc21c0d3ef88f8f6864588de4a7",
       "status": "self_checked"
     },
+    "19:81": {
+      "date": "2026-12-16",
+      "fsb_sha256": "e5fe1abdef792ee3af586c39385d3ac1793cece637ddc1558289287e98cd1cb5",
+      "hebrew_sha256": "2010b7d55dafeae7f0387afd73e1cadcb9b43c64a773f0026eed8348c22830d7",
+      "note": "Modern, enkel svenska mot UXLC. Överskrift normaliserad till 'För sångledaren' och Gittít behållet. Guds tal sammanhängande i citat 81:7–17. 'krypa för' enligt Ps 66:3; 'deras tid' i 81:16 med comment-not om svårtolkat עִתָּם.",
+      "notes_sha256": "938116f8c8e61329a7c0e6c9bdf5d0ffef74b12acf9dec77ea91fc82d5b98062",
+      "status": "self_checked"
+    },
     "19:82": {
       "date": "2026-12-16",
       "fsb_sha256": "5c3d7028d5bd91c99a30c0e01407b0dd998f0a6a3bd500b5b13ced667c9e27b3",
