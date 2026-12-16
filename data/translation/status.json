@@ -1945,6 +1945,14 @@
       "notes_sha256": "a627e419241fcafef5191e1003cb2a838a41803253996a2b0f2f9e637a00501d",
       "status": "self_checked"
     },
+    "19:67": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7fe3cb46e309652acd0d3a43433af2b69f73cc9af0027ea4a6c734dbd2f54b54",
+      "hebrew_sha256": "15312100967f23adc1740b0aa8a7e76e73360dcb38136a5b31b06abe89d4e1b1",
+      "note": "Följer psalmmönster: För sångledaren, Må-form i v2, Sela kvar med komma över versgränsen, o Gud utan o, hedningar/folk/folkslagen skilda åt. Ingen leda oss (finns inte i UXLC).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:7": {
       "date": "2026-12-15",
       "fsb_sha256": "9c2ef7969d455385b661afc1b175cd45541dd14a54ca2fb17e54b45b922d386d",
