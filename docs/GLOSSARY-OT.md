@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 950.
+Antal poster: 951.
 
 ## Termer
 
@@ -620,6 +620,7 @@ Antal poster: 950.
 | kananja | כָּנַנְיָהוּ | 3562 | Kananja | proposed | Namnformen följer UXLC:s qere כָּנַנְיָהוּ (ketiv כונניהו) och återges Kananja. FSB har Konanja efter ketiv; formen normaliseras till Kananja även i 2 Krön 35:9. Skiljs från Kenanja (כְּנַנְיָהוּ, Strong 3663) i 1 Krön 15. | 2 Krön 31:12–13; 35:9 |
 | karkemis | כַּרְכְּמִישׁ | 3751 | Karkemis | proposed | Ortnamn enligt FSB; stad vid Frat. | Jes 10:9; Jer 46:2; 2 Krön 35:20 |
 | karmel | כַּרְמֶל | 3760 | Karmel | approved | Ortnamnet återges 'Karmel' (jfr berget Karmel, som har eget sammanhang). | 1 Sam 15:12; 25:2–40 |
+| kasdim | כַּשְׂדִּים | 3778 | kaldéer / kaldéerna | proposed | Folket כַּשְׂדִּים återges ’kaldéer’ (pluralform ’kaldéerna’, genitiv ’kaldéernas’). Normaliserar FSB:s växlande former ’kaléerna’, ’kaldeernas’ och ’kaldéerna’ i Jesaja. | Jes 13:19; 23:13; 43:14; 47:1,5; 48:14,20 |
 | kehat | קְהָת | 6955 | Kehat | approved | Levis son; återges Kehat enligt FSB. Släkten kallas kehatiter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:5; 23:6,12 |
 | keila | קְעִילָה | 7084 | Keila | approved | Ortnamn; återges 'Keila' enligt etablerat svenskt bruk. FSB-formen 'Kegila' normaliseras till 'Keila' i 1 Sam 23. | 1 Sam 23:1–13 |
 | kemosh | כְּמוֹשׁ | 3645 | Kemos | approved | Namnet på moabiternas gud återges 'Kemos' enligt FSB. | 1 Kung 11:7,33 |

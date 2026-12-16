@@ -3300,6 +3300,14 @@
       "notes_sha256": "b4c24cdc7a0e5b8c39851e11d906b63dd7b5058f129fbbed5b478a7f7ac99e99",
       "status": "self_checked"
     },
+    "23:48": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5eac3062e47d6c0c5d332c7768648bdb312f785700eee50825d77dd11bfb0c88",
+      "hebrew_sha256": "761e0d984457c353736f7f11dde1601f45d930d60a64ef6945182bdbbe72c3f1",
+      "note": "Översatt mot UXLC: rättade former och hebreisk syntax (bl.a. 48:1–2, 5, 10–11, 14–16, 18–19), moderniserade språket och normaliserade kaldéerna. Lade till ordlistepost för כַּשְׂדִּים.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:5": {
       "date": "2026-12-16",
       "fsb_sha256": "cba42b37ca5871f9e85f814b7d1505cf392476c49c4c75490e03ed0500987d8b",
