@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 913.
+Antal poster: 915.
 
 ## Termer
 
@@ -884,6 +884,7 @@ Antal poster: 913.
 | togarma | תּוֹגַרְמָה | 8425 | Togarma | proposed | Namnform enligt hebreiskan och FSB. Togarmas folk ('Beth-togarma') i Hes 38:6. | Hes 38:6 |
 | tokehat | תָּקְהַת | 8616 | Tokehat | proposed | Namnform enligt hebreiskan och FSB; Sallums far. I 2 Kung 22:14 har namnet formen Tikva. | 2 Krön 34:22 |
 | tou | תֹּעוּ | 8583 | Tou | approved | Kungen i Hamat; återges Tou enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Toi. | 1 Krön 18:9–10 |
+| tsalmon | צַלְמוֹן | 6756 | Salmon | proposed | Platsberget Salmon i Ps 68:15 (jfr Dom 9:48). Samma svenska form som släktnamnet Salmon (שַׂלְמוֹן, H8012) men annan hebreisk form (H6756). | Ps 68:15; Dom 9:48 |
 | tubal | תֻּבָל | 8422 | Tubal | proposed | Namnform enligt hebreiskan och FSB. Identifieringen av folket är osäker. | Hes 38:2–3; 39:1 |
 | tyrier | צֹרִי / צֹרִים | 6876 | tyrier | approved | Invånarna i Tyrus återges 'tyrier', i linje med 'sidonier' (צִידֹנִי). | 1 Krön 22:4; Esra 3:7; Neh 13:16 |
 | tyrus | צוֹר / צֹר | 6865 | Tyrus | approved | Fenikisk stad. Följer etablerad svensk form. | 1 Kung 5:1; 1 Kung 9:11–12 |
@@ -916,6 +917,7 @@ Antal poster: 913.
 | netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; Ps 91:1; guide §5, §7 |
+| yah | יָהּ | 3050 | Herren | proposed | Kortform av tetragrammet (יהוה). Återges Herren, i Ps 68:5 som 'Hans namn är Herren' och i Ps 68:19 tillsammans med אֱלֹהִים som 'Herren Gud'. | Ps 68:5,19 |
 | yhwh | יהוה | 3068 | Herren | approved | Tetragrammet återges alltid Herren i enlighet med guide § 5; inte HERREN eller Jehova. Skilj från אֲדֹנָי (Herre/Herren) och אֱלֹהִים (Gud). | Ps 91:2,9; hela GT |
 
 ## Mått

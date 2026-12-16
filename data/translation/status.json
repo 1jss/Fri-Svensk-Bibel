@@ -1945,6 +1945,14 @@
       "notes_sha256": "a627e419241fcafef5191e1003cb2a838a41803253996a2b0f2f9e637a00501d",
       "status": "self_checked"
     },
+    "19:68": {
+      "date": "2026-12-16",
+      "fsb_sha256": "cdeda289f81a1708c1c442a6c59f80f84ce2d8ea95b222f85075efd774141b40",
+      "hebrew_sha256": "0b3e31ebdbb5d7e975198c57d09975a0058d982e0c0478a04f6bc27660ab0e26",
+      "note": "Moderniserad och källnära översättning av Ps 68. Överskriften följer 'För sångledaren'. אַךְ i v. 7 'men' och i v. 17 bekräftande 'ja'. Kush enligt ordlistan. Citat och meningsfortsättning bevarade över v. 8–9, 13–15, 23–24 och 33–34. Kommentarsnoter till svårtolkade v. 18, 19 och 31 samt ordlisteposterna tsalmon och yah.",
+      "notes_sha256": "afba8713762fff27d01c7f43d83c60660af9a3ae65571fe23d9657b5ed10f25f",
+      "status": "self_checked"
+    },
     "19:7": {
       "date": "2026-12-15",
       "fsb_sha256": "9c2ef7969d455385b661afc1b175cd45541dd14a54ca2fb17e54b45b922d386d",
