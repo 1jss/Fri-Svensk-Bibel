@@ -2404,6 +2404,15 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>עֲצָתִי (qere); עצתו (ketiv)</READING>
  </NOTE>
+ <NOTE id="n23-049-005-01" book="23" chapter="49" verse="5" type="variant" status="proposed" anchor="samlas till honom">
+  <TEXT>Ketiv läser לֹא, 'inte', medan qere läser לוֹ, 'till honom'. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC</SOURCE>
+  <READING>לוֹ (qere); לא (ketiv)</READING>
+ </NOTE>
+ <NOTE id="n23-049-024-01" book="23" chapter="49" verse="24" type="comment" status="proposed" anchor="en rättfärdig">
+  <TEXT>Hebreiska צַדִּיק betyder 'rättfärdig' men kan här också förstås som 'den som har rätt' eller 'den mäktige'. Jämför עָרִיץ, 'tyrann', i v. 25.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n25-001-012-01" book="25" chapter="1" verse="12" type="comment" status="proposed">
   <TEXT>Den hebreiska formuleringen är svår och kan också förstås som en fråga: ”Är det ingenting för er?”</TEXT>
   <SOURCE>UXLC</SOURCE>

@@ -3340,6 +3340,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:49": {
+      "date": "2026-12-16",
+      "fsb_sha256": "1312444aa159bd8d6a0f6816e23a583569a1f9844830eab9cc32f4831e411a61",
+      "hebrew_sha256": "ce51d5083dbed5b72b15ac293bfbd7fafaeacb91a0000c3718741975e37a22aa",
+      "note": "Reviderad mot UXLC: qere i 49:5, rättad syntax och ordval i 49:6–8, 15–26; noter för ketiv/qere (49:5) och צַדִּיק (49:24).",
+      "notes_sha256": "ed2cc2fc1128dcc0a638321aff96c4953c747e16ab1c585bd71537eaa5a60768",
+      "status": "self_checked"
+    },
     "23:5": {
       "date": "2026-12-16",
       "fsb_sha256": "cba42b37ca5871f9e85f814b7d1505cf392476c49c4c75490e03ed0500987d8b",
