@@ -3036,6 +3036,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:13": {
+      "date": "2026-12-16",
+      "fsb_sha256": "ec2874fd759a35456b6810644bdfdeac6e5d276eb96ca54404fa1c600ced2d3c",
+      "hebrew_sha256": "d9a25fcbfd9c9556f16aa0c1223810c11ab8daf2ab7f260b7f4559af1eff151d",
+      "note": "Fullständig revision mot UXLC. Rättade felöversättningar i bl.a. v. 1, 3, 5, 11, 14, 17 och 18; moderniserade språket, tog bort talstreck och behöll versnycklar. Inga noter eller ordlistetillägg.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:2": {
       "date": "2026-12-16",
       "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
