@@ -3020,6 +3020,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:6": {
+      "date": "2026-12-16",
+      "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
+      "hebrew_sha256": "1c1752e0fdb536f0bb0f37727bcba88ce3a724cb3669d2e8e94ebfd124025451",
+      "note": "Översatt mot UXLC. Serafer/seraferna enligt ordlista; rättat v2 ovanför, v7 rörde vid, v8 gå för oss, v9-10 infinitiv absolut och negationskedja, v12-13 brännas upp igen, terebint.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "25:1": {
       "date": "2026-12-11",
       "fsb_sha256": "ccd1666bb92a222f26c97bf79994f8b6ce6d28a4a1ffb098a108c85b3d0aeaeb",
