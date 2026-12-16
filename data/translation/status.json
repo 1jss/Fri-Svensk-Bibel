@@ -1627,6 +1627,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:118": {
+      "date": "2026-12-16",
+      "fsb_sha256": "0702b364e47aa608a862c82ebb069fb3f635095c3406951bb7d71591a722bd65",
+      "hebrew_sha256": "e806bbc5e42eca2a1e4e6b5505a6ac7d08bc9d1f4189af149fd9c70993bd7fc3",
+      "note": "Följde ordlistan (nåd, räddning, söka skydd, tält, Herren för יהוה/יה). Gemensam refräng genomförd. Rensade utrop och otydliga expansionsfraser i v. 25 och 27; kommentarnot v. 27 om חַג och עֲבֹתִים.",
+      "notes_sha256": "14b9470bd478117e930d9d751bb24625e604d16b7a0fdf857de100cade6f1728",
+      "status": "self_checked"
+    },
     "19:12": {
       "date": "2026-12-15",
       "fsb_sha256": "f8e7f9e25bd20b1b7bc0280591bfd884719558f7e2465e9594286a52323e77c4",
