@@ -2144,6 +2144,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:87": {
+      "date": "2026-12-16",
+      "fsb_sha256": "ef04abf705a279dceda60f7378d272a9c173e82e38cdf23ad0dc18758c14c190",
+      "hebrew_sha256": "d8c9c305c913714e63c769030f56e93d6e62f957b93de14d640807d577b35e46",
+      "note": "Modern, källnära svenska mot UXLC. 'Dess grundval' för יְסוּדָתוֹ, 'dem som känner mig' för לְיֹדְעָי, 'var och en' för distributiva זֶה/אִישׁ וְאִישׁ och 'henne' för Sion. Tillagda talformler i v.6–7 borttagna. Comment-not om Rahab som Egypten; ordlistepost Filisteen och uppdaterad rahab-ot.",
+      "notes_sha256": "bf423d7c15e2468bc666b10a7d5f72778ae945c819d33f109c3b07f8370c43d2",
+      "status": "self_checked"
+    },
     "19:9": {
       "date": "2026-12-15",
       "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
