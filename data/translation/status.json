@@ -3028,6 +3028,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:2": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
+      "hebrew_sha256": "9f39ca32073cdaf1fe8514a19d09238674a054fc1e5e09a8f2ad07aa42ee6c5c",
+      "note": "Översatt mot UXLC: rättat innebörd (sista dagarna, spådom, förlåt dem inte, avgudar, andedräkt), moderniserat och knutit ihop vers 13–16. Not om svårtolkat ord i 2:16.",
+      "notes_sha256": "d8c4e3950f3c40e5bc1bc4317427dd704275fc8918a9610591ccc1bce953ebae",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
