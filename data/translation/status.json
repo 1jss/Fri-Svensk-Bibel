@@ -1714,6 +1714,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:131": {
+      "date": "2026-12-16",
+      "fsb_sha256": "42c554c52f53c475067b2778a77fec2b7d32bc3f9492eb2bfa8da085d32ae0f7",
+      "hebrew_sha256": "2918e29661bf5b6359eb10a416c06bdf702ff1fede2c19ad1afce0f4ccd2b93e",
+      "note": "Källtroget: lade till psalmöverskrift enligt mappning, bevarade stolt/lyfta/höga-bildspråket, avvant barn och parallellism; enade 'för alltid' med Ps 121 och 125. Inga nya ordliste- eller noteposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:14": {
       "date": "2026-12-15",
       "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",
