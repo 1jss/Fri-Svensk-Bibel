@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:58": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f13096d19ef9c2200961a363177936d92800adf82663cae49445f17980c350ac",
+      "hebrew_sha256": "d738af20bd28f8dcd6938b5c13848098bbd915dfdae0368dff54656172e83de7",
+      "note": "Justerade 58:1–14 mot UXLC: rättade frågeformat och sakfel (fasta, ok, nära Gud), moderniserade språk och bildspråk, behöll säcktyg och aska samt djupt förtryck. Validerat mot UXLC, ordlista och noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
