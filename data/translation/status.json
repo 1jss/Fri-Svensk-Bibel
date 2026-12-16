@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:21": {
+      "date": "2026-12-16",
+      "fsb_sha256": "2ac7c7d52ae5ae56cbe1b13acf11406911590725ee7ccc190d9b5c28ec796c8c",
+      "hebrew_sha256": "7c23fbefc158eea8524d8c1fe0ec5b8cbf6664061b681a64a9795014c61e2045",
+      "note": "17 verser reviderade mot UXLC; 'utsaga om' återinfört i 21:1,11,13, ordleksnot för Duma, daglönare enligt ordlista.",
+      "notes_sha256": "0162fd94b267d8703afe55b84a0fc967700e9bf123c0ea70654858f760c6f8d3",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
