@@ -1818,6 +1818,14 @@
       "notes_sha256": "63205c6ee16d940105211c04f8242204f87d18ae7b1fcda780634c8cb5dd5e1b",
       "status": "self_checked"
     },
+    "19:139": {
+      "date": "2026-12-16",
+      "fsb_sha256": "681e3ebbf182c355fded94a863492ea5c7d7ec9ad6eb7db46182fa0f702d7462",
+      "hebrew_sha256": "c667f83bcf8d99ffd67de3430b30143fb3438724789964d52f4f46fe6519224a",
+      "note": "Överskrift: För sångledaren. Följer qere i 139:16 (variantnot). Svårtolkade ord: יְשׁוּפֵנִי 'täcka' (139:11), עָרֶיךָ 'dina fiender' (139:20), עֹצֶב 'smärta' (139:24). H7454 רֵעַ återges 'tankar' och är tillagt i ordlistan.",
+      "notes_sha256": "e8cbf702b9d14218741e55e9c9dfc3601b79850bd2bcac9d7e0c7d7aaeca7067",
+      "status": "self_checked"
+    },
     "19:14": {
       "date": "2026-12-15",
       "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",

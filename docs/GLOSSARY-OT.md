@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 944.
+Antal poster: 945.
 
 ## Termer
 
@@ -155,6 +155,7 @@ Antal poster: 944.
 | qohelet | קֹהֶלֶת | 6953 | Predikaren | approved | קֹהֶלֶת återges 'Predikaren' som talarens namn genomgående i boken. Formen är en particip av קהל, 'samla', men den etablerade svenska beteckningen behålls. | Pred 1:1,2,12; 12:8-10 |
 | rasha | רָשָׁע / רְשָׁעִים | 7563 | ogudaktig / ogudaktiga | approved | רָשָׁע / רְשָׁעִים återges ’ogudaktig’ / ’ogudaktiga’ i Psaltaren enligt de psalmspecifika instruktionerna, om inte sammanhanget kräver annat. | Ps 1:1,4–6; 3:8; 7:10; 9:6,17–18; 10:2–4,13,15; 91:8; guide §6 |
 | rason | רָצוֹן | 7522 | välvilja / behag | approved | רָצוֹן återges 'välvilja' om Guds gunst och goda vilja mot den rättfärdige i Ps 5:13, för att skilja det från חֶסֶד 'nåd'. I andra sammanhang kan 'behag' eller 'vilja' krävas. | Ps 5:13 |
+| rea-tankar | רֵעַ / רֵעִי | 7454 | tankar | proposed | Substantivet רֵעַ (Strong 7454) betecknar tankar eller avsikter och återges ’tankar’ i Ps 139:2 och 139:17. Skiljs från personnamnet Rei (רֵעִי). | Ps 139:2,17 |
 | reem | רְאֵם |  | vildoxe | approved | Behålls som ”vildoxe”. Ordet betecknar sannolikt uroxen (aurochs) och har ibland återgetts med ”enhörning”. | Job 39:12 |
 | refaim | רְפָאִים |  | skuggor | approved | I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang. | Job 26:5 |
 | roeh | רֹעֶה / רֹעִי | 7462 | herde | approved | Behåll den konkreta herdebilden och undvik att ersätta den med ”ledare”. I Ps 23:1 ”min herde”. Knyter an till verb som ”låta vila” och ”leda”. | Ps 23:1; 28:9; 78:71–72; 80:2; 95:7; 100:3 |
