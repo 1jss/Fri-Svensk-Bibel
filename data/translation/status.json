@@ -1865,6 +1865,14 @@
       "notes_sha256": "96231ba65f46cd7c6de174163d929c81f4b8157dda67fd26a42c2600a2d43b0d",
       "status": "self_checked"
     },
+    "19:55": {
+      "date": "2026-12-16",
+      "fsb_sha256": "101f4b48f8cdf34d7be39a3464a786e86dbdbe08bcab5d522828c8efc94544b5",
+      "hebrew_sha256": "1308580fe5680a96e099b41e26e86a62685bed13d3c7b61e66bf119b0d6f9955",
+      "note": "Följer UXLC/SFB15, 'För sångledaren' och 'maskil'; konkreta bilder bevarade (duva, öken, smör/olja, dragna svärd, fördärvets brunn); 'köpa loss' enligt ordlistan; två comment-noter om qere יַשִּׁי (v16) och חֲלִיפוֹת (v20).",
+      "notes_sha256": "b12c39a56c3edda60ef28c207c35e2d9df5a0baa56866fa293e2796026fdda19",
+      "status": "self_checked"
+    },
     "19:56": {
       "date": "2026-12-16",
       "fsb_sha256": "bd04e14f441f18e2c043f2966e581beb6b7f227713d299ca8bff436e854b3923",
