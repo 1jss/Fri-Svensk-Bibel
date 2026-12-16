@@ -1977,6 +1977,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:69": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5b32b59df9c54c4cd0811d2908bf5a795c2769a3b43097078259aa8016a4660c",
+      "hebrew_sha256": "94d053a67b518e0dc211e9dc83e74be09ed585015dd40d8281f2dd2931c50dcf",
+      "note": "Följer UXLC: 'För sångledaren, efter Liljorna', Herre Gud Sebaot, hån för חרפה, säcktyg, köp loss, betryckt, tält. Rättade v19 till 'för mina fienders skull' och v36 till besittning. Kommentarsnoter vid v19 och v23.",
+      "notes_sha256": "faa38cedd181ab6fb547705b29f1b2bf4973a34af20f74dc7e3fb5e5460d2e14",
+      "status": "self_checked"
+    },
     "19:7": {
       "date": "2026-12-15",
       "fsb_sha256": "9c2ef7969d455385b661afc1b175cd45541dd14a54ca2fb17e54b45b922d386d",
