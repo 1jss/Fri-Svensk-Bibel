@@ -1889,6 +1889,14 @@
       "notes_sha256": "fed01b723a65874be7048d40ababd51e550f93dff234640edf301c73e40f7f1f",
       "status": "self_checked"
     },
+    "19:150": {
+      "date": "2026-12-16",
+      "fsb_sha256": "eebe3a1a9cf1b4c71a0b2a32431ca95338a585bfbc00ea1287ca20133277f3fe",
+      "hebrew_sha256": "90860569bd4794054fa44c267f1466bfb8bd5d15802e05f051fcf83139d2a0cc",
+      "note": "Himlavalv för רקיע, måttet av hans storhet för כְּרֹב גֻּדְלוֹ, basunstöt enligt shofar-beslutet, stränginstrument och flöjt (nya ordlisteposter minnim, ugav), klingande/dånande cymbaler, allt som andas lova Herren. Kommentarsnot om minnim i v. 4.",
+      "notes_sha256": "5001115b7d453ed452176b97c06f7f6a0f9151943caccae6b037b84aa4ba5657",
+      "status": "self_checked"
+    },
     "19:16": {
       "date": "2026-12-15",
       "fsb_sha256": "a44777f62b3561d4281b3583f353d19a0976a2d41dbcf6593bfc5beebb9c3a4a",
