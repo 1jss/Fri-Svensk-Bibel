@@ -1714,6 +1714,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:128": {
+      "date": "2026-12-16",
+      "fsb_sha256": "dfc0b9754c9ca6e296bbe88c1f52aa72d4d5fb2f9a7528d7582fff6709a503dd",
+      "hebrew_sha256": "4051537847137babcfe2aa47ba010509d9c884a7b7d6cb131d79d03edd3ab757",
+      "note": "Källtroget mot UXLC: En vallfartssång, lycklig, vandrar på hans vägar, längst in i ditt hus, olivplantor, må du se (utan tillagt få). Inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
