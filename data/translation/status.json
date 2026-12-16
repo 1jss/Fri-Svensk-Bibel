@@ -3420,6 +3420,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:60": {
+      "date": "2026-12-16",
+      "fsb_sha256": "571f45826c30985bf427fbb1a7982ffda4cffdc4aab7c90fa4bbc85cb1d1ec63",
+      "hebrew_sha256": "2ec5e1d9010ba3b560454ba1b0c1acbaa522e514f2e95445e42305577b71fddf",
+      "note": "Översatt mot UXLC; rättade bl.a. Jes 60:1 (אוֹרִי = lys), 60:7 (Kedars hjord, välbehag, härligt hus), 60:14 (futuristisk syntax, föraktat), 60:15 (גאון = stolthet), 60:16 (suga mjölk/kungars bröst, den Starke i Jakob, återlösare), 60:17 (göra förmän till frid), 60:18 (räddning), 60:21 (skott från plantering), 60:22 (tusen, mäktigt folk); moderniserade arkaismer (istället, liksom, farande, 1 000).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:7": {
       "date": "2026-12-16",
       "fsb_sha256": "55d1cb4afdb948c1add5317939e6e03cc464628b946ee40549b6963c28e6075f",
