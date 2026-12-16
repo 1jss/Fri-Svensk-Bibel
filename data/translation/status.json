@@ -1523,6 +1523,14 @@
       "notes_sha256": "fbe2dd40d21d842058ad3c85d246e7718ccb3b3a40d75cdd5efcad9d4a6dcad7",
       "status": "self_checked"
     },
+    "19:104": {
+      "date": "2026-12-16",
+      "fsb_sha256": "0e1f74cec745bcf1e03a9d21c3697e038ef943f7fdd6986910a5031335318c1b",
+      "hebrew_sha256": "7aa35919925619f4646ff1cd9ce47cd5562e9a0d87027e3e37924b041f38e777",
+      "note": "Bevarade växlingar mellan 3:e och 2:a person (v2–5, 13, 19), övre rum för עליות, häger för חסידה enligt FSB-bruk, flammande eld, två kommentarsnoter (v4, v26).",
+      "notes_sha256": "61da3a31087c90a7bcb9179b4db298d5c97e810bc166a12b6f7820f6e435a2a0",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
