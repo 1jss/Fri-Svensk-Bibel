@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 917.
+Antal poster: 918.
 
 ## Termer
 
@@ -917,6 +917,7 @@ Antal poster: 917.
 | elyon | עֶלְיוֹן | 5945,5946 | den Högste | approved | Gudsbeteckning; återges ’den Högste’ med versal som titel. Hebreiskt Strong 5945 används i Psaltaren, arameiska 5946 i Daniel. | Dan 3:26; Dan 4:14; Dan 7:18; Ps 7:18; 9:3; 21:8; 46:5; 50:14; 57:3; 91:1,9; Ps 18:14 |
 | marom-hoge | מָרוֹם | 4791 | du Höge / den Höge | proposed | מָרוֹם betyder 'höjd' och används i Ps 56:3 som tilltal till Gud, 'du Höge' (jfr den Höge i Jes 57:15). Kan också förstås adverbialt som 'från höjden' eller 'i högmod'. Se not. | Ps 56:3 |
 | netsach | נֵצַח | 5331 | Israels härlighet | approved | Titeln נֵצַח יִשְׂרָאֵל i 1 Sam 15:29 återges 'Israels härlighet'. Ordet kan också betyda 'evighet' eller 'seger'. | 1 Sam 15:29 |
+| nora | נוֹרָא / מוֹרָא | 3372,4172 | fruktansvärd / den Fruktansvärde | proposed | נוֹרָא (particip av ירא) återges ’fruktansvärd’ om Gud och substantiverat med versal ’den Fruktansvärde’ som epitet i Ps 76:8,12–13 (jfr Ps 89:8; 99:3). מוֹרָא i Ps 76:12 återges också ’den Fruktansvärde’. | Ps 76:8,12–13; Ps 89:8; Ps 99:3 |
 | sebaot | צְבָאוֹת | 6635 | Sebaot | approved | יְהוָה צְבָאוֹת återges 'Herren Sebaot'. 'Sebaot' behålls som etablerad återgivning av pluralformen av צָבָא, 'härskaror', i linje med FSB. | Haggai 1:2,5,7,9,14; Amos 4:13; 5:14,15,16,27; 9:5; guide §5 |
 | shaddai | שַׁדַּי | 7706 | den Allsmäktige | approved | Tetragrammet återges Herren. שַׁדַּי återges 'den Allsmäktige' i Rut 1:20–21 och behålls som Gudsbeteckning. | Rut 1:20–21; Ps 91:1; guide §5, §7 |
 | yah | יָהּ | 3050 | Herren | proposed | Kortform av tetragrammet (יהוה). Återges Herren, i Ps 68:5 som 'Hans namn är Herren' och i Ps 68:19 tillsammans med אֱלֹהִים som 'Herren Gud'. | Ps 68:5,19 |

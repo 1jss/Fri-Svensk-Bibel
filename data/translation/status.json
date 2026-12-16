@@ -2032,6 +2032,14 @@
       "notes_sha256": "861f55ce61d7589608dca497d20ca802ca91a9db63d9e22410a2d383fac4fed9",
       "status": "self_checked"
     },
+    "19:76": {
+      "date": "2026-12-16",
+      "fsb_sha256": "3cec0cd5bbd5c8205eb7dc41dcec26ffaa362135ac66813df8dcfc53a6f7b0f9",
+      "hebrew_sha256": "ea96769117d0da6986c2828d4ad5608c29a6df8d116f69ba66b7f27a2a9d2d5c",
+      "note": "Moderniserad mot UXLC: För sångledaren, hydda/boning, bågens blixtrande pilar, bergen fulla av byte, furstarnas anda. Följer ordlistan (Gud, Herren, sköld, psalm, Sela, furste, ödmjuka, stränginstrument). Två kommentarsnoter (v. 5 och v. 11) och ny ordlistepost nora för epitetet den Fruktansvärde.",
+      "notes_sha256": "7bd2572a46d19485555a1ae080d23f9589969e3a7e03a4075e8ed91de291ee8b",
+      "status": "self_checked"
+    },
     "19:77": {
       "date": "2026-12-16",
       "fsb_sha256": "987b93a5d6ea8b8d0fca1cfb077a665939c5657e50083034f497c55dc71277a7",
