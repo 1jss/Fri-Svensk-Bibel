@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 877.
+Antal poster: 879.
 
 ## Termer
 
@@ -33,6 +33,7 @@ Antal poster: 877.
 | bar-enash | בַּר אֱנָשׁ | 1247,606 | Människosonen | proposed | Arameiskans בַּר אֱנָשׁ återges Människosonen som etablerad titel i Dan 7:13. | Dan 7:13 |
 | bekaim | בְּכָאִים | 1057 | balsamträd | proposed | Den osäkra växtarten בְּכָאִים återges 'balsamträd' i linje med 2 Sam 5:23–24. Ordet kan möjligen avse mullbärsträd. | 2 Sam 5:23–24; 1 Krön 14:14–15 |
 | belial-ot | בְּלִיַּעַל | 1100 | fördärv | proposed | I Ps 18:5 i parallellism med döden om fördärv och undergång, inte om egennamnet Belial. Återges 'fördärvets strömmar'. | Ps 18:5; jfr 2 Sam 22:5 |
+| ben-adam | בֶּן־אָדָם | 1121,120 | människobarn | proposed | Som tilltalsord till Hesekiel återges בֶּן־אָדָם 'människobarn' enhetligt i Hes 2, i linje med FSB:s vanligaste form. FSB:s växling mellan 'människa' och 'människobarn' normaliseras. | Hes 2:1,3,6,8; 3:1 |
 | bene-elohim | בְּנֵי הָאֱלֹהִים |  | Guds söner | approved | Behålls som ”Guds söner” i Job 1:6 och 2:1 utan tolkande omskrivning i löptexten. En förklaring hör till not, inte till verstexten. | Job 1:6; 2:1 |
 | bet-yhwh | בֵּית יְהוָה | 1004,3068 | Herrens hus | approved | Bevara den konkreta husbilden. I Ps 23:6 ”Herrens hus”. Byt bara till ”templet” där sammanhanget uttryckligen avser byggnaden och bilden inte bärs av ”hus”. | Ps 23:6; 27:4; 36:9; 65:5 |
 | binah | בִּינָה | 998 | insikt | proposed | בִּינָה återges ’insikt’ och skiljs från חָכְמָה ’vishet’ och תְּבוּנָה ’förstånd’. | Ordspr 1:2; 2:3; 3:5; 4:1,5,7; 8:14; 9:6,10 |
@@ -86,6 +87,7 @@ Antal poster: 877.
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15), suffixformerna מְשִׁיחוֹ 'hans/sin smorde' (Ps 2:2; 20:7; 28:8) och pluralformen i Ps 18:51 följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 2:2; Ps 18:51; Ps 20:7; Ps 28:8; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | maskil | מַשְׂכִּיל | 4905 | maskil | proposed | מַשְׂכִּיל är en osäker beteckning i psalmöverskrifter (Ps 32; 42; 44; 45; 52–55; 74; 78; 88; 89; 142). Translittereras 'maskil' i stället för att översättas gissningsvis, i linje med miktam. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 32:1; 42:1; 44:1; 45:1; 52:1 |
+| meri | מְרִי / בֵּית מְרִי | 4805 | trots / trotsigt folk | proposed | מְרִי återges 'trots' och 'trotsig', och בֵּית מְרִי 'trotsigt folk', i Hes 2 i stället för FSB:s växlande 'envis', 'motvillig' och 'trotsig'. | Hes 2:5,6,7,8; 3:9 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | metsuda | מְצוּדָה | 4686 | borg / fäste | approved | Borg bevarar den konkreta fästningsbilden; skilj från betydelsen nät där kontexten kräver det. | Ps 91:2; 18:3; 31:3–4; 66:11; 144:2 |
 | metziltayim | מְצִלְתַּיִם | 4700 | cymbaler | approved | Slagverket מְצִלְתַּיִם återges 'cymbaler' i GT, i enlighet med FSB. I 1 Krön 15:19 av koppar. | 1 Krön 13:8; 15:16,19,28; 16:5; 25:1,6 |
