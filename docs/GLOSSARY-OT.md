@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 917.
+Antal poster: 920.
 
 ## Termer
 
@@ -58,6 +58,7 @@ Antal poster: 917.
 | evra | אֶבְרָה | 84 | fjäder / vingfjäder | approved | Fjädrar i Ps 91:4; står parallellt med כָּנָף vingar. Undvik att återge båda med vingar. | Ps 91:4; jfr 55:7; 68:14 |
 | fordbundsark | אֲרוֹן בְּרִית | 727,1285 | förbundsark | approved | אֲרוֹן בְּרִית återges 'förbundsark'. När sammanhanget redan gör klart att det är Herrens ark kan 'arken' användas. | 1 Sam 4:3–5; 5:1–11; 6:1–21; 7:1–2 |
 | forodelsens-styggelse | שִׁקּוּץ שֹׁמֵם | 8251,8074 | förödelsens styggelse | proposed | Fast återgivning av שִׁקּוּץ שֹׁמֵם i Daniel 11:31 och 12:11. Dan 9:27 har en närbesläktad variant av uttrycket. | Dan 9:27; Dan 11:31; Dan 12:11 |
+| galgal | גַּלְגַּל | 1534 | virvlande stoft | proposed | Svårtolkat ord i Ps 83:14 som egentligen betyder 'hjul' och kan beteckna något som virvlar eller rullar bort för vinden. Återges 'virvlande stoft' och förklaras i not. Skiljs från ortnamnet Gilgal (גִּלְגָּל, Strong 1533). | Ps 83:14 |
 | ger | גֵּר / גֵּרִים | 1616 | främling | approved | גֵּר betecknar en främling som är bosatt bland Israels folk. Återges 'främling' (plural 'främlingar'). | 1 Mos 15:13; 2 Mos 12:49; 3 Mos 19:34; 1 Krön 22:2 |
 | gibbor-chayil | גִּבּוֹרֵי חַיִל / בְּנֵי־חַיִל | 1368,2428 | dugliga män | proposed | Om tempeltjänare i 1 Krön 26 återges גִּבּוֹרֵי חַיִל och בְּנֵי־חַיִל enhetligt som 'dugliga män' i stället för FSB:s växlande 'skickliga', 'duktiga' och 'dugliga'. | 1 Krön 26:6–9,30–32 |
 | gillulim | גִּלּוּלִים | 1544 | eländiga avgudar | approved | גִּלּוּלִים är en nedsättande beteckning för avgudar. Återges konsekvent 'eländiga avgudar' i Hesekiel, i linje med FSB. | Hes 14:3,4,5,6,7 |
@@ -717,6 +718,7 @@ Antal poster: 917.
 | ohola | אָהֳלָה | 170 | Ohola | proposed | Namnet återges med etablerad svensk form enligt FSB och UXLC. | Hes 23:4,5,10,36,44 |
 | oholiba | אָהֳלִיבָה | 172 | Oholiba | proposed | Namnet återges med etablerad svensk form enligt FSB och UXLC. | Hes 23:4,11,22,36,44 |
 | omri | עָמְרִי | 6018 | Omri | approved | Etablerad svensk form; följer FSB. | 1 Kung 16:16–17,21–23,25–29 |
+| oreb | עֹרֵב | 6159 | Oreb | proposed | Midjanitisk hövding (Dom 7:25; 8:3; Ps 83:12). Följer FSB:s etablerade svenska form. Skiljs från ereb (עֶרֶב, Strong 6152). | Dom 7:25; 8:3; Ps 83:12 |
 | ornan | אָרְנָן | 771 | Ornan | proposed | Namnet återges Ornan enligt hebreiskan i 1 Kr 21, till skillnad från Arauna (אֲרַוְנָה) i 2 Sam 24. Formerna harmoniseras inte. | 1 Kr 21:15,18,20–25,28 |
 | orpa | עָרְפָּה |  | Orpa | approved | Etablerad svensk form. | Rut 1:4,14 |
 | palti | פַּלְטִי | 6406 | Palti | approved | Etablerad svensk form. Lais son från Gallim. | 1 Sam 25:44 |
@@ -901,6 +903,7 @@ Antal poster: 917.
 | ussiel | עֻזִּיאֵל | 5816 | Ussiel | proposed | Namnform enligt hebreiskan; levit och ledare i 1 Krön 15. | 1 Krön 15:10 |
 | vasti | וַשְׁתִּי | 2060 | Vasti | approved | Etablerad svensk form. FSB:s sidoform ’Västis’ normaliseras till Vasti. | Ester 1:9–19; 2:1,4,17 |
 | vattenporten | שַׁעַר הַמַּיִם | 8179,4325 | Vattenporten | approved | Portnamn; återges Vattenporten. | Nehemja 3:26; 8:1,3,16; 12:37 |
+| zebah | זֶבַח | 2078 | Seba | proposed | Midjanitisk kung (Dom 8:5–21; Ps 83:12). Följer FSB:s etablerade svenska form 'Seba' för hebreiska זֶבַח. Skiljs från seba (סְבָא, Strong 5434) i Ps 72:10. | Dom 8:5–21; Ps 83:12 |
 | zif | זִיף | 2128 | Sif | approved | Ortnamn och öken; återges 'Sif' enligt etablerat svenskt bruk (FSB har 'Sif'). | 1 Sam 23:14–24; 26:1–2 |
 | ziklag | צִקְלַג | 6860 | Siklag | approved | Ortnamnet återges 'Siklag' enligt FSB. | 1 Sam 27:6; 30:1–26 |
 | ziza | זִיזָא | 2124 | Sisa | proposed | Hebreiskan זִיזָא återges Sisa enligt svenskt bruk (z blir s), i linje med FSB. Skiljs från sisa (שִׁישָׁא) i 1 Kung 4:3. | 2 Krön 11:20 |
