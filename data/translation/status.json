@@ -1539,6 +1539,14 @@
       "notes_sha256": "de6a5da466820c07d04b0ac71a5928da4e0f904d39d4876f8c9f5d8f7d63f5e2",
       "status": "self_checked"
     },
+    "19:112": {
+      "date": "2026-12-16",
+      "fsb_sha256": "058211e27e1791a0258c34f5055244bd444c6382cfa7dee4c218fda2dc3fe8f2",
+      "hebrew_sha256": "09b045e3454e639d932cc45b0e89376b8931112d15ad1f6dd155b4c7b49d0e3c",
+      "note": "Följde UXLC: יָשָׁר=uppriktig, רָשָׁע=ogudaktig, horn konkret i 9, rättade 2,4,5,6,8,9,10 mot hebreiskan. Inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:113": {
       "date": "2026-12-16",
       "fsb_sha256": "144157c1e8e6a3edb55e57b81dc2b959559c140a7f2a300db43be6fdf0ee90df",
