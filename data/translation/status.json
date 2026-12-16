@@ -2135,6 +2135,14 @@
       "notes_sha256": "e0351050789d11e51c4f109d991342e012c428d3401f21ed814c073a6cebd752",
       "status": "self_checked"
     },
+    "19:92": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f99ee425e3433e24cb62830ca9512ebc3c02a08dcdcbc026e583e896ebb42bf0",
+      "hebrew_sha256": "57f20571e7aa375a5b0ac77cc9ac364feef8db7db16ce3ed3690ce5b9a06216f",
+      "note": "Moderniserad mot UXLC: 'förkunna' i v.3 och 16, rättad innebörd av לְהִשָּׁמְדָם i v.8 ('utplånas', inte 'olycka'), 'är upphöjd för alltid' i v.9, 'alla som gör ont' för פֹּעֲלֵי אָוֶן, 'har blivit smord med frisk olja' i v.11 och konkreta växtbilder i v.13–15. Tre comment-noter (v.4, 11, 12); ordlistepost tamar-palm tillagd och higgayon uppdaterad.",
+      "notes_sha256": "661b8b95efb1125aed80cc0da38f823db187e9af8a3d7d22700556f34dffa793",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",

@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 921.
+Antal poster: 922.
 
 ## Termer
 
@@ -70,7 +70,7 @@ Antal poster: 921.
 | gudsman | אִישׁ הָאֱלֹהִים / אִישׁ אֱלֹהִים | 376,430 | gudsman | approved | אִישׁ הָאֱלֹהִים återges 'gudsman' enligt FSB:s övriga GT. I 17:18 och 17:24 normaliseras FSB:s 'fromme man' och 'gudsmänniska' till samma term. | 1 Kung 17:18,24; 13:1; 2 Kung 1:9–13; 1 Kung 13:1,4,5,6,7,8,11,14,21,26,29,31 |
 | herem | חֵרֶם / הֶחֱרִים | 2764,2763 | till spillo | approved | חֵרֶם återges som 'till spillo' (substantivet 'det tillspillogivna') och verbet החרים som 'ge till spillo'. Termen betecknar det som vigs åt Herren genom fullständig tillintetgörelse och får inte tas som byte. Bruket följer Josua 6–7 och är enhetligt i hela Josua. | Jos 6:17–21; 7:1,11–15,25; 10:1,28,35,37,39,40; 11:11,12,20,21 |
 | hevel | הֶבֶל / הֲבָלִים | 1892 | tomhet | approved | הֶבֶל återges ’tomhet’ konsekvent i Predikaren. Ordet betyder ordagrant ’vindpust, ånga’ men ’tomhet’ är bokens etablerade nyckelord, även i refrängen ’Tomhetens tomhet’ (1:2; 12:8) och i frasen ’ett jagande efter vind’. I Ordspr 31:30 återges det ’vindpust’ för att bevara bilden av förgänglighet. | Pred 1:2,14; 12:8; Ordspr 31:30 |
-| higgayon | הִגָּיוֹן | 1902 | Higgajón | proposed | Osäker musikalisk eller liturgisk anvisning i Ps 9:17. Translittereras Higgajón; ordet kan också betyda meditation eller eftertanke (jfr Ps 19:15). | Ps 9:17; jfr Ps 19:15 |
+| higgayon | הִגָּיוֹן | 1902 | Higgajón / spel | proposed | Osäker musikalisk eller liturgisk term. I Ps 9:17 translittereras den Higgajón. I Ps 92:4 (עֲלֵי הִגָּיוֹן בְּכִנּוֹר) återges den ’spel’ (’med spel på harpa’). Ordet kan också betyda meditation eller eftertanke (jfr Ps 19:15). | Ps 9:17; 92:4; jfr Ps 19:15 |
 | irin | עִיר / עִירִין | 5894 | väktare | proposed | Beteckning för himmelska väsen i Dan 4; återges väktare i 4:10, 4:14 och 4:20. | Dan 4:10; Dan 4:14; Dan 4:20 |
 | kanaf | כָּנָף | 3671 | vinge | approved | Vingar; bilden under hans vingar bevaras. | Ps 17:8; 36:8; 57:2; 61:5; 63:8; 91:4; Ps 18:11 |
 | kapporet | כַּפֹּרֶת | 3727 | nådastol | proposed | כַּפֹּרֶת återges 'nådastol' om locket på förbundsarken, där Gud möter sitt folk. Termen är etablerad i svensk bibel och behålls. | 2 Mos 25:17–22; 26:34; 3 Mos 16:2,13–15; 1 Krön 28:11 |
@@ -182,6 +182,7 @@ Antal poster: 921.
 | spakvinna | בַּעֲלַת אוֹב | 1172,178 | spåkvinna | approved | בַּעֲלַת אוֹב återges 'spåkvinna' (den som kallar på de döda). | 1 Sam 28:7 |
 | stathallare | פֶּחָה | 6346 | ståthållare | approved | Guvernör över en provins; skiljs från ’satrap’ (אֲחַשְׁדַּרְפָּן). | Ester 3:12; 8:9; 9:3; Nehemja 5:14–18; 12:26; Esra 5:3–6; 6:6–13; 8:36 |
 | tabnit | תַּבְנִית | 8403 | ritning | proposed | תַּבְנִית återges 'ritning' om det mönster David fick för templet i 1 Krön 28:11,12,18,19. FSB:s växlande 'mönsterbild' normaliseras till 'ritning'. | 1 Krön 28:11,12,18,19 |
+| tamar-palm | תָּמָר | 8558 | palmträd | proposed | תָּמָר (H8558) betyder ’palmträd’ (Ps 92:13) och skiljs från personnamnet Tamar (H8559). Återges ’palmträd’. | Ps 92:13 |
 | tannin | תַּנִּין | 8577 | havsvidunder | approved | I Job 7:12 återges תַּנִּין som ”havsvidunder”, det mytiska havsodjuret. I Ps 91:13 återges ordet ”drake” parallellt med lejon och huggormar. På andra ställen kan ”drake” eller ”orm” passa bättre efter kontexten. | Job 7:12; Ps 91:13 |
 | tehorim | טְחֹרִים | 2914 | bölder | approved | טְחֹרִים (ketiv עֳפָלִים) återges 'bölder' i 1 Sam 5:6,9,12. Samma återgivning används i 1 Sam 6:5 och bör hållas enhetlig när 1 Sam 6 revideras. | 1 Sam 5:6,9,12; 6:4–5,11,17 |
 | terafim | תְּרָפִים | 8655 | terafim | approved | Husgudar/avgudsbilder återges 'terafim' (plural); singular 'teraf' används bara om sammanhanget kräver det. | 1 Sam 19:13,16 |
