@@ -3028,6 +3028,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:3": {
+      "date": "2026-12-16",
+      "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
+      "hebrew_sha256": "c2c98913e34e43f714373430c73b11e0ec2a56fcba6b4ea636f976caf2589a10",
+      "note": "Översatt mot UXLC. Moderniserat arkaismer (t.ex. underhövitsmän, samt, söndermöbla, istället), rättat syntax och bildspråk enligt hebreiskan, kontinuerlig lista 3:1-3 och 3:18-23 samt mening över 3:16-17.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:4": {
       "date": "2026-12-16",
       "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
