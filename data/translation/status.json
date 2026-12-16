@@ -3076,6 +3076,14 @@
       "notes_sha256": "6fe26920ebe863905e8316e72797e323c30cc3bd58c265a25f6ae89d52e542b2",
       "status": "self_checked"
     },
+    "23:9": {
+      "date": "2026-12-16",
+      "fsb_sha256": "87f1d9d28b2c309919df01212348754216283a1b4523ae34a35f832ebf9b3f32",
+      "hebrew_sha256": "23c1a58f9992655794de967d46f2b91693c12745c95219061dd2a2d86b7e4616",
+      "note": "Reviderad mot UXLC. Rättade Gudsnamn (Herren i 9:8), qere i 9:3 (noterad), pronomen/subjekt i 9:4, 9:11, 9:16, 9:15 profet, 9:10 tegelstenar/sykomorer, 9:20 gazar, refrain 9:12/17/21. Använde godkända termer: Herren, Sebaot, Galileen, dödsskugga, filistéer, Midjan, Naftali.",
+      "notes_sha256": "f1dd0e10f1dd1052917fe176781e6a5141605fca20e0ccd9a24f9ca503bda37b",
+      "status": "self_checked"
+    },
     "25:1": {
       "date": "2026-12-11",
       "fsb_sha256": "ccd1666bb92a222f26c97bf79994f8b6ce6d28a4a1ffb098a108c85b3d0aeaeb",
