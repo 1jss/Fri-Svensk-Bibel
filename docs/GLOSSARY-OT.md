@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 803.
+Antal poster: 813.
 
 ## Termer
 
@@ -282,6 +282,7 @@ Antal poster: 803.
 | darda | דַּרְדַּע | 1862 | Darda | approved | FSB-formen 'Darda' behålls. | 1 Kung 4:31 |
 | darius | דָּרְיָוֶשׁ | 1867 | Darejaves | approved | Persisk kung. Återges med den etablerade svenska formen 'Darejaves' i stället för 'Darius'. | Haggai 1:1; Esra 4–6; Nehemja 12; Daniel 6; Sakarja 1; 7 |
 | david | דָּוִד | 1732 | David | approved | Namn enligt hebreiskan; samma svenska form som i NT. | Rut 4:17, 22 |
+| dedan | דְּדָן | 1719 | Dedan | proposed | Namnform enligt hebreiskan och FSB. Arabiskt folk/handelsfolk i Hes 38:13. | Hes 38:13 |
 | delaja | דְּלָיָה | 1806 | Delaja | approved | Etablerad svensk form; Eljoenais son. | 1 Krön 3:24; 24:18; Neh 6:10 |
 | doeg | דֹּאֵג | 1673 | Doeg | approved | Etablerad svensk form. Edoméen bland Sauls tjänare. | 1 Sam 21:7; 22:9–22 |
 | eben-haeser | אֶבֶן הָעֵזֶר | 72 | Eben-Haeser | approved | Etablerad svensk form med bindestreck. | 1 Sam 4:1; 5:1; 7:12 |
@@ -364,7 +365,9 @@ Antal poster: 803.
 | gilgal | גִּלְגָּל | 1537 | Gilgal | approved | Etablerad svensk form. | 1 Sam 7:16; 10:8; 11:14–15; 13:4–15; 15:12–33 |
 | ginat | גִּינַת | 1527 | Ginat | approved | Etablerad svensk form; följer FSB. Genitivformen skrivs 'Ginats'. | 1 Kung 16:21–22 |
 | girzi | גִּזְרִי | 1511 | girsiter | approved | Folket återges 'girsiter' (singular 'girsit'). | 1 Sam 27:8 |
+| gog | גּוֹג | 1463 | Gog | proposed | Etablerad svensk form enligt hebreiskan och FSB. Härskaren över Ros, Mesek och Tubal i Hes 38–39. | Hes 38:2–3,14,16; 39:1–16 |
 | goljat | גָּלְיָת | 1555 | Goljat | approved | Etablerad svensk form (inte 'Goliath'). Filistéen från Gat. | 1 Sam 17:4–23; 21:9; 22:10 |
+| gomer | גֹּמֶר | 1586 | Gomer | proposed | Namnform enligt hebreiskan och FSB. Folk i norr i Hes 38:6. | Hes 38:6 |
 | gosan | גּוֹזָן | 1470 | Gosan | approved | Områdesnamn enligt FSB; floden i Gosan. | 2 Kung 17:6; 18:11 |
 | grundporten | שַׁעַר הַיְסוֹד | 8179,3247 | Grundporten | proposed | Portnamn; hebreiska יְסוֹד betyder 'grund' och porten återges Grundporten i stället för FSB:s translitterering 'Jesodporten'. | 2 Krön 23:5 |
 | habor | חָבוֹר | 2249 | Habor | approved | Flodnamn enligt FSB; vid Habor. | 2 Kung 17:6; 18:11 |
@@ -550,6 +553,7 @@ Antal poster: 803.
 | lubim | לוּבִים | 3864 | libyer | proposed | Folket לוּבִים återges 'libyer' enligt FSB och etablerat svenskt bruk. | 2 Krön 12:3; 16:8; Dan 11:43 |
 | maaka | מַעֲכָה | 4601 | Maaka | approved | Namnet מַעֲכָה återges 'Maaka' både som personnamn och rike; invånarna återges 'maakatéer'. | 2 Sam 3:3; 10:6,8; 1 Kung 15:2,10,13; 2 Krön 11:20–21 |
 | maaseja | מַעֲשֵׂיָהוּ | 4641 | Maaseja | proposed | Namnform enligt hebreiskan; levit och sångare i 1 Krön 15. | 1 Krön 15:18,20 |
+| magog | מָגוֹג | 4031 | Magog | proposed | Namn enligt hebreiskan och FSB. Landet Magog; skrivs 'landet Magog' i Hes 38:2. | Hes 38:2; 39:6 |
 | mahalat | מָחֲלַת | 4258 | Mahalat | approved | Namnform enligt FSB och hebreiskan. | 2 Krön 11:18 |
 | mahanaim | מַחֲנָיִם | 4266 | Mahanaim | approved | Ortnamnet återges Mahanaim enligt etablerat svenskt bruk. | 1 Kung 4:14; 1 Kung 2:8 |
 | mahelon | מַחְלוֹן |  | Mahelon | approved | Etablerad svensk form. | Rut 1:2,5 |
@@ -568,6 +572,7 @@ Antal poster: 803.
 | megiddo | מְגִדּוֹ | 4023 | Megiddo | approved | Platsnamnet återges Megiddo. | 1 Kung 9:15; 1 Kung 4:12 |
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
 | merari | מְרָרִי | 4847 | Merari | approved | Levis son; återges Merari enligt FSB. Släkten kallas merariter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:6,17; 23:6,21 |
+| mesek | מֶשֶׁךְ | 4902 | Mesek | proposed | Namnform enligt hebreiskan och FSB. Identifieringen av folket är osäker. | Hes 38:2–3; 39:1 |
 | meselemja | מְשֶׁלֶמְיָהוּ | 4920 | Meselemja | proposed | Namnet återges Meselemja enligt hebreiskan och skiljs från Selemja (שֶׁלֶמְיָהוּ) i 26:14. | 1 Krön 9:21; 26:1,2,9 |
 | mesullam | מְשֻׁלָּם | 4918 | Mesullam | approved | Etablerad svensk form; Serubbabels son. | 1 Krön 3:19; 9:7 |
 | meteg-ha-amma | מֶתֶג הָאַמָּה | 4965 | Meteg ha-Amma | approved | Svårtydd beteckning som återges som egennamn. FSB hade den tolkande formen 'huvudstaden'. | 2 Sam 8:1 |
@@ -641,8 +646,10 @@ Antal poster: 803.
 | penuel | פְּנוּאֵל | 6439 | Penuel | approved | Etablerad svensk form för platsen öster om Jordan. I 1 Krön 8:25 återges qere וּפְנוּאֵל som Penuel (ketiv ופניאל motsvarar Peniel). | 1 Kung 12:25; 1 Krön 8:25 |
 | peres | פֶּרֶץ | 6557 | Peres | approved | OT-form enligt hebreiskan; samma svenska form som i NT. I 1 Krön 2:5 normaliseras FSB:s 'Peras' till Peres. | Rut 4:12, 18; 1 Krön 2:4–5 |
 | peres-ussa | פֶּרֶץ עֻזָּא | 6560 | Peres-Ussa | approved | Platsnamn som återspeglar ordleken mellan פָּרַץ (bröt fram) och פֶּרֶץ (genombrott). | 2 Sam 6:8; 1 Krön 13:11 |
+| perser | פָּרַס | 6539 | Perser | proposed | Folket פָּרַס återges 'perser' enligt FSB i Hes 38:5. | Hes 38:5 |
 | pinehas | פִּינְחָס | 6372 | Pinehas | approved | Etablerad svensk form. Elis son. | 1 Sam 1:3; 2:34; 4:4,11,17,19 |
 | pul | פּוּל | 6322 | Pul | approved | Etablerad svensk form för Assyriens kung; identifieras med Tiglat-Pileser. | 2 Kung 15:19; 1 Krön 5:26 |
+| put | פּוּט | 6316 | Put | proposed | Namnet återges 'Put' i Hes 38:5 i stället för FSB:s 'putéer', i linje med grannnamnet Kush. | Hes 38:5; Nah 3:9 |
 | rab-sake | רַב־שָׁקֵה | 7262 | Rab-Sake | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17,19,26,27,28,37; 19:2,4,8 |
 | rab-saris | רַב־סָרִיס | 7249 | Rab-Saris | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17 |
 | rabba | רַבָּה | 7237 | Rabba | approved | Ortnamn; återges Rabba enligt etablerad svensk form. | 2 Sam 12:26–29; 1 Krön 20:1 |
@@ -663,6 +670,7 @@ Antal poster: 803.
 | rizpa | רִצְפָּה | 7532 | Rizpa | approved | Namnformen Rizpa enligt projektets namnlista. Rizpa var Ajas dotter och Sauls bihustru. | 2 Sam 3:7; 21:8,10,11 |
 | rodanim | רוֹדָנִים | 1721 | Rodanim | approved | Namn bland Javans söner i 1 Krön 1:7; motsvarande lista i Gen 10:4 har דֹּדָנִים (Dodanim). | 1 Krön 1:7 |
 | rogelskallan | עֵין רֹגֵל |  | Rogelskällan | approved | Etablerad svensk form för källan söder om Jerusalem. | 1 Kung 1:9; Jos 15:7; 18:16 |
+| ros | רֹאשׁ | 7218 | Ros | proposed | Namnform enligt FSB och etablerat svenskt bruk i Hes 38–39. Identifieringen av folket är osäker. | Hes 38:2–3; 39:1 |
 | rut | רוּת |  | Rut | approved | Etablerad svensk form. | Rut 1:4–22 |
 | saalbim | שַׁעַלְבִים | 8169 | Saalbim | approved | FSB-formen 'Saalbim' behålls. | 1 Kung 4:9 |
 | saalim | שַׁעֲלִים | 8171 | Saalim | approved | Svensk form enligt projektets translitterering av hebreiskt shin som s (jfr Silo, Suf). Område som Saul genomkorsar. | 1 Sam 9:4 |
@@ -783,8 +791,10 @@ Antal poster: 803.
 | tob | טוֹב | 2897 | Tob | approved | Platsen Tob; אִישׁ טוֹב återges 'männen från Tob'. | 2 Sam 10:6,8 |
 | tob-adonia | טוֹב אֲדוֹנִיָּה | 2899 | Tob-Adonia | proposed | Dubbelnamnet skrivs Tob-Adonia enligt FSB. Hebreiskan har två ord, טוֹב och אֲדוֹנִיָּה. Skiljs från Tob (טוֹב, 2897) och Adonia (אֲדֹנִיָּה, 138). | 2 Krön 17:8 |
 | tobia | טוֹבִיָּה | 2900 | Tobia | approved | Återges Tobia, inte Tobias, för att skilja honom från andra namnformer. | Nehemja 2:10,19; 4:3,7; 6:1–19; 7:62; 13:4–8 |
+| togarma | תּוֹגַרְמָה | 8425 | Togarma | proposed | Namnform enligt hebreiskan och FSB. Togarmas folk ('Beth-togarma') i Hes 38:6. | Hes 38:6 |
 | tokehat | תָּקְהַת | 8616 | Tokehat | proposed | Namnform enligt hebreiskan och FSB; Sallums far. I 2 Kung 22:14 har namnet formen Tikva. | 2 Krön 34:22 |
 | tou | תֹּעוּ | 8583 | Tou | approved | Kungen i Hamat; återges Tou enligt hebreiskan i 1 Krön 18. I 2 Sam 8 kallas han Toi. | 1 Krön 18:9–10 |
+| tubal | תֻּבָל | 8422 | Tubal | proposed | Namnform enligt hebreiskan och FSB. Identifieringen av folket är osäker. | Hes 38:2–3; 39:1 |
 | tyrier | צֹרִי / צֹרִים | 6876 | tyrier | approved | Invånarna i Tyrus återges 'tyrier', i linje med 'sidonier' (צִידֹנִי). | 1 Krön 22:4; Esra 3:7; Neh 13:16 |
 | tyrus | צוֹר / צֹר | 6865 | Tyrus | approved | Fenikisk stad. Följer etablerad svensk form. | 1 Kung 5:1; 1 Kung 9:11–12 |
 | ufas | אוּפָז | 210 | Ufas | proposed | Namnform enligt Jer 10:9; används i Dan 10:5. | Jer 10:9; Dan 10:5 |
