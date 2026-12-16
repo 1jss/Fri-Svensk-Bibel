@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 913.
+Antal poster: 914.
 
 ## Termer
 
@@ -788,6 +788,7 @@ Antal poster: 913.
 | saul | שָׁאוּל | 7586 | Saul | approved | Etablerad svensk form. Israels förste kung. | 1 Sam 9–31 |
 | sausa | שַׁוְשָׁא | 7798 | Sausa | approved | FSB-formen Sausa behålls för שַׁוְשָׁא, Davids sekreterare i 1 Krön 18:16. I 2 Sam 8:17 kallas han Seraja. | 1 Krön 18:16 |
 | sealtiel | שְׁאַלְתִּיאֵל | 7597 | Sealtiel | approved | Etablerad svensk form; Serubbabels far. | Esra 3:2; 1 Krön 3:17 |
+| seba | סְבָא | 5434 | Seba | proposed | Namnet återges Seba enligt hebreiskan, i linje med FSB. Skiljs från Saba (שְׁבָא, H7614) i samma vers. | Ps 72:10 |
 | sebadja | זְבַדְיָהוּ | 2069 | Sebadja | proposed | Namnform enligt hebreiskan och FSB; levit i 2 Krön 17:8 och ledare för Juda hus i 19:11. | 2 Krön 17:8; 19:11 |
 | sebanja | שְׁבַנְיָהוּ | 7645 | Sebanja | proposed | Namnform enligt hebreiskan; präst och trumpetare i 1 Krön 15. | 1 Krön 15:24 |
 | sebna | שֶׁבְנָה | 7644 | Sebna | approved | Namnform enligt hebreiskan; sekreterare. | 2 Kung 18:18,26,37; 19:2 |
