@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 921.
+Antal poster: 922.
 
 ## Termer
 
@@ -870,6 +870,7 @@ Antal poster: 921.
 | tamar | תָּמָר | 8559 | Tamar | approved | Namn enligt hebreiskan; Juda sonhustru och mor till Peres. | Rut 4:12 |
 | tapanhes | תַּחְפַּנְחֵס / תְּחַפְנְחֵס | 8471 | Tapanhes | proposed | Staden i Egypten återges 'Tapanhes' enhetligt, i linje med FSB i Jeremia. Normaliserar FSB:s 'Tehafnehes' i Hes 30:18. Skiljs från drottningen Tapenes (H8472). | Jer 43:7–9; 44:1; 46:14; Hes 30:18 |
 | tapenes | תַּחְפְּנֵיס / תַּחְפְּנֵס | 8472 | Tapenes | approved | Namnet återges 'Tapenes' enligt FSB. Drottning hos Farao. | 1 Kung 11:19–20 |
+| taredalen | עֵמֶק הַבָּכָא |  | Tåredalen | proposed | עֵמֶק הַבָּכָא återges ”Tåredalen” i Ps 84:7 i linje med FSB. בָּכָא kan förknippas med gråt (בכה) eller med balsamträd, och dalens läge är osäkert. | Ps 84:7 |
 | tarsis | תַּרְשִׁישׁ | 8659 | Tarsis | approved | Ortnamn enligt hebreiskan; i Jona den hamn som Jona flyr till. Samma svenska form används för personen Tarsis i Gen 10:4. | Jona 1:3; 4:2 |
 | tartan | תַּרְתָּן | 8661 | Tartan | approved | Assyrisk titel som i FSB återges som namnform. | 2 Kung 18:17 |
 | tekoa | תְּקוֹעַ | 8620 | Tekoa | approved | Ortnamn enligt FSB och hebreiskan. | 2 Krön 11:6; 20:20 |
