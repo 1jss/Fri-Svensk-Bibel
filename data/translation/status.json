@@ -1810,6 +1810,14 @@
       "notes_sha256": "ce47327b8f29f664f3b9ecf8773be7a64b5626b638f6dbeeda2e7b4abf013db8",
       "status": "self_checked"
     },
+    "19:49": {
+      "date": "2026-12-16",
+      "fsb_sha256": "76fae4d6671c6155fea4fdb30bcfa878ecf88b83b40dc7af0863572149eedaac",
+      "hebrew_sha256": "ef56cde6df1ae58e057ab537a7a85ff301ef5caa528f21991fd981d6baf38ae4",
+      "note": "Modern svenska, vers 6–7 som en fortsatt mening, 'i hälarna' för עקבי, dödsriket för שאול, 'köpa loss' för פדה, qere 'deras klippa' i v15. Två comment-noter (v6, v15) och ordlistepost padah.",
+      "notes_sha256": "da4f9659507cff469ae90a75729b4112b21cd32a29334ee8d6881fd5943f16d6",
+      "status": "self_checked"
+    },
     "19:5": {
       "date": "2026-12-15",
       "fsb_sha256": "cd8adbc9b22786258bdb8911d8f3db60d3d9b12233c5ec968b355e2aa8261cd3",
