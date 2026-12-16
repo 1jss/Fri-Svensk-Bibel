@@ -2247,6 +2247,10 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>לוֹ (qere); לא (ketiv)</READING>
  </NOTE>
+ <NOTE id="n23-014-004-01" book="23" chapter="14" verse="4" type="comment" status="proposed" anchor="förtrycket">
+  <TEXT>Det hebreiska ordet i andra parallellraden (מַדְהֵבָה) förekommer bara här och har osäker betydelse. Här återges det som ”förtrycket”; andra förslag är ”övermodet” eller ”den gyllene staden”.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
  <NOTE id="n25-001-012-01" book="25" chapter="1" verse="12" type="comment" status="proposed">
   <TEXT>Den hebreiska formuleringen är svår och kan också förstås som en fråga: ”Är det ingenting för er?”</TEXT>
   <SOURCE>UXLC</SOURCE>
