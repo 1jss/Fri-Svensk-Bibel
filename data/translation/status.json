@@ -1547,6 +1547,14 @@
       "notes_sha256": "de6a5da466820c07d04b0ac71a5928da4e0f904d39d4876f8c9f5d8f7d63f5e2",
       "status": "self_checked"
     },
+    "19:110": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a4219c3ce7ec70392dcf44369364158524b2f895831fb5dfdf47a438aa047973",
+      "hebrew_sha256": "fa8d946570e8349dcebb1db79cf6b5ae7dcd1c929ce464c94bfd283b047b3781",
+      "note": "Översatt mot UXLC. Följer psaltarterminologin: Av David/En psalm, Herren, Sion, fotapall, hedningarna. Imperativ i v.2 (Härska) och v.1 (Sitt), v.3 återgiven nära hebreiskan (helig prakt, gryningens moderliv, din ungdoms dagg). Melkisedek enligt ny ordlistepost och samma form som Hebreerbrevet; två kommentarsnoter (v.3 hadrei qodesh, v.4 al-divrati).",
+      "notes_sha256": "926b6f22e0ccbeb1b57e3a681a03b37024357a974e1f041eed3d14554009995a",
+      "status": "self_checked"
+    },
     "19:111": {
       "date": "2026-12-16",
       "fsb_sha256": "2498ae2d2323c36fbd8ab34908908c7956f33f1c6f9d9c2e02cf22323c162709",

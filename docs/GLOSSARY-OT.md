@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 932.
+Antal poster: 933.
 
 ## Termer
 
@@ -661,6 +661,7 @@ Antal poster: 932.
 | mattan | מַתָּן | 4977 | Mattan | proposed | Namnform enligt hebreiskan; återges Mattan enligt FSB. | 2 Kung 11:18; 2 Krön 23:17 |
 | mattitja | מַתִּתְיָהוּ | 4993 | Mattitja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:18,21 |
 | megiddo | מְגִדּוֹ | 4023 | Megiddo | approved | Platsnamnet återges Megiddo. | 1 Kung 9:15; 1 Kung 4:12 |
+| melkisedek | מַלְכִּי־צֶדֶק |  | Melkisedek | approved | Etablerad svensk namnform, samma form som i Hebreerbrevet. Används i stället för FSB:s Melki-Sedek. | Ps 110:4; Heb 5:6; 7:1 |
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
 | merari | מְרָרִי | 4847 | Merari | approved | Levis son; återges Merari enligt FSB. Släkten kallas merariter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:6,17; 23:6,21 |
 | meriba | מְרִיבָה | 4809 | Meriba | proposed | Ortnamn från ökenvandringen (2 Mos 17:7; jfr Ps 81:8). Återges 'Meriba' enligt etablerat svenskt bruk. | 2 Mos 17:7; Ps 81:8; Ps 95:8 |
