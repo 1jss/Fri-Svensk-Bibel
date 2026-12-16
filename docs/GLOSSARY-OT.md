@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 876.
+Antal poster: 877.
 
 ## Termer
 
@@ -119,6 +119,7 @@ Antal poster: 876.
 | otsar | אוֹצָר / אֹצָרוֹת | 214 | skattkammare / förråd | proposed | אוֹצָרוֹת återges 'skattkamrar' enhetligt i 1 Krön 26:20,22,24,26 i stället för FSB:s växlande 'skatter' och 'förråd'. I Ps 33:7 om havets och djupens förvar återges det 'förråd'. | 1 Krön 26:20,22,24,26; Ps 33:7 |
 | ov | אוֹב | 178 | ande | approved | אוֹב betecknar en ande eller ett spådomsväsen som man rådfrågar. Återges 'ande' i 1 Krön 10:13 och 'anden' i 1 Sam 28:8. Skiljs från בַּעֲלַת אוֹב 'spåkvinna'. | 1 Krön 10:13; 1 Sam 28:8; jfr spakvinna |
 | pach | פַּח | 6341 | fälla | approved | Fälla (fågelfälla/snara). | Ps 11:6; 91:3; 119:110; 124:7; 140:6; 141:9; 142:4 |
+| padah | פָּדָה / פָּדֹה / יִפְדֶּה | 6299 | köpa loss | proposed | פָּדָה återges ”köpa loss” i Ps 49:8 och 49:16, kopplat till כֹּפֶר ”lösesumma” i 49:8–9. Skiljs från גאל ”lösa ut” (goel). | Ps 49:8,9,16 |
 | pale | עֵץ | 6086 | påle | approved | I avrättningssammanhang återges עֵץ ’påle’ (jfr ’hänga på påle’). I vanlig och poetisk betydelse återges עֵץ ’träd’, t.ex. i Ps 1:3. Frasen עֵץ חַיִּים återges ’livets träd’ och har en egen post (etz-chayyim). | Ester 2:23; 5:14; 6:4; 7:9–10; 8:7; 9:13–14,25; Ordspr 3:18; 11:30; 13:12; 15:4; Ps 1:3 |
 | partemim | פַּרְתְּמִים | 6579 | förnäma män | proposed | Persiskt lånord för framstående män. Återges ’förnäma män’ i 1:3 och 6:9. | Ester 1:3; 6:9 |
 | pelekh | פֶּלֶךְ | 6418 | distrikt / slända | approved | Administrativ enhet återges ’distrikt’ (Nehemja). Homonymen i Ordspr 31:19 betyder ’slända’. | Nehemja 3:9,12,14,15,16,17,18; Ordspr 31:19 |
