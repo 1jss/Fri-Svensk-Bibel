@@ -2231,6 +2231,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:99": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7c07d8fce400948c5c2a13b20664291f7218986f848480f5e12597fd52a9e8d6",
+      "hebrew_sha256": "9494cc1e643ac315c4474417cb9f8e8495317543ea620fb0e2dbdbd3eaf5cb1f",
+      "note": "Rättade mishpat till rättvisa, mesharim till rättrådighet, tog bort tillagda därför/ja/nu; kommentarsnot om v4:s svårtolkade hebreiska.",
+      "notes_sha256": "08f023011c96bc25107e3127cb4a7febe12005a731edbd76914282e7aa143dc7",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",
