@@ -2032,6 +2032,14 @@
       "notes_sha256": "861f55ce61d7589608dca497d20ca802ca91a9db63d9e22410a2d383fac4fed9",
       "status": "self_checked"
     },
+    "19:79": {
+      "date": "2026-12-16",
+      "fsb_sha256": "1753c6d03f1610f695e5c1934b3568baee27cf82bcd6334f75628a3bc275dd13",
+      "hebrew_sha256": "df63a7734a28afe729877451e890e035ee605461a3dba6c488dc2dddbaa624a7",
+      "note": "Källtroget mot UXLC; chasid→trogna, yesha→räddnings Gud enligt ordlistan; Sela saknas. Vers 10:10 följer qere. Inga nya noter eller ordlisteposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:8": {
       "date": "2026-12-15",
       "fsb_sha256": "189f62860928b8bf902b27c84129ff7a48ea42d58c1998600abcfe0a0dbeb8ec",
