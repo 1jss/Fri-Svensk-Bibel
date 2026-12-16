@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 880.
+Antal poster: 881.
 
 ## Termer
 
@@ -878,6 +878,7 @@ Antal poster: 880.
 | ID | Hebreiska | Strong | Svenska | Status | Beslut | Referens |
 |---|---|---|---|---|---|---|
 | adonai | אֲדֹנָי | 136 | Herren | proposed | אֲדֹנָי återges Herren som Gudsbeteckning i Ps 2:4. Grundtextens åtskillnad mellan אֲדֹנָי och tetragrammet יהוה (också återgivet Herren) bevaras i ordlistan; formen Herre används i direkt tilltal. | Ps 2:4; guide §5 |
+| adonai-yhwh | אֲדֹנָי יְהוִה | 136,3069 | Herre Gud | proposed | Förbindelsen אֲדֹנָי יְהוִה återges 'Herre Gud'. Den skiljer sig från tetragrammet יהוה (Herren) och från אֲדֹנָי (Herren) genom att båda beteckningarna förs samman. | Hes 9:8; jfr 1 Krön 17:16–17; 2 Krön 6:41–42; guide §5, §7 |
 | attiq-yomin | עַתִּיק יוֹמִין | 6268,3118 | den Gamle | proposed | Fast titel för Gud i Dan 7:9, 7:13 och 7:22; återges den Gamle. | Dan 7:9; Dan 7:13; Dan 7:22 |
 | el | אֵל / אֵלִי | 410 | Gud | proposed | אֵל återges 'Gud' som Gudsbeteckning; suffixformen אֵלִי återges 'min Gud'. Skiljs från elohim (אֱלֹהִים, 430). | Ps 22:2,11 |
 | elohim | אֱלֹהִים | 430 | Gud | approved | אֱלֹהִים återges Gud om Israels Gud och gudar om andra gudar. Versal enligt guide § 7. | Ps 20:2,6,8; Ps 91:2; guide §7 |
