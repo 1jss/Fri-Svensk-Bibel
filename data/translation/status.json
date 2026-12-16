@@ -1642,6 +1642,14 @@
       "notes_sha256": "f5c1436784a2bb046d0fc21a2ed2d08c814b5d64b832bd09769a648d58ee3084",
       "status": "self_checked"
     },
+    "19:120": {
+      "date": "2026-12-16",
+      "fsb_sha256": "69249c079fcae3adfaa9038ad4410cbcdbf4feb897d0b78a294603a7d62073eb",
+      "hebrew_sha256": "3bf63bc27451dd82ccaf766295a2c6ddddf1ca7c7235ab511235d214598ef833",
+      "note": "Källtroget: v3 om vad han ska ge den falska tungan utan tillägg om lön/framtid, v4 krigares pilar och ginstbuskar, v5 Mesek och Kedars tält (ohel), v6–7 fred och krig som parallellt nyckelord. Ny ordlistepost shir-hamaalot (En vallfartssång).",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:121": {
       "date": "2026-12-16",
       "fsb_sha256": "4ccf20d61df8fba0ce7ad5a8ff163f029e027dc008a04540956aa7962fc662d7",
