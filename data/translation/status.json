@@ -1945,6 +1945,14 @@
       "notes_sha256": "a627e419241fcafef5191e1003cb2a838a41803253996a2b0f2f9e637a00501d",
       "status": "self_checked"
     },
+    "19:65": {
+      "date": "2026-12-16",
+      "fsb_sha256": "b229af4884cb1edd28383c73182ea2a7d441bb7cfb49b883cd40a1eff2b6ee4c",
+      "hebrew_sha256": "94fa11f7da15851c0d35e98a9ece3f21be45ffd2790348ad9655a6effd0efa15",
+      "note": "Psalmöverskrift enligt ordlistan, räddning i stället för frälsning, rättfärdighet och tillflykt enligt Psaltarens terminologi, nära grundtexten i v. 4 och 9 med korta kommentarsnoter.",
+      "notes_sha256": "92fa156211f50c500b0a521b3fe49fceb89aa3ae602142f259f8cda5092f72ff",
+      "status": "self_checked"
+    },
     "19:7": {
       "date": "2026-12-15",
       "fsb_sha256": "9c2ef7969d455385b661afc1b175cd45541dd14a54ca2fb17e54b45b922d386d",
