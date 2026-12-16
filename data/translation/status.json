@@ -3124,6 +3124,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:24": {
+      "date": "2026-12-16",
+      "fsb_sha256": "bb2088def320156e4fefafc10a5fd796ee58f7a47c184dd14a9010b692c9741b",
+      "hebrew_sha256": "d2c3bb871e6322acb87778e6ade805ce57b5997140d40222192625012ec1f9aa",
+      "note": "Översatt mot UXLC: tömma/plundring, skräck–fallgrop–fälla, Herren Sebaot, rättade felöversättningar i v. 15–16, 20–23; 4 korta noter (v. 15, 16, 21, 23).",
+      "notes_sha256": "68b2a9bcaf942bb360f9bbca93d35420064dfdc4dbc26f4e80c0302f593d865c",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
