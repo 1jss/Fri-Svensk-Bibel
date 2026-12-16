@@ -1714,6 +1714,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:132": {
+      "date": "2026-12-16",
+      "fsb_sha256": "8395bac1c456e284d3c323797856986f7e5256399bb2f9068c1bfa0a29b7726d",
+      "hebrew_sha256": "e314b3207d7bf78a84ebf2bce45f74b84f1fdc4ef6d32166d9f8a626f41cf007",
+      "note": "Överskrift En vallfartssång tillagd enligt ordlistan. Gudsbeteckningen den Starke i Jakob enligt ny post avir. Räddning för יֶשַׁע, trogna för חֲסִידֶיךָ, söner för בָנֶיךָ, elliptiskt 'sätta en' i v. 11. Citat v. 3–5, 11–12 och 14–18.",
+      "notes_sha256": "429033b674c46b183db2de73dcab2eab2b634d423d8d0ee1c5fccf9755abed1e",
+      "status": "self_checked"
+    },
     "19:14": {
       "date": "2026-12-15",
       "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",
