@@ -3484,6 +3484,14 @@
       "notes_sha256": "2b67b7a29bad186e337c082e17d9f3b946aa18243083199c3da7103670fbd6fd",
       "status": "self_checked"
     },
+    "23:64": {
+      "date": "2026-12-16",
+      "fsb_sha256": "bdfda9a51112a769bcba9af69e81448b287e5778c268459fbc7758115f0d2f24",
+      "hebrew_sha256": "281ec576f7f1b796962a97a56db86c8802321827439fa0640649e7eb880d446c",
+      "note": "Reviderad mot UXLC: optativ i 64:1-2, rättad 'prisade' i 64:11, moderniserat ordval och syntax, not om svårtolkat בהם עולם i 64:5.",
+      "notes_sha256": "3e5e9df923b259b540b487f48e3ef7525920c11cf130b7eacd51cebc13b392dd",
+      "status": "self_checked"
+    },
     "23:7": {
       "date": "2026-12-16",
       "fsb_sha256": "55d1cb4afdb948c1add5317939e6e03cc464628b946ee40549b6963c28e6075f",
