@@ -1794,6 +1794,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:137": {
+      "date": "2026-12-16",
+      "fsb_sha256": "69fcde8792f26a9e4446bd37109a8d6744170fa91806ec797b51737319166225",
+      "hebrew_sha256": "32e1c42d8fcd1454084e024eee33b6fc4b3c3e73d7b240e9e118e2cf59f950c4",
+      "note": "Källtroget mot UXLC: rättade passivformen הַשְּׁדוּדָה till 'ödelagda' (v. 8), tog bort tillägget 'straffa' (v. 7), översatte 'raise Jerusalem above my joy' som 'sätter Jerusalem högre än min största glädje' (v. 6) och 'glömma vad den kan' (v. 5, rättat gömma). Inga nya noter eller ordlisteposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:14": {
       "date": "2026-12-15",
       "fsb_sha256": "62de27825ef820db1b0b308d85719f420258d3c0bd56254abd61d57c802e3c69",
