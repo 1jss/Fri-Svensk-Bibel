@@ -1746,6 +1746,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:133": {
+      "date": "2026-12-16",
+      "fsb_sha256": "9932fcc893ebaed8bc2a4a99b6773a4f6d77b0fdd83f497170a1bb29913d1379",
+      "hebrew_sha256": "d71d4d4c23ab5270c2b6623daca17d69056daae3ca35daff50306d48c3d7a3f4",
+      "note": "Följer ordlistan: En vallfartssång. Moderniserade 'likt' till 'som', 'dyrbara' till 'goda' (טוֹב), 'flyter' till 'rinner' (יָרַד) och צִוָּה till 'har bestämt välsignelsen'. Inga noter eller nya ordlisteposter behövdes.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:134": {
       "date": "2026-12-16",
       "fsb_sha256": "6f8b37557d06a1f3df661ca60782d18146af726144856eedddf98ef618fb61b6",
