@@ -1770,6 +1770,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:45": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f1880777094542d30ccc5dca37936ff96eb0cb478ddf64d2043f2c60891afa73",
+      "hebrew_sha256": "db2bdef5054844d91248bbc27573990a18cf67c9c80ef438b0439ed6cbfe5bc5",
+      "note": "Rubrik normaliserad (För sångledaren, maskil, kärlekssång). Gudsbeteckningar och termer följer ordlistan; syntaxambiguitet i v7 noterad. Vers 11–12 och 14–15 fortsätter över versgräns. Validering och mappning OK.",
+      "notes_sha256": "d6787c4f8441e27c2097d23bbe09f827b2019b1d93baca488ec75500c56275d1",
+      "status": "self_checked"
+    },
     "19:5": {
       "date": "2026-12-15",
       "fsb_sha256": "cd8adbc9b22786258bdb8911d8f3db60d3d9b12233c5ec968b355e2aa8261cd3",

@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 876.
+Antal poster: 877.
 
 ## Termer
 
@@ -92,7 +92,7 @@ Antal poster: 876.
 | migrash | מִגְרָשׁ / מִגְרָשֶׁיהָ | 4054 | utmarker | approved | מִגְרָשׁ återges utmarker konsekvent, i linje med FSB i Josua 21. FSB växlade i 1 Krön 6 mellan utmarker, omgivningar, områden och kringliggande områden. | 1 Krön 6:55–81; Jos 21 |
 | miklat | מִקְלָט / עָרֵי הַמִּקְלָט | 4733 | fristad / fristäder | approved | עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder. | 1 Krön 6:57,67 |
 | miktam | מִכְתָּם | 4387 | miktam | proposed | מִכְתָּם är en osäker beteckning i psalmöverskrifter (Ps 16; 56–60). Translittereras 'miktam' och översätts inte gissningsvis. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 16:1; 56:1; 57:1; 58:1; 59:1; 60:1 |
-| mincha | מִנְחָה | 4503 | matoffer | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. | Ps 20:4 |
+| mincha | מִנְחָה | 4503 | matoffer / gåva | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. I Ps 45:13, där ordet betecknar en gåva till kungen, återges det 'gåva'. | Ps 20:4; 45:13 |
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. I Ps 26:8 återges מְקוֹם מִשְׁכַּן כְּבוֹדֶךָ idiomatiskt 'platsen där din härlighet bor', eftersom det där gäller Guds härlighets boning. I pluralformen מִשְׁכְּנוֹתֶיךָ i Ps 43:3 återges uttrycket 'dina boningar'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5; Ps 26:8; Ps 43:3 |
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa / dom | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. I Ps 7:7 מִשְׁפָּט צִוִּיתָ återges 'domen' i 'den dom du har befallt'. | 1 Krön 28:7; Ps 7:7; Ps 18:23; jfr mesharim |
@@ -161,6 +161,7 @@ Antal poster: 876.
 | shiggaion | שִׁגָּיוֹן | 7692 | sång | proposed | Osäker beteckning i psalmöverskrift (jfr שִׁגְיֹנוֹת i Hab 3:1). I Ps 7:1 återges ordet 'sång' i linje med FSB; innebörden är osäker. | Ps 7:1; Hab 3:1 |
 | shillumat | שִׁלֻּמַת | 8011 | vedergällning / lön | approved | Hapax i Ps 91:8. Betyder vedergällning eller ersättning; lön kan missförstås som positiv belöning. I texten kan vedergällning eller idiomatiskt vad de får igen användas. | Ps 91:8 |
 | shofar | שׁוֹפָר | 7782 | basun | approved | Blåsinstrument; återges basun i linje med Josua 6. | Nehemja 4:18,20 |
+| shoshannim | שֹׁשַׁנִּים | 7799 | Liljorna | proposed | Melodiangivelse i psalmöverskrifter (Ps 45:1; 69:1; 80:1) som återges 'Liljorna' i linje med FSB och Ps 22:1. | Ps 45:1; 69:1; 80:1 |
 | sigillring | טַבַּעַת | 2885 | sigillring | approved | Kungens sigillring, som gav bindande kraft åt dokument. Återges konkret som ’sigillring’. | Ester 3:10,12; 8:2,8,10 |
 | skadebrod | לֶחֶם הַפָּנִים / לֶחֶם הַמַּעֲרֶכֶת | 3899,4635 | skådebröd | approved | Brödet som låg framme inför Gud i helgedomen; återges skådebröd. | Nehemja 10:33; 1 Krön 23:29 |
 | skorpionpiska | עַקְרַבִּים | 6137 | skorpionpiska | approved | Pluralformen בָּעַקְרַבִּים i 1 Kung 12:11,14 återges med skorpionpiskor. Ordet betyder ordagrant skorpioner och avser troligen piskor med vassa metallspetsar. | 1 Kung 12:11,14; 2 Krön 10:11,14 |
