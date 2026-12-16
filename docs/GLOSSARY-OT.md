@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 926.
+Antal poster: 930.
 
 ## Termer
 
@@ -89,9 +89,11 @@ Antal poster: 926.
 | mahalat-term | מָחֲלַת | 4257 | Mahalát | proposed | Musikalisk beteckning i psalmöverskrifterna Ps 53:1 och 88:1 (Strong 4257); betydelsen är osäker. Translittereras 'Mahalát' enligt FSB och övriga musiktermer, och skiljs från personnamnet Mahalat (Strong 4258). | Ps 53:1; Ps 88:1 |
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
 | maoz | מָעוֹז / מָעוּזִּי | 4581 | styrka / fast klippa | approved | מָעוֹז återges ’styrka’ i Ps 28:8 och Ps 31:5. I konstruktionen צוּר־מָעוֹז (Ps 31:3) återges uttrycket ’en fast klippa’. | Ps 28:8; Ps 31:3,5 |
+| marit | מַרְעִית | 4830 | bete | proposed | מַרְעִית betyder 'bete' eller 'betesmark' och återges konkret som 'bete' i Ps 95:7 i stället för att byta ut bilden mot en abstraktion. Jfr רֹעֶה, herde. | Ps 95:7; jfr Ps 74:1; 79:13; 100:3 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15), suffixformerna מְשִׁיחוֹ 'hans/sin smorde' (Ps 2:2; 20:7; 28:8) och pluralformen i Ps 18:51 följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 2:2; Ps 18:51; Ps 20:7; Ps 28:8; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | maskil | מַשְׂכִּיל | 4905 | maskil | proposed | מַשְׂכִּיל är en osäker beteckning i psalmöverskrifter (Ps 32; 42; 44; 45; 52–55; 74; 78; 88; 89; 142). Translittereras 'maskil' i stället för att översättas gissningsvis, i linje med miktam. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 32:1; 42:1; 44:1; 45:1; 52:1 |
+| menucha | מְנוּחָה | 4496 | vila | proposed | מְנוּחָה återges 'vila' i Ps 95:11. Uttrycket 'komma in i min vila' behålls som konkret bild. | Ps 95:11; jfr Ps 132:8,14 |
 | meri | מְרִי / בֵּית מְרִי | 4805 | trots / trotsigt folk | proposed | מְרִי återges 'trots' och 'trotsig', och בֵּית מְרִי 'trotsigt folk', i Hes 2 i stället för FSB:s växlande 'envis', 'motvillig' och 'trotsig'. | Hes 2:5,6,7,8; 3:9 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ som substantiv och ’rättrådigt’ som adverb (Ps 58:2; 75:3) och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ps 9:9; 58:2; 75:3; Ordspr 1:3; 2:9; 8:6 |
 | metsuda | מְצוּדָה | 4686 | borg / fäste | approved | Borg bevarar den konkreta fästningsbilden; skilj från betydelsen nät där kontexten kräver det. | Ps 91:2; 18:3; 31:3–4; 66:11; 144:2 |
@@ -653,12 +655,14 @@ Antal poster: 926.
 | maon | מָעוֹן | 4584 | Maon | approved | Ortnamn; återges 'Maon'. | 1 Sam 23:24–25; 25:2 |
 | mara | מָרָא |  | Mara | approved | Namnet betyder 'bitter' och används av Noomi i ordleken i Rut 1:20. | Rut 1:20 |
 | maresa | מָרֵשָׁה | 4762 | Maresa | approved | Ortnamnet normaliseras till Maresa i enlighet med FSB på övriga ställen (Jos 15:44; 2 Krön 14:9–10; Mika 1:15). FSB hade Marisa i 2 Krön 11:8. | 2 Krön 11:8; 14:9–10 |
+| massa | מַסָּה | 4532 | Massa | proposed | Ortnamn från ökenvandringen (2 Mos 17:7; 5 Mos 6:16). Återges 'Massa'; i Ps 95:8 står 'Massas dag'. | 2 Mos 17:7; 5 Mos 6:16; Ps 95:8 |
 | matri | מַטְרִי | 4309 | Matri | approved | Benjamitisk släkt ('Matris släkt') i 1 Sam 10:21. Namnet återges 'Matri'. | 1 Sam 10:21 |
 | mattan | מַתָּן | 4977 | Mattan | proposed | Namnform enligt hebreiskan; återges Mattan enligt FSB. | 2 Kung 11:18; 2 Krön 23:17 |
 | mattitja | מַתִּתְיָהוּ | 4993 | Mattitja | proposed | Namnform enligt hebreiskan; levit och harpspelare i 1 Krön 15. | 1 Krön 15:18,21 |
 | megiddo | מְגִדּוֹ | 4023 | Megiddo | approved | Platsnamnet återges Megiddo. | 1 Kung 9:15; 1 Kung 4:12 |
 | merab | מֵרַב | 4764 | Merab | approved | Etablerad svensk form. Sauls äldre dotter. | 1 Sam 14:49; 18:17–19 |
 | merari | מְרָרִי | 4847 | Merari | approved | Levis son; återges Merari enligt FSB. Släkten kallas merariter. | 1 Mos 46:11; 2 Mos 6:16; 4 Mos 3:17; 1 Krön 6:1,16; 15:6,17; 23:6,21 |
+| meriba | מְרִיבָה | 4809 | Meriba | proposed | Ortnamn från ökenvandringen (2 Mos 17:7; jfr Ps 81:8). Återges 'Meriba' enligt etablerat svenskt bruk. | 2 Mos 17:7; Ps 81:8; Ps 95:8 |
 | mesek | מֶשֶׁךְ | 4902 | Mesek | proposed | Namnform enligt hebreiskan och FSB. Identifieringen av folket är osäker. | Hes 38:2–3; 39:1 |
 | meselemja | מְשֶׁלֶמְיָהוּ | 4920 | Meselemja | proposed | Namnet återges Meselemja enligt hebreiskan och skiljs från Selemja (שֶׁלֶמְיָהוּ) i 26:14. | 1 Krön 9:21; 26:1,2,9 |
 | mesullam | מְשֻׁלָּם | 4918 | Mesullam | approved | Etablerad svensk form; Serubbabels son. | 1 Krön 3:19; 9:7 |
