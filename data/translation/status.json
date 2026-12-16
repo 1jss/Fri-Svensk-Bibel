@@ -1882,6 +1882,14 @@
       "notes_sha256": "987f3cf9b50b2dc7f6062ece50ad45492659be8243862158a6f7b46ac6abf49c",
       "status": "self_checked"
     },
+    "19:145": {
+      "date": "2026-12-16",
+      "fsb_sha256": "ba22558cf4445c38d408472319771238139e8b3a981a9e93ec51ede30f3df9ff",
+      "hebrew_sha256": "15290a5b96bf43faf4c6419cc2a28d846ca099aee583c2dda0b88cd5d7e59ae7",
+      "note": "Ps 145 mot UXLC: akrostikens 21 verser bevarade (mem/samekh utan nun-vers enligt UXLC). Räknade pronomen i v12 rättade till hans (3ms) och v9 Gud→Herren. Terminologi enligt ordlistan: rättfärdighet/rättfärdig, trogen/trogna (chasid), nåd (chesed), välvilja/vilja (rason). Rensat arkaismer (hylla→prisar, höja upp→upphöja m.fl.). Kommentarsnoter om akrostiken/nun i v13 och rason-ambiguitet i v16. Validering: 0 nya fel/varningar.",
+      "notes_sha256": "fc5c4682c1d3152fc9784acd7c0791f8c96739f41b307bba70691cae30ef3edc",
+      "status": "self_checked"
+    },
     "19:15": {
       "date": "2026-12-15",
       "fsb_sha256": "76e2cfdc545e69af8964ba3f0662af8a6bb46a53d477c8422ec8f036979dfb49",
