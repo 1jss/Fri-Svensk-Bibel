@@ -1865,6 +1865,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:62": {
+      "date": "2026-12-16",
+      "fsb_sha256": "77fc83c095793bc814540e9f4f897539bcef6b041bb30a69c9652dcf3d87bcc1",
+      "hebrew_sha256": "2f9f05fcd4e0fc451c31e33f784c0cd01a416dedfddebee32e62bccf3e23dcad",
+      "note": "Moderniserad översättning mot UXLC. אַךְ återges bekräftande (ja/visst), יְשׁוּעָה räddning, מַחְסֶה tillflykt och מִשְׂגָּב borg. Psalmöverskriften följer 'För sångledaren'. Vers 12–13 fortsätter som en mening. Nya noter om sällsynt verb i v. 4 och ordrotssamband i v. 10–11.",
+      "notes_sha256": "88522bc91839c661cd1c3beb4ba5b413398e5d8a0d9311467c37c354f71d7909",
+      "status": "self_checked"
+    },
     "19:7": {
       "date": "2026-12-15",
       "fsb_sha256": "9c2ef7969d455385b661afc1b175cd45541dd14a54ca2fb17e54b45b922d386d",
