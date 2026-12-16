@@ -1730,6 +1730,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:40": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5c1a223a8c631c6ebde61e2ebe88eaea1d267c0be1903329336f423906494ffe",
+      "hebrew_sha256": "84592eccc6097752e65d8e921823b85357ab128adcd08c9ce8b40702d2b84f82",
+      "note": "Moderniserat språk mot UXLC; rättfärdighet, räddning, nåd och pålitlighet enligt ordlistan; överskrift normaliserad till 'För sångledaren'; not om 'öron har du grävt åt mig'.",
+      "notes_sha256": "b732849644488d9a59e397f4d1419ce155cb342f1e539f581dae8b07c13610cb",
+      "status": "self_checked"
+    },
     "19:41": {
       "date": "2026-12-16",
       "fsb_sha256": "fe0e53e8bf75d66d715db75dfe27f4e95a6c8f88e1908b600c8873302b2cbed8",
