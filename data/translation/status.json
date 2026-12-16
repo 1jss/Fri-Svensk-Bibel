@@ -1603,6 +1603,14 @@
       "notes_sha256": "bbbe56e723bba2f5db68b7c8b83a18554643c948ab5c4194f3a9d07032a63482",
       "status": "self_checked"
     },
+    "19:32": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5f27d1f35de54e1d47ea926c116a5d453244c12551fbe64ca56a77dc86377e3b",
+      "hebrew_sha256": "d1430f159044c940d0ac56f426b8af3a2e1d5c195ef098dbedd35b0a425e2010",
+      "note": "Översatt mot UXLC. Maskil translittererat med ordliste- och notpost; chasid→trogna, seter→skydd; rättade v6 till singular honom och v9 till betsel och töm med kommentarsnot.",
+      "notes_sha256": "87fad35c12d1e18abe852ad15be34e4f3dbfb756f6191d38d3d6fecdc7928b89",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",

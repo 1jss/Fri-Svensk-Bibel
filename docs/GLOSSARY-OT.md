@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 870.
+Antal poster: 871.
 
 ## Termer
 
@@ -83,6 +83,7 @@ Antal poster: 870.
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15), suffixformerna מְשִׁיחוֹ 'hans/sin smorde' (Ps 2:2; 20:7) och pluralformen i Ps 18:51 följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 2:2; Ps 18:51; Ps 20:7; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
+| maskil | מַשְׂכִּיל | 4905 | maskil | proposed | מַשְׂכִּיל är en osäker beteckning i psalmöverskrifter (Ps 32; 42; 44; 45; 52–55; 74; 78; 88; 89; 142). Translittereras 'maskil' i stället för att översättas gissningsvis, i linje med miktam. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 32:1; 42:1; 44:1; 45:1; 52:1 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
 | metsuda | מְצוּדָה | 4686 | borg / fäste | approved | Borg bevarar den konkreta fästningsbilden; skilj från betydelsen nät där kontexten kräver det. | Ps 91:2; 18:3; 31:3–4; 66:11; 144:2 |
 | metziltayim | מְצִלְתַּיִם | 4700 | cymbaler | approved | Slagverket מְצִלְתַּיִם återges 'cymbaler' i GT, i enlighet med FSB. I 1 Krön 15:19 av koppar. | 1 Krön 13:8; 15:16,19,28; 16:5; 25:1,6 |
