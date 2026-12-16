@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 912.
+Antal poster: 913.
 
 ## Termer
 
@@ -98,6 +98,7 @@ Antal poster: 912.
 | miklat | מִקְלָט / עָרֵי הַמִּקְלָט | 4733 | fristad / fristäder | approved | עָרֵי הַמִּקְלָט återges fristäderna om de städer som avskilts till fristäder. | 1 Krön 6:57,67 |
 | miktam | מִכְתָּם | 4387 | miktam | proposed | מִכְתָּם är en osäker beteckning i psalmöverskrifter (Ps 16; 56–60). Translittereras 'miktam' och översätts inte gissningsvis. Överskriften hör till vers 1 enligt FSB/SFB15. | Ps 16:1; 56:1; 57:1; 58:1; 59:1; 60:1 |
 | mincha | מִנְחָה | 4503 | matoffer / gåva | approved | מִנְחָה återges 'matoffer' om sädesoffret och skiljs från עֹלָה 'brännoffer'. I Ps 45:13, där ordet betecknar en gåva till kungen, återges det 'gåva'. | Ps 20:4; 45:13 |
+| misgav | מִשְׂגָּב / מִשְׂגַּבִּי | 4869 | borg | proposed | מִשְׂגָּב återges 'borg' som konkret beskyddsbild i Psaltaren (Ps 59:10,17–18). Skiljs från מְצוּדָה (metsuda, H4686) trots samma svenska ord. | Ps 9:10; 46:8,12; 48:4; 59:10,17–18; 62:3,7; 94:22; 144:2 |
 | mishanet | מִשְׁעֶנֶת | 4938 | stav | approved | Stödstav, parallell med ”käpp” i Ps 23:4. Behåll ”stav” och undvik tyngre omskrivningar som ”stödstav” om rytmen blir lidande. | Ps 23:4; 2 Sam 3:29; 2 Kung 18:21 |
 | mishkan | מִשְׁכָּן | 4908 | tabernakel | proposed | מִשְׁכָּן återges 'tabernakel' om Guds tälthelgedom, i linje med tidigare GT-kapitel. Ordet skiljs från אֹהֶל, 'tält'. I Ps 26:8 återges מְקוֹם מִשְׁכַּן כְּבוֹדֶךָ idiomatiskt 'platsen där din härlighet bor', eftersom det där gäller Guds härlighets boning. I pluralformen מִשְׁכְּנוֹתֶיךָ i Ps 43:3 återges uttrycket 'dina boningar'. | 2 Mos 39:32–40:29; 4 Mos 1:50–53; 2 Sam 7:6; 1 Krön 17:5; Ps 26:8; Ps 43:3 |
 | mishpat | מִשְׁפָּט / מִשְׁפָּטַי | 4941 | föreskrifter / rättvisa / dom | proposed | Pluralformen מִשְׁפָּטִים om Guds bud återges 'föreskrifter' (jfr 'stadgar'). Abstrakt מִשְׁפָּט återges 'rättvisa' enligt mesharim. I Ps 7:7 מִשְׁפָּט צִוִּיתָ återges 'domen' i 'den dom du har befallt'. | 1 Krön 28:7; Ps 7:7; Ps 18:23; jfr mesharim |
