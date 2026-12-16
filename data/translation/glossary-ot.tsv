@@ -147,7 +147,7 @@ sofar	name	צֹפַר		Sofar	approved	Behåll etablerad svensk form Sofar.	Job 2
 naama	name	נַעֲמָתִי		Naama	approved	Sofar kallas naamatit, det vill säga från Naama. Behåll Naama som ortnamn.	Job 2:11; 11:1; 20:1; 42:9
 sakhir	term	שָׂכִיר		daglönare	approved	Använd modern formen daglönare för שָׂכִיר. Ersätt äldre dagakarl/dagskarl där samma term avses.	Job 7:1; 14:6; Jes 16:14; 21:16
 tsalmavet	term	צַלְמָוֶת	6757	dödsskugga	approved	צַלְמָוֶת återges ”dödsskugga” som fast poetisk term för det djupa mörkret och dödens skugga. Termen används konsekvent i GT.	Job 3:5; 10:21–22; 12:22; 16:16; 24:17; 28:3; 38:17; Ps 23:4
-rahab-ot	name	רָהַב		Rahab	approved	Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab.	Job 9:13; 26:12
+rahab-ot	name	רָהַב		Rahab	approved	Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. I Ps 87:4 står Rahab bland folken tillsammans med Babylon, Filisteen, Tyrus och Kush och syftar på Egypten. Skiljs från den nytestamentliga posten rahab.	Job 9:13; 26:12; Ps 87:4
 refaim	term	רְפָאִים		skuggor	approved	I Job 26:5 återges הָרְפָאִים som ”skuggor”, de dödas skuggor i dödsriket. Termen avser inte jättarna/rephaiterna i andra sammanhang.	Job 26:5
 ofir	name	אוֹפִיר		Ofir	approved	Platsnamnet återges Ofir konsekvent på svenska.	Job 28:16
 elihu	name	אֱלִיהוּא		Elihu	approved	Behåll Elihu enligt etablerat svenskt bruk.	Job 32:2,4,5,6; 34:1; 35:1; 36:1
@@ -920,3 +920,4 @@ galgal	term	גַּלְגַּל	1534	virvlande stoft	proposed	Svårtolkat ord i P
 nora	divine-title	נוֹרָא / מוֹרָא	3372,4172	fruktansvärd / den Fruktansvärde	proposed	נוֹרָא (particip av ירא) återges ’fruktansvärd’ om Gud och substantiverat med versal ’den Fruktansvärde’ som epitet i Ps 76:8,12–13 (jfr Ps 89:8; 99:3). מוֹרָא i Ps 76:12 återges också ’den Fruktansvärde’.	Ps 76:8,12–13; Ps 89:8; Ps 99:3
 oreb	name	עֹרֵב	6159	Oreb	proposed	Midjanitisk hövding (Dom 7:25; 8:3; Ps 83:12). Följer FSB:s etablerade svenska form. Skiljs från ereb (עֶרֶב, Strong 6152).	Dom 7:25; 8:3; Ps 83:12
 zebah	name	זֶבַח	2078	Seba	proposed	Midjanitisk kung (Dom 8:5–21; Ps 83:12). Följer FSB:s etablerade svenska form 'Seba' för hebreiska זֶבַח. Skiljs från seba (סְבָא, Strong 5434) i Ps 72:10.	Dom 8:5–21; Ps 83:12
+filisteen	name	פְּלֶשֶׁת	6429	Filisteen	approved	Landet eller regionen פְּלֶשֶׁת återges ’Filisteen’ och skiljs från folket ’filistéer’ (פְּלִשְׁתִּים).	Ex 15:14; Ps 87:4

@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 921.
+Antal poster: 922.
 
 ## Termer
 
@@ -413,6 +413,7 @@ Antal poster: 921.
 | fangelseporten | שַׁעַר הַמַּטָּרָה | 8179,4307 | Fängelseporten | approved | Portnamn; återges Fängelseporten. | Nehemja 12:39 |
 | farao | פַּרְעֹה | 6547 | Farao | approved | Egyptisk kungatitel; återges Farao med versal enligt etablerat svenskt bruk. | 1 Kung 3:1; 1 Kung 9:16,24 |
 | farporten | שַׁעַר הַצֹּאן | 8179,6629 | Fårporten | approved | Portnamn; återges Fårporten. | Nehemja 3:1,32; 12:39 |
+| filisteen | פְּלֶשֶׁת | 6429 | Filisteen | approved | Landet eller regionen פְּלֶשֶׁת återges ’Filisteen’ och skiljs från folket ’filistéer’ (פְּלִשְׁתִּים). | Ex 15:14; Ps 87:4 |
 | filisteer | פְּלִשְׁתִּים | 6430 | filistéer | approved | Folket återges 'filistéer' (singular 'filisté') i hela Första Samuelsboken. Formen följer FSB och undviker varianten 'filisteer'. | 1 Sam 4–7; 13–14; 17–18; 21; 23; 27–31 |
 | frat | פְּרָת | 6578 | Frat | proposed | Flodnamn enligt FSB; återges Frat konsekvent i GT. | 1 Mos 2:14; Jos 1:4; 2 Kung 23:29; 2 Krön 35:20; Jer 46:2 |
 | gad | גָּד | 1410 | Gad | approved | Namnform enligt hebreiskan och etablerat svenskt bruk. Stamfader och stam (1 Krön 6:63,80) samt profeten och siaren Gad (21:9; 29:29; 2 Krön 29:25). Skiljs åt av sammanhanget. | 1 Krön 6:63,80; 21:9; 29:29; 2 Krön 29:25 |
@@ -743,7 +744,7 @@ Antal poster: 921.
 | rabba | רַבָּה | 7237 | Rabba | approved | Ortnamn; återges Rabba enligt etablerad svensk form. | 2 Sam 12:26–29; 1 Krön 20:1 |
 | raema | רַעְמָה | 7484 | Raema | proposed | Namnet רַעְמָה återges 'Raema' i linje med Gen 10:7 och 1 Krön 1:9. FSB:s 'Raem' i Hes 27:22 normaliseras. | Hes 27:22; Gen 10:7; 1 Kr 1:9 |
 | rafa | הָרָפָה | 7497 | Rafa | approved | Singularformen הָרָפָה i 2 Sam 21 avser jättarnas stamfader och återges som egennamnet Rafa. Folknamnet rafaéer används inte i dessa verser. | 2 Sam 21:16,18,20,22 |
-| rahab-ot | רָהַב |  | Rahab | approved | Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. Skiljs från den nytestamentliga posten rahab. | Job 9:13; 26:12 |
+| rahab-ot | רָהַב |  | Rahab | approved | Behålls som egennamn. I Job 9:13 och 26:12 betecknar det ett urtidsmonster förknippat med havet och kaoset, inte Rahab i Josua. I Ps 87:4 står Rahab bland folken tillsammans med Babylon, Filisteen, Tyrus och Kush och syftar på Egypten. Skiljs från den nytestamentliga posten rahab. | Job 9:13; 26:12; Ps 87:4 |
 | rakel | רָחֵל | 7354 | Rakel | approved | Namn enligt hebreiskan; Jakobs hustru. | Rut 4:11 |
 | rakem | רָקֶם | 7552 | Rakem | approved | Namnet återges Rakem enligt UXLC:s vokalisering (וָרָקֶם). Skiljs från Rekem (רֶקֶם) på andra ställen. FSB hade 'Rekem'. | 1 Krön 7:16 |
 | ram | רָם | 7410 | Ram | approved | OT-form enligt hebreiskan. NT har Aram efter grekiskan (Matt 1:3–4). | Rut 4:19 |
