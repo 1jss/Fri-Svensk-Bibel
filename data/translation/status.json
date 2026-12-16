@@ -1706,6 +1706,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:129": {
+      "date": "2026-12-16",
+      "fsb_sha256": "3d6425d44aa0c4187e64db98af53e8a766fd5c64096c3a9db969fb08e49ba242",
+      "hebrew_sha256": "50523329e555203b89eb9d7b383fb23f6971454b0a660ddd203e6f7ecd7955fb",
+      "note": "Moderniserad och källtrogen mot UXLC: 'plågat' för צרר, 'vika tillbaka' för נסג, 'binder kärvar' i stället för kärvbindare, 'säger inte' utan tillagt 'kan'. Kommentarnot om svårt hebreiskt ord i 129:6.",
+      "notes_sha256": "df6083ef747bbb421f69d4a25d8bc369866eb91a476b2a6d847b3864cfdb6bbd",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
