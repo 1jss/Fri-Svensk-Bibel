@@ -3028,6 +3028,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:10": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c8100b8a63058593b855b7265749a0f4a6216f8be133c2c3523a56981ae41946",
+      "hebrew_sha256": "34d5660a55180453a8d231003bbfeeb24c2314bac7c0c8f1de40d8ce936e3133",
+      "note": "Översatt mot UXLC; rättade bl.a. v1, v5, v10-11, v13-15, v18-19, v23, v26, v28 och v31. Inga noter eller ordlistetillägg.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:2": {
       "date": "2026-12-16",
       "fsb_sha256": "7ac7a88d98297ec51f3f4fb0a1a6b908929f7e9e9f825e5704fe165b624bb83f",
