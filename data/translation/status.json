@@ -2231,6 +2231,14 @@
       "notes_sha256": "76aeee4ece88481544a8f808bdf9fe0943c135cadd45113495fd97d67cdbbf47",
       "status": "self_checked"
     },
+    "19:95": {
+      "date": "2026-12-16",
+      "fsb_sha256": "701c61accc70cb36ac6d74dcc7321cf5eb0d8bca3a89b9b4d7b052ac2cd5a06a",
+      "hebrew_sha256": "4493495d52c6e8f11a5400d0f853b6f4a51170428405974c5b1e7961a6295fb3",
+      "note": "Moderniserad översättning enligt UXLC och psalmguiden: v7-8 följer UXLC/SFB15 så att 'Idag, om ni hör hans röst' står i v7; räddnings klippa, bete och hand i 7, knäböja i 6, fyrtio och avsky i 10. Nya ordlisteposter: meriba, massa, marit, menucha. Wordplay-not om Meriba/Massa i 8.",
+      "notes_sha256": "7b68e3a8c10f0b3f87eb607b09345b65a2e4a3ecad1ece5bc2412414dc4aa87d",
+      "status": "self_checked"
+    },
     "19:96": {
       "date": "2026-12-16",
       "fsb_sha256": "e0f48c25e962d75bb45c5631288e5942a0cb7835e00090b22fdf643f0a9d4890",
