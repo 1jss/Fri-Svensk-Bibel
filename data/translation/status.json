@@ -2215,6 +2215,14 @@
       "notes_sha256": "76aeee4ece88481544a8f808bdf9fe0943c135cadd45113495fd97d67cdbbf47",
       "status": "self_checked"
     },
+    "19:97": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a0450ec2c5f5221c1607ba234a22ea2cb8db2eb6a9e93dceac1861035b0213c8",
+      "hebrew_sha256": "52d187bba5f12b527126d45a3b35d30c0c4f54f687720872583897b05e491467",
+      "note": "Moderniserat och anpassat till UXLC: Herren är kung, grundvalen för hans tron, världen (תבל), bildstoder/avgudar, Juda döttrar, den Högste, trognas liv, uppriktiga i hjärtat. Inga noter eller ordlistetillägg.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "20:1": {
       "date": "2026-12-12",
       "fsb_sha256": "95e62e7a0fc1f98f96323334e0e633e21ef3fbe0551fc9bb2d9416f8a914fc60",
