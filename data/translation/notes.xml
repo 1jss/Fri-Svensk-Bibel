@@ -1890,6 +1890,11 @@
   <TEXT>Hebreiskans עֲלֵי־חֹק är svårtolkat och kan bland annat förstås som ”genom lag” eller ”mot lagen”.</TEXT>
   <SOURCE>UXLC; hebreiskt lexikon</SOURCE>
  </NOTE>
+ <NOTE id="n19-100-003-01" book="19" chapter="100" verse="3" type="variant" status="proposed" anchor="vi tillhör honom">
+  <TEXT>Ketiv läser וְלֹא אֲנַחְנוּ, ”och inte vi själva”, medan qere läser וְלוֹ אֲנַחְנוּ, ”och vi tillhör honom”. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>וְלוֹ אֲנַחְנוּ (qere); וְלֹא אֲנַחְנוּ (ketiv)</READING>
+ </NOTE>
  <NOTE id="n20-001-022-01" book="20" chapter="1" verse="22" type="wordplay" status="proposed" anchor="naivitet">
   <TEXT>Hebreiskan använder samma rot för ’de naiva’ (פְּתָיִם) och ’naivitet’ (פֶּתִי). Ordleken är bevarad i svenskan.</TEXT>
   <SOURCE>UXLC</SOURCE>

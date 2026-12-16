@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 926.
+Antal poster: 927.
 
 ## Termer
 
@@ -191,6 +191,7 @@ Antal poster: 926.
 | terebint | אֵלָה | 424 | terebint | approved | Trädet אֵלָה återges 'terebint' i linje med övriga GT-texter. FSB:s sidoform 'terebinth' i 1 Krön 10:12 och Jes 6:13 normaliseras till 'terebint'. | 1 Krön 10:12; Jes 6:13; Dom 6:11; Jos 19:33 |
 | tevunah | תְּבוּנָה | 8394 | förstånd | proposed | תְּבוּנָה återges ’förstånd’ och skiljs från בִּינָה ’insikt’. | Ordspr 2:2,3,6,11; 3:19; 5:1; 8:1; 10:23; 14:29; 18:2 |
 | tirshata | תִּרְשָׁתָא | 8660 | ståthållare | approved | Persisk titel för ståthållaren; återges ståthållare, inte som lånord. | Nehemja 7:65,70; 8:9; 10:1 |
+| todah | תּוֹדָה | 8426 | tacksägelse / tackoffer | approved | תּוֹדָה återges tacksägelse i lovsångssammanhang (Ps 100:1,4) och tackoffer där offret avses (t.ex. Ps 50:14). | Ps 100:1,4; Ps 50:14 |
 | tokachat | תּוֹכַחַת | 8433 | tillrättavisning | proposed | תּוֹכַחַת återges ’tillrättavisning’ genomgående i Ordspråksboken och skiljs från מוּסָר ’fostran’. | Ordspr 1:23,25,30; 3:11; 5:12; 10:17; 12:1; 13:1,18; 15:5,10,31,32 |
 | tom | תֹּם / תֻּמִּי | 8537 | integritet / uppriktighet | proposed | תֹּם / תֻּמִּי betecknar moralisk helhet och oskyldighet. I Ps 7:9 återges וּכְתֻמִּי 'och den integritet som finns i mig'. I Ps 26:1 och 26:11 återges בְּתֻמִּי 'min integritet'. | Ps 7:9; 25:21; 26:1,11; 41:13 |
 | torah | תּוֹרָה | 8451 | lag | approved | תּוֹרָה återges 'lag' om Herrens undervisning i Psaltarens bruk, i linje med FSB. | Ps 1:2; 19:8; 37:31; 40:9; 78:5; 119:1 |

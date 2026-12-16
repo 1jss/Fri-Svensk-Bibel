@@ -1491,6 +1491,14 @@
       "notes_sha256": "85652ed3cd9b9c3bb426dc606fea3fdbab82896d831f6336a21925c9fe91d308",
       "status": "self_checked"
     },
+    "19:100": {
+      "date": "2026-12-16",
+      "fsb_sha256": "7a8d0075e7752cf4fc1391c83b189c2207cb2b61c5fe96ab7ca6ec67a0c1e096",
+      "hebrew_sha256": "dd77eccf35a029b5ff268b91ada4577d4021a192736ce9f8841509f25b6e3d2c",
+      "note": "Följer qere וְלוֹ אֲנַחְנוּ i 100:3 (not om ketiv/qere), moderniserat jubla/lova till höj jubelrop/prisa, ny ordlistepost todah.",
+      "notes_sha256": "b535d328600aaad3d5c26c2514b570c19180ea8d174dc7183393135d76733ebb",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
