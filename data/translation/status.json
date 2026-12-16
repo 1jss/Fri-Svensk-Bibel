@@ -1531,6 +1531,14 @@
       "notes_sha256": "61da3a31087c90a7bcb9179b4db298d5c97e810bc166a12b6f7820f6e435a2a0",
       "status": "self_checked"
     },
+    "19:105": {
+      "date": "2026-12-16",
+      "fsb_sha256": "773fbd03328ab66817156a58bf719a98d308c79facf0ecdb4c35f11274aadffe",
+      "hebrew_sha256": "99a24c1e94c8a8af87f825346e8f795aa67571d47968cbcc3bc37ab632424995",
+      "note": "Moderniserad och källtrogen mot UXLC: qere 'hans fot' i v.18, versövergripande meningar i v.5–6, 10–11, 21–22 och 44–45, 'arvedel' i stället för 'arvs lott', 'folkens länder' och 'folkens möda'. Inga nya ordliste- eller notposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:108": {
       "date": "2026-12-16",
       "fsb_sha256": "80e826249227872c518b68796fabddee88bb6cdfe489b96ff2feb9639e0428df",
