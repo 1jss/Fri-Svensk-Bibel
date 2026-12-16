@@ -1619,6 +1619,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:115": {
+      "date": "2026-12-16",
+      "fsb_sha256": "0568051f5643ead7ca39966efb4d7ff8e77d00ec6549e437d592ff15c454b456",
+      "hebrew_sha256": "deaf345baa61b3e728bca31891dc66be9fcd8283b031ed838765d2c428042a0f",
+      "note": "Moderniserad enligt guiderna: trohet för אֱמֶת, känner inget för ימישון, himlen, tydligare tilltal i v9–11 och bevarad upprepning i v12–14. Inga nya ordliste- eller noteposter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:12": {
       "date": "2026-12-15",
       "fsb_sha256": "f8e7f9e25bd20b1b7bc0280591bfd884719558f7e2465e9594286a52323e77c4",
