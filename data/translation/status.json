@@ -1627,6 +1627,14 @@
       "notes_sha256": "315ea7a59592f81db699b50497d3bc6d98e6210eae7e39ffa16e19438b8cce86",
       "status": "self_checked"
     },
+    "19:28": {
+      "date": "2026-12-16",
+      "fsb_sha256": "3d666721557c0d3f7021f77145d2397c82e7eb2556943378c2976acf04e55810",
+      "hebrew_sha256": "c88dd9c829ff2c77d58a0e3c2d5deaf612594932130db55278b29bea156dbddb",
+      "note": "Moderniserad mot UXLC: 'stum' och 'tyst' för två parallella verb i v.1, 'det allraheligaste' för דביר, 'ogärningsmännen' för פועלי און, 'ondskan i deras handlingar' för רוע מעלליהם, 'riva ner/bygga upp' för הרס/בנה, 'jublade' för עלז, 'borg som ger sin smorde räddning' för מעוז ישועות משיחו, 'arvedel' och 'för alltid' i v.9. Ordlistan uppdaterad för משיח/ישועות i v.8; inga noter.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:29": {
       "date": "2026-12-16",
       "fsb_sha256": "63239394624fa93c7903411b91dce602d2bbe16273d7bb0ec54a1658e8c3ad8b",
