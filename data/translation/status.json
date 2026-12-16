@@ -1491,6 +1491,14 @@
       "notes_sha256": "85652ed3cd9b9c3bb426dc606fea3fdbab82896d831f6336a21925c9fe91d308",
       "status": "self_checked"
     },
+    "19:102": {
+      "date": "2026-12-16",
+      "fsb_sha256": "c5b53e0145743c29de6b68a2f35043703c9e530e2a5d874a3e2108b4386dd484",
+      "hebrew_sha256": "9b71275f91e2ddaa7c123b0fb84cbcdd6b8fcad1de21075e321a35cd96ff2768",
+      "note": "Nya ordval: klagan, utblottade, suckan, svär vid mig. Följer qere i 102:24 (min kraft). Två kommentarsnoter (102:9 och 102:24) som förslag.",
+      "notes_sha256": "aef5a5c67bbd689876781dec8dd68fe042b8efcb1d4044f1fe97a79bea29e7bc",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
