@@ -1619,6 +1619,14 @@
       "notes_sha256": "265860a467df6f77ed5e4c4b2518aaf32f2ba8d262553184903f0ae74ac1070d",
       "status": "self_checked"
     },
+    "19:27": {
+      "date": "2026-12-16",
+      "fsb_sha256": "dd119ad7ba96afa9f500cb4cc6eb981db31040049bb2274286fa56f230f71bf5",
+      "hebrew_sha256": "eba4d0ffe36800c25b954fd4c81b8f23fb71dd85ea6ec847fc637197ee900fba",
+      "note": "Modern och källtrogen översättning mot UXLC. Viktiga val: två skilda uttryck för rädsla i v.1, 'hydda' för סֻכָּה och 'tält' för אֹהֶל i v.5–6, avbruten försats i v.13 enligt לוּלֵא samt noter om syntaxen i v.8 och v.13.",
+      "notes_sha256": "315ea7a59592f81db699b50497d3bc6d98e6210eae7e39ffa16e19438b8cce86",
+      "status": "self_checked"
+    },
     "19:29": {
       "date": "2026-12-16",
       "fsb_sha256": "63239394624fa93c7903411b91dce602d2bbe16273d7bb0ec54a1658e8c3ad8b",
