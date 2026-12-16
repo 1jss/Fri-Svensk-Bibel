@@ -1770,6 +1770,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:47": {
+      "date": "2026-12-16",
+      "fsb_sha256": "093e02283c76a3dfe8ebbdc946bbb728186ddf5b5fcbcd0dc4ada5919586196b",
+      "hebrew_sha256": "0d90421cc074fae0d2c40894bf75fa03a7c30391091faba0e7cfe008d6748763",
+      "note": "Modern gemensam översättning: För sångledaren. Av Koras söner. En psalm. Herren den Högste, värd att frukta. Basun i singular, lovsång genomgående, Abrahams Guds folk och jordens sköldar. Två comment-noter (47:8 maskil, 47:10 sköldar) och ny ordlistepost korah/Kora.",
+      "notes_sha256": "59ccf53c17b59f330eee4f0ac53c56ba7dc7574d4286488863f7ebf8ce4b4290",
+      "status": "self_checked"
+    },
     "19:5": {
       "date": "2026-12-15",
       "fsb_sha256": "cd8adbc9b22786258bdb8911d8f3db60d3d9b12233c5ec968b355e2aa8261cd3",
