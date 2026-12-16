@@ -1683,6 +1683,14 @@
       "notes_sha256": "1622fc45a5bc9e984e9e99cd41910d8697a67bd16b66472ab41e5f652d1cfe1c",
       "status": "self_checked"
     },
+    "19:36": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a2eda2c5e114d928b95256fb3a36dbdb28549d6aad3ff5c8bb4839f3bea5e405",
+      "hebrew_sha256": "dc3175bb352da767f1b4affb697c7069dd0d78e7b10b00be5c6c06fb9efe809c",
+      "note": "Översatt mot UXLC. Val: För sångledaren, synden som talar i v.2, smickrar/ellips i v.3 med kommentarsnoter, trofasthet (emunah), räddar (yasha), överflödet/glädjes ström (v.9), högmodets fot (v.12), de som gör ondska (v.13). Ordlistan täckte termerna, inga nya poster.",
+      "notes_sha256": "fdcd2caee537b8077bdc261eef01242786494ffff76ef7e59ea885bcf54f950e",
+      "status": "self_checked"
+    },
     "19:4": {
       "date": "2026-12-15",
       "fsb_sha256": "743b045698b0dd8680852194457b8b8e67c3b086ca7907a4e7465521c5387655",
