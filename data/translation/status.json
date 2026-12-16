@@ -1531,6 +1531,14 @@
       "notes_sha256": "61da3a31087c90a7bcb9179b4db298d5c97e810bc166a12b6f7820f6e435a2a0",
       "status": "self_checked"
     },
+    "19:108": {
+      "date": "2026-12-16",
+      "fsb_sha256": "80e826249227872c518b68796fabddee88bb6cdfe489b96ff2feb9639e0428df",
+      "hebrew_sha256": "a5c566cc11b4ea35daf92e4dc4394aafa8d69b6dbda8bdec1d6217464d642850",
+      "note": "Vers 9/10: 'Juda är min härskarstav' flyttad till vers 9 enligt UXLC. Terminologi från Ps 57/60 och ordlistan: älskade, tvättfat, sandal, Filisteen, mänsklig räddning. Comment-not om elliptiska אַף־כְּבוֹדִי i v 2.",
+      "notes_sha256": "66425923a246c9519cf388fb002c096be22943dcd0806b1e78da17c3ee900079",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
