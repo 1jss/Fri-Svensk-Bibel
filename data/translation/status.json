@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:52": {
+      "date": "2026-12-16",
+      "fsb_sha256": "66d1a07867a7009734dc957d57630fd733f890f43ebbb70c2e36f884c6676ff9",
+      "hebrew_sha256": "17fcbd825e8cea545e1702e3094c10c2d4ada518ce993928d35dddb985d05f46",
+      "note": "Översatt mot UXLC: rättade 52:2–15 (bl.a. Herren Gud i 52:4, härskare/tjuter och passiv i 52:5, fötter/räddning i 52:7, Jerusalem i 52:9, eftertrupp i 52:12, personbyte i 52:14, stänka i 52:15). Lade till comment-not för יַזֶּה i 52:15.",
+      "notes_sha256": "2acf5802bb0408d367b06ce8da2aa33492a18afe7d3e57a4bd384eb70d463b07",
+      "status": "self_checked"
+    },
     "23:53": {
       "date": "2026-12-16",
       "fsb_sha256": "a7d948c00daba987d7186a4b8b66c69a26194e754f9899bdfbdd913d00a15c81",
