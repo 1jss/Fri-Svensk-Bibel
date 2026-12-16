@@ -1707,6 +1707,14 @@
       "notes_sha256": "fdcd2caee537b8077bdc261eef01242786494ffff76ef7e59ea885bcf54f950e",
       "status": "self_checked"
     },
+    "19:37": {
+      "date": "2026-12-16",
+      "fsb_sha256": "07a5547308d432a3210093cfba13c622d314cdebd172110a21789cfd71763586",
+      "hebrew_sha256": "92b31023254381874904cbe4e7d25c2be2471a76d6a9e20cadf37febdac76574",
+      "note": "Val: ärva landet, livnär dig av trohet (emunah), oklanderlig/oförvitlig och uppriktig, går upp i rök; noter v3, v20, v23; ordlistan emunah uppdaterad.",
+      "notes_sha256": "de66db592afa58a68ed3c785089d46560a9489fc00b2b812074733be7333c062",
+      "status": "self_checked"
+    },
     "19:38": {
       "date": "2026-12-16",
       "fsb_sha256": "96c45b601d13bf414bc4e79a3161330509908e6445a1f60301a0681c0df6493c",
