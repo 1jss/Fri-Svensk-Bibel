@@ -3292,6 +3292,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:40": {
+      "date": "2026-12-16",
+      "fsb_sha256": "236f9d59ba043004835fddf30fbfb45fb37d64e8cb29495aacc35a316ea9c50e",
+      "hebrew_sha256": "ec619fc83278de1fd81337e319d3f02b5f4a24c91f22074c11d5d5f8d16deb0d",
+      "note": "Översatt mot UXLC; rättade bl.a. Herren Gud (40:10), herdens vård om lammen och digivande tackor (40:11), vaktmåtten (40:12), folkens och öarnas ringhet (40:15), avgudabilderna (40:19–20), jordklotet och tältbilden (40:22), stjärnskaran (40:26) och örnvingarna (40:31). Lade till kommentar om חֶסֶד (40:6) och måttnot om span/tredingsmått (40:12).",
+      "notes_sha256": "b4c24cdc7a0e5b8c39851e11d906b63dd7b5058f129fbbed5b478a7f7ac99e99",
+      "status": "self_checked"
+    },
     "23:5": {
       "date": "2026-12-16",
       "fsb_sha256": "cba42b37ca5871f9e85f814b7d1505cf392476c49c4c75490e03ed0500987d8b",

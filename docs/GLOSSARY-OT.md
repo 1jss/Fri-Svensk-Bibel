@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 949.
+Antal poster: 950.
 
 ## Termer
 
@@ -969,6 +969,7 @@ Antal poster: 949.
 | mina | מָנֶה | 4488 | mina | approved | Antikt viktmått, omkring 500 gram. Behålls som mina. | Nehemja 7:71–72; Esra 2:69; 8:26 |
 | pim | פִּים |  | pim | approved | Viktmått som används om slipavgiften i 1 Sam 13:21, omkring två tredjedelar av en sikel. | 1 Sam 13:21 |
 | seah | סְאָה / סָאתַיִם | 5429 | seah | approved | Ett seah (סְאָה) är ett antikt rymdmått för torra varor, omkring 7 liter. Dualformen סָאתַיִם återges i löptexten som 'två seah-mått'. | 1 Sam 25:18; 1 Kung 18:32 |
+| shalish-matt | שָׁלִשׁ | 7991 | tredingsmått | proposed | שָׁלִשׁ i Jes 40:12 betecknar ett rymdmått för torra varor, troligen en tredjedel av ett efa. Återges ’tredingsmått’ och förklaras i not. | Jes 40:12 |
 | sikel | שֶׁקֶל | 8255 | sikel | approved | Antikt viktmått för silver och guld, omkring 11–12 gram. Behålls som sikel. | Nehemja 5:15; 10:32; 1 Kung 10:16; 1 Kr 21:25 |
 | span | זֶרֶת | 2239 | span | approved | Antikt längdmått, en span (זֶרֶת), omkring 22 cm eller en halv aln. Behålls som 'span' i texten och förklaras i not. | 1 Sam 17:4 |
 | tefach | טֶפַח | 2947 | handsbredd | approved | Antikt längdmått motsvarande bredden av en hand, omkring 7–8 cm. Återges 'handsbredd' i 1 Kung 7:26. | 1 Kung 7:26 |
