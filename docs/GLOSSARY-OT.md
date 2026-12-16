@@ -7,7 +7,7 @@ här filen för hand. Ändra i TSV-filen och kör:
 python3 scripts/glossary.py export --scope ot
 ```
 
-Antal poster: 870.
+Antal poster: 871.
 
 ## Termer
 
@@ -81,6 +81,7 @@ Antal poster: 870.
 | machaseh | מַחְסֶה / מַחְסִי | 4268 | tillflykt | approved | Återges konsekvent tillflykt (substantiv och suffixformer) i Psaltaren. I Ps 91:2 och 91:9 samma ord; använd inte skydd i v. 9. | Ps 14:6; 46:2; 61:4; 62:8–9; 71:7; 73:28; 91:2,9; 94:22; 142:6 |
 | magen | מָגֵן | 4043 | sköld | approved | מָגֵן återges 'sköld' som konkret bild för Guds beskydd. Skiljs från צִנָּה, stor sköld, i t.ex. Ps 91:4. | Ps 3:4; 7:11; 18:3; 28:7; 33:20; 84:12; 115:9–11 |
 | maon-boning | מָעוֹן | 4583 | boning | approved | Boning återger מָעוֹן i Ps 91:9 och skiljs från מַחְסֶה tillflykt. Skilt från namnposten maon (Maon, Strong 4584). | Ps 26:8; 68:6; 71:3; 90:1; 91:9 |
+| maoz | מָעוֹז / מָעוּזִּי | 4581 | styrka / fast klippa | approved | מָעוֹז återges ’styrka’ i Ps 28:8 och Ps 31:5. I konstruktionen צוּר־מָעוֹז (Ps 31:3) återges uttrycket ’en fast klippa’. | Ps 28:8; Ps 31:3,5 |
 | mashiach | מָשִׁיחַ | 4899 | smord | proposed | מָשִׁיחַ återges 'smord'. Pluralformen 'mina smorda' (1 Krön 16:22; Ps 105:15), suffixformerna מְשִׁיחוֹ 'hans/sin smorde' (Ps 2:2; 20:7) och pluralformen i Ps 18:51 följer samma term. Konstruktionen מְשִׁיחַ יְהוָה följer posten mashiach-yhwh, 'Herrens smorde'. | 1 Krön 16:22; Ps 2:2; Ps 18:51; Ps 20:7; Ps 105:15 |
 | mashiach-yhwh | מְשִׁיחַ יְהוָה | 4899 | Herrens smorde | approved | מְשִׁיחַ יְהוָה återges 'Herrens smorde' om den smorde kungen. 'smorde' skrivs med gemen. | 1 Sam 24:7,11; 26:9,11,16,23; 2 Sam 1:14,16 |
 | mesharim | מֵישָׁרִים | 4339 | rättrådighet | proposed | מֵישָׁרִים återges ’rättrådighet’ och skiljs från צֶדֶק ’rättfärdighet’ och מִשְׁפָּט ’rättvisa’. | Ordspr 1:3; 2:9; 8:6 |
