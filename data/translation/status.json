@@ -3316,6 +3316,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:46": {
+      "date": "2026-12-16",
+      "fsb_sha256": "4b5844cbcb7bb7f0f06b300e34d972865c510576e75b53e43b03c980ae06d677",
+      "hebrew_sha256": "21c413e42242817665c22bf43ab3ee96e97774c7a4557f2817e25c3750cd64da",
+      "note": "Rättade Bel/Nebo och bördorna (46:1–2), vände riktningen i 46:3 så att jag bär folket, moderniserade och rättade 46:4–13 mot UXLC, flyttade citatets slut till 46:10 och lade till två noter (46:8, 46:11).",
+      "notes_sha256": "3eb987d0d096c258bda9538ca5c4d2af4cb9321d0ef184ecd18b37edb79665ef",
+      "status": "self_checked"
+    },
     "23:47": {
       "date": "2026-12-16",
       "fsb_sha256": "b03604f78946b5ef5bef9fc0afcfdf6af02a469b7ac8d951ae4363f86b28031a",

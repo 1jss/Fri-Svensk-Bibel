@@ -2391,6 +2391,15 @@
   <TEXT>Hebreiska כִּמְשֻׁלָּם, ”som den som är i fred med mig”, är svåröversatt och kan också förstås som ”som den fullkomlige” eller ”min förtrogne”.</TEXT>
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
  </NOTE>
+ <NOTE id="n23-046-008-01" book="23" chapter="46" verse="8" type="comment" status="proposed" anchor="stå fasta">
+  <TEXT>Hebreiska הִתְאֹשָׁשׁוּ förekommer bara här och är svårtolkat. Här återges det ”stå fasta”; andra förslag är ”samla er” eller ”besinna er”.</TEXT>
+  <SOURCE>UXLC; BDB</SOURCE>
+ </NOTE>
+ <NOTE id="n23-046-011-01" book="23" chapter="46" verse="11" type="variant" status="proposed" anchor="mitt beslut">
+  <TEXT>Ketiv läser עצתו, ”hans råd”, och qere läser עֲצָתִי, ”mitt råd”. Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>עֲצָתִי (qere); עצתו (ketiv)</READING>
+ </NOTE>
  <NOTE id="n25-001-012-01" book="25" chapter="1" verse="12" type="comment" status="proposed">
   <TEXT>Den hebreiska formuleringen är svår och kan också förstås som en fråga: ”Är det ingenting för er?”</TEXT>
   <SOURCE>UXLC</SOURCE>
