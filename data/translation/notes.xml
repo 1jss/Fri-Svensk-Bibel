@@ -1826,6 +1826,11 @@
   <SOURCE>UXLC (Leningradcodex)</SOURCE>
   <READING>חִתִּיתִי (qere); חתיתו (ketiv)</READING>
  </NOTE>
+ <NOTE id="n26-035-009-01" book="26" chapter="35" verse="9" type="variant" status="proposed" anchor="komma tillbaka">
+  <TEXT>Ketiv läser 'de ska inte bebos'; qere läser 'de ska inte komma tillbaka' (det vill säga återuppbyggas). Översättningen följer qere.</TEXT>
+  <SOURCE>UXLC (Leningradcodex)</SOURCE>
+  <READING>תָשֹׁבְנָה (qere); תישבנה (ketiv)</READING>
+ </NOTE>
  <NOTE id="n27-002-004-01" book="27" chapter="2" verse="4" type="culture" status="proposed" anchor="arameiska">
   <TEXT>Från och med här och till 7:28 är Daniels bok skriven på arameiska.</TEXT>
   <SOURCE>UXLC</SOURCE>
