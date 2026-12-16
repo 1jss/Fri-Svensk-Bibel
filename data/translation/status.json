@@ -3052,6 +3052,14 @@
       "notes_sha256": "d8c4e3950f3c40e5bc1bc4317427dd704275fc8918a9610591ccc1bce953ebae",
       "status": "self_checked"
     },
+    "23:20": {
+      "date": "2026-12-16",
+      "fsb_sha256": "3b145ef7cb09f06b58f9231f2d0ee458d7c044f1865fefa99f28c9f617d1d9e3",
+      "hebrew_sha256": "481fe74ed0b140b706a5b28981577445df85df3bdf344d9a68a9699b27b29d3b",
+      "note": "Jesaja 20 reviderad mot UXLC: rättade v.1 belägrade→kämpade, v.2 gå/lossa säcktyget och sandalerna, v.3 likasom/förebild→under, v.4 Etiopien→Kush och rättade 'från Egypten till Blygd'→'till Egyptens skam', v.5 förskräckta/sitt hopp, v.6 förtydligad syntax och kustlandet; versövergripande mening v.3–4 med gemet 'så'.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:3": {
       "date": "2026-12-16",
       "fsb_sha256": "cc29bd6894680744a8c33ea41b774ebcba115b9d3dc2a8937e4353e7adc11fe0",
