@@ -209,7 +209,7 @@ Antal poster: 935.
 | tsinnah | צִנָּה | 6793 | sköld | approved | Stor sköld; Ps 91:4; 5:13; 35:2; jfr 2 Sam 22:3. | Ps 5:13; 35:2; 91:4; 2 Sam 22:3 |
 | urim | אוּרִים | 224 | urim | approved | Urim behålls som term i uttrycket 'urim och tummim'. | 1 Sam 28:6 |
 | urim-tummim | אוּרִים וְתֻמִּים | 224,8550 | urim och tummim | approved | Heligt förfarande för att utröna Guds vilja; behålls som urim och tummim. | Nehemja 7:65 |
-| yaqush | יָקוּשׁ | 3353 | fågelfängare / fångare | approved | Fågelfängarens fälla i Ps 91:3; konkret bild som hänger samman med fjädrar och vingar i v. 4. | Ps 91:3; Ordspr 6:5; Jer 5:26 |
+| yaqush | יָקוּשׁ / יוֹקְשִׁים | 3353,3369 | fågelfängare / fångare | approved | Fågelfängarens fälla i Ps 91:3, där bilden hänger samman med fjädrar och vingar i v. 4. Participformen יוֹקְשִׁים i Ps 124:7 återges 'fågelfängarnas' i uttrycket 'fågelfängarnas fälla'. | Ps 91:3; 124:7; Ordspr 6:5; Jer 5:26 |
 | yatom | יָתוֹם | 3490 | faderlös | approved | יָתוֹם återges ”faderlös” (substantiviskt ”den faderlöse”) i Psaltaren, i Ps 10:14 och 10:18. | Ps 10:14,18; Ps 68:6; 146:9 |
 | yesha | יֵשַׁע / יִשְׁעִי / יִשְׁעֶךָ | 3468 | räddning | proposed | I Psaltaren återges substantivet יֵשַׁע och suffixformerna räddning, i linje med yeshuah (H3444). Skiljs från H3444 genom Strong-numret. | Ps 18:3,36,47; Ps 27:1,9 |
 | yeshuah | יְשׁוּעָה | 3444 | räddning | approved | I Psaltaren återges יְשׁוּעָה i regel räddning, inte rutinmässigt frälsning. Teologisk term, inte vardagligt ord. I Ps 18:51 återges pluralformen יְשׁוּעוֹת 'stora segrar'. I Ps 28:8 återges pluralformen i מָעוֹז יְשׁוּעוֹת מְשִׁיחוֹ idiomatiskt 'en borg som ger sin smorde räddning'. | Ps 3:3,9; 9:15; 18:47,51; 20:6; 28:8; 91:16 |

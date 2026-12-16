@@ -1658,6 +1658,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:124": {
+      "date": "2026-12-16",
+      "fsb_sha256": "f8f1e6af7f554d3cdc5434fc7cc93dfa9858e0e4fb46cc543dfede398cfc3838",
+      "hebrew_sha256": "71a87ea635f9cb5cdb5d36db0ad1cdc8e48c8878197c20b1e003129550458c38",
+      "note": "Moderniserat 'med oss' till 'på vår sida', jussiv 'låt Israel säga', 'brusande vattnen' utan tillagt 'ja', 'Lovad är Herren' i stället för 'Gud ske lov', följt ordlistans fälla/fågelfängare och nefesh som själ, uppdelade 'Då'-satser för naturlig interpunktion.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
