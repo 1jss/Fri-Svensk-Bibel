@@ -2032,6 +2032,14 @@
       "notes_sha256": "861f55ce61d7589608dca497d20ca802ca91a9db63d9e22410a2d383fac4fed9",
       "status": "self_checked"
     },
+    "19:77": {
+      "date": "2026-12-16",
+      "fsb_sha256": "987b93a5d6ea8b8d0fca1cfb077a665939c5657e50083034f497c55dc71277a7",
+      "hebrew_sha256": "e0e4439e041b8886a377ccf1038f2a67bd988ccc41ffe85fe46441d69d8171e2",
+      "note": "Rubrik enligt psalmguiden (För sångledaren). Qere följd i 77:12 (minnas) och 77:20 (din stig). Kommentarsnot till svårtolkade 77:11.",
+      "notes_sha256": "f66d415191f90b54740651076370576485220ee780b780c6fe570cfeb62806f9",
+      "status": "self_checked"
+    },
     "19:8": {
       "date": "2026-12-15",
       "fsb_sha256": "189f62860928b8bf902b27c84129ff7a48ea42d58c1998600abcfe0a0dbeb8ec",
