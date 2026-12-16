@@ -1595,6 +1595,14 @@
       "notes_sha256": "eed52db0201becf98581370ab9db0fe99b40e5023016d4502e33a119213b0139",
       "status": "self_checked"
     },
+    "19:29": {
+      "date": "2026-12-16",
+      "fsb_sha256": "63239394624fa93c7903411b91dce602d2bbe16273d7bb0ec54a1658e8c3ad8b",
+      "hebrew_sha256": "23f8e04bb9a7f4e126421f86e918868ab462df9e917df81ea77b4e734558fd0c",
+      "note": "Källtroget mot UXLC; moderniserade bland annat 'ge åt', 'hans namns ära', v. 9 och v. 10. Nya ordlisteposter: sirjon, kades. Noter om 'Guds söner' och mabbul/floden.",
+      "notes_sha256": "7d114a8185b0f8087d7964e7615f9a2d5c89aa00674f348461d4110a7bed5143",
+      "status": "self_checked"
+    },
     "19:3": {
       "date": "2026-12-15",
       "fsb_sha256": "e6a65c2acb74f2885c51356927b6f120c2eeb63350bff19686b4f3f866f46d86",
