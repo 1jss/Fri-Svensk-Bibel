@@ -1818,6 +1818,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:142": {
+      "date": "2026-12-16",
+      "fsb_sha256": "df571cb109803ca83d109687b498e480893e83575281196783fd137be69c4631",
+      "hebrew_sha256": "6aa76bb11e63b97b6431665eb4b4190c25c2d3de3f964bf3a30c8799da61854c",
+      "note": "Källtroget mot UXLC: maskil i överskriften med kommentarsnot, tillflykt för machaseh (v. 6), flyktväg för manos (v. 5, ny ordlistepost), en fälla singular, omge för katar. Moderniserat uttryck och tagit bort tillägg (höjer, trygghet, samlas, så att jag kan). Validering: 0 nya fel/varningar.",
+      "notes_sha256": "49d7830cb080493e6773152735139b832a62b9997ba3b36c73417593bc43f35e",
+      "status": "self_checked"
+    },
     "19:143": {
       "date": "2026-12-16",
       "fsb_sha256": "de663ca1f644a7cfb60e68ec1980117208a9916690f2f03353e1d2773310be13",
