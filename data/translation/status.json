@@ -1802,6 +1802,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:140": {
+      "date": "2026-12-16",
+      "fsb_sha256": "b95785f16b101505eff29900a96f337bc8ab03f1d4a58513db92f3bb8c4f5717",
+      "hebrew_sha256": "a78b742d33a2250993d5732dfa47739db0f303292d6f50f92657e93007650632",
+      "note": "Moderniserad och källnära översättning: bevarat נצר som 'bevara', פַּח som 'fälla' enligt ordlistan, רָשָׁע som 'ogudaktig/a', עָנִי som 'betryckt' och יָשָׁר som 'uppriktig'. Räddat konkreta bilder (orm, huggorms gift, nät med rep, glödande kol, huvud, steg). Tre comment-noter för svåra/hebreiska satser i v. 10–12.",
+      "notes_sha256": "275959ce0cc0eb0af2a7718c63de580e952408ba3ba1c898cd3a6c6bf31ec141",
+      "status": "self_checked"
+    },
     "19:15": {
       "date": "2026-12-15",
       "fsb_sha256": "76e2cfdc545e69af8964ba3f0662af8a6bb46a53d477c8422ec8f036979dfb49",
