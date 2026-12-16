@@ -3068,6 +3068,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:17": {
+      "date": "2026-12-16",
+      "fsb_sha256": "cdb594009287c849233ae38f3563b4c460040249a7925fd5d77b782a3f510ac9",
+      "hebrew_sha256": "5dd5806d30a8fbf6c5cda5428e79f05218fbad127477ad65ed1ea7ba4d03ab82",
+      "note": "Översatt mot UXLC: מַשָּׂא (utsaga) tillagt i v.1, singular/plural och bildspråk korrigerat (härlighet/kropp, skörd, folk/nationer, galgal=stoft), Refaimsdalen och Aserastoderna/solstodarna enligt ordlistan. Två korta kommentarnoter om svårtolkade hebreiska ord i 17:9 och 17:11.",
+      "notes_sha256": "2c0e681626e61c24e0a119998051d38c0aecc19ff387db686e62de732acfe380",
+      "status": "self_checked"
+    },
     "23:18": {
       "date": "2026-12-16",
       "fsb_sha256": "df296854fcfc9b42d08c0aaffeeec70a30850482cd34ab9744005a03062c568f",
