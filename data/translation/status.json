@@ -1491,6 +1491,14 @@
       "notes_sha256": "85652ed3cd9b9c3bb426dc606fea3fdbab82896d831f6336a21925c9fe91d308",
       "status": "self_checked"
     },
+    "19:103": {
+      "date": "2026-12-16",
+      "fsb_sha256": "0dc8fdb190376515ecd4814aaefa07a61f75ba47d3e3798a28cfbd986720a018",
+      "hebrew_sha256": "68c102862bb0a08a4517c0f55a40b5dc20129355af0a97a872a483dde1399632",
+      "note": "Ps 103 mot UXLC: chesed=nåd, עון=missgärningar, פשע=överträdelser, שחת=graven, sen till vrede, förbarmar sig över; en kommentarsnot om עדי i v.5.",
+      "notes_sha256": "fbe2dd40d21d842058ad3c85d246e7718ccb3b3a40d75cdd5efcad9d4a6dcad7",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
