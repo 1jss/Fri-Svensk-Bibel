@@ -2040,6 +2040,14 @@
       "notes_sha256": "cc8795d687576a12f17ee8dd81b391560ba45dc21c0d3ef88f8f6864588de4a7",
       "status": "self_checked"
     },
+    "19:82": {
+      "date": "2026-12-16",
+      "fsb_sha256": "5c3d7028d5bd91c99a30c0e01407b0dd998f0a6a3bd500b5b13ced667c9e27b3",
+      "hebrew_sha256": "1982f5716655d95cecfb60bffcdbdc3045cf3c4d7f78c8754ce13d6e8c19ac9d",
+      "note": "Moderniserad och källnära: dömer/döm, betryckt och nödställd för עָנִי/אֶבְיוֹן, förstår inget, 'som en av furstarna' för כְּאַחַד הַשָּׂרִים, 'ärva alla folk' för תִּנְחַל. En comment-not om gudarna/gudaförsamlingen i v. 1 och 6.",
+      "notes_sha256": "117b4f6d2cf3eb01b07625f0543b045e56899f00f32f4aafff7d5e80948b5e16",
+      "status": "self_checked"
+    },
     "19:9": {
       "date": "2026-12-15",
       "fsb_sha256": "64b9e6fd987e17b38f60bca7728d208776864d5553c826d5cb0f54d12d34f036",
