@@ -3236,6 +3236,14 @@
       "notes_sha256": "57ee4e002790fbb545422ed3476dad1a15d2ad685feb15170d5711fd2fea7d35",
       "status": "self_checked"
     },
+    "23:36": {
+      "date": "2026-12-16",
+      "fsb_sha256": "826a78dab53ac1f7225a6781705d1365d58749fea43d3b04dc2184e2ff31a098",
+      "hebrew_sha256": "3eed386fd3def1a46a74e5721cc8b816615922e4383437a83d6529ed50422366",
+      "note": "Översatt mot UXLC: bevarat Herren, konsekventa namn, 'hebreiska' för judiska, rättat v12 och v16–17 samt citattecken.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:39": {
       "date": "2026-12-16",
       "fsb_sha256": "a79921b798db15ad062da2a277a93bc7852d57dc6dfa3f15101f6052caa622f7",
