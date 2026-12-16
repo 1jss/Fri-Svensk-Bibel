@@ -1777,6 +1777,14 @@
       "notes_sha256": "39d7488df7272744b9fd698f374e5c5213d4b7b1fdfc0099c21e5f45a8f0d550",
       "status": "self_checked"
     },
+    "19:52": {
+      "date": "2026-12-16",
+      "fsb_sha256": "1ea590629e1a67520cebe00e71f649732dfd5baf57ad71f5294da7e79c02290b",
+      "hebrew_sha256": "f5e4f7d60e0f4906694b9e3cbed0cdf05360a24ebcd436f2c0596839bf628d0c",
+      "note": "Moderniserad mot UXLC: För sångledaren/maskil, konkreta bilder (tält, rakkniv, olivträd, rötter), 'för alltid'/'för evigt' enligt ordlistan, trogna för חסידיך; två korta kommentarsnoter (maskil, הַוָּתוֹ).",
+      "notes_sha256": "34cf60c84291ed8bdb2032a93df2d48ed0612ad0d78f293800f19864d00091a7",
+      "status": "self_checked"
+    },
     "19:6": {
       "date": "2026-12-15",
       "fsb_sha256": "a1fbf17f81a0da8111d3bd619ec9d3a8ff20a74c0d47d3e8b34ffba014a7807a",
