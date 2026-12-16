@@ -1531,6 +1531,14 @@
       "notes_sha256": "61da3a31087c90a7bcb9179b4db298d5c97e810bc166a12b6f7820f6e435a2a0",
       "status": "self_checked"
     },
+    "19:106": {
+      "date": "2026-12-16",
+      "fsb_sha256": "6f85fe1995dc23cb90c9b62405e6dbfda4128b483a2a01529198b3689a42f82f",
+      "hebrew_sha256": "4d423353fe458f0d361c92e80583cfe1f71c9925b025812a49f2bb7b8ac03c9a",
+      "note": "Översatt mot UXLC: räddning enligt ordlistan, rättvisa/folken/skara/plåga/tärande sjukdom, bevarad bild 'i gapet' och parallellism, rättat versövergångar (v19–20, v30–31, v48). Nya ordlisteposter: datan, baal-peor. Kommentarsnot om רוּחוֹ i v33.",
+      "notes_sha256": "dafa86f092dc8704f0fbc0b44fb8d50926b41fc2c57a9b5e497ff8ac2da5cf83",
+      "status": "self_checked"
+    },
     "19:11": {
       "date": "2026-12-15",
       "fsb_sha256": "1d0d9ab18b70f74b9fa6454cee98da0ac66b0dd12bc2b7816f4da19b83992af5",
