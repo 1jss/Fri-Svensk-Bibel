@@ -3212,6 +3212,14 @@
       "notes_sha256": "8e40a4716075a199e31349372cc67b4ea9d8d520e23c9e2f7be4ba13b196f43e",
       "status": "self_checked"
     },
+    "23:39": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a79921b798db15ad062da2a277a93bc7852d57dc6dfa3f15101f6052caa622f7",
+      "hebrew_sha256": "2bcc045fc5fddcbeb687a494dc1cb0a945010378437058f1978734a190d085e7",
+      "note": "Moderniserad stil, rättat negation i 39:4, Herren Sebaot och hovmän enligt ordlistan.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:4": {
       "date": "2026-12-16",
       "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
