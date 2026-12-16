@@ -1706,6 +1706,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "19:126": {
+      "date": "2026-12-16",
+      "fsb_sha256": "da6544ac620c1ba2dc330d5f6d6e10311d47c9cc0d763a823e5ac891b12150aa",
+      "hebrew_sha256": "e1fbc61c3137d62a65fa742ae78a3d438271fe0aa25f9a4f48feb22f06061510",
+      "note": "Vallfartssång enligt ordlistan; upprätta/återställa enligt Ps 14:7 och 53:7; רִנָּה återges jubel i v. 2, 5 och 6; v. 6 singular för hebreiskans generiska singular; en culture-not om Negevs bäckfåror.",
+      "notes_sha256": "96994b6360748e801cbb1bc7e3b92ade9c55ff80fa4bc802cb3b6cf7d2778321",
+      "status": "self_checked"
+    },
     "19:13": {
       "date": "2026-12-15",
       "fsb_sha256": "00f9b37419bc7f2c83f2092d01f3dc04fb4166cebda6195a3a2c2b35f1fcd157",
