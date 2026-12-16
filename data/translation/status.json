@@ -3212,6 +3212,14 @@
       "notes_sha256": "8e40a4716075a199e31349372cc67b4ea9d8d520e23c9e2f7be4ba13b196f43e",
       "status": "self_checked"
     },
+    "23:38": {
+      "date": "2026-12-16",
+      "fsb_sha256": "bf5231d6aef5397a22e4fca8f793723b5bac4fbb5c520fc97141577c7afed692",
+      "hebrew_sha256": "192fa50feab6c7fc0c0d81f1bc263f82c0bc55664805a6d21db2963b15602fa8",
+      "note": "Reviderad mot UXLC: rättat bl.a. Jes 38:8 (Ahas trappa), 12–13 (vävar- och lejonbilden), 14–19 (ordval och syntax); not om Ahas trappa.",
+      "notes_sha256": "ba167f6ca2c0ae76fde0b12fdabfe6de58c13b3530fdf54535eaa8e9378448d6",
+      "status": "self_checked"
+    },
     "23:4": {
       "date": "2026-12-16",
       "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
