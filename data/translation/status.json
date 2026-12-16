@@ -3388,6 +3388,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:53": {
+      "date": "2026-12-16",
+      "fsb_sha256": "a7d948c00daba987d7186a4b8b66c69a26194e754f9899bdfbdd913d00a15c81",
+      "hebrew_sha256": "9ef2ae9770409a264813bc624dee6cfb624fa9054380b693f182030ddda5b28a",
+      "note": "Översatt mot UXLC: Herrens arm, späd planta/rot, bar våra sjukdomar, Herren lät missgärningen komma över honom, skuldoffer, fördelade byte med de mäktiga. En kommentarnot om lamo i 53:8.",
+      "notes_sha256": "58d59032ceacfc9acc449e3cffc5996542815084bb49c2704e168ae95cefc1e6",
+      "status": "self_checked"
+    },
     "23:6": {
       "date": "2026-12-16",
       "fsb_sha256": "6c4a423fa7412e7d09b4130652e40902d4a362994323204a16c6a43c07eb509b",
