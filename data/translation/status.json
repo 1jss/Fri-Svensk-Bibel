@@ -3020,6 +3020,14 @@
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
     },
+    "23:1": {
+      "date": "2026-12-16",
+      "fsb_sha256": "07321a6c2602ce99c8bad140d484aadea1c96257a9a12d699d90a040038a407f",
+      "hebrew_sha256": "786c5f91f21410ecbd1278431fde62ff4c2bad93301c8a8ce363eeb8aeeb05fe",
+      "note": "Jesaja 1 reviderad mot UXLC: rättade ordval och bildspråk (t.ex. 1:4 Israels Helige, 1:11 ramar, 1:18 scharlakan/karmin, 1:25 lut/legering, 1:29 terebinter/trädgårdar, 1:31 blånor), normaliserade kungnamnen enligt ordlistan (Ussia, Jotam, Ahas, Hiskia) och moderniserade stilen.",
+      "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "self_checked"
+    },
     "23:4": {
       "date": "2026-12-16",
       "fsb_sha256": "693b77aa67d6cc54b12557d6d59ceeeaac36eb6e36a6d90398de84b2673753b6",
