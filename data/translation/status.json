@@ -540,8 +540,8 @@
       "status": "self_checked"
     },
     "13:15": {
-      "date": "2026-12-15",
-      "fsb_sha256": "a6b5911210886263aec144bc7354243d17b2e6c60fa047d09bde3668376a0576",
+      "date": "2026-12-16",
+      "fsb_sha256": "38f2c5a6a1ca2e02254e3efe97b60c1220588f1e9100f2064fd746aafd120a43",
       "hebrew_sha256": "95ac21edc2a27c98144b9398890460e343476a6e8f0d01be1655db41ca32a2b4",
       "notes_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "status": "self_checked"
@@ -645,8 +645,8 @@
       "status": "self_checked"
     },
     "13:29": {
-      "date": "2026-12-15",
-      "fsb_sha256": "456b4912184326b28e953a959ff75559a016378b740e513ecffa4909be09733d",
+      "date": "2026-12-16",
+      "fsb_sha256": "01ae516dd701c2a6ad93ad6e1349188969112f6e839583d05da4901f023347c3",
       "hebrew_sha256": "9c90f1431014ef751474682ebeb1fcaed7127701388ca613db76736b522392c1",
       "notes_sha256": "70aad9f5c0ab967f5ed45d3ec77dcb7b2f9714f0574794d2a16078b69571025d",
       "status": "self_checked"
